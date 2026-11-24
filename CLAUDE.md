@@ -12,7 +12,7 @@ No model training. Inference only.
 
 ## Plan (6 steps)
 1. **Get moments (WildChat).** Find ~300 real conversations where the assistant asked a clarifying question and the user replied or left (conversation ends on the question). Keep leavers: abandonment is likely the key real-vs-simulator gap, since MR assumes the conversation continues after a question.
-2. **Label real replies.** Codebook: `answered_fully`, `answered_partly`, `ignored`, `left`. Both teammates hand-label the same 50, compute Cohen's kappa, then an LLM labeler does the rest, validated on those 50.
+2. **Label real replies.** Codebook: `answered_fully`, `answered_partly`, `ignored`, `left`. Both teammates hand-label the same 50 (batch 1), compute Cohen's kappa, then an LLM labeler does the rest. Katya also labels 50 more alone (batch 2) so there are enough gold labels to validate the LLM labeler: in batch 1 only 33/50 were true clarifying questions (30 with a real request).
 3. **Run the simulator** on the same histories, cut at the same point. Two conditions:
    - `full_goal`: `single_turn_prompt` = a full request reconstructed by an LLM from the whole real conversation (close to the paper's setup)
    - `minimal_goal`: `single_turn_prompt` = only the real first user message
@@ -50,7 +50,7 @@ API keys go in `.env` (never commit it). Calls go through litellm, so any provid
 python src/filter.py data/raw/data/train-0000{0,1,2}-of-00014.parquet --out data/candidates.jsonl
 python src/sample_handlabel.py
 ```
-`data/candidates.jsonl` and `data/labels/handlabel_50.json` are committed, so this is only needed to verify. Raw shards download with `huggingface_hub.hf_hub_download('allenai/WildChat-1M', 'data/train-0000K-of-00014.parquet', repo_type='dataset', local_dir='data/raw')`.
+`data/candidates.jsonl` and `data/labels/handlabel.json` (100 items: batch 1 = items 1–50 for both labelers, 20 dev / 30 test; batch 2 = items 51–100 for Katya only, all test) are committed, so this is only needed to verify. Raw shards download with `huggingface_hub.hf_hub_download('allenai/WildChat-1M', 'data/train-0000K-of-00014.parquet', repo_type='dataset', local_dir='data/raw')`.
 
 Hand labeling (step 2 + step 1 precision check, combined): the page in `labeling/` is published at https://claude.ai/artifact/82KACDLLPD8wQ3CMZzxPtA. Each labeler's labels are private to them; the owner (Katya) can read all of them for kappa.
 

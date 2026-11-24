@@ -126,7 +126,7 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
   <header class="top">
     <div>
       <h1>Clarifying Question Labels</h1>
-      <p class="sub">STATS 425 · 50 WildChat moments · your labels are private to you</p>
+      <p class="sub" id="sub">STATS 425 · WildChat moments · your labels are private to you</p>
     </div>
     <div class="who">
       <label for="labeler">Labeler</label>
@@ -231,7 +231,7 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
 
 <script>
 (() => {
-  const S = { items: [], idx: 0, labels: {}, uid: null, db: null, labeler: "", canSave: false, showEarlier: false };
+  const S = { all: [], items: [], idx: 0, labels: {}, uid: null, db: null, labeler: "", canSave: false, showEarlier: false };
   const $ = (id) => document.getElementById(id);
   const pad = (n) => String(n).padStart(2, "0");
   const docId = (item) => "item-" + pad(item);
@@ -292,6 +292,16 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
     if (l.clarifying === "no") return true;
     if (l.clarifying === "yes" && !l.kind) return false;
     return it.left || !!l.reply;
+  }
+
+  // Batch 1 (items 1-50) is for both labelers; batch 2 (51-100) is Katya only.
+  function setItems() {
+    const cur = S.items[S.idx] && S.items[S.idx].item;
+    S.items = S.labeler === "katya" ? S.all.slice() : S.all.filter(x => x.batch === 1);
+    const keep = S.items.findIndex(x => x.item === cur);
+    S.idx = keep >= 0 ? keep : 0;
+    $("strip").replaceChildren();
+    $("sub").textContent = "STATS 425 · " + S.items.length + " WildChat moments · your labels are private to you";
   }
 
   function renderStrip() {
@@ -405,6 +415,8 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
   $("labeler").addEventListener("change", async () => {
     const v = $("labeler").value;
     S.labeler = v;
+    setItems();
+    render();
     updateCanSave();
     if (S.db && S.uid && v) {
       try { await S.db.doc("labels/" + S.uid).set({ labeler: v }); } catch (e) { /* surfaced on first label save */ }
@@ -425,8 +437,9 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
   async function boot() {
     try {
       const r = await fetch("moments.json");
-      S.items = await r.json();
-    } catch (e) { showBanner("The 50 moments didn't load. Reload the page."); return; }
+      S.all = await r.json();
+    } catch (e) { showBanner("The moments didn't load. Reload the page."); return; }
+    setItems();
     render();
 
     const c = window.claude;
@@ -442,7 +455,7 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
 
     try {
       const p = await db.doc("labels/" + uid).get();
-      if (p.exists && p.data().labeler) { S.labeler = p.data().labeler; $("labeler").value = S.labeler; }
+      if (p.exists && p.data().labeler) { S.labeler = p.data().labeler; $("labeler").value = S.labeler; setItems(); render(); }
     } catch (e) { /* fall through: picker stays empty */ }
 
     const timer = setTimeout(() => { $("status").className = "status warn"; $("status").textContent = "Can't reach saved labels yet"; }, 10000);
