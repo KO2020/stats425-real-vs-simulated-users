@@ -1,0 +1,475 @@
+<title>Clarifying Question Labels</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: two-pane labeling desk — transcript on the left, codebook form pinned on the right; stacks on phones. */
+:root {
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --ink: #1b2130;
+  --muted: #5d6679;
+  --line: #dde1e8;
+  --accent: #2f5bd3;
+  --accent-soft: #e6ecfb;
+  --user: #eef6f1;
+  --user-line: #b9d9c6;
+  --asst: #ffffff;
+  --q: #fff6dc;
+  --q-line: #e8c96a;
+  --left: #a1402b;
+  --left-soft: #fbe9e4;
+  --done: #2e7d4f;
+  --font-ui: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12151c; --panel: #1a1f29; --ink: #e5e8ef; --muted: #98a1b3; --line: #2c3342;
+    --accent: #7d9bf0; --accent-soft: #243155; --user: #17271e; --user-line: #2f5a41;
+    --asst: #1a1f29; --q: #2f2814; --q-line: #8a7230; --left: #ec8c74; --left-soft: #3a2019;
+    --done: #6cc792; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12151c; --panel: #1a1f29; --ink: #e5e8ef; --muted: #98a1b3; --line: #2c3342;
+  --accent: #7d9bf0; --accent-soft: #243155; --user: #17271e; --user-line: #2f5a41;
+  --asst: #1a1f29; --q: #2f2814; --q-line: #8a7230; --left: #ec8c74; --left-soft: #3a2019;
+  --done: #6cc792; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--font-ui); font-size: 15px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 16px 40px;
+}
+.wrap { max-width: 1240px; margin: 0 auto; display: grid; gap: 16px; }
+header.top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; justify-content: space-between; }
+h1 { font-size: 1.2rem; font-weight: 600; margin: 0; text-wrap: balance; }
+.sub { color: var(--muted); font-size: .85rem; margin: 2px 0 0; }
+.who { display: flex; align-items: center; gap: 8px; font-size: .9rem; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.status { font-size: .82rem; color: var(--muted); }
+.status.warn { color: var(--left); }
+
+.banner { background: var(--left-soft); color: var(--ink); border: 1px solid var(--left); border-radius: 8px; padding: 10px 14px; font-size: .9rem; }
+
+/* progress strip */
+.strip { display: grid; grid-template-columns: repeat(25, minmax(0, 1fr)); gap: 4px; }
+.strip button {
+  font: 500 .72rem var(--font-mono); padding: 5px 0; border-radius: 4px; border: 1px solid var(--line);
+  background: var(--panel); color: var(--muted); cursor: pointer; min-width: 0;
+}
+.strip button.done { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+.strip button.cur { outline: 2px solid var(--accent); outline-offset: 1px; color: var(--ink); }
+.progress { font-size: .85rem; color: var(--muted); }
+
+.desk { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px; align-items: start; }
+@media (max-width: 860px) { .desk { grid-template-columns: minmax(0, 1fr); } .strip { grid-template-columns: repeat(10, minmax(0, 1fr)); } }
+
+.convo { display: grid; gap: 10px; min-width: 0; }
+.convo-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+.convo-head h2 { font-size: 1rem; margin: 0; font-weight: 600; }
+.chip { font: 500 .72rem var(--font-mono); letter-spacing: .04em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.chip.left { background: var(--left-soft); color: var(--left); }
+.earlier { justify-self: start; font: inherit; font-size: .85rem; color: var(--accent); background: none; border: 1px dashed var(--line); border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+
+.msg { border: 1px solid var(--line); border-radius: 8px; background: var(--asst); min-width: 0; }
+.msg.user { background: var(--user); border-color: var(--user-line); }
+.msg.q { background: var(--q); border-color: var(--q-line); border-width: 2px; }
+.msg.next { border-style: solid; border-width: 2px; }
+.msg-label { font: 500 .7rem var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 8px 12px 0; display: flex; justify-content: space-between; gap: 8px; }
+.msg-body { white-space: pre-wrap; overflow-wrap: anywhere; padding: 4px 12px 10px; max-height: 340px; overflow: auto; font-size: .92rem; }
+.msg.q .msg-body, .msg.next .msg-body { max-height: 460px; }
+.left-box { border: 2px dashed var(--left); background: var(--left-soft); color: var(--left); border-radius: 8px; padding: 14px; font-weight: 500; text-align: center; }
+
+/* form */
+.form { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: grid; gap: 18px; }
+@media (max-width: 860px) { .form { position: static; } }
+fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; }
+fieldset:disabled { opacity: .45; }
+legend { font-weight: 600; font-size: .92rem; padding: 0; margin-bottom: 6px; }
+.hint { color: var(--muted); font-size: .8rem; margin: -4px 0 2px; }
+.opts { display: grid; gap: 6px; }
+.opt { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: start; border: 1px solid var(--line); border-radius: 7px; padding: 8px 10px; cursor: pointer; }
+.opt:hover { border-color: var(--accent); }
+.opt input { margin-top: 3px; accent-color: var(--accent); }
+.opt:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+.opt:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 1px; }
+.opt b { font-weight: 500; font-size: .9rem; display: block; }
+.opt small { color: var(--muted); font-size: .78rem; display: block; line-height: 1.35; }
+kbd { font: 500 .7rem var(--font-mono); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; color: var(--muted); }
+.check { display: flex; gap: 8px; align-items: center; font-size: .88rem; }
+textarea { width: 100%; min-height: 60px; resize: vertical; font: inherit; font-size: .88rem; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 8px; }
+textarea:focus-visible, select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.nav { display: flex; gap: 8px; }
+.nav button { flex: 1; font: 500 .9rem var(--font-ui); padding: 9px; border-radius: 7px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.nav button.primary { background: var(--accent); color: var(--panel); border-color: var(--accent); }
+.nav button:disabled { opacity: .4; cursor: default; }
+.saved { font-size: .78rem; color: var(--muted); min-height: 1.2em; }
+.saved.ok { color: var(--done); }
+.saved.err { color: var(--left); }
+select { font: inherit; font-size: .88rem; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; }
+
+details.codebook { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
+details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem; }
+.cb { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px 20px; margin-top: 10px; font-size: .86rem; }
+.cb h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 0 0 4px; }
+.cb dl { margin: 0; display: grid; gap: 6px; }
+.cb dt { font-family: var(--font-mono); font-size: .8rem; color: var(--accent); }
+.cb dd { margin: 0; color: var(--ink); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Clarifying Question Labels</h1>
+      <p class="sub">STATS 425 · 50 WildChat moments · your labels are private to you</p>
+    </div>
+    <div class="who">
+      <label for="labeler">Labeler</label>
+      <select id="labeler">
+        <option value="">Choose…</option>
+        <option value="katya">Katya</option>
+        <option value="amber">Amber</option>
+      </select>
+      <span id="status" class="status">Connecting…</span>
+    </div>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <details class="codebook">
+    <summary>Codebook</summary>
+    <div class="cb">
+      <div>
+        <h3>1 · Is it a clarifying question?</h3>
+        <dl>
+          <dt>yes</dt><dd>The assistant asks for information it needs to complete the user's request.</dd>
+          <dt>no</dt><dd>Greetings ("How can I help?"), offers ("Want another one?"), rhetorical or in-character questions, small talk.</dd>
+          <dt>unsure</dt><dd>Can't tell. Add a note.</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>2 · What kind?</h3>
+        <dl>
+          <dt>confusion</dt><dd>The assistant didn't understand: asks the user to rephrase, give context, or explain a term.</dd>
+          <dt>preference</dt><dd>The assistant understood the task but asks the user to choose or specify details (genre, length, language, which option).</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>3 · How did the user respond?</h3>
+        <dl>
+          <dt>answered_fully</dt><dd>Gives the information the question asked for.</dd>
+          <dt>answered_partly</dt><dd>Gives some of it, or a vague answer.</dd>
+          <dt>ignored</dt><dd>Doesn't address the question: repeats the request, changes topic, or asks something new.</dd>
+          <dt>left</dt><dd>No reply. Filled in automatically.</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>No real request</h3>
+        <dl>
+          <dt>checkbox</dt><dd>Tick if the user never had a real goal: gibberish, keyboard mashing, trolling. These get excluded from the study.</dd>
+        </dl>
+      </div>
+    </div>
+  </details>
+
+  <div>
+    <div class="strip" id="strip" aria-label="Items"></div>
+    <p class="progress" id="progress"></p>
+  </div>
+
+  <div class="desk">
+    <section class="convo" id="convo" aria-live="polite"></section>
+
+    <form class="form" id="form" autocomplete="off">
+      <fieldset id="f-clar">
+        <legend>1 · Is the last assistant message a clarifying question?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="clarifying" id="c-yes" value="yes"><span><b>Yes</b></span><kbd>Y</kbd></label>
+          <label class="opt"><input type="radio" name="clarifying" id="c-no" value="no"><span><b>No</b></span><kbd>N</kbd></label>
+          <label class="opt"><input type="radio" name="clarifying" id="c-unsure" value="unsure"><span><b>Unsure</b><small>Add a note below</small></span><kbd>U</kbd></label>
+        </div>
+      </fieldset>
+
+      <fieldset id="f-kind">
+        <legend>2 · What kind?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="kind" id="k-confusion" value="confusion"><span><b>Confusion</b><small>Didn't understand; asks for context</small></span><kbd>C</kbd></label>
+          <label class="opt"><input type="radio" name="kind" id="k-preference" value="preference"><span><b>Preference</b><small>Understood; asks for details or a choice</small></span><kbd>P</kbd></label>
+        </div>
+      </fieldset>
+
+      <fieldset id="f-reply">
+        <legend>3 · How did the user respond?</legend>
+        <p class="hint" id="reply-hint"></p>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="reply" id="r-full" value="answered_fully"><span><b>Answered fully</b></span><kbd>F</kbd></label>
+          <label class="opt"><input type="radio" name="reply" id="r-part" value="answered_partly"><span><b>Answered partly</b></span><kbd>A</kbd></label>
+          <label class="opt"><input type="radio" name="reply" id="r-ign" value="ignored"><span><b>Ignored</b></span><kbd>I</kbd></label>
+        </div>
+      </fieldset>
+
+      <label class="check"><input type="checkbox" id="no-request"> No real request (gibberish or trolling)</label>
+
+      <div>
+        <label for="note" class="hint" style="display:block;margin:0 0 4px">Note (optional)</label>
+        <textarea id="note" placeholder="Anything odd about this one"></textarea>
+      </div>
+
+      <div class="nav">
+        <button type="button" id="prev">← Prev</button>
+        <button type="button" id="next" class="primary">Next →</button>
+      </div>
+      <p class="saved" id="saved"></p>
+    </form>
+  </div>
+</div>
+
+<script>
+(() => {
+  const S = { items: [], idx: 0, labels: {}, uid: null, db: null, labeler: "", canSave: false, showEarlier: false };
+  const $ = (id) => document.getElementById(id);
+  const pad = (n) => String(n).padStart(2, "0");
+  const docId = (item) => "item-" + pad(item);
+
+  // ---------- rendering ----------
+  function msgEl(m, cls, label) {
+    const d = document.createElement("div");
+    d.className = "msg " + cls;
+    const l = document.createElement("div"); l.className = "msg-label";
+    const a = document.createElement("span"); a.textContent = label;
+    const b = document.createElement("span"); b.textContent = m.content.length.toLocaleString() + " chars";
+    l.append(a, b);
+    const body = document.createElement("div"); body.className = "msg-body"; body.textContent = m.content;
+    d.append(l, body);
+    return d;
+  }
+
+  function renderConvo() {
+    const it = S.items[S.idx];
+    const c = $("convo"); c.replaceChildren();
+    if (!it) { c.textContent = "Loading moments…"; return; }
+
+    const head = document.createElement("div"); head.className = "convo-head";
+    const h = document.createElement("h2"); h.textContent = "Item " + it.item + " of " + S.items.length;
+    const chips = document.createElement("div"); chips.style.display = "flex"; chips.style.gap = "6px";
+    const t = document.createElement("span"); t.className = "chip"; t.textContent = "message " + (it.turn_index + 1) + " of convo";
+    chips.append(t);
+    if (it.left) { const lc = document.createElement("span"); lc.className = "chip left"; lc.textContent = "user left"; chips.append(lc); }
+    head.append(h, chips); c.append(head);
+
+    const hist = it.history;
+    const keep = 3; // last user msgs + question stay visible
+    const hiddenN = Math.max(0, hist.length - keep);
+    if (hiddenN && !S.showEarlier) {
+      const b = document.createElement("button"); b.type = "button"; b.className = "earlier";
+      b.textContent = "Show " + hiddenN + " earlier message" + (hiddenN > 1 ? "s" : "");
+      b.addEventListener("click", () => { S.showEarlier = true; renderConvo(); });
+      c.append(b);
+    }
+    hist.forEach((m, i) => {
+      if (i < hiddenN && !S.showEarlier) return;
+      const isQ = i === hist.length - 1;
+      const cls = isQ ? "q" : (m.role === "user" ? "user" : "");
+      const label = isQ ? "assistant · the question" : (m.role === "user" ? (i === 0 ? "user · first message" : "user") : "assistant");
+      c.append(msgEl(m, cls, label));
+    });
+    if (it.left) {
+      const lb = document.createElement("div"); lb.className = "left-box";
+      lb.textContent = "The conversation ends here. The user never replied.";
+      c.append(lb);
+    } else {
+      c.append(msgEl({ content: it.real_next_user }, "user next", "user · reply to label"));
+    }
+  }
+
+  function isDone(l, it) {
+    if (!l || !l.clarifying) return false;
+    if (l.clarifying === "no") return true;
+    if (l.clarifying === "yes" && !l.kind) return false;
+    return it.left || !!l.reply;
+  }
+
+  function renderStrip() {
+    const s = $("strip");
+    if (!s.childElementCount) {
+      S.items.forEach((it, i) => {
+        const b = document.createElement("button"); b.type = "button"; b.className = "mono";
+        b.textContent = it.item; b.setAttribute("aria-label", "Item " + it.item);
+        b.addEventListener("click", () => go(i));
+        s.append(b);
+      });
+    }
+    let done = 0;
+    [...s.children].forEach((b, i) => {
+      const d = isDone(S.labels[S.items[i].item], S.items[i]);
+      done += d;
+      b.classList.toggle("done", d);
+      b.classList.toggle("cur", i === S.idx);
+    });
+    $("progress").textContent = done + " of " + S.items.length + " labeled" + (done === S.items.length ? " · all done" : "");
+  }
+
+  function renderForm() {
+    const it = S.items[S.idx]; if (!it) return;
+    const l = S.labels[it.item] || {};
+    document.querySelectorAll('input[name="clarifying"]').forEach(r => r.checked = r.value === l.clarifying);
+    document.querySelectorAll('input[name="kind"]').forEach(r => r.checked = r.value === l.kind);
+    document.querySelectorAll('input[name="reply"]').forEach(r => r.checked = r.value === l.reply);
+    $("no-request").checked = !!l.no_request;
+    if (document.activeElement !== $("note")) $("note").value = l.note || "";
+
+    const locked = !S.canSave;
+    $("f-clar").disabled = locked;
+    $("f-kind").disabled = locked || l.clarifying !== "yes";
+    $("f-reply").disabled = locked || it.left || l.clarifying === "no";
+    $("no-request").disabled = locked; $("note").disabled = locked;
+    $("reply-hint").textContent = it.left ? "Set to left automatically: the user never replied."
+      : (l.clarifying === "no" ? "Skipped for non-clarifying questions." : "");
+    $("prev").disabled = S.idx === 0;
+    $("next").textContent = S.idx === S.items.length - 1 ? "Last item" : "Next →";
+    $("next").disabled = S.idx === S.items.length - 1;
+  }
+
+  function render() { renderConvo(); renderStrip(); renderForm(); }
+
+  function go(i) {
+    if (i < 0 || i >= S.items.length) return;
+    S.idx = i; S.showEarlier = false; render();
+    window.scrollTo(0, 0);
+  }
+
+  // ---------- saving ----------
+  const chains = {};
+  function save(item, patch) {
+    if (!S.canSave) return;
+    const it = S.items.find(x => x.item === item);
+    const cur = Object.assign({}, S.labels[item] || {}, patch);
+    if (cur.clarifying !== "yes") cur.kind = null;
+    if (it.left) cur.reply = "left";
+    else if (cur.clarifying === "no") cur.reply = null;
+    cur.item = item; cur.moment_id = it.moment_id; cur.labeler = S.labeler;
+    S.labels[item] = cur;
+    render();
+    const body = {
+      item, moment_id: it.moment_id, labeler: S.labeler,
+      clarifying: cur.clarifying || null, kind: cur.kind || null, reply: cur.reply || null,
+      no_request: !!cur.no_request, note: cur.note || "", saved_at: new Date().toISOString(),
+    };
+    const ref = S.db.collection("labels/" + S.uid + "/items").doc(docId(item));
+    $("saved").className = "saved"; $("saved").textContent = "Saving…";
+    chains[item] = (chains[item] || Promise.resolve()).then(() => ref.set(body)).then(
+      () => { $("saved").className = "saved ok"; $("saved").textContent = "Saved"; },
+      (e) => { $("saved").className = "saved err"; $("saved").textContent = "Not saved: " + (e && e.code === "invalid_argument" ? "you don't have permission to save. Ask Katya to share this page with you as a Contributor." : "the connection dropped. Change the answer again to retry."); }
+    );
+  }
+
+  // ---------- input ----------
+  $("form").addEventListener("change", (e) => {
+    const it = S.items[S.idx]; if (!it) return;
+    const t = e.target;
+    if (t.name === "clarifying") save(it.item, { clarifying: t.value });
+    else if (t.name === "kind") save(it.item, { kind: t.value });
+    else if (t.name === "reply") save(it.item, { reply: t.value });
+    else if (t.id === "no-request") save(it.item, { no_request: t.checked });
+  });
+  $("form").addEventListener("submit", (e) => e.preventDefault());
+  let noteTimer = null;
+  $("note").addEventListener("input", () => {
+    const item = S.items[S.idx].item, v = $("note").value;
+    clearTimeout(noteTimer);
+    noteTimer = setTimeout(() => save(item, { note: v }), 700);
+  });
+  $("prev").addEventListener("click", () => go(S.idx - 1));
+  $("next").addEventListener("click", () => go(S.idx + 1));
+
+  const KEYS = { y: ["clarifying", "yes"], n: ["clarifying", "no"], u: ["clarifying", "unsure"],
+    c: ["kind", "confusion"], p: ["kind", "preference"],
+    f: ["reply", "answered_fully"], a: ["reply", "answered_partly"], i: ["reply", "ignored"] };
+  document.addEventListener("keydown", (e) => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const tag = (e.target.tagName || "").toLowerCase();
+    if (tag === "textarea" || tag === "select" || (tag === "input" && e.target.type === "text")) return;
+    if (e.key === "ArrowRight" || e.key === "j") { go(S.idx + 1); e.preventDefault(); return; }
+    if (e.key === "ArrowLeft" || e.key === "k") { go(S.idx - 1); e.preventDefault(); return; }
+    const k = KEYS[e.key.toLowerCase()]; if (!k) return;
+    const input = document.querySelector('input[name="' + k[0] + '"][value="' + k[1] + '"]');
+    if (input && !input.closest("fieldset").disabled) { input.checked = true; input.dispatchEvent(new Event("change", { bubbles: true })); }
+  });
+
+  // ---------- labeler identity ----------
+  $("labeler").addEventListener("change", async () => {
+    const v = $("labeler").value;
+    S.labeler = v;
+    updateCanSave();
+    if (S.db && S.uid && v) {
+      try { await S.db.doc("labels/" + S.uid).set({ labeler: v }); } catch (e) { /* surfaced on first label save */ }
+    }
+  });
+
+  function updateCanSave() {
+    S.canSave = !!(S.db && S.uid && S.labeler);
+    if (S.db && S.uid && !S.labeler) {
+      $("status").className = "status warn"; $("status").textContent = "Pick your name to start";
+    }
+    renderForm();
+  }
+
+  function showBanner(msg) { $("banner").hidden = false; $("banner").textContent = msg; }
+
+  // ---------- boot ----------
+  async function boot() {
+    try {
+      const r = await fetch("moments.json");
+      S.items = await r.json();
+    } catch (e) { showBanner("The 50 moments didn't load. Reload the page."); return; }
+    render();
+
+    const c = window.claude;
+    const db = c && c.use ? await c.use("db") : null;
+    const user = c && c.use ? await c.use("user") : null;
+    const uid = user ? await user.id() : null;
+    if (!db || !uid) {
+      $("status").className = "status warn"; $("status").textContent = "Read only";
+      showBanner("Labels can't be saved in this view. Open the page on claude.ai while signed in.");
+      return;
+    }
+    S.db = db; S.uid = uid;
+
+    try {
+      const p = await db.doc("labels/" + uid).get();
+      if (p.exists && p.data().labeler) { S.labeler = p.data().labeler; $("labeler").value = S.labeler; }
+    } catch (e) { /* fall through: picker stays empty */ }
+
+    const timer = setTimeout(() => { $("status").className = "status warn"; $("status").textContent = "Can't reach saved labels yet"; }, 10000);
+    db.collection("labels/" + uid + "/items").onSnapshot((snap) => {
+      if (!snap.metadata.fromCache) clearTimeout(timer);
+      const next = {};
+      snap.docs.forEach(d => { const v = d.data(); if (v && v.item) next[v.item] = Object.assign({}, v); });
+      // keep a note being typed
+      const cur = S.items[S.idx];
+      if (cur && document.activeElement === $("note") && S.labels[cur.item]) {
+        next[cur.item] = Object.assign({}, next[cur.item] || {}, { note: S.labels[cur.item].note });
+      }
+      S.labels = next;
+      if (S.labeler) { $("status").className = "status"; $("status").textContent = "Saving to your account"; }
+      // open on the first unlabeled item, once
+      if (!boot.jumped) {
+        boot.jumped = true;
+        const first = S.items.findIndex(it => !isDone(S.labels[it.item], it));
+        if (first > 0) S.idx = first;
+      }
+      render();
+    }, (e) => {
+      clearTimeout(timer);
+      $("status").className = "status warn"; $("status").textContent = "Saved labels unavailable";
+    });
+    updateCanSave();
+  }
+  boot();
+})();
+</script>

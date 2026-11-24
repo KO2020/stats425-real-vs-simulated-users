@@ -1,0 +1,19 @@
+# Install AFTER `pip install --no-deps -e collabllm` (see CLAUDE.md > Environment).
+# Versions are what Katya's working setup uses (Python 3.12, macOS).
+litellm==1.108.2
+python-dotenv==1.2.4
+datasets==5.1.0
+huggingface_hub==1.33.0
+pandas==3.1.1
+pyarrow==26.0.1
+scipy==1.18.1
+tiktoken==0.14.0
+tenacity==9.2.1
+rich==15.0.0
+tqdm==4.70.1
+jupyter==1.1.1
+# collabllm imports distutils (removed in 3.12); setuptools provides it
+setuptools==84.2.1
+# imported by collabllm.reward (MR, step 6)
+torch==2.15.0
+transformers==5.22.2
