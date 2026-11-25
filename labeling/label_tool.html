@@ -141,37 +141,40 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
 
   <div id="banner" class="banner" hidden></div>
 
-  <details class="codebook">
-    <summary>Codebook</summary>
+  <details class="codebook" open>
+    <summary>Codebook · round 2 (revised)</summary>
     <div class="cb">
+      <div>
+        <h3>0 · What is the user doing?</h3>
+        <dl>
+          <dt>task</dt><dd>Wants help getting something done: answer, write, code, explain, solve. Even if badly worded.</dd>
+          <dt>not a task</dt><dd>Roleplay, storytelling as a character, casual chat or small talk. Excluded from the study.</dd>
+          <dt>no real request</dt><dd>Gibberish, keyboard mashing, trolling. Excluded. Judge the whole conversation up to the reply, not only the first message.</dd>
+        </dl>
+      </div>
       <div>
         <h3>1 · Is it a clarifying question?</h3>
         <dl>
           <dt>yes</dt><dd>The assistant asks for information it needs to complete the user's request.</dd>
-          <dt>no</dt><dd>Greetings ("How can I help?"), offers ("Want another one?"), rhetorical or in-character questions, small talk.</dd>
+          <dt>no</dt><dd>Greetings ("How can I help?"), offers ("Want another one?"), questions that are part of a story or answer.</dd>
           <dt>unsure</dt><dd>Can't tell. Add a note.</dd>
         </dl>
       </div>
       <div>
         <h3>2 · What kind?</h3>
         <dl>
-          <dt>confusion</dt><dd>The assistant didn't understand: asks the user to rephrase, give context, or explain a term.</dd>
-          <dt>preference</dt><dd>The assistant understood the task but asks the user to choose or specify details (genre, length, language, which option).</dd>
+          <dt>couldn't parse</dt><dd>The assistant couldn't make sense of what was said: typo, unknown term, half-sentence, unclear reference ("what do you mean by 'compressed gater'?").</dd>
+          <dt>needs details</dt><dd>The request was clear, but the assistant needs more to do it well: missing input, which option, length, genre, language ("which class should I write?", "please give the full equation").</dd>
         </dl>
+        <p class="hint" style="margin-top:6px">Test: could the assistant restate the request? If not → couldn't parse. If yes but it's missing something → needs details.</p>
       </div>
       <div>
         <h3>3 · How did the user respond?</h3>
         <dl>
-          <dt>answered_fully</dt><dd>Gives the information the question asked for.</dd>
-          <dt>answered_partly</dt><dd>Gives some of it, or a vague answer.</dd>
-          <dt>ignored</dt><dd>Doesn't address the question: repeats the request, changes topic, or asks something new.</dd>
+          <dt>answered fully</dt><dd>The assistant now has what it needs to proceed, even if the user rephrased the whole request instead of answering directly.</dd>
+          <dt>answered partly</dt><dd>Some of it, but the assistant would still have to ask again.</dd>
+          <dt>ignored</dt><dd>Doesn't address the question: changes topic, asks something unrelated, or repeats the same unclear request unchanged.</dd>
           <dt>left</dt><dd>No reply. Filled in automatically.</dd>
-        </dl>
-      </div>
-      <div>
-        <h3>No real request</h3>
-        <dl>
-          <dt>checkbox</dt><dd>Tick if the user never had a real goal: gibberish, keyboard mashing, trolling. These get excluded from the study.</dd>
         </dl>
       </div>
     </div>
@@ -186,6 +189,15 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
     <section class="convo" id="convo" aria-live="polite"></section>
 
     <form class="form" id="form" autocomplete="off">
+      <fieldset id="f-ctx">
+        <legend>0 · What is the user doing?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="context" id="x-task" value="task"><span><b>A task</b><small>Wants help getting something done</small></span><kbd>T</kbd></label>
+          <label class="opt"><input type="radio" name="context" id="x-not" value="not_task"><span><b>Not a task</b><small>Roleplay, story, casual chat</small></span><kbd>R</kbd></label>
+          <label class="opt"><input type="radio" name="context" id="x-none" value="no_request"><span><b>No real request</b><small>Gibberish or trolling</small></span><kbd>G</kbd></label>
+        </div>
+      </fieldset>
+
       <fieldset id="f-clar">
         <legend>1 · Is the last assistant message a clarifying question?</legend>
         <div class="opts">
@@ -198,8 +210,8 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
       <fieldset id="f-kind">
         <legend>2 · What kind?</legend>
         <div class="opts">
-          <label class="opt"><input type="radio" name="kind" id="k-confusion" value="confusion"><span><b>Confusion</b><small>Didn't understand; asks for context</small></span><kbd>C</kbd></label>
-          <label class="opt"><input type="radio" name="kind" id="k-preference" value="preference"><span><b>Preference</b><small>Understood; asks for details or a choice</small></span><kbd>P</kbd></label>
+          <label class="opt"><input type="radio" name="kind" id="k-parse" value="couldnt_parse"><span><b>Couldn't parse</b><small>Couldn't restate the request</small></span><kbd>C</kbd></label>
+          <label class="opt"><input type="radio" name="kind" id="k-details" value="needs_details"><span><b>Needs details</b><small>Request clear, something missing</small></span><kbd>D</kbd></label>
         </div>
       </fieldset>
 
@@ -212,8 +224,6 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
           <label class="opt"><input type="radio" name="reply" id="r-ign" value="ignored"><span><b>Ignored</b></span><kbd>I</kbd></label>
         </div>
       </fieldset>
-
-      <label class="check"><input type="checkbox" id="no-request"> No real request (gibberish or trolling)</label>
 
       <div>
         <label for="note" class="hint" style="display:block;margin:0 0 4px">Note (optional)</label>
@@ -255,7 +265,7 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
     if (!it) { c.textContent = "Loading moments…"; return; }
 
     const head = document.createElement("div"); head.className = "convo-head";
-    const h = document.createElement("h2"); h.textContent = "Item " + it.item + " of " + S.items.length;
+    const h = document.createElement("h2"); h.textContent = (S.idx + 1) + " of " + S.items.length + " · item " + it.item;
     const chips = document.createElement("div"); chips.style.display = "flex"; chips.style.gap = "6px";
     const t = document.createElement("span"); t.className = "chip"; t.textContent = "message " + (it.turn_index + 1) + " of convo";
     chips.append(t);
@@ -288,16 +298,20 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
   }
 
   function isDone(l, it) {
-    if (!l || !l.clarifying) return false;
+    if (!l || !l.context) return false;
+    if (l.context !== "task") return true;
+    if (!l.clarifying) return false;
     if (l.clarifying === "no") return true;
     if (l.clarifying === "yes" && !l.kind) return false;
     return it.left || !!l.reply;
   }
 
-  // Batch 1 (items 1-50) is for both labelers; batch 2 (51-100) is Katya only.
+  // Round 2: both labelers see batch 3 (items 101-130) under the revised codebook.
+  // Round-1 labels (items 1-100) stay stored; they were made with the old form.
+  const ROUND = 3;
   function setItems() {
     const cur = S.items[S.idx] && S.items[S.idx].item;
-    S.items = S.labeler === "katya" ? S.all.slice() : S.all.filter(x => x.batch === 1);
+    S.items = S.all.filter(x => x.batch === ROUND);
     const keep = S.items.findIndex(x => x.item === cur);
     S.idx = keep >= 0 ? keep : 0;
     $("strip").replaceChildren();
@@ -327,19 +341,22 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
   function renderForm() {
     const it = S.items[S.idx]; if (!it) return;
     const l = S.labels[it.item] || {};
+    document.querySelectorAll('input[name="context"]').forEach(r => r.checked = r.value === l.context);
     document.querySelectorAll('input[name="clarifying"]').forEach(r => r.checked = r.value === l.clarifying);
     document.querySelectorAll('input[name="kind"]').forEach(r => r.checked = r.value === l.kind);
     document.querySelectorAll('input[name="reply"]').forEach(r => r.checked = r.value === l.reply);
-    $("no-request").checked = !!l.no_request;
     if (document.activeElement !== $("note")) $("note").value = l.note || "";
 
     const locked = !S.canSave;
-    $("f-clar").disabled = locked;
-    $("f-kind").disabled = locked || l.clarifying !== "yes";
-    $("f-reply").disabled = locked || it.left || l.clarifying === "no";
-    $("no-request").disabled = locked; $("note").disabled = locked;
+    const isTask = l.context === "task";
+    $("f-ctx").disabled = locked;
+    $("f-clar").disabled = locked || !isTask;
+    $("f-kind").disabled = locked || !isTask || l.clarifying !== "yes";
+    $("f-reply").disabled = locked || !isTask || it.left || !l.clarifying || l.clarifying === "no";
+    $("note").disabled = locked;
     $("reply-hint").textContent = it.left ? "Set to left automatically: the user never replied."
-      : (l.clarifying === "no" ? "Skipped for non-clarifying questions." : "");
+      : (l.context && !isTask ? "Skipped: excluded conversation."
+      : (l.clarifying === "no" ? "Skipped for non-clarifying questions." : ""));
     $("prev").disabled = S.idx === 0;
     $("next").textContent = S.idx === S.items.length - 1 ? "Last item" : "Next →";
     $("next").disabled = S.idx === S.items.length - 1;
@@ -359,6 +376,7 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
     if (!S.canSave) return;
     const it = S.items.find(x => x.item === item);
     const cur = Object.assign({}, S.labels[item] || {}, patch);
+    if (cur.context && cur.context !== "task") { cur.clarifying = null; cur.kind = null; cur.reply = null; }
     if (cur.clarifying !== "yes") cur.kind = null;
     if (it.left) cur.reply = "left";
     else if (cur.clarifying === "no") cur.reply = null;
@@ -366,9 +384,10 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
     S.labels[item] = cur;
     render();
     const body = {
-      item, moment_id: it.moment_id, labeler: S.labeler,
+      item, moment_id: it.moment_id, labeler: S.labeler, codebook: "v2",
+      context: cur.context || null,
       clarifying: cur.clarifying || null, kind: cur.kind || null, reply: cur.reply || null,
-      no_request: !!cur.no_request, note: cur.note || "", saved_at: new Date().toISOString(),
+      note: cur.note || "", saved_at: new Date().toISOString(),
     };
     const ref = S.db.collection("labels/" + S.uid + "/items").doc(docId(item));
     $("saved").className = "saved"; $("saved").textContent = "Saving…";
@@ -382,10 +401,10 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
   $("form").addEventListener("change", (e) => {
     const it = S.items[S.idx]; if (!it) return;
     const t = e.target;
-    if (t.name === "clarifying") save(it.item, { clarifying: t.value });
+    if (t.name === "context") save(it.item, { context: t.value });
+    else if (t.name === "clarifying") save(it.item, { clarifying: t.value });
     else if (t.name === "kind") save(it.item, { kind: t.value });
     else if (t.name === "reply") save(it.item, { reply: t.value });
-    else if (t.id === "no-request") save(it.item, { no_request: t.checked });
   });
   $("form").addEventListener("submit", (e) => e.preventDefault());
   let noteTimer = null;
@@ -397,8 +416,9 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
   $("prev").addEventListener("click", () => go(S.idx - 1));
   $("next").addEventListener("click", () => go(S.idx + 1));
 
-  const KEYS = { y: ["clarifying", "yes"], n: ["clarifying", "no"], u: ["clarifying", "unsure"],
-    c: ["kind", "confusion"], p: ["kind", "preference"],
+  const KEYS = { t: ["context", "task"], r: ["context", "not_task"], g: ["context", "no_request"],
+    y: ["clarifying", "yes"], n: ["clarifying", "no"], u: ["clarifying", "unsure"],
+    c: ["kind", "couldnt_parse"], d: ["kind", "needs_details"],
     f: ["reply", "answered_fully"], a: ["reply", "answered_partly"], i: ["reply", "ignored"] };
   document.addEventListener("keydown", (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;

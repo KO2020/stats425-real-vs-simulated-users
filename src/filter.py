@@ -31,7 +31,9 @@ SEED = 425
 # doesn't count.
 CLARIFY_RE = re.compile(
     r"could you clarify|do you mean|\bwhich\b|what kind of|can you specify"
-    r"|please provide|more details",
+    r"|please provide|more details"
+    # added after hand-label round 1 (common phrasing in true clarifying questions)
+    r"|more context|more information",
     re.IGNORECASE,
 )
 TAIL_CHARS = 400
@@ -71,12 +73,17 @@ def few_words(text: str) -> bool:
     return len(re.findall(r"[A-Za-z]{2,}", text)) < 3
 
 
+DROPS: dict[str, int] = {"question_answers_empty_message": 0, "no_nonempty_user_before": 0}
+
+
 def moments_in(conv_hash: str, conv: list[dict]) -> list[dict]:
     """All candidate moments in one conversation."""
     if not conv or conv[0]["role"] != "user":
         return []
-    first_user = conv[0]["content"]
-    if JAILBREAK_RE.search(first_user):
+    # WildChat has empty user messages (someone hit Enter early). The "first
+    # user message" is the first non-empty one; it's what minimal_goal uses.
+    nonempty = [m["content"] for m in conv if m["role"] == "user" and m["content"].strip()]
+    if not nonempty or JAILBREAK_RE.search(nonempty[0]):
         return []
 
     out = []
@@ -86,6 +93,16 @@ def moments_in(conv_hash: str, conv: list[dict]) -> list[dict]:
         text = msg["content"].rstrip()
         if not text.endswith("?") or not CLARIFY_RE.search(text[-TAIL_CHARS:]):
             continue
+        # A question replying to an empty message ("I need more details...")
+        # is an Enter-too-early artifact, not a clarifying question about a request.
+        if i == 0 or not conv[i - 1]["content"].strip():
+            DROPS["question_answers_empty_message"] += 1
+            continue
+        before = [m["content"] for m in conv[:i] if m["role"] == "user" and m["content"].strip()]
+        if not before:
+            DROPS["no_nonempty_user_before"] += 1
+            continue
+        first_user = before[0]
 
         left = i == len(conv) - 1
         next_user = None if left else scrub(conv[i + 1]["content"])
@@ -117,7 +134,6 @@ def main() -> None:
     ap.add_argument("--out", type=Path, default=Path("data/candidates.jsonl"))
     args = ap.parse_args()
 
-    rng = random.Random(SEED)
     stats = {"english_convos": 0, "convos_with_moment": 0, "all_moments": 0}
     kept = []
 
@@ -131,7 +147,9 @@ def main() -> None:
                 continue
             stats["all_moments"] += len(ms)
             stats["convos_with_moment"] += 1
-            pick = rng.choice(ms)  # one per conversation, natural rate
+            # One per conversation (natural rate). Seeded per conversation so a
+            # conversation's pick doesn't depend on what came before it in the file.
+            pick = random.Random(f"{SEED}:{row.conversation_hash}").choice(ms)
             pick.update(model=row.model, turn=int(row.turn), shard=shard.name)
             kept.append(pick)
 
@@ -141,7 +159,7 @@ def main() -> None:
             f.write(json.dumps(m, ensure_ascii=False) + "\n")
 
     n_left = sum(m["left"] for m in kept)
-    print(json.dumps(stats, indent=2))
+    print(json.dumps({**stats, "dropped": DROPS}, indent=2))
     print(f"kept {len(kept)} moments -> {args.out}")
     print(f"left: {n_left} ({n_left / max(len(kept), 1):.1%}); "
           f"of those turn==1: {sum(m['left'] and m['turn'] == 1 for m in kept)}")

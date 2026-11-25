@@ -9,13 +9,18 @@ Batch 2 (items 51-100): labeled by Katya only -> more gold labels for
 dev  = used while writing the LLM classifier/labeler prompts
 test = held out to measure them
 
-Both batches are uniform draws from data/candidates.jsonl (natural leaver
-rate); batch 2 excludes batch 1. Batch 1 is drawn exactly as originally, so
-adding batch 2 doesn't change it.
+Batch 3 (items 101-130): round 2, labeled by both under the revised codebook
+    -> post-revision kappa. All test. Drawn from the v2 pool (filter fixed
+    for empty messages + extra phrases), skipping conversations already in
+    batches 1-2.
+
+Batches 1-2 are uniform draws from the v1 pool (data/candidates_v1.jsonl,
+filter before the round-1 fixes); batch 2 excludes batch 1. Each batch is
+drawn exactly as originally, so adding a batch doesn't change earlier ones.
 
 Writes:
-  data/labels/handlabel.json   all 100, incl. batch and split (for analysis)
-  labeling/moments.json        same 100 with batch, without split (served to the page)
+  data/labels/handlabel.json   all items, incl. batch and split (for analysis)
+  labeling/moments.json        same items with batch, without split (served to the page)
 
 Usage:
     python src/sample_handlabel.py
@@ -32,8 +37,11 @@ SEED_BATCH2 = 426
 N = 50
 N_DEV = 20
 N_BATCH2 = 50
+SEED_BATCH3 = 427
+N_BATCH3 = 30
 
-CANDIDATES = Path("data/candidates.jsonl")
+CANDIDATES = Path("data/candidates_v1.jsonl")   # batches 1-2
+CANDIDATES_V2 = Path("data/candidates.jsonl")   # batch 3
 OUT_FULL = Path("data/labels/handlabel.json")
 OUT_PAGE = Path("labeling/moments.json")
 
@@ -68,6 +76,13 @@ def main() -> None:
     b2 = random.Random(SEED_BATCH2).sample(rest, N_BATCH2)
     out += [record(N + k + 1, m, 2, "test") for k, m in enumerate(b2)]
 
+    # Batch 3: v2 pool, skipping conversations already labeled.
+    seen = {m["conversation_hash"] for m in b1 + b2}
+    v2 = [json.loads(line) for line in CANDIDATES_V2.open()]
+    v2 = [m for m in v2 if m["conversation_hash"] not in seen]
+    b3 = random.Random(SEED_BATCH3).sample(v2, N_BATCH3)
+    out += [record(N + N_BATCH2 + k + 1, m, 3, "test") for k, m in enumerate(b3)]
+
     OUT_FULL.parent.mkdir(parents=True, exist_ok=True)
     json.dump(out, OUT_FULL.open("w"), ensure_ascii=False)
 
@@ -80,7 +95,7 @@ def main() -> None:
         + "\n]\n"
     )
 
-    for b in (1, 2):
+    for b in (1, 2, 3):
         xs = [o for o in out if o["batch"] == b]
         print(f"batch {b}: {len(xs)} moments ({sum(o['left'] for o in xs)} left), "
               f"{sum(o['split'] == 'dev' for o in xs)} dev / {sum(o['split'] == 'test' for o in xs)} test")

@@ -12,7 +12,13 @@ No model training. Inference only.
 
 ## Plan (6 steps)
 1. **Get moments (WildChat).** Find ~300 real conversations where the assistant asked a clarifying question and the user replied or left (conversation ends on the question). Keep leavers: abandonment is likely the key real-vs-simulator gap, since MR assumes the conversation continues after a question.
-2. **Label real replies.** Codebook: `answered_fully`, `answered_partly`, `ignored`, `left`. Both teammates hand-label the same 50 (batch 1), compute Cohen's kappa, then an LLM labeler does the rest. Katya also labels 50 more alone (batch 2) so there are enough gold labels to validate the LLM labeler: in batch 1 only 33/50 were true clarifying questions (30 with a real request).
+2. **Label real replies.** Codebook: `answered_fully`, `answered_partly`, `ignored`, `left`. Codebook v2 (after round 1, used from round 2 on and by the LLM labeler):
+   - Context: `task` / `not_task` (roleplay, story, casual chat; excluded) / `no_request` (gibberish, trolling; excluded), judged on the whole conversation up to the reply.
+   - Clarifying: `yes` / `no` / `unsure`.
+   - Kind: `couldnt_parse` (assistant couldn't restate the request) vs `needs_details` (request clear, something missing). Report the real-vs-simulator comparison separately for each: `needs_details` is the fair comparison for CollabLLM's setting (vague-on-purpose users); most real WildChat clarifying questions are `couldnt_parse`.
+   - Reply: `answered_fully` = assistant now has what it needs to proceed, even if the user rephrased; `answered_partly` = assistant would still have to ask again.
+   - Round 1 (v1 codebook, batch 1): kappa 0.43 on include, 0.22 on kind, 0.53 on reply (`src/agreement.py`, `results/agreement.json`). Disagreements were systematic: "no real request" used differently (Amber also used it for roleplay and empty messages), and confusion/preference had no home for "needs details". Report round 1 as-is; round 2 (batch 3, 30 fresh items) measures the v2 codebook.
+   Original plan: Both teammates hand-label the same 50 (batch 1), compute Cohen's kappa, then an LLM labeler does the rest. Katya also labels 50 more alone (batch 2) so there are enough gold labels to validate the LLM labeler: in batch 1 only 33/50 were true clarifying questions (30 with a real request).
 3. **Run the simulator** on the same histories, cut at the same point. Two conditions:
    - `full_goal`: `single_turn_prompt` = a full request reconstructed by an LLM from the whole real conversation (close to the paper's setup)
    - `minimal_goal`: `single_turn_prompt` = only the real first user message
@@ -50,7 +56,7 @@ API keys go in `.env` (never commit it). Calls go through litellm, so any provid
 python src/filter.py data/raw/data/train-0000{0,1,2}-of-00014.parquet --out data/candidates.jsonl
 python src/sample_handlabel.py
 ```
-`data/candidates.jsonl` and `data/labels/handlabel.json` (100 items: batch 1 = items 1–50 for both labelers, 20 dev / 30 test; batch 2 = items 51–100 for Katya only, all test) are committed, so this is only needed to verify. Raw shards download with `huggingface_hub.hf_hub_download('allenai/WildChat-1M', 'data/train-0000K-of-00014.parquet', repo_type='dataset', local_dir='data/raw')`.
+`data/candidates.jsonl`, `data/candidates_v1.jsonl`, `data/labels/handlabel.json` (130 items: batch 1 = items 1–50 for both labelers, 20 dev / 30 test; batch 2 = items 51–100 for Katya only, all test; batch 3 = items 101–130, round 2, both labelers, v2 codebook, all test) and `data/labels/hand_labels.jsonl` (round-1 labels pulled from the page) are committed, so this is only needed to verify. Raw shards download with `huggingface_hub.hf_hub_download('allenai/WildChat-1M', 'data/train-0000K-of-00014.parquet', repo_type='dataset', local_dir='data/raw')`.
 
 Hand labeling (step 2 + step 1 precision check, combined): the page in `labeling/` is published at https://claude.ai/artifact/82KACDLLPD8wQ3CMZzxPtA. Each labeler's labels are private to them; the owner (Katya) can read all of them for kappa.
 
@@ -67,7 +73,9 @@ Hand labeling (step 2 + step 1 precision check, combined): the page in `labeling
 - Prototype on a few shards before loading everything.
 - Useful fields: `conversation_hash`, `model`, `turn`, `language`, and `conversation` (list of messages with `role`, `content`, `timestamp`, `redacted`, ...).
 - Filter: `language == "English"`, an assistant message ending in `?` at any turn, whether or not a user message follows. Do NOT filter `turn >= 2`: a one-shot chat where the user leaves after the first question has `turn == 1`, so that filter removes exactly the first-turn leavers. A moment that is the last message of the conversation gets `real_next_user: null` (label `left`). Caveat for the report: "conversation ends here" is our proxy for leaving.
-- Regex pass for clarifying phrasing (case-insensitive): `could you clarify`, `do you mean`, `which`, `what kind of`, `can you specify`, `please provide`, `more details`. Then an LLM classifier to confirm. Hand-check 50 for precision, including some leavers.
+- Empty user messages exist in WildChat (someone hit Enter early). `real_first_user` = first non-empty user message (used by `minimal_goal`). Questions that reply to an empty message are dropped (141 in shards 0-2): they're an artifact, not a reaction to a request.
+- Regex pass for clarifying phrasing (case-insensitive): `could you clarify`, `do you mean`, `which`, `what kind of`, `can you specify`, `please provide`, `more details`, `more context`, `more information` (last two added after round 1).
+- Pool versions: `data/candidates_v1.jsonl` (1,097; original filter; hand-label batches 1-2 drawn from it) and `data/candidates.jsonl` (v2, 1,131; empty-message fix + extra phrases; 24% left). Batch 3 and the ~300 study sample come from v2, skipping conversations already hand-labeled. One moment per conversation, picked with a per-conversation seed. Then an LLM classifier to confirm. Hand-check 50 for precision, including some leavers.
 - Shard 0 (60k convos) gave 541 regex-hit moments in 436 convos; 113 (21%) end on the question, 44 of those with `turn == 1`. Expect 2 to 3 shards to be enough.
 - Also drop: jailbreak-style first messages ("Developer Mode", "DAN"), gibberish first messages with no real request, and non-English turns inside English-tagged convos.
 - Sample at the natural rate (draw moments uniformly, max one moment per conversation), or stratify by task type and reweight. Never oversample leavers, or the abandonment rate is wrong. Report the `left` rate after the classifier and filters, not the raw regex rate.

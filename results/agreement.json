@@ -1,0 +1,38 @@
+{
+  "include (clarifying + real request)": {
+    "n": 50,
+    "pct_agree": 0.72,
+    "kappa": 0.426,
+    "kappa_ci95": [
+      0.137,
+      0.669
+    ]
+  },
+  "q1 raw": {
+    "n": 50,
+    "pct_agree": 0.72,
+    "kappa": 0.308,
+    "kappa_ci95": [
+      0.111,
+      0.516
+    ]
+  },
+  "kind (both said clarifying)": {
+    "n": 32,
+    "pct_agree": 0.75,
+    "kappa": 0.224,
+    "kappa_ci95": [
+      -0.108,
+      0.54
+    ]
+  },
+  "reply (both include, user replied)": {
+    "n": 18,
+    "pct_agree": 0.722,
+    "kappa": 0.531,
+    "kappa_ci95": [
+      0.206,
+      0.82
+    ]
+  }
+}

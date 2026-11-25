@@ -12,6 +12,7 @@
 !/data/
 /data/*
 !/data/candidates.jsonl
+!/data/candidates_v1.jsonl
 !/data/moments.jsonl
 !/data/labels/
 
