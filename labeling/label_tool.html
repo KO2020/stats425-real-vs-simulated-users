@@ -306,9 +306,9 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
     return it.left || !!l.reply;
   }
 
-  // Round 2: both labelers see batch 3 (items 101-130) under the revised codebook.
-  // Round-1 labels (items 1-100) stay stored; they were made with the old form.
-  const ROUND = 3;
+  // Joint round 2: both labelers see batch 4 (items 131-162), drawn after the
+  // LLM filter, under the revised codebook. Earlier labels (items 1-130) stay stored.
+  const ROUND = 4;
   function setItems() {
     const cur = S.items[S.idx] && S.items[S.idx].item;
     S.items = S.all.filter(x => x.batch === ROUND);

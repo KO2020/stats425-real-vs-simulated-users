@@ -14,6 +14,15 @@ Batch 3 (items 101-130): round 2, labeled by both under the revised codebook
     for empty messages + extra phrases), skipping conversations already in
     batches 1-2.
 
+Batch 4 (items 131-162): the joint round (Katya + Amber), codebook v2.
+    Drawn from data/study_pool.jsonl after the classifier: 25 moments it
+    included + 7 it excluded, shuffled together so labelers can't tell which
+    is which (`drawn_as` is kept in handlabel.json only, never on the page).
+    Included items -> kappa and a fresh classifier check (incl. kind_v4);
+    hidden rejects -> what the classifier wrongly drops. All test. Skips
+    conversations in batches 1-3. Batch 3 (Katya only, in the end) stays as
+    answer-key data.
+
 Batches 1-2 are uniform draws from the v1 pool (data/candidates_v1.jsonl,
 filter before the round-1 fixes); batch 2 excludes batch 1. Each batch is
 drawn exactly as originally, so adding a batch doesn't change earlier ones.
@@ -39,9 +48,13 @@ N_DEV = 20
 N_BATCH2 = 50
 SEED_BATCH3 = 427
 N_BATCH3 = 30
+SEED_BATCH4 = 428
+N_BATCH4_IN = 25
+N_BATCH4_OUT = 7
 
 CANDIDATES = Path("data/candidates_v1.jsonl")   # batches 1-2
 CANDIDATES_V2 = Path("data/candidates.jsonl")   # batch 3
+STUDY_POOL = Path("data/study_pool.jsonl")      # batch 4
 OUT_FULL = Path("data/labels/handlabel.json")
 OUT_PAGE = Path("labeling/moments.json")
 
@@ -83,11 +96,23 @@ def main() -> None:
     b3 = random.Random(SEED_BATCH3).sample(v2, N_BATCH3)
     out += [record(N + N_BATCH2 + k + 1, m, 3, "test") for k, m in enumerate(b3)]
 
+    # Batch 4: joint round from the classified study pool, hidden rejects mixed in.
+    seen |= {m["conversation_hash"] for m in b3}
+    pool = [json.loads(line) for line in STUDY_POOL.open()]
+    pool = [m for m in pool if m["conversation_hash"] not in seen]
+    rng4 = random.Random(SEED_BATCH4)
+    b4 = rng4.sample([m for m in pool if m["included"]], N_BATCH4_IN) \
+        + rng4.sample([m for m in pool if not m["included"]], N_BATCH4_OUT)
+    rng4.shuffle(b4)
+    start = len(out)
+    out += [dict(record(start + k + 1, m, 4, "test"), drawn_as="included" if m["included"] else "excluded")
+            for k, m in enumerate(b4)]
+
     OUT_FULL.parent.mkdir(parents=True, exist_ok=True)
     json.dump(out, OUT_FULL.open("w"), ensure_ascii=False)
 
-    # Page copy: one record per line, no split, "<" escaped.
-    page = [{k: v for k, v in o.items() if k != "split"} for o in out]
+    # Page copy: one record per line, no split or drawn_as, "<" escaped.
+    page = [{k: v for k, v in o.items() if k not in ("split", "drawn_as")} for o in out]
     OUT_PAGE.parent.mkdir(parents=True, exist_ok=True)
     OUT_PAGE.write_text(
         "[\n"
@@ -95,7 +120,7 @@ def main() -> None:
         + "\n]\n"
     )
 
-    for b in (1, 2, 3):
+    for b in (1, 2, 3, 4):
         xs = [o for o in out if o["batch"] == b]
         print(f"batch {b}: {len(xs)} moments ({sum(o['left'] for o in xs)} left), "
               f"{sum(o['split'] == 'dev' for o in xs)} dev / {sum(o['split'] == 'test' for o in xs)} test")
