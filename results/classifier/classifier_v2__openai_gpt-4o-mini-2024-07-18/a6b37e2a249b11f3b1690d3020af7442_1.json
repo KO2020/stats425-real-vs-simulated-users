@@ -1,0 +1,14 @@
+{
+ "moment_id": "a6b37e2a249b11f3b1690d3020af7442_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking about a technical issue but needs to clarify their question.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking about a technical issue but needs to clarify their question.\"}",
+ "usage": {
+  "in": 805,
+  "out": 40
+ }
+}

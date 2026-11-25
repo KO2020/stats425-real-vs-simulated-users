@@ -1,0 +1,14 @@
+{
+ "moment_id": "91b3b0d9ca69361761e537defc7706f4_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "yes",
+ "kind": null,
+ "reason": "The user is sharing a feeling but not asking for help.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"yes\", \"kind\": null, \"reason\": \"The user is sharing a feeling but not asking for help.\"}",
+ "usage": {
+  "in": 815,
+  "out": 36
+ }
+}

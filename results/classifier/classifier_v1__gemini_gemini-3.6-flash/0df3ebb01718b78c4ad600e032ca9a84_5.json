@@ -1,0 +1,14 @@
+{
+ "moment_id": "0df3ebb01718b78c4ad600e032ca9a84_5",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant asks for specific details about what Lesson 12 entails so it can guide the user.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant asks for specific details about what Lesson 12 entails so it can guide the user.\"}",
+ "usage": {
+  "in": 848,
+  "out": 312
+ }
+}

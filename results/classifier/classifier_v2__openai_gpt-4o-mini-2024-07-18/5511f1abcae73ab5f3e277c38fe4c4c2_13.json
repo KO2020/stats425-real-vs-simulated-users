@@ -1,0 +1,14 @@
+{
+ "moment_id": "5511f1abcae73ab5f3e277c38fe4c4c2_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about the user's criteria for a buy signal.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information about the user's criteria for a buy signal.\"}",
+ "usage": {
+  "in": 1012,
+  "out": 39
+ }
+}

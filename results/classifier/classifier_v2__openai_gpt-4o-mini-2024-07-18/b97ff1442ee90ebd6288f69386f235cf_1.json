@@ -1,0 +1,14 @@
+{
+ "moment_id": "b97ff1442ee90ebd6288f69386f235cf_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'latn' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'latn' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 791,
+  "out": 38
+ }
+}

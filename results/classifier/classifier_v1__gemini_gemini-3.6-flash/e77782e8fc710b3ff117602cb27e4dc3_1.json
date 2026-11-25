@@ -1,0 +1,14 @@
+{
+ "moment_id": "e77782e8fc710b3ff117602cb27e4dc3_1",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is engaging in casual chat, and the assistant asks a conversational question rather than clarifying a task request.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is engaging in casual chat, and the assistant asks a conversational question rather than clarifying a task request.\"}",
+ "usage": {
+  "in": 713,
+  "out": 668
+ }
+}

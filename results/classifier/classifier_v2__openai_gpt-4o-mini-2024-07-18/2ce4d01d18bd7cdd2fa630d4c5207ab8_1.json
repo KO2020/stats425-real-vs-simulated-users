@@ -1,0 +1,14 @@
+{
+ "moment_id": "2ce4d01d18bd7cdd2fa630d4c5207ab8_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user requested an article on veganism, and the assistant provided a response.",
+ "raw": "{\"context\": \"task\",\"clarifying\": \"no\",\"kind\": null,\"reason\": \"The user requested an article on veganism, and the assistant provided a response.\"}",
+ "usage": {
+  "in": 1244,
+  "out": 36
+ }
+}

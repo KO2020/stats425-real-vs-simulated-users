@@ -1,0 +1,14 @@
+{
+ "moment_id": "50abd74eba229918bec68a71d7a500f5_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context to identify the specific lines related to the '21 graphics level'.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more context to identify the specific lines related to the '21 graphics level'.\"\n}",
+ "usage": {
+  "in": 1454,
+  "out": 49
+ }
+}

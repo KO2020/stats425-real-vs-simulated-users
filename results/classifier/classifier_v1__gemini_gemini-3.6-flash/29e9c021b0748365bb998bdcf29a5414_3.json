@@ -1,0 +1,14 @@
+{
+ "moment_id": "29e9c021b0748365bb998bdcf29a5414_3",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant understands the user wants a Pine Script trading strategy but asks for specific entry and exit conditions to write the code properly.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant understands the user wants a Pine Script trading strategy but asks for specific entry and exit conditions to write the code properly.\"}",
+ "usage": {
+  "in": 803,
+  "out": 212
+ }
+}

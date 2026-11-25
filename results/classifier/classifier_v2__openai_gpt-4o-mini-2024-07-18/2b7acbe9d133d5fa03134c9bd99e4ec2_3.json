@@ -1,0 +1,14 @@
+{
+ "moment_id": "2b7acbe9d133d5fa03134c9bd99e4ec2_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'chaa' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'chaa' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 1029,
+  "out": 38
+ }
+}

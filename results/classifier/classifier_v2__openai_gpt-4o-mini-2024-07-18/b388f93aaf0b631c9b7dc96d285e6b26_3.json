@@ -1,0 +1,14 @@
+{
+ "moment_id": "b388f93aaf0b631c9b7dc96d285e6b26_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "yes",
+ "kind": null,
+ "reason": "The user did not ask for clarification but expressed dissatisfaction.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"yes\", \"kind\": null, \"reason\": \"The user did not ask for clarification but expressed dissatisfaction.\"}",
+ "usage": {
+  "in": 994,
+  "out": 35
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for specific aspects of the LinkedIn profile to focus on for the resume.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant is asking for specific aspects of the LinkedIn profile to focus on for the resume.\"\n}",
+ "usage": {
+  "in": 1609,
+  "out": 49
+ }
+}

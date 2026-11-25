@@ -1,0 +1,14 @@
+{
+ "moment_id": "b4e71009e8f6531385bdae19d70764ac_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking about a person named AJ but hasn't provided enough context.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking about a person named AJ but hasn't provided enough context.\"}",
+ "usage": {
+  "in": 789,
+  "out": 40
+ }
+}

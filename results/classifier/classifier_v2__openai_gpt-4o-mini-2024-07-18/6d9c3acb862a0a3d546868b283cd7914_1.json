@@ -1,0 +1,14 @@
+{
+ "moment_id": "6d9c3acb862a0a3d546868b283cd7914_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The assistant is checking satisfaction rather than asking for clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The assistant is checking satisfaction rather than asking for clarification.\"}",
+ "usage": {
+  "in": 1083,
+  "out": 34
+ }
+}

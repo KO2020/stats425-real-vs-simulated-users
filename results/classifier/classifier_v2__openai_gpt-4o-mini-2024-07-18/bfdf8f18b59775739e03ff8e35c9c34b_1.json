@@ -1,0 +1,14 @@
+{
+ "moment_id": "bfdf8f18b59775739e03ff8e35c9c34b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant could not interpret the user's input.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant could not interpret the user's input.\"}",
+ "usage": {
+  "in": 830,
+  "out": 35
+ }
+}

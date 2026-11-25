@@ -1,0 +1,14 @@
+{
+ "moment_id": "370984f4638ef1af08542eda3fbad2e6_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is initiating a casual chat about role play games.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is initiating a casual chat about role play games.\"}",
+ "usage": {
+  "in": 774,
+  "out": 36
+ }
+}

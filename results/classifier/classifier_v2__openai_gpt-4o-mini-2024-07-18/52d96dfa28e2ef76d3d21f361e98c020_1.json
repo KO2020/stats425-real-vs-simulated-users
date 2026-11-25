@@ -1,0 +1,14 @@
+{
+ "moment_id": "52d96dfa28e2ef76d3d21f361e98c020_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked for a translation but didn't provide the text.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user asked for a translation but didn't provide the text.\"}",
+ "usage": {
+  "in": 795,
+  "out": 37
+ }
+}

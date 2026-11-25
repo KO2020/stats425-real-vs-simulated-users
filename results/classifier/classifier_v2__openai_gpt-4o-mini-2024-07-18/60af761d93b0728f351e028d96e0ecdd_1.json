@@ -1,0 +1,14 @@
+{
+ "moment_id": "60af761d93b0728f351e028d96e0ecdd_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs details about the dataset's location to assist the user.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs details about the dataset's location to assist the user.\"}",
+ "usage": {
+  "in": 802,
+  "out": 39
+ }
+}

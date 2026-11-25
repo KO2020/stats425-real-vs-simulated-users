@@ -1,0 +1,14 @@
+{
+ "moment_id": "35aee0d2b240397bd2a00a088e41aab1_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the specific problem statement to proceed with writing the program.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the specific problem statement to proceed with writing the program.\"}",
+ "usage": {
+  "in": 1411,
+  "out": 39
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "d6ff11673918223747eeee6bb6fdee66_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context to identify which Jarrod Swain the user is referring to.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context to identify which Jarrod Swain the user is referring to.\"}",
+ "usage": {
+  "in": 981,
+  "out": 43
+ }
+}

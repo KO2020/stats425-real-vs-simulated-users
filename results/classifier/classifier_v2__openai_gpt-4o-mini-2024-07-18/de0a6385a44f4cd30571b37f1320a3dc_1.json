@@ -1,0 +1,14 @@
+{
+ "moment_id": "de0a6385a44f4cd30571b37f1320a3dc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking about stable diffusion but hasn't provided specific details.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking about stable diffusion but hasn't provided specific details.\"}",
+ "usage": {
+  "in": 789,
+  "out": 38
+ }
+}

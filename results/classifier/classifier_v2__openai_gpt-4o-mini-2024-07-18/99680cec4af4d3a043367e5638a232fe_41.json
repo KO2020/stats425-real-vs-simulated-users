@@ -1,0 +1,14 @@
+{
+ "moment_id": "99680cec4af4d3a043367e5638a232fe_41",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs a larger dataset to calculate the outlier score.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs a larger dataset to calculate the outlier score.\"\n}",
+ "usage": {
+  "in": 1154,
+  "out": 43
+ }
+}

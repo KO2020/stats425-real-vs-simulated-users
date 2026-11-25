@@ -1,0 +1,14 @@
+{
+ "moment_id": "7170450836253419229872e2532c2c52_3",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant asks for clarification because it does not recognize the word 'termogena' provided by the user.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant asks for clarification because it does not recognize the word 'termogena' provided by the user.\"}",
+ "usage": {
+  "in": 861,
+  "out": 479
+ }
+}

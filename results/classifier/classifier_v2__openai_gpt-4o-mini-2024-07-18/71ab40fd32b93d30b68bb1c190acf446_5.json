@@ -1,0 +1,14 @@
+{
+ "moment_id": "71ab40fd32b93d30b68bb1c190acf446_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The conversation is a narrative and does not involve a request for assistance.",
+ "raw": "{\n  \"context\": \"not_task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The conversation is a narrative and does not involve a request for assistance.\"\n}",
+ "usage": {
+  "in": 2083,
+  "out": 43
+ }
+}

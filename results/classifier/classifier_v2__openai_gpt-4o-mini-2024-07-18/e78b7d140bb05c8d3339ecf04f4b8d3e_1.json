@@ -1,0 +1,14 @@
+{
+ "moment_id": "e78b7d140bb05c8d3339ecf04f4b8d3e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user asked for a fun fact, which the assistant provided.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user asked for a fun fact, which the assistant provided.\"}",
+ "usage": {
+  "in": 802,
+  "out": 37
+ }
+}

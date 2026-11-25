@@ -1,0 +1,14 @@
+{
+ "moment_id": "8247bc77598fa466e8f2dec417d225b7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is making a statement about testing token limits without a specific request.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is making a statement about testing token limits without a specific request.\"}",
+ "usage": {
+  "in": 827,
+  "out": 39
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "8d44ff493a832f9f83fb08c15db0f6a7_1",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant does not recognize or understand the term 'compressed gater' and asks the user to explain what it means.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant does not recognize or understand the term 'compressed gater' and asks the user to explain what it means.\"}",
+ "usage": {
+  "in": 713,
+  "out": 342
+ }
+}

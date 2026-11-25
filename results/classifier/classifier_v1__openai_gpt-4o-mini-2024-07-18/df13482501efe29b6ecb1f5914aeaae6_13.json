@@ -1,0 +1,14 @@
+{
+ "moment_id": "df13482501efe29b6ecb1f5914aeaae6_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v1",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The assistant is declining the request based on content guidelines.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The assistant is declining the request based on content guidelines.\"}",
+ "usage": {
+  "in": 1238,
+  "out": 34
+ }
+}

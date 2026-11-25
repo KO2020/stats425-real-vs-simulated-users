@@ -1,0 +1,14 @@
+{
+ "moment_id": "0acfcf0fe5496dafac04a189fbade1de_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user requested grammar correction for a specific text.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user requested grammar correction for a specific text.\"}",
+ "usage": {
+  "in": 1375,
+  "out": 33
+ }
+}

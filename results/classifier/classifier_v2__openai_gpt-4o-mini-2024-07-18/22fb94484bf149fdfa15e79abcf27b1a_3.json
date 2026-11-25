@@ -1,0 +1,14 @@
+{
+ "moment_id": "22fb94484bf149fdfa15e79abcf27b1a_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs a complete sentence or phrase to translate.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs a complete sentence or phrase to translate.\"}",
+ "usage": {
+  "in": 869,
+  "out": 36
+ }
+}

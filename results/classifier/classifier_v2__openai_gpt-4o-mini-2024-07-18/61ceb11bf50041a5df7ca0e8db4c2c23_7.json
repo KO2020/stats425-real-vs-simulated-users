@@ -1,0 +1,14 @@
+{
+ "moment_id": "61ceb11bf50041a5df7ca0e8db4c2c23_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking which option the user prefers for automating the task.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking which option the user prefers for automating the task.\"}",
+ "usage": {
+  "in": 1080,
+  "out": 40
+ }
+}

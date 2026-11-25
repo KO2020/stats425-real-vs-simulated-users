@@ -1,0 +1,14 @@
+{
+ "moment_id": "bada0227008ac961046db9552ce7d3b2_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information to identify which Jolin the user means.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information to identify which Jolin the user means.\"}",
+ "usage": {
+  "in": 780,
+  "out": 39
+ }
+}

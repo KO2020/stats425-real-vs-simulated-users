@@ -1,0 +1,14 @@
+{
+ "moment_id": "1c21e6ca227f7ae42a7b34f3dbae25f7_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the audio or video file to proceed with the transcription.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs the audio or video file to proceed with the transcription.\"\n}",
+ "usage": {
+  "in": 1822,
+  "out": 44
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "a1dbcdee205251088bc19385e838f707_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The assistant provided a quiz as requested.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The assistant provided a quiz as requested.\"}",
+ "usage": {
+  "in": 975,
+  "out": 31
+ }
+}

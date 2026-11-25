@@ -1,0 +1,14 @@
+{
+ "moment_id": "4bdaa8924cb19e39ba61d97ffce3a2c5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for help guessing a word but hasn't provided enough information.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking for help guessing a word but hasn't provided enough information.\"}",
+ "usage": {
+  "in": 799,
+  "out": 40
+ }
+}

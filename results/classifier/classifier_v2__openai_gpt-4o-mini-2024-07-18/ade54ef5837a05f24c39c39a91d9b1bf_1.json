@@ -1,0 +1,14 @@
+{
+ "moment_id": "ade54ef5837a05f24c39c39a91d9b1bf_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The assistant provided a complete article as requested by the user.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The assistant provided a complete article as requested by the user.\"\n}",
+ "usage": {
+  "in": 1150,
+  "out": 40
+ }
+}

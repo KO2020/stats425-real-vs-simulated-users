@@ -1,0 +1,14 @@
+{
+ "moment_id": "35223854df962dccbe702de85f173bbf_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about Mintlify AI doc writer to provide a relevant answer.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more information about Mintlify AI doc writer to provide a relevant answer.\"\n}",
+ "usage": {
+  "in": 1407,
+  "out": 47
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "191a210ee8bb0c89eb81ee8d76b89c80_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'prompt marguide' is unclear and not interpretable.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The term 'prompt marguide' is unclear and not interpretable.\"\n}",
+ "usage": {
+  "in": 1343,
+  "out": 46
+ }
+}

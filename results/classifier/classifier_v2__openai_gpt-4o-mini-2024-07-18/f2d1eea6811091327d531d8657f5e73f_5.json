@@ -1,0 +1,14 @@
+{
+ "moment_id": "f2d1eea6811091327d531d8657f5e73f_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about the data to calculate the percentages.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more information about the data to calculate the percentages.\"\n}",
+ "usage": {
+  "in": 2264,
+  "out": 43
+ }
+}

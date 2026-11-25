@@ -1,0 +1,14 @@
+{
+ "moment_id": "e5414e1a97eb87a2aebfe97c03a370f9_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context to understand the user's reference to 'mei yi si'.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context to understand the user's reference to 'mei yi si'.\"}",
+ "usage": {
+  "in": 887,
+  "out": 42
+ }
+}

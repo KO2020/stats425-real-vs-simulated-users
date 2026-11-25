@@ -1,0 +1,14 @@
+{
+ "moment_id": "4b17c5a9df88107c3c2b4fd5fca9b054_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for specific details needed to write the backup script.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for specific details needed to write the backup script.\"}",
+ "usage": {
+  "in": 1030,
+  "out": 39
+ }
+}

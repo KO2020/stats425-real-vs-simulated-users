@@ -1,0 +1,14 @@
+{
+ "moment_id": "32e002d0bec9c4de555958378fb08e74_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for information about a specific Colonel Muska but hasn't provided enough context.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking for information about a specific Colonel Muska but hasn't provided enough context.\"}",
+ "usage": {
+  "in": 803,
+  "out": 43
+ }
+}

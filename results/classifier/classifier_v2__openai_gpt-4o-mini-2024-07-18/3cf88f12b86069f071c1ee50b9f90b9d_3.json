@@ -1,0 +1,14 @@
+{
+ "moment_id": "3cf88f12b86069f071c1ee50b9f90b9d_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs clarification on which sports conference the user meant.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs clarification on which sports conference the user meant.\"}",
+ "usage": {
+  "in": 1173,
+  "out": 37
+ }
+}

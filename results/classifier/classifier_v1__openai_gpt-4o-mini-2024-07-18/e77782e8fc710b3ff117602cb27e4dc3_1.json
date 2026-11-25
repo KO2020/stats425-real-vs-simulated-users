@@ -1,0 +1,14 @@
+{
+ "moment_id": "e77782e8fc710b3ff117602cb27e4dc3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v1",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is sharing information about their profession without making a specific request.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is sharing information about their profession without making a specific request.\"}",
+ "usage": {
+  "in": 686,
+  "out": 38
+ }
+}

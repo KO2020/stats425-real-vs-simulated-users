@@ -1,0 +1,14 @@
+{
+ "moment_id": "4e284aa2ef1a26a0747f22f35464ecf9_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for a location but hasn't specified the context.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking for a location but hasn't specified the context.\"}",
+ "usage": {
+  "in": 791,
+  "out": 38
+ }
+}

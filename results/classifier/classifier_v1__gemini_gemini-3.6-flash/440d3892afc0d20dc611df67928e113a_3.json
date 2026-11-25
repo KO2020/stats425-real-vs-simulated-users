@@ -1,0 +1,14 @@
+{
+ "moment_id": "440d3892afc0d20dc611df67928e113a_3",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user introduces a topic about their pet, and the assistant asks for specific details about the type of pet to assist further.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user introduces a topic about their pet, and the assistant asks for specific details about the type of pet to assist further.\"}",
+ "usage": {
+  "in": 710,
+  "out": 1016
+ }
+}

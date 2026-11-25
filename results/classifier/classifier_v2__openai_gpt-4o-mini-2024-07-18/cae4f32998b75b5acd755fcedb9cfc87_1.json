@@ -1,0 +1,14 @@
+{
+ "moment_id": "cae4f32998b75b5acd755fcedb9cfc87_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "yes",
+ "kind": null,
+ "reason": "The user provided a single number without context.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"yes\", \"kind\": null, \"reason\": \"The user provided a single number without context.\"}",
+ "usage": {
+  "in": 776,
+  "out": 33
+ }
+}

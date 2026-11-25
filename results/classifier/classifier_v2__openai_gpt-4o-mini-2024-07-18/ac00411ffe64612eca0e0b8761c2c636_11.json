@@ -1,0 +1,14 @@
+{
+ "moment_id": "ac00411ffe64612eca0e0b8761c2c636_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's last input is unclear and lacks a complete equation.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's last input is unclear and lacks a complete equation.\"}",
+ "usage": {
+  "in": 1155,
+  "out": 38
+ }
+}

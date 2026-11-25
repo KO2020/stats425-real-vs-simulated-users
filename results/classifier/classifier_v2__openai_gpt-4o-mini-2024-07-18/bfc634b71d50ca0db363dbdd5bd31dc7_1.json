@@ -1,0 +1,14 @@
+{
+ "moment_id": "bfc634b71d50ca0db363dbdd5bd31dc7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more code or context to identify the error.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more code or context to identify the error.\"}",
+ "usage": {
+  "in": 1215,
+  "out": 37
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "2c932f1d5fde10d5251ad3b03b5db0e3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information to understand the user's request about Freedom Planet characters.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information to understand the user's request about Freedom Planet characters.\"}",
+ "usage": {
+  "in": 834,
+  "out": 40
+ }
+}

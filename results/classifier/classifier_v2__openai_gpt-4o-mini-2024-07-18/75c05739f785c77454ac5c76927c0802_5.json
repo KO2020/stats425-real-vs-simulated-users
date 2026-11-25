@@ -1,0 +1,14 @@
+{
+ "moment_id": "75c05739f785c77454ac5c76927c0802_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The assistant provided a list of questions related to the user's project.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The assistant provided a list of questions related to the user's project.\"\n}",
+ "usage": {
+  "in": 1498,
+  "out": 41
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "9b9bd31f34b889a4dd5276d97f148ee1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more context about the ICMS pattern.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for more context about the ICMS pattern.\"}",
+ "usage": {
+  "in": 805,
+  "out": 38
+ }
+}

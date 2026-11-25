@@ -1,0 +1,14 @@
+{
+ "moment_id": "2154697722acf56c2102e196f40cd2fa_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user has requested an experiment but hasn't specified what kind.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The user has requested an experiment but hasn't specified what kind.\"\n}",
+ "usage": {
+  "in": 1020,
+  "out": 42
+ }
+}

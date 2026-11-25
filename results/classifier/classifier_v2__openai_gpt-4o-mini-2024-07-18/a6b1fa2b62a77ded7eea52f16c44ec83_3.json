@@ -1,0 +1,14 @@
+{
+ "moment_id": "a6b1fa2b62a77ded7eea52f16c44ec83_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is asking for funny questions, which the assistant has provided.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is asking for funny questions, which the assistant has provided.\"}",
+ "usage": {
+  "in": 1043,
+  "out": 37
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "311b6228acf3ae47a69cda07d4db59ca_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked about 'Top G' but did not provide enough context for the assistant to understand.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user asked about 'Top G' but did not provide enough context for the assistant to understand.\"}",
+ "usage": {
+  "in": 792,
+  "out": 45
+ }
+}

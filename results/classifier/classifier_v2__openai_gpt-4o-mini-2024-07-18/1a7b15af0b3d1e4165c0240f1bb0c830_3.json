@@ -1,0 +1,14 @@
+{
+ "moment_id": "1a7b15af0b3d1e4165c0240f1bb0c830_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user requested a song, but the assistant declined the request instead of asking for clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user requested a song, but the assistant declined the request instead of asking for clarification.\"}",
+ "usage": {
+  "in": 850,
+  "out": 41
+ }
+}

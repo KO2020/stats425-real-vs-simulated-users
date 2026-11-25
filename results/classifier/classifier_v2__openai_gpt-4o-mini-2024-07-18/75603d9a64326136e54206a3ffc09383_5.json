@@ -1,0 +1,14 @@
+{
+ "moment_id": "75603d9a64326136e54206a3ffc09383_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's input 'Ge' is unclear and does not provide enough information.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The user's input 'Ge' is unclear and does not provide enough information.\"\n}",
+ "usage": {
+  "in": 1644,
+  "out": 46
+ }
+}

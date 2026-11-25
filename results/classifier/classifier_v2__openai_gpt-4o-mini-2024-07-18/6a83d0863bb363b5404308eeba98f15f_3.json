@@ -1,0 +1,14 @@
+{
+ "moment_id": "6a83d0863bb363b5404308eeba98f15f_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is requesting more riddles.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is requesting more riddles.\"}",
+ "usage": {
+  "in": 1339,
+  "out": 31
+ }
+}

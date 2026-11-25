@@ -1,0 +1,14 @@
+{
+ "moment_id": "a135abb83798b19b5d58da3cbacc09c0_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the user's location to provide the nearest McDonald's.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the user's location to provide the nearest McDonald's.\"}",
+ "usage": {
+  "in": 871,
+  "out": 38
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "1739b48505a9f300e52f9899881f5610_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is requesting a continuation of a scripted story.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The user is requesting a continuation of a scripted story.\"\n}",
+ "usage": {
+  "in": 2327,
+  "out": 39
+ }
+}

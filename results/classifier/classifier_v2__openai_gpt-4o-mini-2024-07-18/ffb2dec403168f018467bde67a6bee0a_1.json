@@ -1,0 +1,14 @@
+{
+ "moment_id": "ffb2dec403168f018467bde67a6bee0a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked to fix code but did not specify the error.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The user asked to fix code but did not specify the error.\"\n}",
+ "usage": {
+  "in": 1076,
+  "out": 43
+ }
+}

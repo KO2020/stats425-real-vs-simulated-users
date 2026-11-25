@@ -1,0 +1,14 @@
+{
+ "moment_id": "527fd6d2dcd0b05e20a341a0f701d5f9_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs a timestamp to identify the correct music.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs a timestamp to identify the correct music.\"}",
+ "usage": {
+  "in": 930,
+  "out": 36
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "8356e0de6531feccfc5000022252ab35_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant could not understand the term 'neli arahs'.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant could not understand the term 'neli arahs'.\"}",
+ "usage": {
+  "in": 792,
+  "out": 40
+ }
+}

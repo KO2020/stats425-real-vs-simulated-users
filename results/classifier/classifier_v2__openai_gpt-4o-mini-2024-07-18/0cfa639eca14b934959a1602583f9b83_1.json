@@ -1,0 +1,14 @@
+{
+ "moment_id": "0cfa639eca14b934959a1602583f9b83_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant cannot interpret 'dp 2.1' without additional context.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant cannot interpret 'dp 2.1' without additional context.\"}",
+ "usage": {
+  "in": 802,
+  "out": 41
+ }
+}

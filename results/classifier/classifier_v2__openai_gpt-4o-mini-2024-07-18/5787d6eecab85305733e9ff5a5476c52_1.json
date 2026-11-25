@@ -1,0 +1,14 @@
+{
+ "moment_id": "5787d6eecab85305733e9ff5a5476c52_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for help with a command but needs to specify the application or programming language.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking for help with a command but needs to specify the application or programming language.\"}",
+ "usage": {
+  "in": 806,
+  "out": 44
+ }
+}

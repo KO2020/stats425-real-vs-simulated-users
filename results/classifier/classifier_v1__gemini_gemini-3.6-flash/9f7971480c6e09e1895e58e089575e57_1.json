@@ -1,0 +1,14 @@
+{
+ "moment_id": "9f7971480c6e09e1895e58e089575e57_1",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant asks for more context because the user did not specify which Qt class or target they need a unique feature for.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant asks for more context because the user did not specify which Qt class or target they need a unique feature for.\"}",
+ "usage": {
+  "in": 754,
+  "out": 510
+ }
+}

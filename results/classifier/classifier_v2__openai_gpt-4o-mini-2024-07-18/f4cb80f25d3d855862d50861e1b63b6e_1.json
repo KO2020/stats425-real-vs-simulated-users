@@ -1,0 +1,14 @@
+{
+ "moment_id": "f4cb80f25d3d855862d50861e1b63b6e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user requested a revision but did not specify which sentences.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user requested a revision but did not specify which sentences.\"}",
+ "usage": {
+  "in": 800,
+  "out": 37
+ }
+}

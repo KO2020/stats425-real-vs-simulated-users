@@ -1,0 +1,14 @@
+{
+ "moment_id": "6fd59b8963d8f9cdd4e2fad2d51817ad_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs a new prompt to generate the requested drafts.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs a new prompt to generate the requested drafts.\"}",
+ "usage": {
+  "in": 1626,
+  "out": 37
+ }
+}

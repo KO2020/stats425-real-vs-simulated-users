@@ -1,0 +1,14 @@
+{
+ "moment_id": "2f8acd6e9ac09f95bd80833fc0a54f40_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'fisk' is unclear and may be a typo.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The term 'fisk' is unclear and may be a typo.\"\n}",
+ "usage": {
+  "in": 1362,
+  "out": 45
+ }
+}

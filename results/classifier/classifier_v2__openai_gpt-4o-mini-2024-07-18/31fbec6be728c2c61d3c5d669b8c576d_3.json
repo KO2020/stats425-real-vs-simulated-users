@@ -1,0 +1,14 @@
+{
+ "moment_id": "31fbec6be728c2c61d3c5d669b8c576d_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about Cole Torres to provide an answer.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information about Cole Torres to provide an answer.\"}",
+ "usage": {
+  "in": 864,
+  "out": 38
+ }
+}

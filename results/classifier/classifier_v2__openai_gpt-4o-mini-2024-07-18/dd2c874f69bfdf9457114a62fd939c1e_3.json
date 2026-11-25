@@ -1,0 +1,14 @@
+{
+ "moment_id": "dd2c874f69bfdf9457114a62fd939c1e_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'ptwo loa' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'ptwo loa' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 1069,
+  "out": 39
+ }
+}

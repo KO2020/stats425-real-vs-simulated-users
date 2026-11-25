@@ -1,0 +1,14 @@
+{
+ "moment_id": "104e5a7c311e439c5d4a8fafed4e858d_29",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs clarification on what the user means by 'last business domain'.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs clarification on what the user means by 'last business domain'.\"\n}",
+ "usage": {
+  "in": 1627,
+  "out": 46
+ }
+}

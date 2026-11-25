@@ -1,0 +1,14 @@
+{
+ "moment_id": "67280c694da083110e31c8eaa07bebfd_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for help forming a word but provided an unclear input.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking for help forming a word but provided an unclear input.\"}",
+ "usage": {
+  "in": 884,
+  "out": 40
+ }
+}

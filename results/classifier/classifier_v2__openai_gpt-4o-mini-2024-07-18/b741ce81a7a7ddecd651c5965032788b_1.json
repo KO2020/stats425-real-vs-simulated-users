@@ -1,0 +1,14 @@
+{
+ "moment_id": "b741ce81a7a7ddecd651c5965032788b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more information about the user's nix app to provide assistance.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for more information about the user's nix app to provide assistance.\"}",
+ "usage": {
+  "in": 801,
+  "out": 41
+ }
+}

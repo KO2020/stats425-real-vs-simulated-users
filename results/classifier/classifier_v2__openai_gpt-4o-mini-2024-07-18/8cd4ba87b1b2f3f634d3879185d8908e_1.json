@@ -1,0 +1,14 @@
+{
+ "moment_id": "8cd4ba87b1b2f3f634d3879185d8908e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user needs to provide words for transcription.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user needs to provide words for transcription.\"}",
+ "usage": {
+  "in": 793,
+  "out": 34
+ }
+}

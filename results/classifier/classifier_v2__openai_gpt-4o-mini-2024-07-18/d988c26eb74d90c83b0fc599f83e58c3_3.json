@@ -1,0 +1,14 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information to create the resume.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information to create the resume.\"}",
+ "usage": {
+  "in": 820,
+  "out": 35
+ }
+}

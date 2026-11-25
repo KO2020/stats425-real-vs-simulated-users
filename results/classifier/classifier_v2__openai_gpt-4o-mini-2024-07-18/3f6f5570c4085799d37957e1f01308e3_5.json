@@ -1,0 +1,14 @@
+{
+ "moment_id": "3f6f5570c4085799d37957e1f01308e3_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's last message is gibberish and cannot be interpreted.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's last message is gibberish and cannot be interpreted.\"}",
+ "usage": {
+  "in": 1223,
+  "out": 40
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "613747cc47537d8bc7502087398efce7_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs specific card names or details about the deck to provide meaningful information.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs specific card names or details about the deck to provide meaningful information.\"}",
+ "usage": {
+  "in": 888,
+  "out": 41
+ }
+}

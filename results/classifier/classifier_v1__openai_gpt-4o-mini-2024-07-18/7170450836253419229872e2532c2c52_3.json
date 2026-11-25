@@ -1,0 +1,14 @@
+{
+ "moment_id": "7170450836253419229872e2532c2c52_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v1",
+ "context": "not_task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'termogena' is unclear and not recognized.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'termogena' is unclear and not recognized.\"}",
+ "usage": {
+  "in": 813,
+  "out": 40
+ }
+}

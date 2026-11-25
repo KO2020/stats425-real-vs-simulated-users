@@ -1,0 +1,14 @@
+{
+ "moment_id": "7a4ab370c6653fc418733a2673940871_5",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The assistant is asking a trivia question as part of a game, not a clarifying question.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The assistant is asking a trivia question as part of a game, not a clarifying question.\"}",
+ "usage": {
+  "in": 833,
+  "out": 306
+ }
+}

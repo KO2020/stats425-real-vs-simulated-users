@@ -1,0 +1,14 @@
+{
+ "moment_id": "2d31827744290b9607558297e2fadf79_7",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant asks for clarification because the user's latest turn contained no message text.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The assistant asks for clarification because the user's latest turn contained no message text.\"\n}",
+ "usage": {
+  "in": 1358,
+  "out": 349
+ }
+}

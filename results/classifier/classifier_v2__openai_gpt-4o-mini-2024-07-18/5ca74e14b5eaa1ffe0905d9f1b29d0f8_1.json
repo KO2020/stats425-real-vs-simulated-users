@@ -1,0 +1,14 @@
+{
+ "moment_id": "5ca74e14b5eaa1ffe0905d9f1b29d0f8_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is engaging in roleplay rather than requesting assistance.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is engaging in roleplay rather than requesting assistance.\"}",
+ "usage": {
+  "in": 987,
+  "out": 36
+ }
+}

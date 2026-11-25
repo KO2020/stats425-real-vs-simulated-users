@@ -1,0 +1,14 @@
+{
+ "moment_id": "db762c38f4775ca098f1750b34bdb92a_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is providing a task related to an interview with a wildlife photographer.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The user is providing a task related to an interview with a wildlife photographer.\"\n}",
+ "usage": {
+  "in": 2042,
+  "out": 43
+ }
+}

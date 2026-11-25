@@ -1,0 +1,14 @@
+{
+ "moment_id": "25e2209fbc634417c3c5b4cfb059d143_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about what to rewrite in Go language.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information about what to rewrite in Go language.\"}",
+ "usage": {
+  "in": 984,
+  "out": 38
+ }
+}

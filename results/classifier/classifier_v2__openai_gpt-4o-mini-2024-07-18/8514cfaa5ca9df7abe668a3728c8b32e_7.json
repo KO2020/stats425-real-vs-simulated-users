@@ -1,0 +1,14 @@
+{
+ "moment_id": "8514cfaa5ca9df7abe668a3728c8b32e_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more information about the collaborative aspects of WorldBuilderGPT.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant is asking for more information about the collaborative aspects of WorldBuilderGPT.\"\n}",
+ "usage": {
+  "in": 1716,
+  "out": 46
+ }
+}

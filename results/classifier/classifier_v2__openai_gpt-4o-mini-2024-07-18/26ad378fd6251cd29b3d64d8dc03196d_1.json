@@ -1,0 +1,14 @@
+{
+ "moment_id": "26ad378fd6251cd29b3d64d8dc03196d_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the text file to proceed with the script.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the text file to proceed with the script.\"}",
+ "usage": {
+  "in": 814,
+  "out": 37
+ }
+}

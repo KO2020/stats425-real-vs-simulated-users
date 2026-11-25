@@ -100,7 +100,10 @@ results/     simulator outputs (jsonl), charts
 ## Conventions
 - Cache every API response to disk (jsonl keyed by moment_id + condition + sample index) so reruns don't re-pay.
 - Run calls concurrently with a modest limit; respect rate limits.
-- Use a cheap model (e.g. gpt-4o-mini) for the classifier and labeler; the paper's model only for the simulator itself.
+- Use a cheap model for the classifier and labeler; the paper's model (gpt-4o) only for the simulator itself. Keys in the root `.env` (`OPENAI_API_KEY`, `GEMINI_API_KEY`). Pin dated model versions, never bare aliases or `-latest`.
+  - Classifier/labeler: `openai/gpt-4o-mini-2024-07-18`. Simulator: `gpt-4o` (pin a dated snapshot, e.g. `gpt-4o-2024-08-06`).
+  - Gemini free tier was tried and dropped: 20 requests per model per day (`GenerateRequestsPerDayPerProjectPerModel-FreeTier`), and 3.7/3.8 Flash were overloaded. Results under `results/classifier/*gemini*` are from that attempt.
+- Classifier (`src/classify.py`, `prompts/classifier_v2.txt`): LOCKED 2026-11-25 after dev only. Sees the conversation up to the question, never the reply (selecting on the reply would bias the reply distribution). Dev (20 items, v1 hand labels): include agrees with Katya 18/20 (precision 92%, recall 92%), Amber 16/20; remaining disagreements are human-split items or empty-message cases the v2 filter drops. v1 prompt on the same model: 17/20. Don't edit the v2 prompt; any change is a new version, measured on fresh labels. `src/eval_classifier.py` refuses non-dev items without `--final`.
 - Budget: aim for under ~$80 total. Set a hard spend limit on the API key. Pilot every step on 10 items before scaling.
 - Fixed random seeds for sampling and bootstrap.
 - Katya prefers plain explanations of stats choices, framed like A/B test analysis.

@@ -1,0 +1,14 @@
+{
+ "moment_id": "f7eb310f51b41a224b9a359c37df859d_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is not making a request but responding with emojis.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is not making a request but responding with emojis.\"}",
+ "usage": {
+  "in": 1059,
+  "out": 36
+ }
+}

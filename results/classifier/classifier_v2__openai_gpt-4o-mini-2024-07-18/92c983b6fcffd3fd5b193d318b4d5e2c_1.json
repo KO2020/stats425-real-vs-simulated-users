@@ -1,0 +1,14 @@
+{
+ "moment_id": "92c983b6fcffd3fd5b193d318b4d5e2c_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The assistant provided a script as requested without asking for clarification.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The assistant provided a script as requested without asking for clarification.\"\n}",
+ "usage": {
+  "in": 1190,
+  "out": 40
+ }
+}

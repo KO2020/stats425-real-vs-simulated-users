@@ -1,0 +1,14 @@
+{
+ "moment_id": "5c82805ea1fedb9699f0b400c3cdcdc6_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about Garten of Banban to provide a relevant response.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information about Garten of Banban to provide a relevant response.\"}",
+ "usage": {
+  "in": 1018,
+  "out": 41
+ }
+}

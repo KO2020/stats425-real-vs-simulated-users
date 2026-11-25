@@ -1,0 +1,14 @@
+{
+ "moment_id": "47676b6e867d4c219cb9b49ce8a6c432_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'amineplatforme' is unclear and needs more context.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'amineplatforme' is unclear and needs more context.\"}",
+ "usage": {
+  "in": 791,
+  "out": 40
+ }
+}

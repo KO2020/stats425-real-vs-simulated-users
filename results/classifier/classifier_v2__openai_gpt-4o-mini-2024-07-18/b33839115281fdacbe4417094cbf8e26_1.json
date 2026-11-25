@@ -1,0 +1,14 @@
+{
+ "moment_id": "b33839115281fdacbe4417094cbf8e26_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Gangstæxtemism SpongeBob' is unclear and not recognized.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'Gangstæxtemism SpongeBob' is unclear and not recognized.\"}",
+ "usage": {
+  "in": 815,
+  "out": 43
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "bf6673027f1aa02032780aaa932be53f_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context to identify who Alan Raphael is.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more context to identify who Alan Raphael is.\"\n}",
+ "usage": {
+  "in": 1101,
+  "out": 42
+ }
+}

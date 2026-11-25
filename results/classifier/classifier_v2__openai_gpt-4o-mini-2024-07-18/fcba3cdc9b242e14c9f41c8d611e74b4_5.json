@@ -1,0 +1,14 @@
+{
+ "moment_id": "fcba3cdc9b242e14c9f41c8d611e74b4_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs to know the type of letter the user wants.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs to know the type of letter the user wants.\"}",
+ "usage": {
+  "in": 1021,
+  "out": 38
+ }
+}

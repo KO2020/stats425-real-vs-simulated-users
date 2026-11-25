@@ -1,0 +1,14 @@
+{
+ "moment_id": "2d2c938946cec64d7e1e4fa3935bd64b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for information about commentary styles but needs to provide more specifics.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking for information about commentary styles but needs to provide more specifics.\"}",
+ "usage": {
+  "in": 794,
+  "out": 41
+ }
+}

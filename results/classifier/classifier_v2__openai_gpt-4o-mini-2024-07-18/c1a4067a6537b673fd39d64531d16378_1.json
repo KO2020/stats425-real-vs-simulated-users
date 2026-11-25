@@ -1,0 +1,14 @@
+{
+ "moment_id": "c1a4067a6537b673fd39d64531d16378_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information to provide an answer about Lucidien Kallister.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information to provide an answer about Lucidien Kallister.\"}",
+ "usage": {
+  "in": 799,
+  "out": 42
+ }
+}

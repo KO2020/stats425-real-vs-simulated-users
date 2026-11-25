@@ -1,0 +1,14 @@
+{
+ "moment_id": "ab36f36c7d2c2c2eba120539e33e7f66_1",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The conversation is interactive storytelling, and the prompt at the end is part of the story game structure.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The conversation is interactive storytelling, and the prompt at the end is part of the story game structure.\"}",
+ "usage": {
+  "in": 893,
+  "out": 396
+ }
+}

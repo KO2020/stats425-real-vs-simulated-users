@@ -1,0 +1,14 @@
+{
+ "moment_id": "a21915e56c28b89c6f4e1a8060f8037e_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'pinscript' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'pinscript' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 818,
+  "out": 38
+ }
+}

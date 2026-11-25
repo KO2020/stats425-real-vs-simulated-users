@@ -1,0 +1,14 @@
+{
+ "moment_id": "223e020e04431895434c78e0fd0c65e3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context about Yogendra Singh and the modernization paradigm.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context about Yogendra Singh and the modernization paradigm.\"}",
+ "usage": {
+  "in": 802,
+  "out": 39
+ }
+}

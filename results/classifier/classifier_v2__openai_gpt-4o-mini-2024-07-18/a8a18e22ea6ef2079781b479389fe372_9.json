@@ -1,0 +1,14 @@
+{
+ "moment_id": "a8a18e22ea6ef2079781b479389fe372_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for confirmation about the game title based on the user's description.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for confirmation about the game title based on the user's description.\"}",
+ "usage": {
+  "in": 1180,
+  "out": 41
+ }
+}

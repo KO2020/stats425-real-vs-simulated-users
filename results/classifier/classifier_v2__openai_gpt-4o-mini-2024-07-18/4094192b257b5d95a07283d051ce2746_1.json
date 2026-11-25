@@ -1,0 +1,14 @@
+{
+ "moment_id": "4094192b257b5d95a07283d051ce2746_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Blicabu' is unclear and lacks context.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'Blicabu' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 789,
+  "out": 40
+ }
+}

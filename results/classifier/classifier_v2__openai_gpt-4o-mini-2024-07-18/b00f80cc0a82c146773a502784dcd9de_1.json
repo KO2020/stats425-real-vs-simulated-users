@@ -1,0 +1,14 @@
+{
+ "moment_id": "b00f80cc0a82c146773a502784dcd9de_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking about conditional formatting in Excel but hasn't provided enough details.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking about conditional formatting in Excel but hasn't provided enough details.\"}",
+ "usage": {
+  "in": 798,
+  "out": 40
+ }
+}

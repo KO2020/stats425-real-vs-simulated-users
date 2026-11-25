@@ -1,0 +1,14 @@
+{
+ "moment_id": "4e8550ae3e970796e2b7ce54451fa4a1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user requested a reference but did not specify the type.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user requested a reference but did not specify the type.\"}",
+ "usage": {
+  "in": 794,
+  "out": 37
+ }
+}

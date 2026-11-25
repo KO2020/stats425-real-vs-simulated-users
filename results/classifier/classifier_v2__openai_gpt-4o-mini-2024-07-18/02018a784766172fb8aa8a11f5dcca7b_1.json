@@ -1,0 +1,14 @@
+{
+ "moment_id": "02018a784766172fb8aa8a11f5dcca7b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user mentioned 'Clu speech' but did not provide enough context for the assistant to understand.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user mentioned 'Clu speech' but did not provide enough context for the assistant to understand.\"}",
+ "usage": {
+  "in": 800,
+  "out": 45
+ }
+}

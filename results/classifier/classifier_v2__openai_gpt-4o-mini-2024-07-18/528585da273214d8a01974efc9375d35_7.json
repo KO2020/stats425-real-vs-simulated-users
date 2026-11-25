@@ -1,0 +1,14 @@
+{
+ "moment_id": "528585da273214d8a01974efc9375d35_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the text to check for plagiarism.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the text to check for plagiarism.\"}",
+ "usage": {
+  "in": 1151,
+  "out": 35
+ }
+}

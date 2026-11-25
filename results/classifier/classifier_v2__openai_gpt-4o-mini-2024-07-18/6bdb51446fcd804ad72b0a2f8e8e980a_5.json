@@ -1,0 +1,14 @@
+{
+ "moment_id": "6bdb51446fcd804ad72b0a2f8e8e980a_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is requesting more birthday wishes.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is requesting more birthday wishes.\"}",
+ "usage": {
+  "in": 1693,
+  "out": 31
+ }
+}

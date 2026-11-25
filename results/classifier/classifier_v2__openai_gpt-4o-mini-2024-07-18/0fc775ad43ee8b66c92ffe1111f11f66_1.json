@@ -1,0 +1,14 @@
+{
+ "moment_id": "0fc775ad43ee8b66c92ffe1111f11f66_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user requested a translation but needs to clarify what text to translate.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user requested a translation but needs to clarify what text to translate.\"}",
+ "usage": {
+  "in": 827,
+  "out": 39
+ }
+}

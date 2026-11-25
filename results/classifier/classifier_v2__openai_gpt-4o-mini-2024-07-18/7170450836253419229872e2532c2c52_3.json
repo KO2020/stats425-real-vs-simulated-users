@@ -1,0 +1,14 @@
+{
+ "moment_id": "7170450836253419229872e2532c2c52_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "yes",
+ "kind": null,
+ "reason": "The user is not making a clear request but rather providing a term.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"yes\", \"kind\": null, \"reason\": \"The user is not making a clear request but rather providing a term.\"}",
+ "usage": {
+  "in": 917,
+  "out": 38
+ }
+}

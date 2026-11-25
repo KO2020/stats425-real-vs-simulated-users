@@ -1,0 +1,14 @@
+{
+ "moment_id": "30b78400e2c7044b0ad4925f3e5cd391_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking about a game mode but needs to clarify what information they seek.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking about a game mode but needs to clarify what information they seek.\"}",
+ "usage": {
+  "in": 803,
+  "out": 42
+ }
+}

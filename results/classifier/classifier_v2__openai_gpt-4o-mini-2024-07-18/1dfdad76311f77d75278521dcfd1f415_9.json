@@ -1,0 +1,14 @@
+{
+ "moment_id": "1dfdad76311f77d75278521dcfd1f415_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's question about Leorio is unclear and lacks context.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's question about Leorio is unclear and lacks context.\"}",
+ "usage": {
+  "in": 1698,
+  "out": 38
+ }
+}

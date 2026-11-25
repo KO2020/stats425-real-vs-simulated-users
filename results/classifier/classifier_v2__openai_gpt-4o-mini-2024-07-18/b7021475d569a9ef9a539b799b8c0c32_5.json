@@ -1,0 +1,14 @@
+{
+ "moment_id": "b7021475d569a9ef9a539b799b8c0c32_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's request is unclear and seems repetitive.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's request is unclear and seems repetitive.\"}",
+ "usage": {
+  "in": 1398,
+  "out": 35
+ }
+}

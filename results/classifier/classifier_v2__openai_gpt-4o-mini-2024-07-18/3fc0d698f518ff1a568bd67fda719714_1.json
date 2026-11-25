@@ -1,0 +1,14 @@
+{
+ "moment_id": "3fc0d698f518ff1a568bd67fda719714_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "yes",
+ "kind": null,
+ "reason": "The user is describing a fictional scenario without a clear request.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"yes\", \"kind\": null, \"reason\": \"The user is describing a fictional scenario without a clear request.\"}",
+ "usage": {
+  "in": 816,
+  "out": 36
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "ad3ea1ebff333d02cfb22af48fae7b2f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user mentioned a permission issue but did not specify the action they were trying to perform.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user mentioned a permission issue but did not specify the action they were trying to perform.\"}",
+ "usage": {
+  "in": 803,
+  "out": 43
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "dd402daa457bf5bed84013e6de4348fc_21",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context about the concert or the artist to provide an accurate answer.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more context about the concert or the artist to provide an accurate answer.\"\n}",
+ "usage": {
+  "in": 1432,
+  "out": 47
+ }
+}

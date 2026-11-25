@@ -1,0 +1,14 @@
+{
+ "moment_id": "a9ce989f4740ae98be43206aeb379a02_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user requested a fix but did not specify what needs fixing.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user requested a fix but did not specify what needs fixing.\"}",
+ "usage": {
+  "in": 774,
+  "out": 38
+ }
+}

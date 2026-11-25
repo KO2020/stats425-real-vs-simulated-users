@@ -1,0 +1,14 @@
+{
+ "moment_id": "8e13be016573ea208793c2dd60307e55_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more specific information to identify the correct Ömer Faruk Tan.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more specific information to identify the correct Ömer Faruk Tan.\"}",
+ "usage": {
+  "in": 1114,
+  "out": 41
+ }
+}

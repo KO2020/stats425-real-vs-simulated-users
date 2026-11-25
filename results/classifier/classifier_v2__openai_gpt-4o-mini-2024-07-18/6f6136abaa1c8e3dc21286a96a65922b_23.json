@@ -1,0 +1,14 @@
+{
+ "moment_id": "6f6136abaa1c8e3dc21286a96a65922b_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant could not find the dataset link in the user's message.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant could not find the dataset link in the user's message.\"}",
+ "usage": {
+  "in": 1243,
+  "out": 39
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "988fefaa214ca36dc2007b4c8955fc03_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user requested a plot for a sequel, and the assistant provided a detailed response.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The user requested a plot for a sequel, and the assistant provided a detailed response.\"\n}",
+ "usage": {
+  "in": 1181,
+  "out": 45
+ }
+}

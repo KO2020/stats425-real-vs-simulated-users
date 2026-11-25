@@ -1,0 +1,14 @@
+{
+ "moment_id": "07a14d7502d69e27b12b9809c1a75342_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's input is too vague and lacks a clear request.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's input is too vague and lacks a clear request.\"}",
+ "usage": {
+  "in": 1392,
+  "out": 39
+ }
+}

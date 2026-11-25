@@ -1,0 +1,14 @@
+{
+ "moment_id": "bff1fa8e8cacbf4d781f49317cb8dd3a_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked for shorthand but did not specify which part of the program.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The user asked for shorthand but did not specify which part of the program.\"\n}",
+ "usage": {
+  "in": 1864,
+  "out": 45
+ }
+}

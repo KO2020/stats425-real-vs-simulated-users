@@ -1,0 +1,14 @@
+{
+ "moment_id": "b1a7e105c520c730efea63ba8ecc245b_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user made a statement that lacks sufficient context for the assistant to respond appropriately.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user made a statement that lacks sufficient context for the assistant to respond appropriately.\"}",
+ "usage": {
+  "in": 1315,
+  "out": 41
+ }
+}

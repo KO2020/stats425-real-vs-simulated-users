@@ -1,0 +1,14 @@
+{
+ "moment_id": "44a1ddf0d300a361d5665ba61f5ef310_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is engaging in an interactive storytelling scenario.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is engaging in an interactive storytelling scenario.\"}",
+ "usage": {
+  "in": 1229,
+  "out": 34
+ }
+}

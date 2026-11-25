@@ -1,0 +1,14 @@
+{
+ "moment_id": "fe4ea20f73601559cbe3819945136ddc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is asking for a specific type of writing task.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The user is asking for a specific type of writing task.\"\n}",
+ "usage": {
+  "in": 1084,
+  "out": 40
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "a5c471b95c773937b507dbd9b5989756_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for clarification on the user's incomplete message.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for clarification on the user's incomplete message.\"}",
+ "usage": {
+  "in": 927,
+  "out": 37
+ }
+}

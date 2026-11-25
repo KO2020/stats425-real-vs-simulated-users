@@ -1,0 +1,14 @@
+{
+ "moment_id": "9a295221c11a2f95d6936383513e8adc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user provided binary but it needs proper formatting to be understood.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user provided binary but it needs proper formatting to be understood.\"}",
+ "usage": {
+  "in": 865,
+  "out": 38
+ }
+}

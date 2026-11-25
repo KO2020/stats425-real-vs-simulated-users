@@ -1,0 +1,14 @@
+{
+ "moment_id": "f99d93e966832aaef51f3abf036e56c2_13",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant could not make sense of the user's phrase \"Flat and stores\" and asked for clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant could not make sense of the user's phrase \\\"Flat and stores\\\" and asked for clarification.\"}",
+ "usage": {
+  "in": 1212,
+  "out": 189
+ }
+}

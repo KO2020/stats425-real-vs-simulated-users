@@ -1,0 +1,14 @@
+{
+ "moment_id": "9ecd7b418f2d615496c3828a7e23b5d3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user mentioned a term that the assistant does not recognize and is asking for more information.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user mentioned a term that the assistant does not recognize and is asking for more information.\"}",
+ "usage": {
+  "in": 790,
+  "out": 43
+ }
+}

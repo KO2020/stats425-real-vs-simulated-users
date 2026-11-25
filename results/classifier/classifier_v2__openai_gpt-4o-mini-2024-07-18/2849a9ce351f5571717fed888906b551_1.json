@@ -1,0 +1,14 @@
+{
+ "moment_id": "2849a9ce351f5571717fed888906b551_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant could not understand the user's reference to 'mcc' and 'm4a exam'.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant could not understand the user's reference to 'mcc' and 'm4a exam'.\"}",
+ "usage": {
+  "in": 971,
+  "out": 47
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "8e411be350d8ee80692f2b56fe44f599_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user wants information but hasn't specified which photographer.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user wants information but hasn't specified which photographer.\"}",
+ "usage": {
+  "in": 806,
+  "out": 35
+ }
+}

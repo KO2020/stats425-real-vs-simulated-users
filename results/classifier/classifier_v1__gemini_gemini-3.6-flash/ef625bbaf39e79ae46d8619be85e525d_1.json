@@ -1,0 +1,14 @@
+{
+ "moment_id": "ef625bbaf39e79ae46d8619be85e525d_1",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant recognizes the topic 'Airrack' but needs specific details about what information the user wants.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant recognizes the topic 'Airrack' but needs specific details about what information the user wants.\"}",
+ "usage": {
+  "in": 703,
+  "out": 629
+ }
+}

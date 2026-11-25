@@ -1,0 +1,14 @@
+{
+ "moment_id": "59cbace72475324189eba00284051a75_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user requested help with creating patterns but did not provide enough details.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user requested help with creating patterns but did not provide enough details.\"}",
+ "usage": {
+  "in": 1007,
+  "out": 39
+ }
+}

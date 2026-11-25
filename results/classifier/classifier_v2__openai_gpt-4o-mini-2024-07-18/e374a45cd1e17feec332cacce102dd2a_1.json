@@ -1,0 +1,14 @@
+{
+ "moment_id": "e374a45cd1e17feec332cacce102dd2a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user mentioned a launch expiry time but did not provide enough details.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user mentioned a launch expiry time but did not provide enough details.\"}",
+ "usage": {
+  "in": 801,
+  "out": 39
+ }
+}

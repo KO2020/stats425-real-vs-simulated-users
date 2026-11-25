@@ -1,0 +1,14 @@
+{
+ "moment_id": "430c90fc23c1c5e56007b52763a07dd2_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs clarification on what 'cc' refers to.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs clarification on what 'cc' refers to.\"}",
+ "usage": {
+  "in": 787,
+  "out": 37
+ }
+}

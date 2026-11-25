@@ -1,0 +1,14 @@
+{
+ "moment_id": "09eb02b4ee40caa8b9f4dcc1b0a963dc_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'future version' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'future version' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 873,
+  "out": 38
+ }
+}

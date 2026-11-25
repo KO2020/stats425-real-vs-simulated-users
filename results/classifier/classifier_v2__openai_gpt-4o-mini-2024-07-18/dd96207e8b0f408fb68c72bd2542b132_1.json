@@ -1,0 +1,14 @@
+{
+ "moment_id": "dd96207e8b0f408fb68c72bd2542b132_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant cannot proceed without the user's code.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant cannot proceed without the user's code.\"}",
+ "usage": {
+  "in": 910,
+  "out": 35
+ }
+}

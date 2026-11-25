@@ -1,0 +1,14 @@
+{
+ "moment_id": "cad21fe781766d24a6c16bbceb935147_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is requesting a specific genre twist for a story.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The user is requesting a specific genre twist for a story.\"\n}",
+ "usage": {
+  "in": 1334,
+  "out": 40
+ }
+}

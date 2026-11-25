@@ -1,0 +1,14 @@
+{
+ "moment_id": "020948b41f5d61f6713f955407789f21_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is requesting a recommendation for the book 'Holes'.",
+ "raw": "{\"context\": \"task\",\"clarifying\": \"no\",\"kind\": null,\"reason\": \"The user is requesting a recommendation for the book 'Holes'.\"}",
+ "usage": {
+  "in": 1710,
+  "out": 34
+ }
+}

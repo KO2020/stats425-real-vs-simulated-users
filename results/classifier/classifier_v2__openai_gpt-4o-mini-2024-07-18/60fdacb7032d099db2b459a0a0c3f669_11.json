@@ -1,0 +1,14 @@
+{
+ "moment_id": "60fdacb7032d099db2b459a0a0c3f669_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs a different keyword to proceed with the farewell note.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs a different keyword to proceed with the farewell note.\"}",
+ "usage": {
+  "in": 1335,
+  "out": 38
+ }
+}

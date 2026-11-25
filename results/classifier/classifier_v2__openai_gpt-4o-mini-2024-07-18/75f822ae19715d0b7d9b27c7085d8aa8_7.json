@@ -1,0 +1,14 @@
+{
+ "moment_id": "75f822ae19715d0b7d9b27c7085d8aa8_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'hor antenna' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'hor antenna' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 1263,
+  "out": 38
+ }
+}

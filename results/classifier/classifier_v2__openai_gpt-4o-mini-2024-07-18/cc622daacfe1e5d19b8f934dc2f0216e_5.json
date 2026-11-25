@@ -1,0 +1,14 @@
+{
+ "moment_id": "cc622daacfe1e5d19b8f934dc2f0216e_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'rizz' is unclear and needs further explanation.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'rizz' is unclear and needs further explanation.\"}",
+ "usage": {
+  "in": 991,
+  "out": 39
+ }
+}

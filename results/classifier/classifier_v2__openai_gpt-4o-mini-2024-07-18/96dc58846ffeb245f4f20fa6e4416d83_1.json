@@ -1,0 +1,14 @@
+{
+ "moment_id": "96dc58846ffeb245f4f20fa6e4416d83_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for the user's opinion on the best Mountain West stadium.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for the user's opinion on the best Mountain West stadium.\"}",
+ "usage": {
+  "in": 1196,
+  "out": 40
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "98382ac6a96e2c20bf677b02a8f07e40_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Inotan' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'Inotan' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 947,
+  "out": 38
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "92168e7879810123478c7b7872f5d493_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for help with selecting a record but needs to clarify what type of record or database they are referring to.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking for help with selecting a record but needs to clarify what type of record or database they are referring to.\"}",
+ "usage": {
+  "in": 808,
+  "out": 50
+ }
+}

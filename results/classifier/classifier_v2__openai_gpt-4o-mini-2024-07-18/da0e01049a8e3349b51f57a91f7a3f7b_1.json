@@ -1,0 +1,14 @@
+{
+ "moment_id": "da0e01049a8e3349b51f57a91f7a3f7b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is sharing a statement about themselves without asking for anything.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is sharing a statement about themselves without asking for anything.\"}",
+ "usage": {
+  "in": 769,
+  "out": 37
+ }
+}

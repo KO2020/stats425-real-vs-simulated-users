@@ -1,0 +1,14 @@
+{
+ "moment_id": "27390383a50f36f3455b0ef8c12a47b3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'bio mernok' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'bio mernok' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 786,
+  "out": 40
+ }
+}

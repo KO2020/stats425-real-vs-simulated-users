@@ -1,0 +1,14 @@
+{
+ "moment_id": "c38b462f9bd4803216d564c174b78ca4_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's input 'B' is unclear and does not form a coherent request.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's input 'B' is unclear and does not form a coherent request.\"}",
+ "usage": {
+  "in": 1074,
+  "out": 43
+ }
+}

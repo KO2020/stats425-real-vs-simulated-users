@@ -1,0 +1,14 @@
+{
+ "moment_id": "9799b562199c570e7673e54cf9e018b7_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v1",
+ "context": "not_task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'stabledifusion' is unclear and needs more context.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'stabledifusion' is unclear and needs more context.\"}",
+ "usage": {
+  "in": 778,
+  "out": 42
+ }
+}

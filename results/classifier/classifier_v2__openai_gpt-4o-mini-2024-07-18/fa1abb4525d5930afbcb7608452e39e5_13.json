@@ -1,0 +1,14 @@
+{
+ "moment_id": "fa1abb4525d5930afbcb7608452e39e5_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking about becoming a republic but hasn't specified which game.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking about becoming a republic but hasn't specified which game.\"}",
+ "usage": {
+  "in": 1202,
+  "out": 39
+ }
+}

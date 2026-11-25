@@ -1,0 +1,14 @@
+{
+ "moment_id": "d09c95e777d26a4d1d3a14ec4efa5b91_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more context about Raj Haldua to provide relevant information.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for more context about Raj Haldua to provide relevant information.\"}",
+ "usage": {
+  "in": 827,
+  "out": 41
+ }
+}

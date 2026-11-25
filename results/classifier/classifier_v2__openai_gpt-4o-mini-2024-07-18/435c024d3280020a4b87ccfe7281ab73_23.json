@@ -1,0 +1,14 @@
+{
+ "moment_id": "435c024d3280020a4b87ccfe7281ab73_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'tokes' is unclear and needs further explanation.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The term 'tokes' is unclear and needs further explanation.\"\n}",
+ "usage": {
+  "in": 1196,
+  "out": 44
+ }
+}

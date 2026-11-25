@@ -1,0 +1,14 @@
+{
+ "moment_id": "506726c1c4bfb4e0d72b5243d4b1861a_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about BioAlta to provide a relevant response.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more information about BioAlta to provide a relevant response.\"\n}",
+ "usage": {
+  "in": 1321,
+  "out": 44
+ }
+}

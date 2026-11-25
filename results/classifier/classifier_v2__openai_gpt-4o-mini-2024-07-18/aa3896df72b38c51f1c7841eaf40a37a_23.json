@@ -1,0 +1,14 @@
+{
+ "moment_id": "aa3896df72b38c51f1c7841eaf40a37a_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context to identify which Ashley Evans the user is referring to.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context to identify which Ashley Evans the user is referring to.\"}",
+ "usage": {
+  "in": 1146,
+  "out": 41
+ }
+}

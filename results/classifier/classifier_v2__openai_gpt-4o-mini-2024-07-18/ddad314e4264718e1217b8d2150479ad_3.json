@@ -1,0 +1,14 @@
+{
+ "moment_id": "ddad314e4264718e1217b8d2150479ad_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs to clarify which framework the user wants to focus on for the tutorial.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs to clarify which framework the user wants to focus on for the tutorial.\"\n}",
+ "usage": {
+  "in": 1950,
+  "out": 47
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "232e8cbc01284eb0a76f0ea3b7b166f3_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is requesting more interview questions for a blockchain developer.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The user is requesting more interview questions for a blockchain developer.\"\n}",
+ "usage": {
+  "in": 1736,
+  "out": 40
+ }
+}

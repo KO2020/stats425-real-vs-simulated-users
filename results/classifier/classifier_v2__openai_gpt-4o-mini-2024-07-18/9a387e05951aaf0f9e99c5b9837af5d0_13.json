@@ -1,0 +1,14 @@
+{
+ "moment_id": "9a387e05951aaf0f9e99c5b9837af5d0_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'wenenr configuration' is unclear and not recognized.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'wenenr configuration' is unclear and not recognized.\"}",
+ "usage": {
+  "in": 1359,
+  "out": 39
+ }
+}

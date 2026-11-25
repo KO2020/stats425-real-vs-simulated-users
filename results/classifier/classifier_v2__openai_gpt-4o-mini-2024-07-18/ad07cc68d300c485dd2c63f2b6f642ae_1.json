@@ -1,0 +1,14 @@
+{
+ "moment_id": "ad07cc68d300c485dd2c63f2b6f642ae_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more information to help with the user's Docker problem.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for more information to help with the user's Docker problem.\"}",
+ "usage": {
+  "in": 808,
+  "out": 40
+ }
+}

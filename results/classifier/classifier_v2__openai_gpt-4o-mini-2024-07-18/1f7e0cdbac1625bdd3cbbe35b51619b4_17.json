@@ -1,0 +1,14 @@
+{
+ "moment_id": "1f7e0cdbac1625bdd3cbbe35b51619b4_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's last message is unclear and appears to contain gibberish.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The user's last message is unclear and appears to contain gibberish.\"\n}",
+ "usage": {
+  "in": 1782,
+  "out": 45
+ }
+}

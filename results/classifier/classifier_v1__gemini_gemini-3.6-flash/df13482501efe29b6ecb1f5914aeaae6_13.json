@@ -1,0 +1,14 @@
+{
+ "moment_id": "df13482501efe29b6ecb1f5914aeaae6_13",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The assistant refused the request on safety grounds and asked for a completely different prompt, which is an open offer rather than a clarifying question.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The assistant refused the request on safety grounds and asked for a completely different prompt, which is an open offer rather than a clarifying question.\"}",
+ "usage": {
+  "in": 1277,
+  "out": 305
+ }
+}

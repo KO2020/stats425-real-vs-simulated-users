@@ -1,0 +1,14 @@
+{
+ "moment_id": "3f80931ce460129bdb22c063b29f6992_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user provided a vague term and the assistant needs more information to assist.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user provided a vague term and the assistant needs more information to assist.\"}",
+ "usage": {
+  "in": 793,
+  "out": 40
+ }
+}

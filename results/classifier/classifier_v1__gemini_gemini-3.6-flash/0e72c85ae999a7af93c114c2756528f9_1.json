@@ -1,0 +1,14 @@
+{
+ "moment_id": "0e72c85ae999a7af93c114c2756528f9_1",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "no_request",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user provided an empty message, so there is no request to clarify.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user provided an empty message, so there is no request to clarify.\"}",
+ "usage": {
+  "in": 701,
+  "out": 366
+ }
+}

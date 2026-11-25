@@ -1,0 +1,14 @@
+{
+ "moment_id": "d947f097892c9b38b8302c42d1884e5a_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's request is unclear due to the phrase 'Make tiempo more shorter'.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's request is unclear due to the phrase 'Make tiempo more shorter'.\"}",
+ "usage": {
+  "in": 1076,
+  "out": 42
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "74f13c5d4a0141861b6b732d840729d2_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user mentioned a Japanese agency but did not specify which one.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user mentioned a Japanese agency but did not specify which one.\"}",
+ "usage": {
+  "in": 778,
+  "out": 38
+ }
+}

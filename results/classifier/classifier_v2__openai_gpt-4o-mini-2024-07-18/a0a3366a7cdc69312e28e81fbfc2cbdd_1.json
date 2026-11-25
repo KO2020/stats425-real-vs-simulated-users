@@ -1,0 +1,14 @@
+{
+ "moment_id": "a0a3366a7cdc69312e28e81fbfc2cbdd_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user did not make a clear request that the assistant could clarify.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user did not make a clear request that the assistant could clarify.\"}",
+ "usage": {
+  "in": 828,
+  "out": 38
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "a9c033e1bc669d038b9fe0edc079fa63_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context or information about RDNT to provide an accurate answer.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context or information about RDNT to provide an accurate answer.\"}",
+ "usage": {
+  "in": 1055,
+  "out": 41
+ }
+}

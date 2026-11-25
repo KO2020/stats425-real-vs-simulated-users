@@ -1,0 +1,14 @@
+{
+ "moment_id": "66c6eb71f8dc150aadb30b7a3e7ec91e_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'ASD secondom' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'ASD secondom' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 1065,
+  "out": 40
+ }
+}

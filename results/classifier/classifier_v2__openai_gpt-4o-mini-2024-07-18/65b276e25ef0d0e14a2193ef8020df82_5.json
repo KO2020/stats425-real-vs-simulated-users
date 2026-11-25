@@ -1,0 +1,14 @@
+{
+ "moment_id": "65b276e25ef0d0e14a2193ef8020df82_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs a valid link or ISBN to assist with the book information.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs a valid link or ISBN to assist with the book information.\"}",
+ "usage": {
+  "in": 942,
+  "out": 40
+ }
+}

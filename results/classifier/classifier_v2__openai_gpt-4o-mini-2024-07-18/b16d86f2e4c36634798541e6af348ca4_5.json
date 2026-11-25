@@ -1,0 +1,14 @@
+{
+ "moment_id": "b16d86f2e4c36634798541e6af348ca4_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for specifics about the SystemVerilog code the user needs.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for specifics about the SystemVerilog code the user needs.\"}",
+ "usage": {
+  "in": 846,
+  "out": 41
+ }
+}

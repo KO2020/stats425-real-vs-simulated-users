@@ -1,0 +1,14 @@
+{
+ "moment_id": "b905abc8a5ffc982cd7d6ac5051b0dc4_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for context that the assistant cannot access.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking for context that the assistant cannot access.\"}",
+ "usage": {
+  "in": 812,
+  "out": 37
+ }
+}

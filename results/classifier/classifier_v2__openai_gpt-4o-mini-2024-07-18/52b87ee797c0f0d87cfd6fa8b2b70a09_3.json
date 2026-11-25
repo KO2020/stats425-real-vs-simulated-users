@@ -1,0 +1,14 @@
+{
+ "moment_id": "52b87ee797c0f0d87cfd6fa8b2b70a09_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about Marcus Koch to provide a relevant answer.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information about Marcus Koch to provide a relevant answer.\"}",
+ "usage": {
+  "in": 1023,
+  "out": 39
+ }
+}

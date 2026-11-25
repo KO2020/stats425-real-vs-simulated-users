@@ -1,0 +1,14 @@
+{
+ "moment_id": "1c84330032a96ffeb2fa7f97e76b2327_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about 'amwu 8' to write the script.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information about 'amwu 8' to write the script.\"}",
+ "usage": {
+  "in": 810,
+  "out": 42
+ }
+}

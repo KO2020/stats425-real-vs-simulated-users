@@ -1,0 +1,14 @@
+{
+ "moment_id": "53e6d55349b9f831c5249c10b5f3f708_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "yes",
+ "kind": null,
+ "reason": "The user did not specify what 'it' refers to.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"yes\", \"kind\": null, \"reason\": \"The user did not specify what 'it' refers to.\"}",
+ "usage": {
+  "in": 785,
+  "out": 36
+ }
+}

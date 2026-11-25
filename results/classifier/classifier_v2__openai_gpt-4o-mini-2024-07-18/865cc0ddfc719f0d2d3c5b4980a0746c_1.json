@@ -1,0 +1,14 @@
+{
+ "moment_id": "865cc0ddfc719f0d2d3c5b4980a0746c_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context to identify which Jose de Acost the user is referring to.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context to identify which Jose de Acost the user is referring to.\"}",
+ "usage": {
+  "in": 823,
+  "out": 43
+ }
+}

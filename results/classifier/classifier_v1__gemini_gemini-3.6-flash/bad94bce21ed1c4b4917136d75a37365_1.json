@@ -1,0 +1,14 @@
+{
+ "moment_id": "bad94bce21ed1c4b4917136d75a37365_1",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v1",
+ "context": "no_request",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user entered a single letter with no clear request, so the assistant asked for clarification as it could not understand the input.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user entered a single letter with no clear request, so the assistant asked for clarification as it could not understand the input.\"}",
+ "usage": {
+  "in": 695,
+  "out": 412
+ }
+}

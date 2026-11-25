@@ -1,0 +1,14 @@
+{
+ "moment_id": "9b96177a563201259aee1c483ddf3e6d_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's request is unclear and contains a term that is not recognizable.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's request is unclear and contains a term that is not recognizable.\"}",
+ "usage": {
+  "in": 802,
+  "out": 40
+ }
+}

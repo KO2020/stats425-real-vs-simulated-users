@@ -1,0 +1,14 @@
+{
+ "moment_id": "6772650179bc3a5b64b877ab4b052af9_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user provided a script but did not specify what help they need.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user provided a script but did not specify what help they need.\"}",
+ "usage": {
+  "in": 1326,
+  "out": 39
+ }
+}

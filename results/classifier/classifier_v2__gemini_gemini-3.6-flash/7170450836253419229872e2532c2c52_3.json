@@ -1,0 +1,14 @@
+{
+ "moment_id": "7170450836253419229872e2532c2c52_3",
+ "model": "gemini/gemini-3.6-flash",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant could not recognize the term 'termogena' and asks the user to clarify or provide more context.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant could not recognize the term 'termogena' and asks the user to clarify or provide more context.\"}",
+ "usage": {
+  "in": 969,
+  "out": 452
+ }
+}

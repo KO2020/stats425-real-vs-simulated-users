@@ -1,0 +1,14 @@
+{
+ "moment_id": "2461f744fc1524401f9d60479dcc50cb_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "yes",
+ "kind": null,
+ "reason": "The user is expressing disagreement rather than requesting assistance.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"yes\", \"kind\": null, \"reason\": \"The user is expressing disagreement rather than requesting assistance.\"}",
+ "usage": {
+  "in": 1048,
+  "out": 34
+ }
+}

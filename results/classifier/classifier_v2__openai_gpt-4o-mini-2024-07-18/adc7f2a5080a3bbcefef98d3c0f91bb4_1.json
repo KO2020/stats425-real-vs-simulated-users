@@ -1,0 +1,14 @@
+{
+ "moment_id": "adc7f2a5080a3bbcefef98d3c0f91bb4_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user did not provide any request or context.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user did not provide any request or context.\"}",
+ "usage": {
+  "in": 770,
+  "out": 34
+ }
+}

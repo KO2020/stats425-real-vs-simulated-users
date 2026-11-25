@@ -1,0 +1,14 @@
+{
+ "moment_id": "cc234cabb867aaa7c54b9c23f0a87682_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user provided an unclear response that needs more context.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user provided an unclear response that needs more context.\"}",
+ "usage": {
+  "in": 1387,
+  "out": 36
+ }
+}

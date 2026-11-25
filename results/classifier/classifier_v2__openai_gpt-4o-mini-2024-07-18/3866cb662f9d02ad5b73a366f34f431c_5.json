@@ -1,0 +1,14 @@
+{
+ "moment_id": "3866cb662f9d02ad5b73a366f34f431c_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for clarification on the term 'pickle tennis' to provide a better response.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant is asking for clarification on the term 'pickle tennis' to provide a better response.\"\n}",
+ "usage": {
+  "in": 1537,
+  "out": 49
+ }
+}

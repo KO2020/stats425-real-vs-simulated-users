@@ -1,0 +1,14 @@
+{
+ "moment_id": "2892e8c3e29c0a08eba7bbd0a1929aeb_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information to understand who Shafequl Islam Abir is.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information to understand who Shafequl Islam Abir is.\"}",
+ "usage": {
+  "in": 1141,
+  "out": 42
+ }
+}

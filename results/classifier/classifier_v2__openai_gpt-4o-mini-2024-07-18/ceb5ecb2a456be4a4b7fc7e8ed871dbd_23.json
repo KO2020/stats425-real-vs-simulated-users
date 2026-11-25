@@ -1,0 +1,14 @@
+{
+ "moment_id": "ceb5ecb2a456be4a4b7fc7e8ed871dbd_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs a different keyword or topic to generate relevant titles.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs a different keyword or topic to generate relevant titles.\"}",
+ "usage": {
+  "in": 1053,
+  "out": 38
+ }
+}

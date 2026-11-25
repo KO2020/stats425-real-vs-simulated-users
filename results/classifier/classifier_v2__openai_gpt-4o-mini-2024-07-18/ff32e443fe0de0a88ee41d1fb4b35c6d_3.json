@@ -1,0 +1,14 @@
+{
+ "moment_id": "ff32e443fe0de0a88ee41d1fb4b35c6d_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant is correcting what it perceives as inaccurate information.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant is correcting what it perceives as inaccurate information.\"}",
+ "usage": {
+  "in": 1232,
+  "out": 38
+ }
+}

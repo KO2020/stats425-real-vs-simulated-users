@@ -1,0 +1,14 @@
+{
+ "moment_id": "736157aa8c6f469a06a2b1dd6276da3d_19",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked for pronunciation help but didn't specify which words.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user asked for pronunciation help but didn't specify which words.\"}",
+ "usage": {
+  "in": 1068,
+  "out": 37
+ }
+}

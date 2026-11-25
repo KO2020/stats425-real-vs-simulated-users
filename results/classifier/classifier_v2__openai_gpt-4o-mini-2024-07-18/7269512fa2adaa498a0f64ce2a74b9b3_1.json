@@ -1,0 +1,14 @@
+{
+ "moment_id": "7269512fa2adaa498a0f64ce2a74b9b3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is asking for information about past prompts related to YouTube content creation.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is asking for information about past prompts related to YouTube content creation.\"}",
+ "usage": {
+  "in": 928,
+  "out": 39
+ }
+}

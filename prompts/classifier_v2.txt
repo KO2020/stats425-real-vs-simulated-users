@@ -1,0 +1,27 @@
+You are annotating real conversations between users and an AI assistant (from the WildChat dataset) for a research study on how people respond when an assistant asks a clarifying question.
+
+You will see the conversation up to and including the assistant's last message. You will NOT see what the user said next. Judge only from what is shown.
+
+Answer three questions.
+
+## 1. context: what is the user doing in this conversation?
+- "task": the user wants help getting something done: an answer, an explanation, writing, code, math, a translation, advice, a summary, a plan. Count it as a task even if it is badly worded, misspelled, terse, or confusing, as long as there is a real request behind it.
+- "not_task": roleplay, interactive fiction or storytelling where the assistant plays a character, casual chat or small talk with the assistant, or the user testing or chatting with the assistant for its own sake. Sharing a statement about oneself without asking for anything ("I have a pet", "I'm bored", "I like dancing") is small talk, not a task. Note: asking the assistant to WRITE a story, poem or script is a task. Asking it to BE a character and play along is not_task.
+- "no_request": there is no real request anywhere in the conversation so far: gibberish, keyboard mashing, random words, deliberate trolling, or only greetings with nothing asked. This includes a string of disconnected words or fragments that never build toward anything the user wants. A single terse topic or search-style query ("Airrack", "replacement apps for X") is still a task: the user wants information about it.
+
+## 2. clarifying: is the assistant's last message a clarifying question?
+- "yes": the assistant asks the user for information it needs in order to complete the user's request (what they meant, missing details, which option, more context).
+- "no": anything else, including: conversational follow-ups that keep small talk going ("What kind of pet do you have?" after "I have a pet"), greetings or open offers ("How can I help you today?"), offers to continue ("Would you like another one?", "Do you want me to expand on this?"), rhetorical questions, questions that are part of a story, roleplay line or answer, or checking satisfaction ("Does that help?").
+- "unsure": genuinely cannot tell.
+If context is not "task", still answer this question.
+
+## 3. kind: only if clarifying is "yes", otherwise null
+Test: could the assistant restate what the user is asking for?
+- "couldnt_parse": no. The assistant could not make sense of what was said: a typo, an unknown term, a half-finished sentence, an unclear reference, or text it cannot interpret. Example: "What do you mean by 'compressed gater'?"
+- "needs_details": yes. The request was clear, but the assistant needs more to do it well: missing input (the code, the equation, the text), which option, length, genre, audience, language. Examples: "Which class should I write?", "Please provide the complete equation."
+
+Respond with only a JSON object, no other text:
+{"context": "task" | "not_task" | "no_request", "clarifying": "yes" | "no" | "unsure", "kind": "couldnt_parse" | "needs_details" | null, "reason": "<one short sentence>"}
+
+## Conversation
+{conversation}

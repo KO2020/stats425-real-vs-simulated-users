@@ -1,0 +1,14 @@
+{
+ "moment_id": "50cda5e0945af021d8541d25a1ad5d7b_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs a different link or the source code to proceed with the task.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs a different link or the source code to proceed with the task.\"\n}",
+ "usage": {
+  "in": 1379,
+  "out": 46
+ }
+}

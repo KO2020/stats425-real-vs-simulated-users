@@ -1,0 +1,14 @@
+{
+ "moment_id": "25cd08c9904af173399dd57ef05e1b6c_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more information to determine if the user's interface is a video game.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for more information to determine if the user's interface is a video game.\"}",
+ "usage": {
+  "in": 919,
+  "out": 43
+ }
+}

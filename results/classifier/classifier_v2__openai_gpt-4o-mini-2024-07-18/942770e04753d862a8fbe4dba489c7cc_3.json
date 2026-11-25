@@ -1,0 +1,14 @@
+{
+ "moment_id": "942770e04753d862a8fbe4dba489c7cc_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user provided a list of numbers instead of sums.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user provided a list of numbers instead of sums.\"}",
+ "usage": {
+  "in": 923,
+  "out": 37
+ }
+}

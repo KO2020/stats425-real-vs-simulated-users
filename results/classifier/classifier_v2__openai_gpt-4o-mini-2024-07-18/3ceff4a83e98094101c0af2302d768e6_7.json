@@ -1,0 +1,14 @@
+{
+ "moment_id": "3ceff4a83e98094101c0af2302d768e6_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user wants a specific number removed from the list.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user wants a specific number removed from the list.\"}",
+ "usage": {
+  "in": 1034,
+  "out": 36
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "aff8f1df03716a41bd603cc5b539bbd5_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context or information about 'satiurn.com' to provide a relevant response.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more context or information about 'satiurn.com' to provide a relevant response.\"\n}",
+ "usage": {
+  "in": 1398,
+  "out": 50
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "a96772c5ddce0f0ee56b9511f1009a72_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user requested a diagram but did not specify which one.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user requested a diagram but did not specify which one.\"}",
+ "usage": {
+  "in": 802,
+  "out": 37
+ }
+}

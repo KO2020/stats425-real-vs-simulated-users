@@ -1,0 +1,14 @@
+{
+ "moment_id": "ee9aa531366f3be21b3d58eda9eeeb39_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'asun wac' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'asun wac' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 797,
+  "out": 39
+ }
+}

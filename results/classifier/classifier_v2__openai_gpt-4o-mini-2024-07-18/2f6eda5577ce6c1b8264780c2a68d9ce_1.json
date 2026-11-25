@@ -1,0 +1,14 @@
+{
+ "moment_id": "2f6eda5577ce6c1b8264780c2a68d9ce_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about Odlin Norese to provide a biography.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information about Odlin Norese to provide a biography.\"}",
+ "usage": {
+  "in": 798,
+  "out": 41
+ }
+}

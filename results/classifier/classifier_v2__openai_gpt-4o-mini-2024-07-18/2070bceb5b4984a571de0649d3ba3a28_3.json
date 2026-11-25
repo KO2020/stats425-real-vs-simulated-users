@@ -1,0 +1,14 @@
+{
+ "moment_id": "2070bceb5b4984a571de0649d3ba3a28_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'echology' is unclear and needs clarification.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'echology' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 1337,
+  "out": 39
+ }
+}

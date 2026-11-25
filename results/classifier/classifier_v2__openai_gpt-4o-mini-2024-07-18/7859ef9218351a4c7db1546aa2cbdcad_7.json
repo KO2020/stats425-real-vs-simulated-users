@@ -1,0 +1,14 @@
+{
+ "moment_id": "7859ef9218351a4c7db1546aa2cbdcad_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked about maximum tokens, but the assistant needs more context to understand the request.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user asked about maximum tokens, but the assistant needs more context to understand the request.\"}",
+ "usage": {
+  "in": 880,
+  "out": 43
+ }
+}
