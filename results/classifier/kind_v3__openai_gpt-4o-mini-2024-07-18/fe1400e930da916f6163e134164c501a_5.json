@@ -1,0 +1,12 @@
+{
+ "moment_id": "fe1400e930da916f6163e134164c501a_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v3",
+ "kind": "couldnt_parse",
+ "reason": "The user's request is ambiguous and does not specify which code they want to see.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request is ambiguous and does not specify which code they want to see.\"}",
+ "usage": {
+  "in": 1291,
+  "out": 29
+ }
+}

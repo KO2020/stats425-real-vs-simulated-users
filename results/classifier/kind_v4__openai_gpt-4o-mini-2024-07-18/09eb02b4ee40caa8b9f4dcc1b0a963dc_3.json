@@ -1,0 +1,12 @@
+{
+ "moment_id": "09eb02b4ee40caa8b9f4dcc1b0a963dc_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'future version' lacks clear meaning or context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'future version' lacks clear meaning or context.\"}",
+ "usage": {
+  "in": 639,
+  "out": 25
+ }
+}

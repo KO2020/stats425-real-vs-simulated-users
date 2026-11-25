@@ -1,0 +1,12 @@
+{
+ "moment_id": "32034d113b793d5ee911f3bcddf26099_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the endpoint or the error they are encountering.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the endpoint or the error they are encountering.\"}",
+ "usage": {
+  "in": 1012,
+  "out": 26
+ }
+}

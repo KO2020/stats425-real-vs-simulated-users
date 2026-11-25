@@ -1,0 +1,12 @@
+{
+ "moment_id": "6259a06a9d30434fb21d2670a32264be_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "the user did not specify the type of recipe they want",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"the user did not specify the type of recipe they want\"}",
+ "usage": {
+  "in": 552,
+  "out": 23
+ }
+}

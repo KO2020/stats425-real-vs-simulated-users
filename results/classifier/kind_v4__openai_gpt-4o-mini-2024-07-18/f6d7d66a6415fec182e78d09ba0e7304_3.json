@@ -1,0 +1,12 @@
+{
+ "moment_id": "f6d7d66a6415fec182e78d09ba0e7304_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'demo' is too vague without additional context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'demo' is too vague without additional context.\"}",
+ "usage": {
+  "in": 565,
+  "out": 25
+ }
+}

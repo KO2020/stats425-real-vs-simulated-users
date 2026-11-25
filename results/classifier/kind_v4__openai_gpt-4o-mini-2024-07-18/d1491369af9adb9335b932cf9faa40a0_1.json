@@ -1,0 +1,12 @@
+{
+ "moment_id": "d1491369af9adb9335b932cf9faa40a0_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'ecomancy' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'ecomancy' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 562,
+  "out": 26
+ }
+}

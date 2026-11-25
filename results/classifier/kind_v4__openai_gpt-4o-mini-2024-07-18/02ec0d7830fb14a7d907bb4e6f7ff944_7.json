@@ -1,0 +1,12 @@
+{
+ "moment_id": "02ec0d7830fb14a7d907bb4e6f7ff944_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user is asking for a grammar check but hasn't specified which part of the text they want checked.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user is asking for a grammar check but hasn't specified which part of the text they want checked.\"}",
+ "usage": {
+  "in": 1103,
+  "out": 32
+ }
+}

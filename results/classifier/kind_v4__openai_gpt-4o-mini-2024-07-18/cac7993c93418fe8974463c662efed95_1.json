@@ -1,0 +1,12 @@
+{
+ "moment_id": "cac7993c93418fe8974463c662efed95_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'darkest signature key scientifically' is unclear and lacks meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'darkest signature key scientifically' is unclear and lacks meaning.\"}",
+ "usage": {
+  "in": 561,
+  "out": 28
+ }
+}

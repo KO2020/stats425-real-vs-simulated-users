@@ -1,0 +1,12 @@
+{
+ "moment_id": "1f7e0cdbac1625bdd3cbbe35b51619b4_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's last message contains garbled text that is not understandable.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's last message contains garbled text that is not understandable.\"}",
+ "usage": {
+  "in": 1548,
+  "out": 26
+ }
+}

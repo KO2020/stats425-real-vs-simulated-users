@@ -1,0 +1,12 @@
+{
+ "moment_id": "191a210ee8bb0c89eb81ee8d76b89c80_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'prompt marguide' is unclear and does not convey a specific request.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'prompt marguide' is unclear and does not convey a specific request.\"}",
+ "usage": {
+  "in": 1109,
+  "out": 31
+ }
+}

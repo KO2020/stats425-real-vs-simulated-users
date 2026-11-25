@@ -1,0 +1,12 @@
+{
+ "moment_id": "e3ced6b4b6c645c3a7089ae917fa44e1_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v3",
+ "kind": "couldnt_parse",
+ "reason": "The user's message is unclear and does not specify what they mean by 'last inout'.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message is unclear and does not specify what they mean by 'last inout'.\"}",
+ "usage": {
+  "in": 1097,
+  "out": 32
+ }
+}

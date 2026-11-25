@@ -1,0 +1,12 @@
+{
+ "moment_id": "a7042567301548922870fa3b0bb7ad7f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs specific information about the user's game idea, including genre and gameplay.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs specific information about the user's game idea, including genre and gameplay.\"}",
+ "usage": {
+  "in": 659,
+  "out": 28
+ }
+}

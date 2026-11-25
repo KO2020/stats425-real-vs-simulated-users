@@ -1,0 +1,12 @@
+{
+ "moment_id": "288b7f2e4919d177084a6ed89472985a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned an image but did not provide details about the encoding method.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned an image but did not provide details about the encoding method.\"}",
+ "usage": {
+  "in": 591,
+  "out": 27
+ }
+}

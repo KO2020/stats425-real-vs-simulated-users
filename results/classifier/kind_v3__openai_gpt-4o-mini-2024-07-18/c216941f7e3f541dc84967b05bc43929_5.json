@@ -1,0 +1,12 @@
+{
+ "moment_id": "c216941f7e3f541dc84967b05bc43929_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v3",
+ "kind": "needs_details",
+ "reason": "The user did not specify their name for username suggestions.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify their name for username suggestions.\"}",
+ "usage": {
+  "in": 640,
+  "out": 23
+ }
+}

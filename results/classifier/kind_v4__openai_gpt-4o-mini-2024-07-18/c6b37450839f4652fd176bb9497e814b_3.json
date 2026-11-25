@@ -1,0 +1,12 @@
+{
+ "moment_id": "c6b37450839f4652fd176bb9497e814b_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's response does not provide a valid or complete URL.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's response does not provide a valid or complete URL.\"}",
+ "usage": {
+  "in": 642,
+  "out": 25
+ }
+}

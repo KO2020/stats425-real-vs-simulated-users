@@ -1,0 +1,12 @@
+{
+ "moment_id": "7859ef9218351a4c7db1546aa2cbdcad_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'maximum tokens' is unclear without additional context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'maximum tokens' is unclear without additional context.\"}",
+ "usage": {
+  "in": 646,
+  "out": 25
+ }
+}

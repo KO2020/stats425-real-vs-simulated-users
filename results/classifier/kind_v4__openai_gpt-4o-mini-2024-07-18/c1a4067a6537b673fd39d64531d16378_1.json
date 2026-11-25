@@ -1,0 +1,12 @@
+{
+ "moment_id": "c1a4067a6537b673fd39d64531d16378_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's question lacks sufficient context to determine who Lucidien Kallister is.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's question lacks sufficient context to determine who Lucidien Kallister is.\"}",
+ "usage": {
+  "in": 565,
+  "out": 30
+ }
+}

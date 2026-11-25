@@ -1,0 +1,12 @@
+{
+ "moment_id": "7a68726118e29b2e8f3bb2225552429e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned an issue with the tax variable but did not specify what the issue is.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned an issue with the tax variable but did not specify what the issue is.\"}",
+ "usage": {
+  "in": 845,
+  "out": 30
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "a7867cbb7b20066ea738220b77486ce1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide any context or details about Romin Kassidy.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide any context or details about Romin Kassidy.\"}",
+ "usage": {
+  "in": 575,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "1463401130df46501314903d26c183f0_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide enough context about David Yungling.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide enough context about David Yungling.\"}",
+ "usage": {
+  "in": 562,
+  "out": 25
+ }
+}

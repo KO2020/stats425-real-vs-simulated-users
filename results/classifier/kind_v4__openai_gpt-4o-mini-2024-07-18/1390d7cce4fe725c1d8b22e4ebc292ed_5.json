@@ -1,0 +1,12 @@
+{
+ "moment_id": "1390d7cce4fe725c1d8b22e4ebc292ed_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'llm' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'llm' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 752,
+  "out": 25
+ }
+}

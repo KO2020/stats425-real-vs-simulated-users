@@ -1,0 +1,12 @@
+{
+ "moment_id": "110f8a46d9253549999f2731ff0e13d7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to provide more specific details about the song.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to provide more specific details about the song.\"}",
+ "usage": {
+  "in": 571,
+  "out": 24
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "112733fab1d0c4472289f0a7062aa4b7_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to specify what type of images or prompts they want for stable diffusion.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to specify what type of images or prompts they want for stable diffusion.\"}",
+ "usage": {
+  "in": 772,
+  "out": 29
+ }
+}

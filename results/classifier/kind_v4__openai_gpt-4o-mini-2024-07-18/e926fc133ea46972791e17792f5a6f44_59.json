@@ -1,0 +1,12 @@
+{
+ "moment_id": "e926fc133ea46972791e17792f5a6f44_59",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs the name of the song to provide accurate information.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs the name of the song to provide accurate information.\"}",
+ "usage": {
+  "in": 927,
+  "out": 25
+ }
+}

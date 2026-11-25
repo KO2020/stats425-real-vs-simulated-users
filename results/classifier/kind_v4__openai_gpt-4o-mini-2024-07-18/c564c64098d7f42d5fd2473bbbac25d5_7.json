@@ -1,0 +1,12 @@
+{
+ "moment_id": "c564c64098d7f42d5fd2473bbbac25d5_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The word 'algabrique' does not convey a clear meaning or request.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The word 'algabrique' does not convey a clear meaning or request.\"}",
+ "usage": {
+  "in": 858,
+  "out": 29
+ }
+}

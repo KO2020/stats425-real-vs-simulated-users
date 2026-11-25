@@ -1,0 +1,12 @@
+{
+ "moment_id": "d65c631a13cdeedfde7b45577625011d_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's question lacks clarity about what SEVEN KSA refers to.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's question lacks clarity about what SEVEN KSA refers to.\"}",
+ "usage": {
+  "in": 568,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "fcba3cdc9b242e14c9f41c8d611e74b4_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the type of letter they want.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the type of letter they want.\"}",
+ "usage": {
+  "in": 787,
+  "out": 24
+ }
+}

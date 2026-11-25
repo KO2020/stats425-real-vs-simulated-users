@@ -1,0 +1,12 @@
+{
+ "moment_id": "942770e04753d862a8fbe4dba489c7cc_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's response consists only of numbers without clear context or intent.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's response consists only of numbers without clear context or intent.\"}",
+ "usage": {
+  "in": 689,
+  "out": 26
+ }
+}

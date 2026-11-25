@@ -1,0 +1,12 @@
+{
+ "moment_id": "75f822ae19715d0b7d9b27c7085d8aa8_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'hor antenna' is unclear and does not convey a specific request.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'hor antenna' is unclear and does not convey a specific request.\"}",
+ "usage": {
+  "in": 1029,
+  "out": 29
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "bbe45e7c4df3daf7301af3f8269eacf9_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs specific aspects of the user's business to highlight in the reviews.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs specific aspects of the user's business to highlight in the reviews.\"}",
+ "usage": {
+  "in": 2139,
+  "out": 27
+ }
+}

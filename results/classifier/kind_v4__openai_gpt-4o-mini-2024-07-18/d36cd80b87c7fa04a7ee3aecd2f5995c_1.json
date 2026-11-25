@@ -1,0 +1,12 @@
+{
+ "moment_id": "d36cd80b87c7fa04a7ee3aecd2f5995c_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'electromagnetic corporeality' is unclear and not commonly recognized.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'electromagnetic corporeality' is unclear and not commonly recognized.\"}",
+ "usage": {
+  "in": 566,
+  "out": 29
+ }
+}

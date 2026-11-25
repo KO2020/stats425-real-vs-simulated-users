@@ -1,0 +1,12 @@
+{
+ "moment_id": "8514cfaa5ca9df7abe668a3728c8b32e_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify how the collaboration with the user will work.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify how the collaboration with the user will work.\"}",
+ "usage": {
+  "in": 1482,
+  "out": 26
+ }
+}

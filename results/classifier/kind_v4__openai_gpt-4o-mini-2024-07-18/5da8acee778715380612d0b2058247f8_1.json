@@ -1,0 +1,12 @@
+{
+ "moment_id": "5da8acee778715380612d0b2058247f8_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's request lacks clarity about who Ashoka is.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request lacks clarity about who Ashoka is.\"}",
+ "usage": {
+  "in": 569,
+  "out": 24
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "798fec9ffe6764a533c18218b6fd1f13_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the location or context of the water.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the location or context of the water.\"}",
+ "usage": {
+  "in": 579,
+  "out": 25
+ }
+}

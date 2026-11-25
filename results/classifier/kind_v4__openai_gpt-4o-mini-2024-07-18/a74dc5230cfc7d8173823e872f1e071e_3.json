@@ -1,0 +1,12 @@
+{
+ "moment_id": "a74dc5230cfc7d8173823e872f1e071e_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs the user's location or time zone to determine the current day.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs the user's location or time zone to determine the current day.\"}",
+ "usage": {
+  "in": 602,
+  "out": 27
+ }
+}

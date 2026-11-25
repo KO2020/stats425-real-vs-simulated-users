@@ -1,0 +1,12 @@
+{
+ "moment_id": "8588c97e32a5fca9a3f058c3aa84e415_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message lacks a clear intent or coherent meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message lacks a clear intent or coherent meaning.\"}",
+ "usage": {
+  "in": 609,
+  "out": 24
+ }
+}

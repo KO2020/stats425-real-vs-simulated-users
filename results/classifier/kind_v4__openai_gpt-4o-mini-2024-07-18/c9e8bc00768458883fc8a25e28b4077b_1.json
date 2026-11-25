@@ -1,0 +1,12 @@
+{
+ "moment_id": "c9e8bc00768458883fc8a25e28b4077b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide the table of contents or outline needed to create an index.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide the table of contents or outline needed to create an index.\"}",
+ "usage": {
+  "in": 578,
+  "out": 29
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "80905d5d9d136d829def73ab411b1907_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'mex coc instant' is unclear and does not convey a specific request.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'mex coc instant' is unclear and does not convey a specific request.\"}",
+ "usage": {
+  "in": 819,
+  "out": 30
+ }
+}

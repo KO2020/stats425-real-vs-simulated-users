@@ -1,0 +1,12 @@
+{
+ "moment_id": "e48eeb9e89f9b1c9e885515ecb9b0ae3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'open the noor' lacks clear meaning or context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'open the noor' lacks clear meaning or context.\"}",
+ "usage": {
+  "in": 562,
+  "out": 27
+ }
+}

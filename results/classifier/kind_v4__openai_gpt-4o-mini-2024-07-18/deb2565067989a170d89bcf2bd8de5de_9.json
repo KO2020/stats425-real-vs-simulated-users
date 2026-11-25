@@ -1,0 +1,12 @@
+{
+ "moment_id": "deb2565067989a170d89bcf2bd8de5de_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned 'stable diffusion' without providing specific details or context about what they want to know.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned 'stable diffusion' without providing specific details or context about what they want to know.\"}",
+ "usage": {
+  "in": 775,
+  "out": 32
+ }
+}

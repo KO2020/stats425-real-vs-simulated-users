@@ -1,0 +1,12 @@
+{
+ "moment_id": "3866cb662f9d02ad5b73a366f34f431c_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'pickle tennis' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'pickle tennis' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 1303,
+  "out": 25
+ }
+}

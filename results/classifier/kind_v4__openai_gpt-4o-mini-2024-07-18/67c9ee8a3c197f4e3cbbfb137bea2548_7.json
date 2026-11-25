@@ -1,0 +1,12 @@
+{
+ "moment_id": "67c9ee8a3c197f4e3cbbfb137bea2548_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user referenced 'the below' without providing the necessary context or details.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user referenced 'the below' without providing the necessary context or details.\"}",
+ "usage": {
+  "in": 804,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "6128e45b24550171d3bacf2cee74d096_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user did not provide any content or context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user did not provide any content or context.\"}",
+ "usage": {
+  "in": 549,
+  "out": 23
+ }
+}

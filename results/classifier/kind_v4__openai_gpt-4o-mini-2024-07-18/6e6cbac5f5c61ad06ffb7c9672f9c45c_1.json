@@ -1,0 +1,12 @@
+{
+ "moment_id": "6e6cbac5f5c61ad06ffb7c9672f9c45c_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's question lacks clarity about who or what Duvalie the Swift is.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's question lacks clarity about who or what Duvalie the Swift is.\"}",
+ "usage": {
+  "in": 575,
+  "out": 29
+ }
+}

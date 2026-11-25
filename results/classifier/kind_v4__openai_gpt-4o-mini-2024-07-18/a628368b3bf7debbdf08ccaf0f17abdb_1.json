@@ -1,0 +1,12 @@
+{
+ "moment_id": "a628368b3bf7debbdf08ccaf0f17abdb_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a campaign but did not provide specific information or context about what they want to know.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a campaign but did not provide specific information or context about what they want to know.\"}",
+ "usage": {
+  "in": 562,
+  "out": 32
+ }
+}

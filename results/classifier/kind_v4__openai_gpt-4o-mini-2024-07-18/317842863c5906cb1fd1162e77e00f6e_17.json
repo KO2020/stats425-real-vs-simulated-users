@@ -1,0 +1,12 @@
+{
+ "moment_id": "317842863c5906cb1fd1162e77e00f6e_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'big fate' is unclear and lacks a specific meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'big fate' is unclear and lacks a specific meaning.\"}",
+ "usage": {
+  "in": 800,
+  "out": 27
+ }
+}

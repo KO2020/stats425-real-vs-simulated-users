@@ -1,0 +1,12 @@
+{
+ "moment_id": "52fb8d15e3abe4d529a1a8c741d3f1aa_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'bund' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'bund' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 661,
+  "out": 24
+ }
+}

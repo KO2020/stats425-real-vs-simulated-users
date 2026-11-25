@@ -1,0 +1,12 @@
+{
+ "moment_id": "eeda8a7bcbe57f70cb0868f9662ed25b_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the content or objectives to fill in the lesson plan.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the content or objectives to fill in the lesson plan.\"}",
+ "usage": {
+  "in": 1278,
+  "out": 28
+ }
+}

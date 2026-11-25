@@ -1,0 +1,12 @@
+{
+ "moment_id": "2af58214d9387947518508e456cbcec1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user asked for a code refactor but did not specify what changes or improvements they want.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user asked for a code refactor but did not specify what changes or improvements they want.\"}",
+ "usage": {
+  "in": 950,
+  "out": 31
+ }
+}

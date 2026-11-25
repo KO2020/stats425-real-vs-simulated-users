@@ -1,0 +1,12 @@
+{
+ "moment_id": "8866fa8f839d60cbde2743a45bbb19b8_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the type or topic of the essay.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the type or topic of the essay.\"}",
+ "usage": {
+  "in": 774,
+  "out": 25
+ }
+}

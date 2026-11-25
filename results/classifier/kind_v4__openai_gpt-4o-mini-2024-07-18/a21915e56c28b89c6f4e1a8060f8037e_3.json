@@ -1,0 +1,12 @@
+{
+ "moment_id": "a21915e56c28b89c6f4e1a8060f8037e_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'pinscript' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'pinscript' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 584,
+  "out": 25
+ }
+}

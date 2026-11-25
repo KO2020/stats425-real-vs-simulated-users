@@ -1,0 +1,12 @@
+{
+ "moment_id": "720bfd5f8a8bc7c575c4d97dc4c4fc0b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The word 'pedisiren' is unclear and may be misspelled or invented.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The word 'pedisiren' is unclear and may be misspelled or invented.\"}",
+ "usage": {
+  "in": 591,
+  "out": 31
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "6590893d9e9750ba08fbd0b3b137414c_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the design, layout, or content for the website.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the design, layout, or content for the website.\"}",
+ "usage": {
+  "in": 585,
+  "out": 28
+ }
+}

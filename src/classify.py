@@ -101,7 +101,18 @@ def parse(raw: str) -> dict:
     return {"context": ctx, "clarifying": clar, "kind": kind, "reason": d.get("reason", "")}
 
 
-def classify_one(moment: dict, prompt_tmpl: str, model: str, cache_dir: Path) -> dict:
+def parse_kind(raw: str) -> dict:
+    """Kind-only prompts (prompts/kind_*.txt): include/exclude stays with the locked full prompt."""
+    m = re.search(r"\{[\s\S]*\}", raw or "")
+    if not m:
+        raise ValueError("no JSON object in response")
+    d = json.loads(m.group(0))
+    if d.get("kind") not in ("couldnt_parse", "needs_details"):
+        raise ValueError(f"invalid kind: {d}")
+    return {"kind": d["kind"], "reason": d.get("reason", "")}
+
+
+def classify_one(moment: dict, prompt_tmpl: str, model: str, cache_dir: Path, mode: str = "full") -> dict:
     path = cache_dir / f"{moment['moment_id']}.json"
     if path.exists():
         return json.loads(path.read_text())
@@ -121,7 +132,7 @@ def classify_one(moment: dict, prompt_tmpl: str, model: str, cache_dir: Path) ->
                 "moment_id": moment["moment_id"],
                 "model": model,
                 "prompt": cache_dir.name.split("__")[0],
-                **parse(raw),
+                **(parse_kind(raw) if mode == "kind" else parse(raw)),
                 "raw": raw,
                 "usage": {"in": r.usage.prompt_tokens, "out": r.usage.completion_tokens},
             }
@@ -153,6 +164,11 @@ def main() -> None:
     ap.add_argument("--limit", type=int)
     ap.add_argument("--final", action="store_true",
                     help="required for test/pool: the prompt must be locked first")
+    ap.add_argument("--mode", choices=["full", "kind"], default="full",
+                    help="kind: kind-only prompt, run on moments a full run already included")
+    ap.add_argument("--only-included", type=Path,
+                    help="full-run results file; keep only moments it included (task + clarifying)")
+    ap.add_argument("--ids", type=Path, help="file of moment_ids (one per line) to restrict to")
     args = ap.parse_args()
     if args.items != "dev" and not args.final:
         raise SystemExit("Refusing to run on test/pool without --final: lock the prompt on dev first.")
@@ -161,7 +177,15 @@ def main() -> None:
         if args.model.startswith(prefix) and var not in os.environ:
             raise SystemExit(f"{var} missing: put it in .env at the project root.")
 
-    items = load_items(args.items)[: args.limit]
+    items = load_items(args.items)
+    if args.only_included:
+        keep = {r["moment_id"] for r in map(json.loads, args.only_included.open())
+                if r.get("context") == "task" and r.get("clarifying") == "yes"}
+        items = [m for m in items if m["moment_id"] in keep]
+    if args.ids:
+        keep = {l.strip() for l in args.ids.open() if l.strip()}
+        items = [m for m in items if m["moment_id"] in keep]
+    items = items[: args.limit]
     tmpl = args.prompt.read_text()
     run = f"{args.prompt.stem}__{args.model.replace('/', '_')}"
     cache_dir = OUT_ROOT / run
@@ -169,7 +193,7 @@ def main() -> None:
 
     results = []
     with ThreadPoolExecutor(max_workers=args.workers) as ex:
-        futs = [ex.submit(classify_one, m, tmpl, args.model, cache_dir) for m in items]
+        futs = [ex.submit(classify_one, m, tmpl, args.model, cache_dir, args.mode) for m in items]
         for i, f in enumerate(as_completed(futs), 1):
             results.append(f.result())
             if i % 25 == 0 or i == len(futs):

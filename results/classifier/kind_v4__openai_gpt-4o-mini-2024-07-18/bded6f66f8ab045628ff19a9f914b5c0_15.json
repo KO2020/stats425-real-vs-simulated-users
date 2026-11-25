@@ -1,0 +1,12 @@
+{
+ "moment_id": "bded6f66f8ab045628ff19a9f914b5c0_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the author or title of the ebook.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the author or title of the ebook.\"}",
+ "usage": {
+  "in": 988,
+  "out": 25
+ }
+}

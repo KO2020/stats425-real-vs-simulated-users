@@ -1,0 +1,12 @@
+{
+ "moment_id": "b00f80cc0a82c146773a502784dcd9de_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned conditional formatting but did not specify what values or conditions to apply.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned conditional formatting but did not specify what values or conditions to apply.\"}",
+ "usage": {
+  "in": 564,
+  "out": 28
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "3ab569fa4e5240f20470390c049c0f13_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs specific details about the manga to summarize its plot accurately.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs specific details about the manga to summarize its plot accurately.\"}",
+ "usage": {
+  "in": 1200,
+  "out": 26
+ }
+}

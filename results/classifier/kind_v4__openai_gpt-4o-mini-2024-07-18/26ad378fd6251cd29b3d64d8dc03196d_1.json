@@ -1,0 +1,12 @@
+{
+ "moment_id": "26ad378fd6251cd29b3d64d8dc03196d_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "the text file to convert was not provided",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"the text file to convert was not provided\"}",
+ "usage": {
+  "in": 580,
+  "out": 20
+ }
+}

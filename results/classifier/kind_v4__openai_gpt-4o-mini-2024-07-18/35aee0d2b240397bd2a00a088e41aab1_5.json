@@ -1,0 +1,12 @@
+{
+ "moment_id": "35aee0d2b240397bd2a00a088e41aab1_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user did not provide a clear problem statement.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user did not provide a clear problem statement.\"}",
+ "usage": {
+  "in": 1177,
+  "out": 23
+ }
+}

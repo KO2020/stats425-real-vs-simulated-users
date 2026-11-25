@@ -1,0 +1,12 @@
+{
+ "moment_id": "a098a246666ebbe83970167a6e326e89_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the dataset or type of aggregation.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the dataset or type of aggregation.\"}",
+ "usage": {
+  "in": 562,
+  "out": 24
+ }
+}

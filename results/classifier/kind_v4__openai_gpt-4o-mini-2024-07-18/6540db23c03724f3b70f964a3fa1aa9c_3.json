@@ -1,0 +1,12 @@
+{
+ "moment_id": "6540db23c03724f3b70f964a3fa1aa9c_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the topics or level of difficulty for the chemistry test.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the topics or level of difficulty for the chemistry test.\"}",
+ "usage": {
+  "in": 988,
+  "out": 28
+ }
+}

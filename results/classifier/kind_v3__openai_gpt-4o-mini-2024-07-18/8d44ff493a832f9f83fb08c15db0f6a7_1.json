@@ -1,0 +1,12 @@
+{
+ "moment_id": "8d44ff493a832f9f83fb08c15db0f6a7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v3",
+ "kind": "couldnt_parse",
+ "reason": "The term 'compressed gater' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'compressed gater' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 602,
+  "out": 26
+ }
+}

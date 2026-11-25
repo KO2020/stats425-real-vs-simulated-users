@@ -1,0 +1,12 @@
+{
+ "moment_id": "e4bd9f0304ad870a3a9cb1dea9169fcf_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide specific details or requirements for the momentum system.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide specific details or requirements for the momentum system.\"}",
+ "usage": {
+  "in": 587,
+  "out": 26
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "8ad68a17d5c618f5a484d23d476b8069_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The word 'who' does not convey a clear question or intent.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The word 'who' does not convey a clear question or intent.\"}",
+ "usage": {
+  "in": 709,
+  "out": 27
+ }
+}

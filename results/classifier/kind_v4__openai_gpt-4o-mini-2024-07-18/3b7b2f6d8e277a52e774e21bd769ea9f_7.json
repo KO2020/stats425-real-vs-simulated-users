@@ -1,0 +1,12 @@
+{
+ "moment_id": "3b7b2f6d8e277a52e774e21bd769ea9f_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user requested a template and exercises but did not specify what type or content they are referring to.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user requested a template and exercises but did not specify what type or content they are referring to.\"}",
+ "usage": {
+  "in": 1532,
+  "out": 32
+ }
+}

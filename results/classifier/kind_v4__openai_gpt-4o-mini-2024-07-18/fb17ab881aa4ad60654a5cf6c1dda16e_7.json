@@ -1,0 +1,12 @@
+{
+ "moment_id": "fb17ab881aa4ad60654a5cf6c1dda16e_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'bazan' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'bazan' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 1208,
+  "out": 25
+ }
+}

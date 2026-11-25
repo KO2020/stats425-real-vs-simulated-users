@@ -1,0 +1,12 @@
+{
+ "moment_id": "0eb00c13f0320a3750e29cf2b2570e95_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'miricanvas' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'miricanvas' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 562,
+  "out": 26
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "5456e57621976747153fce27472af15f_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a term that requires clarification or context to provide a meaningful response.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a term that requires clarification or context to provide a meaningful response.\"}",
+ "usage": {
+  "in": 666,
+  "out": 28
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "f9c94f164ceb3c6ee0430ca59a177570_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The terms 'eclipse breathing' and 'sub breathing' are unclear and not commonly understood.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The terms 'eclipse breathing' and 'sub breathing' are unclear and not commonly understood.\"}",
+ "usage": {
+  "in": 708,
+  "out": 32
+ }
+}

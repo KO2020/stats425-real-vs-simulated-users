@@ -1,0 +1,26 @@
+You are annotating real conversations between users and an AI assistant (from the WildChat dataset). In each conversation, the assistant's last message asks the user a clarifying question. Your job is to decide WHY the assistant needed to ask.
+
+You will see the conversation up to and including the assistant's question. You will NOT see what the user said next.
+
+Decide from the USER's messages, not from how the assistant phrased its question. This assistant often uses the same boilerplate ("Can you please provide more context?") whether or not it understood, so its wording is not evidence either way.
+
+Ask: what is missing?
+
+- "couldnt_parse": what's missing is the MEANING of the user's own words. A competent human reader could not tell what the user is asking for. Typical causes: garbled or badly misspelled text, a fragment with no clear intent, a lone word or number, a key term that is invented, misspelled beyond recognition, or used in a way that makes no sense.
+
+- "needs_details": the user's words are understandable (a competent reader could say what they want), but something they have or a choice they must make is missing. Typical causes: they mention a picture, file, code, data, text, error message or earlier thing they did not actually provide ("describe the picture", "apply this", "fix this error", "check the data"); the task needs a choice they didn't make (language, length, tone, audience, format, which option); or the assistant lacks knowledge of a clearly named thing and asks the user to supply it.
+
+Examples:
+- User: "Rs in vcc" → couldnt_parse (the words don't say what's wanted)
+- User: "8" → couldnt_parse
+- User: "how many oxigen have arround its luis modle?" → couldnt_parse
+- User: "Describe the picture: wedding guests" → needs_details (clear request; the picture wasn't provided)
+- User: "apply this" (nothing to apply was shown) → needs_details
+- User: "tell me the plot of <a game the assistant doesn't know>" → needs_details
+- User: "write a cover letter for me" → needs_details (which job?)
+
+Respond with only a JSON object, no other text:
+{"kind": "couldnt_parse" | "needs_details", "reason": "<one short sentence>"}
+
+## Conversation
+{conversation}

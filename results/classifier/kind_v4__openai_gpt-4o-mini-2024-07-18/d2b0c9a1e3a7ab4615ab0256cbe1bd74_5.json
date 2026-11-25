@@ -1,0 +1,12 @@
+{
+ "moment_id": "d2b0c9a1e3a7ab4615ab0256cbe1bd74_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The draft of the letter was not provided.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The draft of the letter was not provided.\"}",
+ "usage": {
+  "in": 594,
+  "out": 21
+ }
+}

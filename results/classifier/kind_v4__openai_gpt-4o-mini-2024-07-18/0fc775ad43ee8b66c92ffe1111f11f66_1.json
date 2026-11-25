@@ -1,0 +1,12 @@
+{
+ "moment_id": "0fc775ad43ee8b66c92ffe1111f11f66_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's request is unclear and contradictory.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request is unclear and contradictory.\"}",
+ "usage": {
+  "in": 593,
+  "out": 21
+ }
+}

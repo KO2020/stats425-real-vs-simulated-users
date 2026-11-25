@@ -1,0 +1,12 @@
+{
+ "moment_id": "98382ac6a96e2c20bf677b02a8f07e40_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Inotan' is unclear and does not convey a specific meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Inotan' is unclear and does not convey a specific meaning.\"}",
+ "usage": {
+  "in": 713,
+  "out": 29
+ }
+}

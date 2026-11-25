@@ -1,0 +1,12 @@
+{
+ "moment_id": "224de55c3cc51c7b4e1b91c23c179eaa_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'arkcordinal science' is unclear and may be misspelled or not widely recognized.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'arkcordinal science' is unclear and may be misspelled or not widely recognized.\"}",
+ "usage": {
+  "in": 655,
+  "out": 34
+ }
+}

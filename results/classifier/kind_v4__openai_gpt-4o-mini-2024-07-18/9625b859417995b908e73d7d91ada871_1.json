@@ -1,0 +1,12 @@
+{
+ "moment_id": "9625b859417995b908e73d7d91ada871_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide the product title that needs modification.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide the product title that needs modification.\"}",
+ "usage": {
+  "in": 550,
+  "out": 24
+ }
+}

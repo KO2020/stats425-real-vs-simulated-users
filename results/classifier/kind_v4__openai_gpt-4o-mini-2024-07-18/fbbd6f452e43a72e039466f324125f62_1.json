@@ -1,0 +1,12 @@
+{
+ "moment_id": "fbbd6f452e43a72e039466f324125f62_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's question lacks context to determine which Scarpino is being referred to.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's question lacks context to determine which Scarpino is being referred to.\"}",
+ "usage": {
+  "in": 562,
+  "out": 29
+ }
+}

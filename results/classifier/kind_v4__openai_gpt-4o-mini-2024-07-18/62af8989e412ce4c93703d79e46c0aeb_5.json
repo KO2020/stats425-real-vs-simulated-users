@@ -1,0 +1,12 @@
+{
+ "moment_id": "62af8989e412ce4c93703d79e46c0aeb_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'ziplock throat' does not convey a clear meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'ziplock throat' does not convey a clear meaning.\"}",
+ "usage": {
+  "in": 785,
+  "out": 27
+ }
+}

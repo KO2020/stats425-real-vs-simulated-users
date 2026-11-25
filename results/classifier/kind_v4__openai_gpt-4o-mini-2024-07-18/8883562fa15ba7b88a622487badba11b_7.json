@@ -1,0 +1,12 @@
+{
+ "moment_id": "8883562fa15ba7b88a622487badba11b_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user provided a detailed request but did not specify the PoD, event, or duration needed to create the alternate timeline.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user provided a detailed request but did not specify the PoD, event, or duration needed to create the alternate timeline.\"}",
+ "usage": {
+  "in": 1229,
+  "out": 37
+ }
+}

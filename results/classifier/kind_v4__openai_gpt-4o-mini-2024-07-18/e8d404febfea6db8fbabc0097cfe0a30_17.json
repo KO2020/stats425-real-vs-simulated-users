@@ -1,0 +1,12 @@
+{
+ "moment_id": "e8d404febfea6db8fbabc0097cfe0a30_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Alliance' is unclear in this context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Alliance' is unclear in this context.\"}",
+ "usage": {
+  "in": 1142,
+  "out": 24
+ }
+}

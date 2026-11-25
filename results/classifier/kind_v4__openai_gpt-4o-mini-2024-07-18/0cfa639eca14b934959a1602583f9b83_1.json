@@ -1,0 +1,12 @@
+{
+ "moment_id": "0cfa639eca14b934959a1602583f9b83_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'dp 2.1' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'dp 2.1' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 568,
+  "out": 28
+ }
+}

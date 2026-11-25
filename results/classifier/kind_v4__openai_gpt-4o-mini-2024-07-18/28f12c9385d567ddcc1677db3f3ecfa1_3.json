@@ -1,0 +1,12 @@
+{
+ "moment_id": "28f12c9385d567ddcc1677db3f3ecfa1_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The content of the motivation letter was not provided.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The content of the motivation letter was not provided.\"}",
+ "usage": {
+  "in": 615,
+  "out": 22
+ }
+}

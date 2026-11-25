@@ -1,0 +1,12 @@
+{
+ "moment_id": "2849a9ce351f5571717fed888906b551_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'mcc at this part for m4a exam' lacks clear meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'mcc at this part for m4a exam' lacks clear meaning.\"}",
+ "usage": {
+  "in": 737,
+  "out": 31
+ }
+}

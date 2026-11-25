@@ -1,0 +1,12 @@
+{
+ "moment_id": "634ce4bbf85d923e5114721b137bf6a1_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'without a trace' lacks clear meaning or context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'without a trace' lacks clear meaning or context.\"}",
+ "usage": {
+  "in": 613,
+  "out": 26
+ }
+}

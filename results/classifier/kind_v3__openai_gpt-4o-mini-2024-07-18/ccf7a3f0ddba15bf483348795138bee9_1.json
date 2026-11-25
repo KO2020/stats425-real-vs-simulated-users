@@ -1,0 +1,12 @@
+{
+ "moment_id": "ccf7a3f0ddba15bf483348795138bee9_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v3",
+ "kind": "couldnt_parse",
+ "reason": "The user's message is empty, providing no context or information.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message is empty, providing no context or information.\"}",
+ "usage": {
+  "in": 580,
+  "out": 25
+ }
+}

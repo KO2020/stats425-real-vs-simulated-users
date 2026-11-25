@@ -1,0 +1,12 @@
+{
+ "moment_id": "a67bd7abf7e11f89a76005087f16d2e1_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user is referring to a specific chord progression that was not provided.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user is referring to a specific chord progression that was not provided.\"}",
+ "usage": {
+  "in": 767,
+  "out": 26
+ }
+}

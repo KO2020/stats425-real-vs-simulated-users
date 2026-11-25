@@ -1,0 +1,12 @@
+{
+ "moment_id": "b46b9083d173d25f30f03bebda38fdc4_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user asked about a specific situation regarding Twitter without providing details.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user asked about a specific situation regarding Twitter without providing details.\"}",
+ "usage": {
+  "in": 875,
+  "out": 25
+ }
+}

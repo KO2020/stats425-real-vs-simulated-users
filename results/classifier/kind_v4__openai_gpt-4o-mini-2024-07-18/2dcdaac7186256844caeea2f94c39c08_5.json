@@ -1,0 +1,12 @@
+{
+ "moment_id": "2dcdaac7186256844caeea2f94c39c08_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's response is unclear and does not specify what they are referring to.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's response is unclear and does not specify what they are referring to.\"}",
+ "usage": {
+  "in": 1317,
+  "out": 28
+ }
+}

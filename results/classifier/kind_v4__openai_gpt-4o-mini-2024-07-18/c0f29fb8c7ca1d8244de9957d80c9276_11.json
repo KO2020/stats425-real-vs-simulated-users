@@ -1,0 +1,12 @@
+{
+ "moment_id": "c0f29fb8c7ca1d8244de9957d80c9276_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a 'current temp setting' without specifying what temperature setting they are referring to.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a 'current temp setting' without specifying what temperature setting they are referring to.\"}",
+ "usage": {
+  "in": 1162,
+  "out": 31
+ }
+}

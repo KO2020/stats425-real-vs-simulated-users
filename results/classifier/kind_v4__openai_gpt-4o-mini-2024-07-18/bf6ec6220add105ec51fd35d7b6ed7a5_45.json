@@ -1,0 +1,12 @@
+{
+ "moment_id": "bf6ec6220add105ec51fd35d7b6ed7a5_45",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide the text or question needed to choose an answer from.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide the text or question needed to choose an answer from.\"}",
+ "usage": {
+  "in": 896,
+  "out": 28
+ }
+}

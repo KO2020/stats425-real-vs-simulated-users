@@ -1,0 +1,12 @@
+{
+ "moment_id": "736157aa8c6f469a06a2b1dd6276da3d_19",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify which words they need help pronouncing.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify which words they need help pronouncing.\"}",
+ "usage": {
+  "in": 834,
+  "out": 25
+ }
+}

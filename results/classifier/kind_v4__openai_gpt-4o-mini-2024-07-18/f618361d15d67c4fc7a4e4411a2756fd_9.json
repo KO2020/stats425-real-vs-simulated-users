@@ -1,0 +1,12 @@
+{
+ "moment_id": "f618361d15d67c4fc7a4e4411a2756fd_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide enough clues or context for the specific word they are looking for.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide enough clues or context for the specific word they are looking for.\"}",
+ "usage": {
+  "in": 668,
+  "out": 30
+ }
+}

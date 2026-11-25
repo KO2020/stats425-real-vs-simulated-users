@@ -1,0 +1,12 @@
+{
+ "moment_id": "5e37e5369e8f39700a0203ac2449decf_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs clarification on the specific game 'Marvel Snap' to provide accurate recommendations.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs clarification on the specific game 'Marvel Snap' to provide accurate recommendations.\"}",
+ "usage": {
+  "in": 1000,
+  "out": 29
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "7170450836253419229872e2532c2c52_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'termogena' is unclear and does not convey a recognizable meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'termogena' is unclear and does not convey a recognizable meaning.\"}",
+ "usage": {
+  "in": 683,
+  "out": 30
+ }
+}

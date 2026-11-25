@@ -1,0 +1,12 @@
+{
+ "moment_id": "50abd74eba229918bec68a71d7a500f5_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to specify what they mean by '21 graphics level' and how it relates to the provided code.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to specify what they mean by '21 graphics level' and how it relates to the provided code.\"}",
+ "usage": {
+  "in": 1220,
+  "out": 35
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "fe6a45a0213177d7909e86830f091c4c_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a periodic table but did not provide it.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a periodic table but did not provide it.\"}",
+ "usage": {
+  "in": 925,
+  "out": 24
+ }
+}

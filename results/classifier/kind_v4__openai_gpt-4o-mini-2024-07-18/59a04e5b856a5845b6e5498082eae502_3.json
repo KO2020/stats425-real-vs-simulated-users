@@ -1,0 +1,12 @@
+{
+ "moment_id": "59a04e5b856a5845b6e5498082eae502_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'stable diffusion but with video' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'stable diffusion but with video' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 628,
+  "out": 28
+ }
+}

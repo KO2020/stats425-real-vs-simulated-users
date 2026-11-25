@@ -1,0 +1,12 @@
+{
+ "moment_id": "719191f4141b3229d6a2dfae93a9364d_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's query lacks clarity about who Geoffrey Hiton is.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's query lacks clarity about who Geoffrey Hiton is.\"}",
+ "usage": {
+  "in": 559,
+  "out": 25
+ }
+}

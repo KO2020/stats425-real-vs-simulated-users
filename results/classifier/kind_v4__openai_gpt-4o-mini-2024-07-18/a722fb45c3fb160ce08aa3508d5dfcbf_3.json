@@ -1,0 +1,12 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the type or purpose of the chrome plugin.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the type or purpose of the chrome plugin.\"}",
+ "usage": {
+  "in": 577,
+  "out": 26
+ }
+}

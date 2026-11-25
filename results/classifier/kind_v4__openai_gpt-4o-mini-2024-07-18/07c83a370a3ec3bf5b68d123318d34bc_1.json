@@ -1,0 +1,12 @@
+{
+ "moment_id": "07c83a370a3ec3bf5b68d123318d34bc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message lacks clarity about what they need help with regarding 'vlitejs'.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message lacks clarity about what they need help with regarding 'vlitejs'.\"}",
+ "usage": {
+  "in": 566,
+  "out": 31
+ }
+}

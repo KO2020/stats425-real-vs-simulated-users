@@ -1,0 +1,12 @@
+{
+ "moment_id": "7733d7b7e1ab08acd60a2f39a7c3c951_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v3",
+ "kind": "couldnt_parse",
+ "reason": "The user's phrase 'subicefic name' is unclear and does not convey a specific request.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's phrase 'subicefic name' is unclear and does not convey a specific request.\"}",
+ "usage": {
+  "in": 867,
+  "out": 32
+ }
+}

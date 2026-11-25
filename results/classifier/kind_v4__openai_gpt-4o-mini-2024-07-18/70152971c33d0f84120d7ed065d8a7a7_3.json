@@ -1,0 +1,12 @@
+{
+ "moment_id": "70152971c33d0f84120d7ed065d8a7a7_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify which news event they are referring to.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify which news event they are referring to.\"}",
+ "usage": {
+  "in": 606,
+  "out": 25
+ }
+}

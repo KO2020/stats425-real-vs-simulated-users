@@ -1,0 +1,12 @@
+{
+ "moment_id": "f46f933b267825689fbe505eda9c9cba_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned 'FV code' without explaining what FV refers to or providing the code itself.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned 'FV code' without explaining what FV refers to or providing the code itself.\"}",
+ "usage": {
+  "in": 830,
+  "out": 31
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "dcb6f7810f090c6c93aca576ee53475b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to specify the height reference and the relationship between mass and height.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to specify the height reference and the relationship between mass and height.\"}",
+ "usage": {
+  "in": 615,
+  "out": 28
+ }
+}

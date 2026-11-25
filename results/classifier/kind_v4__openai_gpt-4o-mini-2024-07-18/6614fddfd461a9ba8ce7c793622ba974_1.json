@@ -1,0 +1,12 @@
+{
+ "moment_id": "6614fddfd461a9ba8ce7c793622ba974_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'poetic rizz' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'poetic rizz' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 574,
+  "out": 27
+ }
+}

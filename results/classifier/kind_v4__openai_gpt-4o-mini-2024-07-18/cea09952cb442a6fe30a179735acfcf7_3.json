@@ -1,0 +1,12 @@
+{
+ "moment_id": "cea09952cb442a6fe30a179735acfcf7_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user requested more samples but did not specify what type of samples they want.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user requested more samples but did not specify what type of samples they want.\"}",
+ "usage": {
+  "in": 1468,
+  "out": 28
+ }
+}

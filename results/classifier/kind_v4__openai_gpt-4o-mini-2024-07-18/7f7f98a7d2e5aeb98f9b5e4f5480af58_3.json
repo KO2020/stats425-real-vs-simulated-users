@@ -1,0 +1,12 @@
+{
+ "moment_id": "7f7f98a7d2e5aeb98f9b5e4f5480af58_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a report but did not provide the text to optimize.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a report but did not provide the text to optimize.\"}",
+ "usage": {
+  "in": 578,
+  "out": 26
+ }
+}

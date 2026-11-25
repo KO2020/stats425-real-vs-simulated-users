@@ -1,0 +1,12 @@
+{
+ "moment_id": "27390383a50f36f3455b0ef8c12a47b3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'bio mernok' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'bio mernok' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 552,
+  "out": 27
+ }
+}

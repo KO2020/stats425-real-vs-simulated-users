@@ -1,0 +1,12 @@
+{
+ "moment_id": "c8103635de2b1803787a07ffbcd67e97_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'unca' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'unca' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 567,
+  "out": 24
+ }
+}

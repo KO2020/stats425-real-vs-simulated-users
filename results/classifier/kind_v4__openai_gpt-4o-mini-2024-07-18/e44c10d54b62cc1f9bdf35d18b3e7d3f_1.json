@@ -1,0 +1,12 @@
+{
+ "moment_id": "e44c10d54b62cc1f9bdf35d18b3e7d3f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'chunk-vendors' lacks clear meaning or context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'chunk-vendors' lacks clear meaning or context.\"}",
+ "usage": {
+  "in": 572,
+  "out": 26
+ }
+}

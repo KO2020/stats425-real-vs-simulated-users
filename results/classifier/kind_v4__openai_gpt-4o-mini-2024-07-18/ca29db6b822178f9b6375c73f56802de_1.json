@@ -1,0 +1,12 @@
+{
+ "moment_id": "ca29db6b822178f9b6375c73f56802de_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'get kb' lacks clear meaning or context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'get kb' lacks clear meaning or context.\"}",
+ "usage": {
+  "in": 553,
+  "out": 25
+ }
+}

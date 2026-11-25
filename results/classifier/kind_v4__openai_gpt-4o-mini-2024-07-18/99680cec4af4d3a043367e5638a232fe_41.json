@@ -1,0 +1,12 @@
+{
+ "moment_id": "99680cec4af4d3a043367e5638a232fe_41",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user provided only one value, which is insufficient for calculating an outlier score.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user provided only one value, which is insufficient for calculating an outlier score.\"}",
+ "usage": {
+  "in": 920,
+  "out": 29
+ }
+}

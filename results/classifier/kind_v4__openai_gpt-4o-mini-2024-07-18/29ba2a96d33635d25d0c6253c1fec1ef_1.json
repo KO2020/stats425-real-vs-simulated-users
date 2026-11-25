@@ -1,0 +1,12 @@
+{
+ "moment_id": "29ba2a96d33635d25d0c6253c1fec1ef_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The assistant could not find relevant information about the character due to potential misspelling or lack of clarity.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The assistant could not find relevant information about the character due to potential misspelling or lack of clarity.\"}",
+ "usage": {
+  "in": 586,
+  "out": 34
+ }
+}

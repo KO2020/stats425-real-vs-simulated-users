@@ -1,0 +1,12 @@
+{
+ "moment_id": "f1007e3aa8eb73615b1859965cc4bb2a_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs the full context of the sentence or paragraph to make appropriate edits.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs the full context of the sentence or paragraph to make appropriate edits.\"}",
+ "usage": {
+  "in": 968,
+  "out": 28
+ }
+}

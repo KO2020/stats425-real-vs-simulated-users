@@ -1,0 +1,12 @@
+{
+ "moment_id": "5357389c3d1ee348280eb189132b09c3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message lacks clarity and context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message lacks clarity and context.\"}",
+ "usage": {
+  "in": 572,
+  "out": 21
+ }
+}

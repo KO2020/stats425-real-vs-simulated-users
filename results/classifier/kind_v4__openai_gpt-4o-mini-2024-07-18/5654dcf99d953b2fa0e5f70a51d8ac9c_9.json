@@ -1,0 +1,12 @@
+{
+ "moment_id": "5654dcf99d953b2fa0e5f70a51d8ac9c_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a location but did not specify what they want to know about it.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a location but did not specify what they want to know about it.\"}",
+ "usage": {
+  "in": 2180,
+  "out": 29
+ }
+}

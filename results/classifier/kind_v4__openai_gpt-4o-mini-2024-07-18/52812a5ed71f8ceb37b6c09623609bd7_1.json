@@ -1,0 +1,12 @@
+{
+ "moment_id": "52812a5ed71f8ceb37b6c09623609bd7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a nix app but did not provide any specifics about it.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a nix app but did not provide any specifics about it.\"}",
+ "usage": {
+  "in": 555,
+  "out": 27
+ }
+}

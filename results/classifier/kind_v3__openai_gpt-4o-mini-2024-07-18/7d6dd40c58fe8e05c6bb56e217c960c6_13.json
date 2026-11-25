@@ -1,0 +1,12 @@
+{
+ "moment_id": "7d6dd40c58fe8e05c6bb56e217c960c6_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v3",
+ "kind": "needs_details",
+ "reason": "The user asked a general question about the day without specifying a context.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user asked a general question about the day without specifying a context.\"}",
+ "usage": {
+  "in": 739,
+  "out": 26
+ }
+}

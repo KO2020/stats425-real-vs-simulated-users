@@ -1,0 +1,12 @@
+{
+ "moment_id": "bfdf8f18b59775739e03ff8e35c9c34b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message is a garbled sequence of letters and symbols with no clear meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message is a garbled sequence of letters and symbols with no clear meaning.\"}",
+ "usage": {
+  "in": 596,
+  "out": 30
+ }
+}

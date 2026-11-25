@@ -1,0 +1,12 @@
+{
+ "moment_id": "3b492a6750ac45faa3c42aa4df1bd2c9_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the activity or task for which they need instructions.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the activity or task for which they need instructions.\"}",
+ "usage": {
+  "in": 1158,
+  "out": 27
+ }
+}

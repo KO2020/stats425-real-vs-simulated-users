@@ -1,0 +1,12 @@
+{
+ "moment_id": "127c29e9703d571686d0ed097c8be6e6_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's request lacks clarity about the knight's context in a warehouse.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request lacks clarity about the knight's context in a warehouse.\"}",
+ "usage": {
+  "in": 1282,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "e400981d64cda9c99043b509c187d07b_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user requested a translation but did not specify which parts to translate.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user requested a translation but did not specify which parts to translate.\"}",
+ "usage": {
+  "in": 1314,
+  "out": 26
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "ceb5ecb2a456be4a4b7fc7e8ed871dbd_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's request lacks a clear connection between DC superheroes and Frank Lampard.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request lacks a clear connection between DC superheroes and Frank Lampard.\"}",
+ "usage": {
+  "in": 819,
+  "out": 28
+ }
+}

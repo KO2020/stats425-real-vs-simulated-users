@@ -1,0 +1,12 @@
+{
+ "moment_id": "bf32d37439dfa28398b3fd1d9b2aeb2c_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'vaccination abaft' is unclear and may be misspelled or misused.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'vaccination abaft' is unclear and may be misspelled or misused.\"}",
+ "usage": {
+  "in": 576,
+  "out": 33
+ }
+}

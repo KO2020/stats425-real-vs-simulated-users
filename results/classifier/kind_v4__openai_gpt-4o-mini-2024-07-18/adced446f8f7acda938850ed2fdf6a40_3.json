@@ -1,0 +1,12 @@
+{
+ "moment_id": "adced446f8f7acda938850ed2fdf6a40_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'free will fi' is unclear and does not convey a recognizable request.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'free will fi' is unclear and does not convey a recognizable request.\"}",
+ "usage": {
+  "in": 890,
+  "out": 30
+ }
+}

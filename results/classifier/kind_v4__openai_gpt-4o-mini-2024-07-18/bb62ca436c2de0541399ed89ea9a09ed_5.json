@@ -1,0 +1,12 @@
+{
+ "moment_id": "bb62ca436c2de0541399ed89ea9a09ed_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the content or purpose of the new email.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the content or purpose of the new email.\"}",
+ "usage": {
+  "in": 819,
+  "out": 26
+ }
+}

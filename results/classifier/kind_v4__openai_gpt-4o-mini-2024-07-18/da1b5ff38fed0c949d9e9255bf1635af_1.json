@@ -1,0 +1,12 @@
+{
+ "moment_id": "da1b5ff38fed0c949d9e9255bf1635af_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'negative prompt' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'negative prompt' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 549,
+  "out": 25
+ }
+}

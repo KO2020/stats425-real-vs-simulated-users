@@ -1,0 +1,12 @@
+{
+ "moment_id": "964b376d4ba8b9d9d920c4beef8ffb54_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's question lacks clarity about what W++ refers to.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's question lacks clarity about what W++ refers to.\"}",
+ "usage": {
+  "in": 570,
+  "out": 25
+ }
+}

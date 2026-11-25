@@ -1,0 +1,12 @@
+{
+ "moment_id": "62554521539fd6050ef5637961074562_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's prompt contains explicit content that the assistant cannot process.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's prompt contains explicit content that the assistant cannot process.\"}",
+ "usage": {
+  "in": 811,
+  "out": 25
+ }
+}

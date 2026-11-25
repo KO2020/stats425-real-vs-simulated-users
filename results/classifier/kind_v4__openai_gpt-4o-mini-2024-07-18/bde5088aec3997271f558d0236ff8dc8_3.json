@@ -1,0 +1,12 @@
+{
+ "moment_id": "bde5088aec3997271f558d0236ff8dc8_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify which code to refactor.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify which code to refactor.\"}",
+ "usage": {
+  "in": 987,
+  "out": 23
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "31fbec6be728c2c61d3c5d669b8c576d_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's reference to Cole Torres lacks context or clarity.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's reference to Cole Torres lacks context or clarity.\"}",
+ "usage": {
+  "in": 630,
+  "out": 24
+ }
+}

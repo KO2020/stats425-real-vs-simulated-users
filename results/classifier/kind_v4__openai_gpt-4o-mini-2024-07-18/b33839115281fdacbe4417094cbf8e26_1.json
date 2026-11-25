@@ -1,0 +1,12 @@
+{
+ "moment_id": "b33839115281fdacbe4417094cbf8e26_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Gangstæxtemism SpongeBob' is unclear and does not convey a recognizable meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Gangstæxtemism SpongeBob' is unclear and does not convey a recognizable meaning.\"}",
+ "usage": {
+  "in": 581,
+  "out": 34
+ }
+}

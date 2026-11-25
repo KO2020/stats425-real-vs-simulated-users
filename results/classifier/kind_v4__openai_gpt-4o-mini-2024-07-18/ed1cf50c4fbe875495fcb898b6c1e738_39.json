@@ -1,0 +1,12 @@
+{
+ "moment_id": "ed1cf50c4fbe875495fcb898b6c1e738_39",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Derived Systems' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Derived Systems' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 1055,
+  "out": 25
+ }
+}

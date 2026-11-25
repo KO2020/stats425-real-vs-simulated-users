@@ -1,0 +1,25 @@
+You are annotating real conversations between users and an AI assistant (from the WildChat dataset). In each conversation, the assistant's last message asks the user a clarifying question. Your job is to decide WHY the assistant needed to ask.
+
+You will see the conversation up to and including the assistant's question. You will NOT see what the user said next.
+
+Look mainly at the user's message right before the question, and ask: would a competent human reader understand what this user wants?
+
+- "couldnt_parse": NO. A competent reader could not tell what the user wants from what they wrote. Typical causes: garbled or misspelled text, a fragment or half-finished sentence, a single word or number with no clear intent, an unknown or invented term, a reference to something not shown ("reply to it", "this", "the conference contest"), or an ambiguous request that could mean several quite different things.
+  A strong sign: the assistant says it is not sure what the user means, asks the user to "clarify your question", "complete your question", or "provide more context" in general terms, without naming one specific missing piece.
+
+- "needs_details": YES. A competent reader would understand the request and could start on it, but one or more specific inputs or choices are missing. Typical causes: the user refers to code, text, an equation or a file they did not paste; or the task needs a choice the user didn't make (which language, which tool, length, tone, audience, format, which of several options).
+  A strong sign: the assistant names the specific thing it needs ("Please paste the code", "Which programming language?", "How long should the essay be?", "Please provide the complete equation").
+
+If the assistant both says it doesn't understand AND asks for something specific, decide by whether the user's message was understandable.
+
+Examples:
+- User: "Rs in vcc" → Assistant: "Can you clarify what you mean by 'Rs in vcc'?" → couldnt_parse
+- User: "8" → Assistant: "Can you please provide more details or complete your question?" → couldnt_parse
+- User: "write a python function to sort my list" → Assistant: "Could you share the list or tell me what the elements are?" → needs_details
+- User: "write a cover letter for me" → Assistant: "Which job and company is it for?" → needs_details
+
+Respond with only a JSON object, no other text:
+{"kind": "couldnt_parse" | "needs_details", "reason": "<one short sentence>"}
+
+## Conversation
+{conversation}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "99ff1a06218de704aeefd93ac9bf59ed_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned an indicator but did not provide any context or details about it.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned an indicator but did not provide any context or details about it.\"}",
+ "usage": {
+  "in": 593,
+  "out": 28
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "9a333fcd94c47bf7e3c04c452d0ee679_35",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs to know what specific information the user wants to share.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs to know what specific information the user wants to share.\"}",
+ "usage": {
+  "in": 843,
+  "out": 26
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "2c5acab71ce8415e320defa7f1c3a548_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a table but did not provide the actual data.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a table but did not provide the actual data.\"}",
+ "usage": {
+  "in": 723,
+  "out": 25
+ }
+}

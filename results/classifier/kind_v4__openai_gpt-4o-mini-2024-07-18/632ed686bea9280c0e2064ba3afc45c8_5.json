@@ -1,0 +1,12 @@
+{
+ "moment_id": "632ed686bea9280c0e2064ba3afc45c8_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user indicated dissatisfaction with the assistant's response but did not specify what was incorrect or what they wanted instead.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user indicated dissatisfaction with the assistant's response but did not specify what was incorrect or what they wanted instead.\"}",
+ "usage": {
+  "in": 752,
+  "out": 34
+ }
+}

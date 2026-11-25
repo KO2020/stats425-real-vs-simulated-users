@@ -1,0 +1,12 @@
+{
+ "moment_id": "c6e103b56c6691bf5dfd9b0e3a1d5504_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The specific blog question to respond to was not provided.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The specific blog question to respond to was not provided.\"}",
+ "usage": {
+  "in": 1018,
+  "out": 23
+ }
+}

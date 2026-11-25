@@ -1,0 +1,12 @@
+{
+ "moment_id": "cae4f32998b75b5acd755fcedb9cfc87_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v3",
+ "kind": "couldnt_parse",
+ "reason": "The user's message is too vague and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message is too vague and lacks context.\"}",
+ "usage": {
+  "in": 580,
+  "out": 23
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "a608743384fd0553a449346fdaa6fb90_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's explanation is unclear and convoluted.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's explanation is unclear and convoluted.\"}",
+ "usage": {
+  "in": 1000,
+  "out": 22
+ }
+}

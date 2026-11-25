@@ -1,0 +1,12 @@
+{
+ "moment_id": "291502e8c91ad9696a8b776415dda5a5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message does not provide enough information to understand the intent.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message does not provide enough information to understand the intent.\"}",
+ "usage": {
+  "in": 540,
+  "out": 26
+ }
+}

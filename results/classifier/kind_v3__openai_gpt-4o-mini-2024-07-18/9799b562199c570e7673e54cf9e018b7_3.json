@@ -1,0 +1,12 @@
+{
+ "moment_id": "9799b562199c570e7673e54cf9e018b7_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v3",
+ "kind": "couldnt_parse",
+ "reason": "The term 'stabledifusion' is unclear and may be a misspelling or an unknown term.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'stabledifusion' is unclear and may be a misspelling or an unknown term.\"}",
+ "usage": {
+  "in": 686,
+  "out": 35
+ }
+}

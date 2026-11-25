@@ -1,0 +1,12 @@
+{
+ "moment_id": "65b276e25ef0d0e14a2193ef8020df82_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a book title but did not provide a link or ISBN for reference.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a book title but did not provide a link or ISBN for reference.\"}",
+ "usage": {
+  "in": 708,
+  "out": 29
+ }
+}

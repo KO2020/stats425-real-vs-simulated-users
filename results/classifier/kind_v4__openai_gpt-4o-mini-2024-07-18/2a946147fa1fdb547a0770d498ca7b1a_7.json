@@ -1,0 +1,12 @@
+{
+ "moment_id": "2a946147fa1fdb547a0770d498ca7b1a_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user referenced a phrase but did not provide context about its origin or meaning.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user referenced a phrase but did not provide context about its origin or meaning.\"}",
+ "usage": {
+  "in": 747,
+  "out": 28
+ }
+}

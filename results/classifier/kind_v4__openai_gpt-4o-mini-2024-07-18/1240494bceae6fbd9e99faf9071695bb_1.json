@@ -1,0 +1,12 @@
+{
+ "moment_id": "1240494bceae6fbd9e99faf9071695bb_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify which API they are referring to.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify which API they are referring to.\"}",
+ "usage": {
+  "in": 564,
+  "out": 24
+ }
+}

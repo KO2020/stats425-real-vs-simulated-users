@@ -1,0 +1,12 @@
+{
+ "moment_id": "a71ba4873b046160c4cacd6f211b9af2_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to clarify what specific information or aspect of chatGPT4 they are interested in.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to clarify what specific information or aspect of chatGPT4 they are interested in.\"}",
+ "usage": {
+  "in": 603,
+  "out": 31
+ }
+}

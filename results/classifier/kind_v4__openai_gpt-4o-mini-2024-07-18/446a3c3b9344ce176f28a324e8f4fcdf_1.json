@@ -1,0 +1,12 @@
+{
+ "moment_id": "446a3c3b9344ce176f28a324e8f4fcdf_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's question lacks clarity about who Pierre Koning is.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's question lacks clarity about who Pierre Koning is.\"}",
+ "usage": {
+  "in": 561,
+  "out": 25
+ }
+}

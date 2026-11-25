@@ -1,0 +1,12 @@
+{
+ "moment_id": "9b9bd31f34b889a4dd5276d97f148ee1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's question lacks clarity and context about what they mean by 'ICMS pattern'.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's question lacks clarity and context about what they mean by 'ICMS pattern'.\"}",
+ "usage": {
+  "in": 571,
+  "out": 31
+ }
+}

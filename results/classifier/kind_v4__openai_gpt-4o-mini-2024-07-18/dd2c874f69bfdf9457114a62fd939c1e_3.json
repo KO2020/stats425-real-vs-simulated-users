@@ -1,0 +1,12 @@
+{
+ "moment_id": "dd2c874f69bfdf9457114a62fd939c1e_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'ptwo loa' is unclear and does not convey a recognizable meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'ptwo loa' is unclear and does not convey a recognizable meaning.\"}",
+ "usage": {
+  "in": 835,
+  "out": 30
+ }
+}

@@ -163,10 +163,10 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
       <div>
         <h3>2 · What kind?</h3>
         <dl>
-          <dt>couldn't parse</dt><dd>The assistant couldn't make sense of what was said: typo, unknown term, half-sentence, unclear reference ("what do you mean by 'compressed gater'?").</dd>
-          <dt>needs details</dt><dd>The request was clear, but the assistant needs more to do it well: missing input, which option, length, genre, language ("which class should I write?", "please give the full equation").</dd>
+          <dt>couldn't parse</dt><dd>What's missing is the meaning of the user's own words: garbled text, a fragment with no clear intent, a lone word or number, a key term that makes no sense ("Rs in vcc", "8", "compressed gater").</dd>
+          <dt>needs details</dt><dd>The user's words are understandable, but something they have or a choice they must make is missing: a picture, file, code, data or error message they mention but didn't provide ("describe the picture", "apply this", "edit:"), or a choice like length, language, which option.</dd>
         </dl>
-        <p class="hint" style="margin-top:6px">Test: could the assistant restate the request? If not → couldn't parse. If yes but it's missing something → needs details.</p>
+        <p class="hint" style="margin-top:6px">Judge from the user's message, not the assistant's wording: it says "please provide more context" either way.</p>
       </div>
       <div>
         <h3>3 · How did the user respond?</h3>

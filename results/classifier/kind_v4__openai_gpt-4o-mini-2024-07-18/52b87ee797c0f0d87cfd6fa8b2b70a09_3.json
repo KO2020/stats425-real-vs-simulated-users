@@ -1,0 +1,12 @@
+{
+ "moment_id": "52b87ee797c0f0d87cfd6fa8b2b70a09_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's question lacks clarity about who Marcus Koch is or what specific dances are being referred to.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's question lacks clarity about who Marcus Koch is or what specific dances are being referred to.\"}",
+ "usage": {
+  "in": 789,
+  "out": 32
+ }
+}

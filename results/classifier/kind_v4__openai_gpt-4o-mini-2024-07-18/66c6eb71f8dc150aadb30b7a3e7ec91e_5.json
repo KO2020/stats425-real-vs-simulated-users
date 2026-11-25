@@ -1,0 +1,12 @@
+{
+ "moment_id": "66c6eb71f8dc150aadb30b7a3e7ec91e_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'ASD secondom' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'ASD secondom' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 831,
+  "out": 27
+ }
+}

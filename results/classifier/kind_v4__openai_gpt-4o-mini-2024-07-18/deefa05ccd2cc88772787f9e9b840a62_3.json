@@ -1,0 +1,12 @@
+{
+ "moment_id": "deefa05ccd2cc88772787f9e9b840a62_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to specify which type of natural disaster they want to discuss.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to specify which type of natural disaster they want to discuss.\"}",
+ "usage": {
+  "in": 620,
+  "out": 27
+ }
+}

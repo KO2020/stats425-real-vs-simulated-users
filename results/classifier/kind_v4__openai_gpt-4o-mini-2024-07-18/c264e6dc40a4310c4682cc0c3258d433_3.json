@@ -1,0 +1,12 @@
+{
+ "moment_id": "c264e6dc40a4310c4682cc0c3258d433_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to provide a list of tags and the main plot for the story.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to provide a list of tags and the main plot for the story.\"}",
+ "usage": {
+  "in": 1010,
+  "out": 29
+ }
+}

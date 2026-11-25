@@ -1,0 +1,12 @@
+{
+ "moment_id": "d6173dc706ea48cbc40d154aa4440016_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to provide their decision on the case presented.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to provide their decision on the case presented.\"}",
+ "usage": {
+  "in": 1213,
+  "out": 24
+ }
+}

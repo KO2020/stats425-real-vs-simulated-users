@@ -1,0 +1,12 @@
+{
+ "moment_id": "0dbe96090b3f2af8524bc61d9d95adbf_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs the actual paragraph to generate relevant titles.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs the actual paragraph to generate relevant titles.\"}",
+ "usage": {
+  "in": 797,
+  "out": 23
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "a6dab345eae0a958283b4fa9fc139110_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned they have lyrics but did not provide them.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned they have lyrics but did not provide them.\"}",
+ "usage": {
+  "in": 824,
+  "out": 24
+ }
+}

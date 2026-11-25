@@ -1,0 +1,12 @@
+{
+ "moment_id": "7e8f0e9536196c0bc0504a56ab62c8d1_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's word does not convey a clear meaning or intent.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's word does not convey a clear meaning or intent.\"}",
+ "usage": {
+  "in": 656,
+  "out": 25
+ }
+}

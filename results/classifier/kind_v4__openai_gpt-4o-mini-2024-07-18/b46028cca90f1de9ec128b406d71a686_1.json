@@ -1,0 +1,12 @@
+{
+ "moment_id": "b46028cca90f1de9ec128b406d71a686_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs background information about Val's character to determine his personality.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs background information about Val's character to determine his personality.\"}",
+ "usage": {
+  "in": 678,
+  "out": 26
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "7731ba9966747568efc7a96aba0099a2_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v3",
+ "kind": "couldnt_parse",
+ "reason": "The user's request lacks specific context or details needed for the assistant to understand what data to check.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request lacks specific context or details needed for the assistant to understand what data to check.\"}",
+ "usage": {
+  "in": 916,
+  "out": 32
+ }
+}

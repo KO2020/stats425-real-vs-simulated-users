@@ -1,0 +1,12 @@
+{
+ "moment_id": "ac00411ffe64612eca0e0b8761c2c636_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's equation is incomplete and lacks a clear mathematical structure.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's equation is incomplete and lacks a clear mathematical structure.\"}",
+ "usage": {
+  "in": 921,
+  "out": 25
+ }
+}

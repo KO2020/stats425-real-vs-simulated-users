@@ -1,0 +1,12 @@
+{
+ "moment_id": "c755216cd10a390fb2463db8ffce0603_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's request is based on a string of random characters that lacks meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request is based on a string of random characters that lacks meaning.\"}",
+ "usage": {
+  "in": 1526,
+  "out": 28
+ }
+}

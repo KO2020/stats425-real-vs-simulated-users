@@ -1,0 +1,12 @@
+{
+ "moment_id": "2f8acd6e9ac09f95bd80833fc0a54f40_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'fisk' is unclear and may be a misspelling.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'fisk' is unclear and may be a misspelling.\"}",
+ "usage": {
+  "in": 1128,
+  "out": 29
+ }
+}

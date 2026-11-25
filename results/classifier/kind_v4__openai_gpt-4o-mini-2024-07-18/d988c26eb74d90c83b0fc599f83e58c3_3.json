@@ -1,0 +1,12 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide specific details needed for the resume.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide specific details needed for the resume.\"}",
+ "usage": {
+  "in": 586,
+  "out": 24
+ }
+}

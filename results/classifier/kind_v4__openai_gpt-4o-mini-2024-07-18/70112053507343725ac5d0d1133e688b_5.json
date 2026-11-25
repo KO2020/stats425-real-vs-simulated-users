@@ -1,0 +1,12 @@
+{
+ "moment_id": "70112053507343725ac5d0d1133e688b_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user is asking about an event in the future, which is not understandable.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user is asking about an event in the future, which is not understandable.\"}",
+ "usage": {
+  "in": 823,
+  "out": 29
+ }
+}

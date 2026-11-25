@@ -1,0 +1,12 @@
+{
+ "moment_id": "02e308d6fc3d586c985daaa09b666da6_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'preact signal' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'preact signal' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 961,
+  "out": 26
+ }
+}

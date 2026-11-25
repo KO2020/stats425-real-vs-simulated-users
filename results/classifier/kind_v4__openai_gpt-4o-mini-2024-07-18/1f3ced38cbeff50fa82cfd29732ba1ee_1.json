@@ -1,0 +1,12 @@
+{
+ "moment_id": "1f3ced38cbeff50fa82cfd29732ba1ee_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Vox Machine Legend' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Vox Machine Legend' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 591,
+  "out": 27
+ }
+}

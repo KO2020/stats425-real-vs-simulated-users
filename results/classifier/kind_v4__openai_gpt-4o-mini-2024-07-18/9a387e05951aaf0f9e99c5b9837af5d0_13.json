@@ -1,0 +1,12 @@
+{
+ "moment_id": "9a387e05951aaf0f9e99c5b9837af5d0_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'wenenr configuration' is unclear and does not convey a recognizable meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'wenenr configuration' is unclear and does not convey a recognizable meaning.\"}",
+ "usage": {
+  "in": 1125,
+  "out": 30
+ }
+}

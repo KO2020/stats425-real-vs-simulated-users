@@ -1,0 +1,12 @@
+{
+ "moment_id": "682649c5b1ebe269d377eaa8ee7af43f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide context for the term 'AAALM'.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide context for the term 'AAALM'.\"}",
+ "usage": {
+  "in": 567,
+  "out": 27
+ }
+}

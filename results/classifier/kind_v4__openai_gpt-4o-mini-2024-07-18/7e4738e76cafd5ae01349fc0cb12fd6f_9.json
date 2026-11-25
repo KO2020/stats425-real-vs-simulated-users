@@ -1,0 +1,12 @@
+{
+ "moment_id": "7e4738e76cafd5ae01349fc0cb12fd6f_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The meaning of 'symp' is unclear.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The meaning of 'symp' is unclear.\"}",
+ "usage": {
+  "in": 608,
+  "out": 23
+ }
+}

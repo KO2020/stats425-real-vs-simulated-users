@@ -1,0 +1,12 @@
+{
+ "moment_id": "ad1712c3152a1e238acae4c8aa03b4b9_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide a transcript or specific time frame for the video.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide a transcript or specific time frame for the video.\"}",
+ "usage": {
+  "in": 587,
+  "out": 27
+ }
+}

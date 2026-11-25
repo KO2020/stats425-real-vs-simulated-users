@@ -1,0 +1,12 @@
+{
+ "moment_id": "aff8f1df03716a41bd603cc5b539bbd5_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a specific website but did not provide any details about what they want to know regarding it.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a specific website but did not provide any details about what they want to know regarding it.\"}",
+ "usage": {
+  "in": 1164,
+  "out": 33
+ }
+}

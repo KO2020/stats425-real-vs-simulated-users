@@ -1,0 +1,12 @@
+{
+ "moment_id": "94b38278295fbf3d99308f92a4cec8a9_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify which text to edit.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify which text to edit.\"}",
+ "usage": {
+  "in": 807,
+  "out": 22
+ }
+}

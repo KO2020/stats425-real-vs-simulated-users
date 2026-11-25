@@ -1,0 +1,12 @@
+{
+ "moment_id": "3c369612ca3c8f92025def8cca65640d_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user is asking for a specific type of message but hasn't provided any context about the match.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user is asking for a specific type of message but hasn't provided any context about the match.\"}",
+ "usage": {
+  "in": 771,
+  "out": 31
+ }
+}

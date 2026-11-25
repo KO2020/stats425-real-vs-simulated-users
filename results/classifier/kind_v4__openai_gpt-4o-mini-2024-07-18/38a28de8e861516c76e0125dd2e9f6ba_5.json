@@ -1,0 +1,12 @@
+{
+ "moment_id": "38a28de8e861516c76e0125dd2e9f6ba_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the content or recipient of the email.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the content or recipient of the email.\"}",
+ "usage": {
+  "in": 632,
+  "out": 25
+ }
+}

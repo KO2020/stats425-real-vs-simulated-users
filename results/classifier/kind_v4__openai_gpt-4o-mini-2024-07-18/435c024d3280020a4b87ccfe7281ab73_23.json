@@ -1,0 +1,12 @@
+{
+ "moment_id": "435c024d3280020a4b87ccfe7281ab73_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'tokes' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'tokes' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 962,
+  "out": 25
+ }
+}

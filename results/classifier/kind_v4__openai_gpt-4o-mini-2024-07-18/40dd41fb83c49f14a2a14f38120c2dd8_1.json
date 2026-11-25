@@ -1,0 +1,12 @@
+{
+ "moment_id": "40dd41fb83c49f14a2a14f38120c2dd8_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'mayapis' is unclear and does not provide enough information.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'mayapis' is unclear and does not provide enough information.\"}",
+ "usage": {
+  "in": 561,
+  "out": 28
+ }
+}

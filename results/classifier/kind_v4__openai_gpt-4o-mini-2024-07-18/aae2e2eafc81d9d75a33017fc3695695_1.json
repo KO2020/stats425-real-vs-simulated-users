@@ -1,0 +1,12 @@
+{
+ "moment_id": "aae2e2eafc81d9d75a33017fc3695695_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned 'steampipe update' but did not specify what they need help with regarding the update.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned 'steampipe update' but did not specify what they need help with regarding the update.\"}",
+ "usage": {
+  "in": 569,
+  "out": 34
+ }
+}

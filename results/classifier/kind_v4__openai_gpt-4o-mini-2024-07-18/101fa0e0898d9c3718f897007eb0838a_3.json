@@ -1,0 +1,12 @@
+{
+ "moment_id": "101fa0e0898d9c3718f897007eb0838a_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message does not clearly indicate what they want regarding Miss Davies.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message does not clearly indicate what they want regarding Miss Davies.\"}",
+ "usage": {
+  "in": 820,
+  "out": 27
+ }
+}

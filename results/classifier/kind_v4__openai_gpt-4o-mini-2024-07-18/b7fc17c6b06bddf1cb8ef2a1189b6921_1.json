@@ -1,0 +1,12 @@
+{
+ "moment_id": "b7fc17c6b06bddf1cb8ef2a1189b6921_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's question lacks clarity about the context and purpose of the scale.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's question lacks clarity about the context and purpose of the scale.\"}",
+ "usage": {
+  "in": 621,
+  "out": 27
+ }
+}

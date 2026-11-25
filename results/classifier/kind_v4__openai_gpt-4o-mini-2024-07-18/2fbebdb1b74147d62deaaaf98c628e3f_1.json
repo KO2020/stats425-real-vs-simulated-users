@@ -1,0 +1,12 @@
+{
+ "moment_id": "2fbebdb1b74147d62deaaaf98c628e3f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned images and a template but did not provide them.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned images and a template but did not provide them.\"}",
+ "usage": {
+  "in": 576,
+  "out": 25
+ }
+}

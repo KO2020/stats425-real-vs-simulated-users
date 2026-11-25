@@ -1,0 +1,12 @@
+{
+ "moment_id": "2e71e0941904ba04c486f30e6ffbe1e0_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v3",
+ "kind": "couldnt_parse",
+ "reason": "The assistant is unsure about the user's request due to a lack of clarity regarding the specific content.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The assistant is unsure about the user's request due to a lack of clarity regarding the specific content.\"}",
+ "usage": {
+  "in": 620,
+  "out": 32
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "22fb94484bf149fdfa15e79abcf27b1a_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's Morse code does not form a coherent message.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's Morse code does not form a coherent message.\"}",
+ "usage": {
+  "in": 635,
+  "out": 24
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "8c4e0c2db5021c0397c241e7b10c90c1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message is a long SQL query with an incomplete error message.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message is a long SQL query with an incomplete error message.\"}",
+ "usage": {
+  "in": 1027,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "2d31827744290b9607558297e2fadf79_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's last message was empty, providing no clear intent or request.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's last message was empty, providing no clear intent or request.\"}",
+ "usage": {
+  "in": 1155,
+  "out": 27
+ }
+}

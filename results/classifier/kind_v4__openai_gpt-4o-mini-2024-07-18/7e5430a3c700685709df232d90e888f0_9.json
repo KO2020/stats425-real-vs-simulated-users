@@ -1,0 +1,12 @@
+{
+ "moment_id": "7e5430a3c700685709df232d90e888f0_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Raszagal' is unclear or incorrect in the context of World of Warcraft.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Raszagal' is unclear or incorrect in the context of World of Warcraft.\"}",
+ "usage": {
+  "in": 1200,
+  "out": 32
+ }
+}

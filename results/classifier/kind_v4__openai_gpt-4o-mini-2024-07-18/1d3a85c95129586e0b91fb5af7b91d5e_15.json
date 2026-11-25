@@ -1,0 +1,12 @@
+{
+ "moment_id": "1d3a85c95129586e0b91fb5af7b91d5e_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'noug4at' is unclear and does not convey a specific meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'noug4at' is unclear and does not convey a specific meaning.\"}",
+ "usage": {
+  "in": 750,
+  "out": 31
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "30b78400e2c7044b0ad4925f3e5cd391_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message lacks clarity and context about what they want regarding 'wwe2k24 eras mode'.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message lacks clarity and context about what they want regarding 'wwe2k24 eras mode'.\"}",
+ "usage": {
+  "in": 569,
+  "out": 35
+ }
+}

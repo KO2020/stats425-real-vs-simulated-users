@@ -1,0 +1,12 @@
+{
+ "moment_id": "aa3896df72b38c51f1c7841eaf40a37a_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a name without specifying which Ashley Evans they are referring to.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a name without specifying which Ashley Evans they are referring to.\"}",
+ "usage": {
+  "in": 912,
+  "out": 27
+ }
+}

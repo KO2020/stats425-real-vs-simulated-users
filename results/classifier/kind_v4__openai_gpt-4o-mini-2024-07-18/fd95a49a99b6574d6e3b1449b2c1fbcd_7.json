@@ -1,0 +1,12 @@
+{
+ "moment_id": "fd95a49a99b6574d6e3b1449b2c1fbcd_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The link provided by the user is not a direct link to an image.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The link provided by the user is not a direct link to an image.\"}",
+ "usage": {
+  "in": 786,
+  "out": 27
+ }
+}

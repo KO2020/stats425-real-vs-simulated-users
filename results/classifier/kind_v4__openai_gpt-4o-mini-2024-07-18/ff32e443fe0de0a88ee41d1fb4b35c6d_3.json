@@ -1,0 +1,12 @@
+{
+ "moment_id": "ff32e443fe0de0a88ee41d1fb4b35c6d_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's statement contains inaccurate information that confuses the assistant.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's statement contains inaccurate information that confuses the assistant.\"}",
+ "usage": {
+  "in": 998,
+  "out": 25
+ }
+}
