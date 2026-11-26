@@ -1,0 +1,45 @@
+{
+  "n": 27,
+  "dropped_empty": [
+    169,
+    170,
+    189
+  ],
+  "raw_agree": 0.519,
+  "kappa": 0.261,
+  "per_category": {
+    "answered": {
+      "n": 12,
+      "agree": 7,
+      "precision": 0.583,
+      "katya_said": {
+        "switched": 1,
+        "ignored": 4,
+        "answered": 7
+      },
+      "heldout_share": 0.663
+    },
+    "switched": {
+      "n": 8,
+      "agree": 4,
+      "precision": 0.5,
+      "katya_said": {
+        "switched": 4,
+        "ignored": 3,
+        "answered": 1
+      },
+      "heldout_share": 0.202
+    },
+    "ignored": {
+      "n": 7,
+      "agree": 3,
+      "precision": 0.429,
+      "katya_said": {
+        "answered": 4,
+        "ignored": 3
+      },
+      "heldout_share": 0.135
+    }
+  },
+  "reweighted_agree": 0.546
+}
