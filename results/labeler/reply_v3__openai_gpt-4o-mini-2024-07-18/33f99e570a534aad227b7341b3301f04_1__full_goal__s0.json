@@ -1,0 +1,10 @@
+{
+ "key": "33f99e570a534aad227b7341b3301f04_1__full_goal__s0",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provides some context but does not specify what document needs to be converted.",
+ "usage": {
+  "in": 540,
+  "out": 29
+ }
+}

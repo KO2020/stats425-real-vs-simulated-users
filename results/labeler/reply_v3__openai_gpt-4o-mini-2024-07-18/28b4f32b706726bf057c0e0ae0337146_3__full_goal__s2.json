@@ -1,0 +1,10 @@
+{
+ "key": "28b4f32b706726bf057c0e0ae0337146_3__full_goal__s2",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user offers to summarize their experience but does not provide the resume as requested.",
+ "usage": {
+  "in": 840,
+  "out": 29
+ }
+}

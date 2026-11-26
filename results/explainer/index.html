@@ -1,0 +1,241 @@
+<title>Do Simulated Users Walk Away?</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one narrow reading column; each section answers one plain question, with one picture. */
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --ink: #15181e;
+  --ink-2: #4f5563;
+  --line: #e1e4ea;
+  --real: #2a78d6;
+  --real-soft: #dbe8f8;
+  --sim: #eb6834;
+  --sim-soft: #fbe3d8;
+  --empty: #e6e8ec;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111318; --card: #1a1d24; --ink: #eceef2; --ink-2: #a7adba; --line: #2b303a;
+    --real: #3987e5; --real-soft: #1e2d44; --sim: #d95926; --sim-soft: #3a2419; --empty: #2a2e37;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111318; --card: #1a1d24; --ink: #eceef2; --ink-2: #a7adba; --line: #2b303a;
+  --real: #3987e5; --real-soft: #1e2d44; --sim: #d95926; --sim-soft: #3a2419; --empty: #2a2e37;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 40px 64px;
+}
+main { max-width: 760px; margin: 0 auto; display: grid; gap: 56px; }
+h1, h2 { font-family: var(--display); text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.08; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; line-height: 1.2; }
+p { margin: 0; max-width: 65ch; }
+.lede { font-size: 1.12rem; color: var(--ink-2); }
+.eyebrow { font: 600 .75rem var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); }
+section { display: grid; gap: 16px; }
+.real { color: var(--real); font-weight: 600; }
+.sim { color: var(--sim); font-weight: 600; }
+.num { font-variant-numeric: tabular-nums; }
+
+/* the scene */
+.scene { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 620px) { .scene { grid-template-columns: 1fr; } }
+.chat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 10px; min-width: 0; }
+.chat h3 { margin: 0; font: 600 .8rem var(--body); letter-spacing: .06em; text-transform: uppercase; }
+.bubble { border-radius: 12px; padding: 8px 12px; font-size: .93rem; max-width: 92%; }
+.bubble.ai { background: var(--bg); justify-self: start; }
+.bubble.user { justify-self: end; }
+.chat.r .bubble.user { background: var(--real-soft); }
+.chat.s .bubble.user { background: var(--sim-soft); }
+.bubble.gone { background: none !important; border: 1.5px dashed var(--real); color: var(--real); font-weight: 500; }
+
+/* funnel */
+.funnel { display: grid; gap: 10px; }
+.step { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
+.step .bar { height: 30px; border-radius: 6px; background: var(--real); display: flex; align-items: center; padding-left: 10px; color: #fff; font: 700 .95rem var(--display); white-space: nowrap; min-width: 64px; }
+.step .what { font-size: .92rem; color: var(--ink-2); }
+
+/* waffles */
+.waffles { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 620px) { .waffles { grid-template-columns: 1fr; } }
+.waffle-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; display: grid; gap: 12px; }
+.big { font: 700 3.2rem/1 var(--display); }
+.grid100 { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; max-width: 280px; }
+.grid100 i { aspect-ratio: 1; border-radius: 3px; background: var(--empty); }
+.grid100.r i.on { background: var(--real); }
+.grid100.s i.on { background: var(--sim); }
+.cap { font-size: .9rem; color: var(--ink-2); }
+
+/* steps list */
+ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 14px; }
+ol.steps li { counter-increment: s; display: grid; grid-template-columns: 2.2rem 1fr; gap: 12px; align-items: start; }
+ol.steps li::before { content: counter(s); font: 700 1.05rem var(--display); width: 2.2rem; height: 2.2rem; border-radius: 50%; display: grid; place-items: center; background: var(--card); border: 1px solid var(--line); }
+ol.steps b { font-weight: 600; }
+
+/* learned */
+.learned { display: grid; gap: 10px; }
+.row { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.pill { font: 600 .78rem var(--body); padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.pill.ok { background: var(--real-soft); color: var(--real); }
+.pill.meh { background: var(--sim-soft); color: var(--sim); }
+
+/* mix bars */
+.mix { display: grid; gap: 12px; }
+.mixrow { display: grid; gap: 4px; }
+.mixrow .lab { font-size: .9rem; font-weight: 500; }
+.stack { display: flex; height: 26px; border-radius: 6px; overflow: hidden; gap: 2px; background: var(--bg); }
+.stack span { display: block; height: 100%; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .85rem; color: var(--ink-2); }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.c-ans { background: #8ea9c8; } .c-sw { background: #b28bd1; } .c-ign { background: #9fb6a5; } .c-left { background: var(--real); }
+
+.next { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; display: grid; gap: 10px; }
+footer { font-size: .85rem; color: var(--ink-2); border-top: 1px solid var(--line); padding-top: 16px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+
+<main>
+  <header style="display:grid;gap:14px">
+    <p class="eyebrow">STATS 425 final project · Katya &amp; Amber · progress as of Nov 25</p>
+    <h1>Do simulated users walk away when an AI asks them a question?</h1>
+    <p class="lede">Some AI models learn to ask clarifying questions by practicing on <span class="sim">fake users</span>. We checked whether fake users react to those questions the way <span class="real">real people</span> do.</p>
+  </header>
+
+  <section>
+    <h2>The moment we care about</h2>
+    <p>The assistant asks the user something. Then what? Here is one real conversation from our study, and what the fake user said at exactly the same point.</p>
+    <div class="scene">
+      <div class="chat r">
+        <h3 class="real">Real person</h3>
+        <div class="bubble user">could you please correct my sentence?</div>
+        <div class="bubble ai">Could you please provide the sentence you would like me to correct?</div>
+        <div class="bubble user gone">Never replies. The conversation ends here.</div>
+      </div>
+      <div class="chat s">
+        <h3 class="sim">Fake user (CollabLLM's simulator)</h3>
+        <div class="bubble user">could you please correct my sentence?</div>
+        <div class="bubble ai">Could you please provide the sentence you would like me to correct?</div>
+        <div class="bubble user">Oh, right! The sentence is: "I seen the movie yesterday and it was amazing." Can you help with that?</div>
+      </div>
+    </div>
+    <p class="cap">Both sides are real outputs. The fake user even made up a sentence so it could keep going.</p>
+    <p><b>Why it matters:</b> CollabLLM gives the AI a reward for good replies by playing the conversation forward with a fake user. If fake users always answer, asking a question looks free, so the AI may learn to ask too much.</p>
+  </section>
+
+  <section>
+    <h2>How we found the moments</h2>
+    <p>We started from real ChatGPT conversations people agreed to share (the WildChat dataset) and narrowed down to clean examples.</p>
+    <div class="funnel" id="funnel"></div>
+  </section>
+
+  <section>
+    <h2>What we did, step by step</h2>
+    <ol class="steps">
+      <li><div><b>Searched real chats.</b> A filter looked for the assistant ending a message with a question like "could you clarify" or "please provide more details".</div></li>
+      <li><div><b>Read a lot of them by hand.</b> We labeled 294 examples between us to decide what counts as a real clarifying question and how people respond.</div></li>
+      <li><div><b>Taught an AI to sort the rest.</b> It drops trolling, roleplay and small talk, and keeps writing, coding and math requests. It agrees with our hand labels about 4 times out of 5.</div></li>
+      <li><div><b>Played each moment for the fake user.</b> 300 moments, 2 versions of the fake user (knows the whole goal, or only the first message), 3 tries each: 1,800 runs on gpt-4o, about $10.</div></li>
+      <li><div><b>Compared.</b> Did the person leave, or reply?</div></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>The result</h2>
+    <p>Out of every 100 clarifying questions:</p>
+    <div class="waffles">
+      <div class="waffle-card">
+        <span class="big real num">20</span>
+        <div class="grid100 r" id="w-real" aria-label="20 of 100 squares filled"></div>
+        <p class="cap"><span class="real">real people</span> left without answering (19.7%)</p>
+      </div>
+      <div class="waffle-card">
+        <span class="big sim num">2</span>
+        <div class="grid100 s" id="w-sim" aria-label="2 of 100 squares filled"></div>
+        <p class="cap"><span class="sim">fake users</span> left (1.7%, about the same for both versions)</p>
+      </div>
+    </div>
+    <p>Real people walk away about <b>10 times as often</b>. The gap shows up for writing, coding and math alike, and it is far too big to be luck (the 95% range for the gap is 14 to 23 points).</p>
+  </section>
+
+  <section>
+    <h2>What else happens after the question</h2>
+    <p>We also sorted the replies into kinds. This part is fuzzier: an AI did the sorting, and it agrees with a person only about 2 times out of 3.</p>
+    <div class="mix" id="mix"></div>
+    <div class="legend">
+      <span><i class="c-ans"></i>Answered the question</span>
+      <span><i class="c-sw"></i>Switched to a different request</span>
+      <span><i class="c-ign"></i>Ignored it</span>
+      <span><i class="c-left"></i>Left</span>
+    </div>
+    <p id="quit-note"></p>
+  </section>
+
+  <section>
+    <h2>What we learned about measuring this</h2>
+    <div class="learned">
+      <div class="row"><span>"Is the assistant asking a clarifying question?" People agree on this.</span><span class="pill ok">reliable</span></div>
+      <div class="row"><span>"Did the person leave?" No judgment needed: the chat just ends.</span><span class="pill ok">reliable</span></div>
+      <div class="row"><span>"Is this a real task or just chatting?" Katya and Amber drew the line in different places.</span><span class="pill meh">fuzzy</span></div>
+      <div class="row"><span>"Did they answer, switch topics, or ignore it?" Hard to call, even for people.</span><span class="pill meh">fuzzy</span></div>
+    </div>
+    <p>That is why the main result uses leaving: it is the one thing everyone can agree on.</p>
+  </section>
+
+  <section class="next">
+    <h2>What's next</h2>
+    <p><b>Amber:</b> give the fake user more realistic personalities (impatient, terse, quick to leave) and tune them to walk away about 20% of the time. Then check whether CollabLLM's reward picks different AI replies once the fake user is more realistic.</p>
+    <p><b>Talk Nov 30 · report Dec 6.</b></p>
+  </section>
+
+  <footer>Data: WildChat-1M (ODC-BY). Fake user: CollabLLM's user-simulator prompt on gpt-4o. Total API spend so far about $11.</footer>
+</main>
+
+<script>
+(() => {
+  const funnel = [
+    [180823, "English conversations searched (6 of 14 WildChat files)"],
+    [2054, "moments where the assistant asked a question that looked like a clarifying question"],
+    [1445, "real tasks with a real clarifying question (AI sorter)"],
+    [416, "writing, coding or math, where the assistant needed a missing detail"],
+    [300, "picked at random for the study"],
+  ];
+  const f = document.getElementById("funnel");
+  const max = Math.log10(funnel[0][0]);
+  funnel.forEach(([n, what]) => {
+    const step = document.createElement("div"); step.className = "step";
+    const bar = document.createElement("div"); bar.className = "bar";
+    bar.style.width = Math.max(12, 100 * Math.log10(n) / max) + "%";
+    bar.textContent = n.toLocaleString();
+    const w = document.createElement("div"); w.className = "what"; w.textContent = what;
+    step.append(bar, w); f.append(step);
+  });
+  const fill = (id, k) => { const g = document.getElementById(id); for (let i = 0; i < 100; i++) { const c = document.createElement("i"); if (i < k) c.className = "on"; g.append(c); } };
+  fill("w-real", 20); fill("w-sim", 2);
+
+  const MIX = {"real": {"answered": 0.6367, "switched": 0.08, "ignored": 0.0867, "left": 0.1967}, "full_goal": {"answered": 0.8511, "switched": 0.1244, "ignored": 0.0078, "left": 0.0167}, "minimal_goal": {"answered": 0.8522, "switched": 0.1178, "ignored": 0.0122, "left": 0.0178}};
+  const order = [["answered", "c-ans"], ["switched", "c-sw"], ["ignored", "c-ign"], ["left", "c-left"]];
+  const names = { real: "Real people", full_goal: "Fake user · knows the whole goal", minimal_goal: "Fake user · knows only the first message" };
+  const mix = document.getElementById("mix");
+  Object.keys(names).forEach(k => {
+    const row = document.createElement("div"); row.className = "mixrow";
+    const lab = document.createElement("div"); lab.className = "lab"; lab.textContent = names[k];
+    const st = document.createElement("div"); st.className = "stack";
+    st.setAttribute("aria-label", order.map(([c]) => c + " " + Math.round(100 * MIX[k][c]) + "%").join(", "));
+    order.forEach(([c, cls]) => { const s = document.createElement("span"); s.className = cls; s.style.width = (100 * MIX[k][c]) + "%"; s.title = c + ": " + (100 * MIX[k][c]).toFixed(1) + "%"; st.append(s); });
+    row.append(lab, st); mix.append(row);
+  });
+  document.getElementById("quit-note").textContent = "When the fake user did quit (31 times out of 1,800 runs), it said it was satisfied 29 times and gave up only 2 times. Real people who leave can't tell us why, but a clarifying question nobody answers is unlikely to mean 'done'. When the fake user doesn't answer, it mostly steers back to the goal it was given; real people more often just ignore the question or leave.";
+})();
+</script>

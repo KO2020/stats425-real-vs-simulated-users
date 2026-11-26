@@ -1,0 +1,10 @@
+{
+ "key": "12956de8e7a8b0725310790e2d8a4659_3__minimal_goal__s1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user offers to share key sections but does not provide the requested resume.",
+ "usage": {
+  "in": 580,
+  "out": 28
+ }
+}

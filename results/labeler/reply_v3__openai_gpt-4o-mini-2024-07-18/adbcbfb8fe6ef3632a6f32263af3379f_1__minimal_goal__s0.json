@@ -1,0 +1,10 @@
+{
+ "key": "adbcbfb8fe6ef3632a6f32263af3379f_1__minimal_goal__s0",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provides a partial response by asking for a basic example but does not give the detailed description or context requested.",
+ "usage": {
+  "in": 603,
+  "out": 36
+ }
+}

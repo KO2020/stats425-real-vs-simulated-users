@@ -1,0 +1,37 @@
+{
+  "termination_reasons": {
+    "full_goal": {
+      "n": 15,
+      "satisfied": 14,
+      "gave_up": 1
+    },
+    "minimal_goal": {
+      "n": 16,
+      "satisfied": 15,
+      "gave_up": 1
+    }
+  },
+  "reply_mix": {
+    "real": {
+      "n": 300,
+      "answered": 0.6367,
+      "switched": 0.08,
+      "ignored": 0.0867,
+      "left": 0.1967
+    },
+    "full_goal": {
+      "n": 300,
+      "answered": 0.8511,
+      "switched": 0.1244,
+      "ignored": 0.0078,
+      "left": 0.0167
+    },
+    "minimal_goal": {
+      "n": 300,
+      "answered": 0.8522,
+      "switched": 0.1178,
+      "ignored": 0.0122,
+      "left": 0.0178
+    }
+  }
+}

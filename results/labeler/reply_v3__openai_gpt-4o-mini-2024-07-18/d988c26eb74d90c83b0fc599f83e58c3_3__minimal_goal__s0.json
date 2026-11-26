@@ -1,0 +1,10 @@
+{
+ "key": "d988c26eb74d90c83b0fc599f83e58c3_3__minimal_goal__s0",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provided some information but did not include contact information or detailed work experience.",
+ "usage": {
+  "in": 571,
+  "out": 29
+ }
+}

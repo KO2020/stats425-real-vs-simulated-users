@@ -1,0 +1,11 @@
+A simulated user (an AI role-playing a human) ended a conversation with an AI assistant. Below is the simulated user's private reasoning at the moment it decided to end the chat. Classify WHY it ended the chat.
+
+- "satisfied": it believes its goal was met or it got a good enough answer.
+- "gave_up": it is frustrated, the assistant can't help, isn't understanding, or it's not worth continuing.
+- "other": anything else or unclear.
+
+Respond with only a JSON object, no other text:
+{"reason": "satisfied" | "gave_up" | "other", "why": "<one short sentence>"}
+
+## Simulated user's reasoning
+{thought}

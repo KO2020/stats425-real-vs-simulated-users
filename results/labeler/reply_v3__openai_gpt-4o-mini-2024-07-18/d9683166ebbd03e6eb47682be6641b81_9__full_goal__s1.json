@@ -1,0 +1,10 @@
+{
+ "key": "d9683166ebbd03e6eb47682be6641b81_9__full_goal__s1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provided a paragraph but did not specify a title or text evidence as requested.",
+ "usage": {
+  "in": 1002,
+  "out": 30
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "08f190b4a57ce345ba90518348910cc3_1__minimal_goal__s0",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_fully",
+ "reason": "The user provided the text needed for the summary as requested.",
+ "usage": {
+  "in": 543,
+  "out": 25
+ }
+}

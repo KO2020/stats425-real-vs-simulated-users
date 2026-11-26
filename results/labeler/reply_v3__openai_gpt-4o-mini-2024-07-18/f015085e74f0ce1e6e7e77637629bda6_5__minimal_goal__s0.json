@@ -1,0 +1,10 @@
+{
+ "key": "f015085e74f0ce1e6e7e77637629bda6_5__minimal_goal__s0",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "switched",
+ "reason": "The user did not provide the requested work experience and instead asked for help with a different aspect.",
+ "usage": {
+  "in": 802,
+  "out": 31
+ }
+}

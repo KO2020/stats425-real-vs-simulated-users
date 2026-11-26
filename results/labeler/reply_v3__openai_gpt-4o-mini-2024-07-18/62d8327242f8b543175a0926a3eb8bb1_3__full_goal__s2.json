@@ -1,0 +1,10 @@
+{
+ "key": "62d8327242f8b543175a0926a3eb8bb1_3__full_goal__s2",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provides some information about the indicator but does not specify the levels or details needed to proceed.",
+ "usage": {
+  "in": 550,
+  "out": 33
+ }
+}

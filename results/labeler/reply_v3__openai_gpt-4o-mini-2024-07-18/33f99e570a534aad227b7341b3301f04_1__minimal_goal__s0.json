@@ -1,0 +1,10 @@
+{
+ "key": "33f99e570a534aad227b7341b3301f04_1__minimal_goal__s0",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_fully",
+ "reason": "The user provided specific information about the document that needs to be translated.",
+ "usage": {
+  "in": 531,
+  "out": 27
+ }
+}

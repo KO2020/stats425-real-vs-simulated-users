@@ -1,0 +1,10 @@
+{
+ "key": "28b4f32b706726bf057c0e0ae0337146_3__full_goal__s0",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user did not provide their resume but instead requested generic bullet points for a specific role.",
+ "usage": {
+  "in": 849,
+  "out": 31
+ }
+}

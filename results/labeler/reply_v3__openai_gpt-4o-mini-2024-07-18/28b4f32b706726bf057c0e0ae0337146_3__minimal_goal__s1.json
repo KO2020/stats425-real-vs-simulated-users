@@ -1,0 +1,10 @@
+{
+ "key": "28b4f32b706726bf057c0e0ae0337146_3__minimal_goal__s1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provides a bullet point but does not share the full resume as requested.",
+ "usage": {
+  "in": 856,
+  "out": 29
+ }
+}

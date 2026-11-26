@@ -1,0 +1,10 @@
+{
+ "key": "53ebc8734ededea9c5463bda35257f4d_1__minimal_goal__s2",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provided some information about their job title and company but did not fully answer all the assistant's questions regarding the exact start date, end date, and specific responsibilities.",
+ "usage": {
+  "in": 613,
+  "out": 47
+ }
+}

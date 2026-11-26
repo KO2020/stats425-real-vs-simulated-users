@@ -1,0 +1,10 @@
+{
+ "key": "3828a239be1be46ebd66b6ea083955e8_1__minimal_goal__s1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_fully",
+ "reason": "The user provided context about the MUN resolution and specified what they need help with.",
+ "usage": {
+  "in": 599,
+  "out": 30
+ }
+}

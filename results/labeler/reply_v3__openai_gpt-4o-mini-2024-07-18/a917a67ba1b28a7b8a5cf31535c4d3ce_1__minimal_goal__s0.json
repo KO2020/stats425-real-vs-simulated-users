@@ -1,0 +1,10 @@
+{
+ "key": "a917a67ba1b28a7b8a5cf31535c4d3ce_1__minimal_goal__s0",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user engages with the assistant's request but does not provide specific details about their resume.",
+ "usage": {
+  "in": 552,
+  "out": 31
+ }
+}

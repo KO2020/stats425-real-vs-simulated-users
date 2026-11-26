@@ -1,0 +1,10 @@
+{
+ "key": "f015085e74f0ce1e6e7e77637629bda6_5__minimal_goal__s2",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provides some work experience details but does not fully restate or paste the specific experience to be rewritten.",
+ "usage": {
+  "in": 809,
+  "out": 35
+ }
+}

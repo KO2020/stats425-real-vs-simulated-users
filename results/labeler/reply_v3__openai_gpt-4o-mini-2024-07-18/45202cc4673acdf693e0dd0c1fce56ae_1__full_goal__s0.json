@@ -1,0 +1,10 @@
+{
+ "key": "45202cc4673acdf693e0dd0c1fce56ae_1__full_goal__s0",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provides some details about the job offer but does not share the actual document as requested.",
+ "usage": {
+  "in": 556,
+  "out": 32
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "4d224d1d5f355ce4d01201c690ef5bd4_1__minimal_goal__s0",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provides an example but does not list additional words or phrases.",
+ "usage": {
+  "in": 525,
+  "out": 27
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "b00f80cc0a82c146773a502784dcd9de_1__full_goal__s0",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provides some context but does not specify the specific values or conditions needed for the formatting.",
+ "usage": {
+  "in": 543,
+  "out": 32
+ }
+}
