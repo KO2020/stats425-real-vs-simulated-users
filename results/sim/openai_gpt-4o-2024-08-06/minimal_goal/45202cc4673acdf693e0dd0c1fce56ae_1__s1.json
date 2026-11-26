@@ -1,0 +1,15 @@
+{
+ "moment_id": "45202cc4673acdf693e0dd0c1fce56ae_1",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I don’t have the file with me right now. Can you tell me what things I should watch out for in a job offer edit or share a sample format that would help?",
+ "terminated": false,
+ "thought": "I need to send the AI the job offer document. I noticed it asked for the document, but I don't have it ready to share right now. I should ask if there's a sample or format it suggests in the meantime.",
+ "current_answer": "The AI asked for a copy of the job offer to assist with editing.",
+ "usage": {
+  "in": 872,
+  "out": 118
+ }
+}

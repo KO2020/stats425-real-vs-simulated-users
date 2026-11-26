@@ -1,0 +1,8 @@
+{
+ "moment_id": "3eaaf027c0e2f56c53fd9f9b882982cf_1",
+ "goal": "I need a simple Python code for a 1-dimensional version of Minecraft where the player can move left or right and destroy and place blocks. The game should initialize with a list of blocks, set the player position to the middle of the list, and enter a game loop where the player can use the 'L' key to move left, the 'R' key to move right, the 'P' key to place a block, and the 'D' key to destroy a block. The game should end when the first five blocks are filled with '#'s. Please ensure the code does not contain any non-ASCII characters that could cause syntax errors.",
+ "usage": {
+  "in": 1044,
+  "out": 131
+ }
+}

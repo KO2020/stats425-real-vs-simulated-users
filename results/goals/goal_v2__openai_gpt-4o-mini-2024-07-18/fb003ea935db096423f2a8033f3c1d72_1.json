@@ -1,0 +1,8 @@
+{
+ "moment_id": "fb003ea935db096423f2a8033f3c1d72_1",
+ "goal": "Please check if the following sentence is clear and grammatically correct: \"While it has been shown that the use of surfactants contributes to a better dispersion of MWCNT in aqueous suspensions and within cement, a method for direct chemical interaction between MWCNT and cement hydration products needs to be implemented in order to improve its bond strength with the cement matrix, which can enhance the mechanical performance of the composite.\"",
+ "usage": {
+  "in": 515,
+  "out": 83
+ }
+}

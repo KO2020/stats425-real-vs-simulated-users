@@ -1,0 +1,8 @@
+{
+ "moment_id": "7a68726118e29b2e8f3bb2225552429e_1",
+ "goal": "I need help figuring out why my tax variable is not calculating correctly in my C# program. Here is the relevant part of my code where I define the tax variable and calculate its value based on the state entered by the user. Please review it and let me know what might be wrong. [The code includes a namespace called InvociePrinterparashumti, a class Program with a Main method, and a loop that prompts for customer details and calculates costs, discounts, and taxes based on user input.]",
+ "usage": {
+  "in": 643,
+  "out": 103
+ }
+}

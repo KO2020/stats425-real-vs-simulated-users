@@ -1,0 +1,15 @@
+{
+ "moment_id": "28b4f32b706726bf057c0e0ae0337146_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I prefer not to share the actual document here. Could you perhaps suggest some bullet points for a Head – Business Development role based on typical responsibilities and achievements in such roles? That would be really helpful. Thanks!",
+ "terminated": false,
+ "thought": "The AI is asking for my resume to provide specific feedback. I need to clarify that I want suggestions for bullet points without sharing the actual document right now. I will also confirm that I want these tailored to the Head of Business Development role.",
+ "current_answer": "The AI needs a copy of my resume to review and suggest effective bullet points for a senior leadership role.",
+ "usage": {
+  "in": 1538,
+  "out": 129
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "fd53f07b2dd26d7d5cc10e268d23d556_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Here is some of the text: 'The adoption of ADB continues to grow every year, so new customers are onboarded.' Can you help improve it?",
+ "terminated": false,
+ "thought": "I need to provide the AI with the text I want improved. Since the AI doesn't have the text yet, I should share that first, even though I was hoping for improvement without much input. I'll give a part of the text this time.",
+ "current_answer": "The AI is asking for the original text to improve it.",
+ "usage": {
+  "in": 1307,
+  "out": 115
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "d9b28ee80b3905612cd4274163ef06bd_1",
+ "goal": "I need you to rewrite this question in a more formal manner while including additional features that relate to the topics within the question. Specifically, I want a PHP program that does the following: 1) Create a Database called JU, 2) Create a Table called Departments within that Database, 3) Insert 3 records representing different departments into the Departments Table, 4) Update one of those records to change the department name to IS departments, and 5) Execute a Select Query to display all departments from the Departments Table.",
+ "usage": {
+  "in": 835,
+  "out": 107
+ }
+}

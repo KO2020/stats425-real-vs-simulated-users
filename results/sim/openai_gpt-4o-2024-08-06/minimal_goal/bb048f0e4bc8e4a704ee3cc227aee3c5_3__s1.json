@@ -1,0 +1,15 @@
+{
+ "moment_id": "bb048f0e4bc8e4a704ee3cc227aee3c5_3",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I have a short article I need proofread mainly for grammar and clarity. How should I send it to you?",
+ "terminated": false,
+ "thought": "I need to provide the document, but I haven't been specific about what kind of proofreading I need. I could mention any specific areas I want the AI to focus on, like grammar, clarity, or style, or ask if there's a way to send the document over.",
+ "current_answer": "The AI can help with proofreading and has asked for the document and specific requirements.",
+ "usage": {
+  "in": 888,
+  "out": 115
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "27ba3e038f173024c34115c9750711bb_5",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Let's do a mystery story set in an old, abandoned mansion. Start with a mysterious event that happens there.",
+ "terminated": false,
+ "thought": "The AI seems ready to start a collaborative story. I should think about what kind of story I want to create. I could specify a genre or a general theme to guide the AI in crafting the story. It might be fun to start with a simple idea and let the AI build on it.",
+ "current_answer": "The AI is offering to help create a story by asking what kind of story I'd like to create.",
+ "usage": {
+  "in": 1654,
+  "out": 119
+ }
+}

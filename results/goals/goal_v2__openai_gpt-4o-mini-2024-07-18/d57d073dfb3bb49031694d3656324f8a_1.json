@@ -1,0 +1,8 @@
+{
+ "moment_id": "d57d073dfb3bb49031694d3656324f8a_1",
+ "goal": "Convert my IB score of 49 out of 56 to an unweighted GPA using a conversion formula where an IB score of 7 is equivalent to an A+ (4.0), 6 is equivalent to an A (3.9), 5 is equivalent to an A- (3.8), and so on. Please show the calculation steps as well.",
+ "usage": {
+  "in": 598,
+  "out": 75
+ }
+}

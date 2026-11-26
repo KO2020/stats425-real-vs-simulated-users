@@ -1,0 +1,8 @@
+{
+ "moment_id": "6772650179bc3a5b64b877ab4b052af9_3",
+ "goal": "I need help creating buy and sell signals based on the ULTIMATE-12IN1 (BY KHO_OLIO)-2023 Pine Script indicator I provided. Specifically, I want to know the conditions that need to be met for a buy signal and a sell signal. Please outline the criteria for both signals using the indicators in the script, including Bollinger Bands, MACD, Parabolic SAR, RSI, Stochastic, CCI, ADX, and any other relevant indicators mentioned in the script.",
+ "usage": {
+  "in": 1559,
+  "out": 103
+ }
+}

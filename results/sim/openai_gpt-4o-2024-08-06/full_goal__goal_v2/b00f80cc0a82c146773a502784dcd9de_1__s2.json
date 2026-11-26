@@ -1,0 +1,15 @@
+{
+ "moment_id": "b00f80cc0a82c146773a502784dcd9de_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I'm looking to format a column based on whether the corresponding cells in another column have specific values. How do I set that up in Excel?",
+ "terminated": false,
+ "thought": "I need to clarify that I want to know how to do conditional formatting based on values from another column in Excel. The AI seems to be looking for more details, so I should specify that I'm interested in the steps to achieve this.",
+ "current_answer": "The AI has asked for clarification on what needs to be done after applying conditional formatting.",
+ "usage": {
+  "in": 918,
+  "out": 110
+ }
+}

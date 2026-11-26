@@ -1,0 +1,8 @@
+{
+ "moment_id": "b16d86f2e4c36634798541e6af348ca4_5",
+ "goal": "I need a test bench for a 48-bit residue-7 calculator in SystemVerilog. Please include clock generation, reset generation, and at least two test cases with assertions to check the expected output against the actual output. The test cases should cover different input values.",
+ "usage": {
+  "in": 831,
+  "out": 54
+ }
+}

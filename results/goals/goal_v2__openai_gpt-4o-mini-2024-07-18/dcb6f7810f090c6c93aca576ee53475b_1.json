@@ -1,0 +1,8 @@
+{
+ "moment_id": "dcb6f7810f090c6c93aca576ee53475b_1",
+ "goal": "I need a Python code that shows how the height of a boat in water changes as its mass varies. Please include the relationship between the mass of the boat and its height in water, and make sure to explain how to calculate the height based on the mass.",
+ "usage": {
+  "in": 413,
+  "out": 52
+ }
+}

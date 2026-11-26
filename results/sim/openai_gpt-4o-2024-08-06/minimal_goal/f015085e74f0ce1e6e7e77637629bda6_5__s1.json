@@ -1,0 +1,15 @@
+{
+ "moment_id": "f015085e74f0ce1e6e7e77637629bda6_5",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, right! Umm, let me think. So I worked in a role where I dealt with handling customer queries, managing records, and reporting. Can you give that a revamp for admin or bookkeeping?",
+ "terminated": false,
+ "thought": "I need to provide some details about my work experience to get a proper rewrite. However, I'll be a bit vague in my response as per the guidelines, to let the AI guide the conversation.",
+ "current_answer": "The AI has provided a rewritten version of my work objective for a bookkeeper or admin assistant position, but is now asking for the specific work experience I want rewritten.",
+ "usage": {
+  "in": 1209,
+  "out": 136
+ }
+}

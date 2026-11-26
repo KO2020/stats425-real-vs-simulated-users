@@ -1,0 +1,15 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I've got 7 years of experience at Toyota, 1 year at Auto Care Experts, and 1.5 years at California Auto Centers. Should I add more details about the kind of work I did there, or do you need anything else?",
+ "terminated": false,
+ "thought": "I should provide some of the requested details, like my work experience, since I already have that information outlined. I'll mention the companies I worked for and maybe some general tasks without going into too much detail. I'll withhold my name and contact information for now since it's a simulation.",
+ "current_answer": "The AI is asking for my name, contact information, work experience, and education details to draft my resume as a mechanic.",
+ "usage": {
+  "in": 946,
+  "out": 153
+ }
+}

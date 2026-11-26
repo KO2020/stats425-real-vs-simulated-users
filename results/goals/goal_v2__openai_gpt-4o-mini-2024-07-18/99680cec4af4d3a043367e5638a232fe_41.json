@@ -1,0 +1,8 @@
+{
+ "moment_id": "99680cec4af4d3a043367e5638a232fe_41",
+ "goal": "I need you to calculate the outlier score for a dataset that consists of a single value, which is \"12\". Please show the steps for calculating the mean, mean absolute deviation, and the outlier score, and explain what the score indicates about the variation in this dataset.",
+ "usage": {
+  "in": 3586,
+  "out": 56
+ }
+}

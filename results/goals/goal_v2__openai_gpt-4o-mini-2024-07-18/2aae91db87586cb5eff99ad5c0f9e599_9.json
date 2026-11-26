@@ -1,0 +1,8 @@
+{
+ "moment_id": "2aae91db87586cb5eff99ad5c0f9e599_9",
+ "goal": "I need help with loading a pretrained deep learning model using OpenCV's `cv2.dnn.readNetFromCaffe` function. I'm trying to load the model with the following code:\n\n```python\nnet = cv2.dnn.readNetFromCaffe(\"MobileNetSSD_deploy.prototxt\", \"MobileNetSSD_deploy.caffemodel\")\n```\n\nHowever, I'm encountering an error that says:\n\n```\nOpenCV(4.7.0) /io/opencv/modules/dnn/src/caffe/caffe_io.cpp:1126: error: (-2:Unspecified error) FAILED: fs.is_open(). Can't open \"MobileNetSSD_deploy.prototxt\" in function 'ReadProtoFromTextFile'\n```\n\nCan you help me understand what might be causing this error and how to fix it?",
+ "usage": {
+  "in": 2482,
+  "out": 168
+ }
+}

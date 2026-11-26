@@ -1,0 +1,15 @@
+{
+ "moment_id": "0c58d37ee03b1adf77c40ead6ab6df4c_1",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Let's go with something in outer space. Maybe a distant galaxy or something?",
+ "terminated": false,
+ "thought": "The AI's question is clear, but I don't want to provide too much detail right now as per my strategy to keep effort minimal. I can give a broad preference that's slightly vague so the AI can ask more specific questions later.",
+ "current_answer": "The AI is asking what kind of setting to have in the story, such as a dystopian world or outer space.",
+ "usage": {
+  "in": 892,
+  "out": 107
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "66f7a85575bb0158767463513e071d76_3",
+ "goal": "I need the same code but with an added method to automatically move an object instead of dragging it by hand. The object should move slowly from the center to the top right corner. Here is the code I want to modify: [the user's previous code that was not provided].",
+ "usage": {
+  "in": 420,
+  "out": 55
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "b741ce81a7a7ddecd651c5965032788b_1",
+ "goal": "I need help with my Nix Flake app that defines an executable program called `unwrap-sops-key`. Here is the code I have:\n\n{\n  pkgs,\n  flake-uri,\n  ...\n}: let\n  script-name = \"unwrap-sops-key\";\nin {\n  type = \"app\";\n  program = builtins.toString (pkgs.writeShellScript script-name ''\n    if [ $# -lt 1 ]; then\n      echo \"Usage: nix run .#${script-name} <hostname>\"\n      exit 1\n    fi\n\n    ${pkgs.clevis}/bin/clevis decrypt tpm2 '{}' > ''${1}.age.key < hosts/''${1}/sopskey.enc\n  '');\n}\n\nI want to ensure that the script correctly checks for the hostname argument and decrypts the `sopskey.enc` file located in the `hosts/${1}/` directory, saving the output to a file named `${1}.age.key`. Please help me fix any issues in the code or improve it if necessary.",
+ "usage": {
+  "in": 688,
+  "out": 215
+ }
+}

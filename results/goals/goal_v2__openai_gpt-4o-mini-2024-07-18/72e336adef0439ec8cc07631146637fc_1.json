@@ -1,0 +1,8 @@
+{
+ "moment_id": "72e336adef0439ec8cc07631146637fc_1",
+ "goal": "I need help building a simple game where you shoot arrows. The game should have a canvas on a webpage using HTML to display the game. I want to load an image of a bow and arrow and position it on the canvas, create a target using shapes or an image, and use JavaScript to handle user input for aiming and shooting the arrow. When the user shoots, the game should calculate the trajectory of the arrow based on its initial velocity and angle of release, and check if the arrow hits the target, displaying a message or score accordingly. Please provide sample code for the HTML and JavaScript to get me started.",
+ "usage": {
+  "in": 773,
+  "out": 125
+ }
+}

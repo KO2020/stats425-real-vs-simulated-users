@@ -1,0 +1,8 @@
+{
+ "moment_id": "6969e8609ea619b8f327a1438073d9bb_1",
+ "goal": "I need help modifying my C# script for swipe controls in Unity so that it uses button UI instead of touch inputs. The original script detects left and right swipe gestures based on touch inputs, but I want to change it to control the swipes with UI buttons. Specifically, I want to modify the `UpdateMobile` method to accept two boolean parameters: `leftButtonPressed` and `rightButtonPressed`. If `leftButtonPressed` is true, it should set `swipeleft` to true, and if `rightButtonPressed` is true, it should set `swiperight` to true. Additionally, I want to know how to connect these button events to the UI buttons, which I will name `LeftButton` and `RightButton`. Please provide the modified code and any necessary instructions for setting up the button events.",
+ "usage": {
+  "in": 1083,
+  "out": 168
+ }
+}

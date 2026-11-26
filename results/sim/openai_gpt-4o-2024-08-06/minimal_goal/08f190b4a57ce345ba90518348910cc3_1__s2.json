@@ -1,0 +1,15 @@
+{
+ "moment_id": "08f190b4a57ce345ba90518348910cc3_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Okay, I'll get the text for you. Hold on a second.",
+ "terminated": false,
+ "thought": "I need to provide the text to continue the conversation, but I should be vague or minimal in my effort. I can paste a small excerpt or mention that I'll share the text now.",
+ "current_answer": "The AI is waiting for me to provide the text that needs to be summarized.",
+ "usage": {
+  "in": 889,
+  "out": 89
+ }
+}

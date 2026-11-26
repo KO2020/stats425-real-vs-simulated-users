@@ -1,0 +1,8 @@
+{
+ "moment_id": "ba29a959e4ebcefc55d8e92a98032708_7",
+ "goal": "I need to determine which of the following vectors is perpendicular to the vector (a1, a2). The options are: (-a1, -a2), (a2, a1), (a2, -a1), and (-a2, -a1). Please help me find the correct answer.",
+ "usage": {
+  "in": 1262,
+  "out": 65
+ }
+}

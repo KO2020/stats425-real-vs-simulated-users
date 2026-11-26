@@ -1,0 +1,8 @@
+{
+ "moment_id": "2ae6d5f4ace059fcba2e4e2a1c353415_1",
+ "goal": "create code to train a neural network to predict BTCUSDT 1h price for the next day using BINANCE.us without api key. \n\nFirst, lay out the names of the core classes, functions, methods that will be necessary, as well as a quick comment on their purpose. Then, output the content of each file with syntax below inside a python script named \"creator.py\" for google colab that automatically creates all the files and their content. Start with the \"entrypoint\" file, then go to the ones that are imported by that file, and so on. Make sure that files contain all imports, types, etc. The code should be fully functional and ensure that code in different files are compatible with each other. Before you finish, double check that all parts of the architecture are present in the files. You don't need to output each file in this chat, just output the \"creator.py\" with all files inside and their content to be created automatically by google colab.\n\nFile syntax:\n\n```file.py/ts/html\n[ADD YOUR CODE HERE]\n```",
+ "usage": {
+  "in": 1794,
+  "out": 217
+ }
+}

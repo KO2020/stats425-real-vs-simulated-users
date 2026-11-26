@@ -1,0 +1,8 @@
+{
+ "moment_id": "68f0873a27b5c0dc8f2990685e98e279_1",
+ "goal": "I need help aligning this text on the same line on both sides: \"This is an example text that I want to align.\"",
+ "usage": {
+  "in": 367,
+  "out": 26
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "e83f86c9f97859f4320ef95fa601c252_3",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "It's for a digital marketing company called BrightWave. We appreciate their loyalty over the past year. Can you help with that?",
+ "terminated": false,
+ "thought": "I should provide just enough information to help the AI write the message, but keep it brief since I'm minimizing effort. I'll mention the company's name and maybe a general reason for the gratitude.",
+ "current_answer": "The AI is asking for more details about the company and client in order to craft a thankful message.",
+ "usage": {
+  "in": 891,
+  "out": 100
+ }
+}

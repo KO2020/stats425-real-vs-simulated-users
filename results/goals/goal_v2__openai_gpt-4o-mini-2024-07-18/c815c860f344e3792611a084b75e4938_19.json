@@ -1,0 +1,8 @@
+{
+ "moment_id": "c815c860f344e3792611a084b75e4938_19",
+ "goal": "Create a MQL4 indicator code to display three LWMAs with different colors for the periods: 3, 6, and 9, named MA1, MA2, and MA3. I want to create an array with the price values of all MAs, sort them, and calculate the difference, displaying that difference number continuously on the chart. Compare the difference in pips with an extern input called \"Max_MA_Range.\" If the difference is less than or equal to Max_MA_Range, draw a range box around the area where the MAs are within the range of the difference. Additionally, draw a text saying \"BREAKOUT\" and send a notification to mobile when the price closes outside of this box. \n\nThe code should also handle the following errors:\n1. \"constant expression required\" for the line: `double sortedMA[3] = {line1[i], line2[i], line3[i]};`\n2. \"'ObjectsTotal' - ambiguous call to overloaded function with the same parameters\" for the line: `for(int i = ObjectsTotal(0) - 1; i >= 0; i--)`\n3. \"OnCalculate function declared with wrong type or/and parameters.\"\n4. \"function must return a value\" for the line: `if (rates_total < 1) return;`\n\nEnsure that the code calculates the current difference between the MAs that are furthest away from each other and displays it on the chart at all times. The MAs should be visible with different colors on the chart.",
+ "usage": {
+  "in": 5100,
+  "out": 320
+ }
+}

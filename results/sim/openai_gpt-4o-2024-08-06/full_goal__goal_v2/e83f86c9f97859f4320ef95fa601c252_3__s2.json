@@ -1,0 +1,15 @@
+{
+ "moment_id": "e83f86c9f97859f4320ef95fa601c252_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "My company is KOW4YOU and the product is called Buggybeds. Can you help with a short, concise message?",
+ "terminated": false,
+ "thought": "The AI is asking for more information about my company and the client. I've already provided the company name and product, but maybe I should be more explicit about that. I should give some of that info and maybe mention that I prefer a short, concise message.",
+ "current_answer": "The AI asked for more information about the company and the client to craft the message.",
+ "usage": {
+  "in": 935,
+  "out": 117
+ }
+}

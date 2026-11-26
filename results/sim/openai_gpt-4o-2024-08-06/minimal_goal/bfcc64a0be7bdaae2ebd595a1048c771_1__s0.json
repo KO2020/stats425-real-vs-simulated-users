@@ -1,0 +1,15 @@
+{
+ "moment_id": "bfcc64a0be7bdaae2ebd595a1048c771_1",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "It's a formal email from a colleague asking for feedback on a project. I just want to make sure my response sounds professional.",
+ "terminated": false,
+ "thought": "I need to provide more information about the email, but I'll keep it vague so the AI can guide me through the process. Maybe I'll mention the type of email it is, like whether it's formal or from a friend.",
+ "current_answer": "The AI is asking for more details about the email and how specifically you need help responding to it.",
+ "usage": {
+  "in": 880,
+  "out": 107
+ }
+}

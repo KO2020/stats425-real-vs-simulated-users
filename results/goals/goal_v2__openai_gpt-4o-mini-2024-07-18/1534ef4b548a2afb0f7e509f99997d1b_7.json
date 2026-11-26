@@ -1,0 +1,8 @@
+{
+ "moment_id": "1534ef4b548a2afb0f7e509f99997d1b_7",
+ "goal": "Generate a detailed overview of the Feasibility Study for the establishment of an Unemployment Insurance Scheme in Nigeria using all the content in the following document: https://www.dropbox.com/scl/fi/pljezchd45n1x537jujrn/Unemployment-Insurance-Inception-Report-with-track-changes.docx?dl=0&rlkey=3wz119th7o4f7uqcvxijwrep8. Please use all the numbered titles from the document as headings in the outline and ensure that the overview covers all important aspects, including the introduction, methodology, rationale, scheme design, implementation challenges, phased implementation, sustainability, conclusion, and implications.",
+ "usage": {
+  "in": 1991,
+  "out": 141
+ }
+}

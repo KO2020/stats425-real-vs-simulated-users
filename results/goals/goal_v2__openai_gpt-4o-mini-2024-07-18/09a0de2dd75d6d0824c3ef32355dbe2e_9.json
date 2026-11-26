@@ -1,0 +1,8 @@
+{
+ "moment_id": "09a0de2dd75d6d0824c3ef32355dbe2e_9",
+ "goal": "I need help creating a 3D cube in SVG that has two 2D four-squared-squares of inter-aligned swastikas inside it. The swastikas should be centered and aligned vertically and horizontally through the center of the cube, effectively splitting it into bisections. I want the entire model to be drawn with a single line or path, rather than adding separate elements for the swastikas. Please provide the SVG code that accomplishes this.",
+ "usage": {
+  "in": 2157,
+  "out": 95
+ }
+}

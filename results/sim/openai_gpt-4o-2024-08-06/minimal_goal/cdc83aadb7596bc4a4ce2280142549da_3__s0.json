@@ -1,0 +1,15 @@
+{
+ "moment_id": "cdc83aadb7596bc4a4ce2280142549da_3",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm thinking of playing a mysterious, dark-themed character. Maybe a rogue or a warlock. I don't have all the details figured out, but can you help come up with something intriguing?",
+ "terminated": false,
+ "thought": "I need to give the AI some information to work with but I'm not sure about all the details yet. I can mention a basic idea or theme for my character, and maybe a race or class, to get the conversation started. I can also highlight my preference for a character with a dark and mysterious past.",
+ "current_answer": "The AI has asked what kind of character I'm thinking of playing and if I have any specific guidelines or ideas for the backstory.",
+ "usage": {
+  "in": 890,
+  "out": 148
+ }
+}

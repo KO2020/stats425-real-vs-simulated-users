@@ -1,0 +1,8 @@
+{
+ "moment_id": "f4cb80f25d3d855862d50861e1b63b6e_1",
+ "goal": "Revise the following sentence for clarity and grammatical accuracy: \"A donor DNA that contains the insert or mutation sequence flanked by two arm sequences derived from the chromosomal target site were PCR amplified from the S. islandicus genomic DNA.\" Additionally, please revise this sentence: \"The donor DNA consists of the inserted or mutated sequence flanked by two arm sequences derived from the chromosomal target site, and the arm sequence is amplified from S. islandicus genomic DNA.\"",
+ "usage": {
+  "in": 532,
+  "out": 93
+ }
+}

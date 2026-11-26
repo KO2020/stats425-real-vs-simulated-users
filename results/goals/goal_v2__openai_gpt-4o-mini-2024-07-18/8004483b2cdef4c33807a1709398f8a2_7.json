@@ -1,0 +1,8 @@
+{
+ "moment_id": "8004483b2cdef4c33807a1709398f8a2_7",
+ "goal": "I need to create a macro in VBA for a task I frequently perform. In column A, I will paste text. The text will be formatted as follows:\n\nTITLE OF MOVIE (DISTRIBUTOR, x approvals, y copies)\nTheatre name 1\nOther Theatre 2\nSomeTheatre 3\n\nTITLE OF MOVIE #2 (DISTRIBUTOR, x approvals, y copies)\nTheatre name 1\nOther Theatre 2\nSomeTheatre 3\n\nI want to have the data condensed in the following manner in the columns beside it starting from column B, where the commas indicate a separate column:\n\nTITLE OF MOVIE, DISTRIBUTOR, X, Y\nTITLE OF MOVIE #2, DISTRIBUTOR, X, Y\n\nAlso, I'm getting a syntax error for the line that sets the range of data in column A.",
+ "usage": {
+  "in": 1048,
+  "out": 177
+ }
+}

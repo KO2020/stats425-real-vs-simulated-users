@@ -1,0 +1,15 @@
+{
+ "moment_id": "e75de8cafdf1cc60e8bf203ddc133768_1",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, right. Let me find something from my document... It's about the effects of climate change on marine life. Does that help?",
+ "terminated": false,
+ "thought": "I need to provide a text sample so that the AI can assist me with editing it. I'll give a vague idea of the content since the AI seems to need it for editing.",
+ "current_answer": "The AI is asking for the specific text that needs editing.",
+ "usage": {
+  "in": 899,
+  "out": 93
+ }
+}

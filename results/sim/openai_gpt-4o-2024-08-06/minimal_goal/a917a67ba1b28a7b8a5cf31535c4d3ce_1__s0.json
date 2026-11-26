@@ -1,0 +1,15 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm not sure which parts need work. Can you suggest typical sections that usually need refining for a more appealing resume?",
+ "terminated": false,
+ "thought": "The AI wants more details, but I'm not sure which aspects of the resume need the most improvement. I should ask something specific to narrow down the focus, like areas employers care about.",
+ "current_answer": "The AI is asking for more details about the resume and specific areas for improvement.",
+ "usage": {
+  "in": 894,
+  "out": 98
+ }
+}

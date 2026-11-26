@@ -1,0 +1,15 @@
+{
+ "moment_id": "28b4f32b706726bf057c0e0ae0337146_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I can summarize the key points of my current experience if that helps? Let me know how detailed I should be or what specific parts would be most useful for you.",
+ "terminated": false,
+ "thought": "I need to provide some details from my resume or clarify specifics about my experience so the AI can help rewrite relevant bullet points effectively. However, I'm not sure if the AI needs the entire resume or just the section relevant to the leadership role I'm targeting. Maybe I should ask if a summary would suffice.",
+ "current_answer": "The AI is asking to review the user's current resume to provide specific feedback and suggestions for bullet points.",
+ "usage": {
+  "in": 1538,
+  "out": 135
+ }
+}

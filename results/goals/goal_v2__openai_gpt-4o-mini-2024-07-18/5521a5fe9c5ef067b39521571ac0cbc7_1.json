@@ -1,0 +1,8 @@
+{
+ "moment_id": "5521a5fe9c5ef067b39521571ac0cbc7_1",
+ "goal": "I need help displaying images from my Firebase storage in my React Native app. I can see everything else, but the images are not showing up. I've checked my Firestore rules, and they currently allow all users to read. Here are my Firestore rules:\n\n```\nrules_version = '2';\n\nservice cloud.firestore {\n  match /databases/{database}/documents {\n    match /{document=**} {\n      allow read: if true; // allow all users and guests to read\n      allow write: if request.auth != null && request.auth.uid == \"qwMGcoF1V9WTDgpcWzaf3Rp9t9o1\"; // allow only authenticated admin user to write\n    }\n  }\n}\n```\n\nPlease help me troubleshoot why the images are not displaying and suggest any changes I need to make to my code or Firebase settings.",
+ "usage": {
+  "in": 1295,
+  "out": 177
+ }
+}

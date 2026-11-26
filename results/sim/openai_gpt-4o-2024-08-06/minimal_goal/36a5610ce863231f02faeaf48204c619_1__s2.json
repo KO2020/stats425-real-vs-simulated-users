@@ -1,0 +1,15 @@
+{
+ "moment_id": "36a5610ce863231f02faeaf48204c619_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, oops. Here it is: 'The quick brown fox jumps over the lazy dog.'",
+ "terminated": false,
+ "thought": "I haven't provided the text that needs editing yet. The AI requires it to proceed. I'll keep my response minimal to stay in line with being a less-detailed user.",
+ "current_answer": "The AI is asking for the text that needs to be edited.",
+ "usage": {
+  "in": 849,
+  "out": 90
+ }
+}

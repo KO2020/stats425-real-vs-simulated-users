@@ -1,0 +1,15 @@
+{
+ "moment_id": "d3f023385f3f95f6dc23b9d854a7186b_7",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "It's a report for OpenAI. What should be included?",
+ "terminated": false,
+ "thought": "The AI doesn't seem to understand what I mean by 'report'. I should give a little more detail about what I'm working on so it can help me better. I still want to keep it succinct to minimize my effort, maybe I should mention it's a report for OpenAI, but I'll avoid going into specifics just yet.",
+ "current_answer": "The AI is asking for more context about the report I referred to.",
+ "usage": {
+  "in": 1009,
+  "out": 112
+ }
+}

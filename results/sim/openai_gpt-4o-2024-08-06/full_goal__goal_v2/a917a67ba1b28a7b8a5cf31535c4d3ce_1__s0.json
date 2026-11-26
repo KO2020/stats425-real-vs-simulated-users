@@ -1,0 +1,15 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Sure, here are some of my current job responsibilities: Initiating contact and managing relationships with potential merchants, providing guidance to new merchants, and leading strategic projects to improve GMV growth and profitability. Can you help incorporate these into a resume for an operations role at TikTok?",
+ "terminated": false,
+ "thought": "The AI is asking for more details to help refine my resume. I should provide some of my current job responsibilities to give the AI more context about what needs to be included and emphasized.",
+ "current_answer": "The AI is offering to help improve specific areas of the resume, but needs more details or context to proceed.",
+ "usage": {
+  "in": 1136,
+  "out": 132
+ }
+}

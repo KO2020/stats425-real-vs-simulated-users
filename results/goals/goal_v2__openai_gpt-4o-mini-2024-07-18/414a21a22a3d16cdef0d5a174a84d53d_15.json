@@ -1,0 +1,8 @@
+{
+ "moment_id": "414a21a22a3d16cdef0d5a174a84d53d_15",
+ "goal": "I need a clear explanation of what transfer learning from 13C nuclear magnetic resonance data is, specifically how it involves pre-training a machine learning model with 13C NMR spectra and then fine-tuning it for a specific task like predicting AOX-mediated metabolism. Please include details on how this process enhances the model's performance.",
+ "usage": {
+  "in": 2260,
+  "out": 66
+ }
+}

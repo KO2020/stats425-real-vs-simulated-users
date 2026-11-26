@@ -1,0 +1,15 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm not sure, maybe the structure and how my skills are listed. Can you help with that?",
+ "terminated": false,
+ "thought": "I need to provide just enough information for the AI to help me refine my resume. However, I don't want to list everything at once. I'll start by mentioning a general area that I feel needs improvement, like the structure or the way my skills are presented.",
+ "current_answer": "The AI is asking for more details about the resume and the specific areas for improvement.",
+ "usage": {
+  "in": 894,
+  "out": 111
+ }
+}

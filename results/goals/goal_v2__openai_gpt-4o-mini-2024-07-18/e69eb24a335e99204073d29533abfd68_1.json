@@ -1,0 +1,8 @@
+{
+ "moment_id": "e69eb24a335e99204073d29533abfd68_1",
+ "goal": "I need help adding a method to my `InvoiceSaleDetailController` class that allows me to insert multiple products at once into the sale details. The method should check if the products are available in the inventory and only insert those that are available. If a product is not available, it should not be inserted. I want to use a dialog to allow the user to select multiple products, and then return a list of `InvoiceSaleDetail` objects representing the selected products. Please provide the code for this method and any necessary changes to the dialog widget for selecting multiple products.",
+ "usage": {
+  "in": 1383,
+  "out": 114
+ }
+}

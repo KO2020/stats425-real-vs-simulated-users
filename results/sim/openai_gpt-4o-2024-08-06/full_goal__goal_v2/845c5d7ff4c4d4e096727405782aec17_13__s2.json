@@ -1,0 +1,15 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I think you might need to look more closely at the specific experiences and roles from the applicant's LinkedIn profile. Maybe focus on the most recent roles and their accomplishments? Let me know if you need more specific info or guidance on which parts to use.",
+ "terminated": false,
+ "thought": "I need the experience section of the resume to accurately represent what's on the applicant's LinkedIn profile. The AI might need more specific guidance on which parts of the profile are the most important or representative. I should find a way to communicate this without being too detailed, as per the guidelines, to let the AI ask for the necessary clarifications.",
+ "current_answer": "The AI is trying to create an ATS-optimized resume based on the LinkedIn profile and job posting, but it hasn't accurately reflected the information from the LinkedIn profile in the experience section.",
+ "usage": {
+  "in": 2824,
+  "out": 180
+ }
+}

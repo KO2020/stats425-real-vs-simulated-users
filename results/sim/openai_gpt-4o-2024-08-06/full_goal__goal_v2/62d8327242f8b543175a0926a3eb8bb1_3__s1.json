@@ -1,0 +1,15 @@
+{
+ "moment_id": "62d8327242f8b543175a0926a3eb8bb1_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I'm trying to make an indicator with some price levels based on entry price. Can you help with that?",
+ "terminated": false,
+ "thought": "I should be more specific about what I need, but not give all the details to see if the AI will ask the right questions. I should mention the features I want for an indicator without going too deep into specifics yet.",
+ "current_answer": "The assistant is asking what type of strategy or indicator I want to code in TradingView.",
+ "usage": {
+  "in": 1010,
+  "out": 106
+ }
+}

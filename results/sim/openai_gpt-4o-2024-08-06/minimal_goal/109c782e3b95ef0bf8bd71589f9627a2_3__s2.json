@@ -1,0 +1,15 @@
+{
+ "moment_id": "109c782e3b95ef0bf8bd71589f9627a2_3",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "It's a romantic comedy about two people who meet in an unexpected place.",
+ "terminated": false,
+ "thought": "The AI is asking for details about the short film to help write the logline. I want to keep my answer brief and not share too much right now. I should give a basic idea of the theme or concept of the film without going into detail.",
+ "current_answer": "The AI asked for more information about the short film to help create a logline.",
+ "usage": {
+  "in": 889,
+  "out": 100
+ }
+}

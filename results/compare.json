@@ -1,0 +1,178 @@
+{
+  "n_moments": 300,
+  "conditions": {
+    "full_goal": {
+      "all": {
+        "n": 300,
+        "real": 0.1967,
+        "sim": 0.0167,
+        "sim_ci95": [
+          0.0078,
+          0.0278
+        ],
+        "diff_pp": -18.0,
+        "diff_ci95_pp": [
+          -22.56,
+          -13.56
+        ],
+        "mcnemar": {
+          "real_left_sim_stayed": 56,
+          "real_stayed_sim_left": 0,
+          "p": 2.7755575615628914e-17
+        },
+        "chi_square_sample0": {
+          "chi2": 54.413,
+          "p": 1.6248446898427807e-13,
+          "caveat": "treats paired groups as independent"
+        }
+      },
+      "writing": {
+        "n": 137,
+        "real": 0.2044,
+        "sim": 0.0341,
+        "sim_ci95": [
+          0.0146,
+          0.0584
+        ],
+        "diff_pp": -17.03,
+        "diff_ci95_pp": [
+          -24.09,
+          -10.46
+        ],
+        "mcnemar": {
+          "real_left_sim_stayed": 25,
+          "real_stayed_sim_left": 0,
+          "p": 5.960464477539063e-08
+        }
+      },
+      "coding": {
+        "n": 144,
+        "real": 0.1944,
+        "sim": 0.0,
+        "sim_ci95": [
+          0.0,
+          0.0
+        ],
+        "diff_pp": -19.44,
+        "diff_ci95_pp": [
+          -25.69,
+          -13.19
+        ],
+        "mcnemar": {
+          "real_left_sim_stayed": 28,
+          "real_stayed_sim_left": 0,
+          "p": 7.450580596923828e-09
+        }
+      },
+      "math": {
+        "n": 19,
+        "real": 0.1579,
+        "sim": 0.0175,
+        "sim_ci95": [
+          0.0,
+          0.0526
+        ],
+        "diff_pp": -14.04,
+        "diff_ci95_pp": [
+          -31.58,
+          1.75
+        ],
+        "mcnemar": {
+          "real_left_sim_stayed": 3,
+          "real_stayed_sim_left": 0,
+          "p": 0.25
+        }
+      }
+    },
+    "minimal_goal": {
+      "all": {
+        "n": 300,
+        "real": 0.1967,
+        "sim": 0.0178,
+        "sim_ci95": [
+          0.0078,
+          0.03
+        ],
+        "diff_pp": -17.89,
+        "diff_ci95_pp": [
+          -22.67,
+          -13.22
+        ],
+        "mcnemar": {
+          "real_left_sim_stayed": 58,
+          "real_stayed_sim_left": 6,
+          "p": 9.029018960445001e-12
+        },
+        "chi_square_sample0": {
+          "chi2": 44.28,
+          "p": 2.8462697191431602e-11,
+          "caveat": "treats paired groups as independent"
+        }
+      },
+      "writing": {
+        "n": 137,
+        "real": 0.2044,
+        "sim": 0.0389,
+        "sim_ci95": [
+          0.017,
+          0.0633
+        ],
+        "diff_pp": -16.55,
+        "diff_ci95_pp": [
+          -23.84,
+          -9.49
+        ],
+        "mcnemar": {
+          "real_left_sim_stayed": 27,
+          "real_stayed_sim_left": 6,
+          "p": 0.0003240634687244892
+        }
+      },
+      "coding": {
+        "n": 144,
+        "real": 0.1944,
+        "sim": 0.0,
+        "sim_ci95": [
+          0.0,
+          0.0
+        ],
+        "diff_pp": -19.44,
+        "diff_ci95_pp": [
+          -26.39,
+          -13.19
+        ],
+        "mcnemar": {
+          "real_left_sim_stayed": 28,
+          "real_stayed_sim_left": 0,
+          "p": 7.450580596923828e-09
+        }
+      },
+      "math": {
+        "n": 19,
+        "real": 0.1579,
+        "sim": 0.0,
+        "sim_ci95": [
+          0.0,
+          0.0
+        ],
+        "diff_pp": -15.79,
+        "diff_ci95_pp": [
+          -31.58,
+          0.0
+        ],
+        "mcnemar": {
+          "real_left_sim_stayed": 3,
+          "real_stayed_sim_left": 0,
+          "p": 0.25
+        }
+      }
+    }
+  },
+  "real": {
+    "leave_rate": 0.1967,
+    "ci95": [
+      0.1533,
+      0.2433
+    ]
+  }
+}

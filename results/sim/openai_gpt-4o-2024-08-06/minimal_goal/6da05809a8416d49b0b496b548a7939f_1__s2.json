@@ -1,0 +1,15 @@
+{
+ "moment_id": "6da05809a8416d49b0b496b548a7939f_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, right, sorry about that. Here's a quick sentence: 'Ths is a smple sentece that needs edting.'",
+ "terminated": false,
+ "thought": "I need to provide some text for the AI to edit, but I don't want to put in too much effort right now. I can give a short, vague text snippet instead of a complete paragraph to see how the AI will respond to that.",
+ "current_answer": "The AI has asked me to provide the text that needs to be edited.",
+ "usage": {
+  "in": 849,
+  "out": 114
+ }
+}

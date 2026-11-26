@@ -1,0 +1,8 @@
+{
+ "moment_id": "cea09952cb442a6fe30a179735acfcf7_3",
+ "goal": "I need samples for a profile photo rating SaaS that helps people choose the best profile photo. Please include the following structure:\n\n- Hero block: Heading 1, product description, product screenshot, quick social proof, and CTA buttons.\n- Problem agitation: Describe the problem our product solves and the negative consequences if this problem is ignored.\n- Value proposition: Explain the rational, emotional, and social value from solving the problem with our product.\n- Social proof 1: Include testimonials from users who solved their problems with our product.\n- Product features: List three strengths of our product, focusing on benefits.\n- About us: Provide a quick story on why we are not scammers, along with any awards or press mentions.\n- Social proof 2: Include testimonials from opinion leaders who endorse our product.\n- Pricing: Outline two or three plans with one highlighted.\n- FAQ: List five to seven objections that we want to handle.\n\nMake sure to tailor the content specifically for a profile photo rating service.",
+ "usage": {
+  "in": 1529,
+  "out": 200
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "788f5d75f7d7fce5cce36bdf0397b1e9_3",
+ "goal": "I need help fixing my SQL query because I'm getting an error when I try to save it. The error message says: \"Invalid Query. Query failed (#20230622_191827_30593_mgffn): line 12:56: Cannot apply operator: bigint = varchar(4).\" \n\nHere is my original query:\n\nSELECT Account.id as \"AccountID\", Account.name, Account.accountnumber, Account.batch,  Account.additionalemailaddresses, \ncontact.firstname, contact.lastname, contact.workemail, contact.personalemail, \nInvoice.amount, Invoice.balance, Invoice.duedate, Invoice.invoicedate, Invoice.invoicenumber, \nInvoice.status, Invoice.id,\ndate_diff('day', Invoice.duedate, current_date)  as \"duedays\",\nSubscription.id as \"SubscriptionID\", Subscription.name, Subscription.status \nFROM InvoiceItem IT\nJOIN Account on IT.accountid = Account.id\nJOIN Invoice on IT.invoiceid = Invoice.id\nJOIN contact  on contact.id = Account.BillToId\nJOIN Subscription on IT.subscriptionid = Subscription.id\nWHERE (date_diff('day', invoice.duedate, current_date) = '{{Data.Workflow.a}}'\nOR date_diff('day', invoice.duedate, current_date) = 4\nOR date_diff('day', invoice.duedate, current_date) = 6\nOR date_diff('day', invoice.duedate, current_date) = 8\nOR date_diff('day', invoice.duedate, current_date) = 10) \nAND Invoice.balance>0 \nAND Invoice.status = 'Posted' \nAND Account.Batch = 'Batch1'\n\nI also want to use the input parameter a = 2. Please help me fix the query so that it works without errors.",
+ "usage": {
+  "in": 1578,
+  "out": 361
+ }
+}

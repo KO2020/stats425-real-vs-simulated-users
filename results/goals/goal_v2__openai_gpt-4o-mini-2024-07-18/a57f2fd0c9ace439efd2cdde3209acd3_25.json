@@ -1,0 +1,8 @@
+{
+ "moment_id": "a57f2fd0c9ace439efd2cdde3209acd3_25",
+ "goal": "I have a Python script that is taking data from the GTSRB dataset from https://www.kaggle.com/datasets/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign. The script gets stuck at the end after displaying the accuracy, and it is not saving the .h5 model. The relevant part of my script includes the following code for saving the model:\n\n```python\n# Save model\nmodel.save('traffif_sign_model.h5')\n```\n\nHowever, I am encountering an error that states: \"Error! c:\\users\\umair\\traffif_sign_model.h5 is not UTF-8 encoded saving disabled. see console for more details.\" I need help resolving this issue so that the model can be saved successfully.",
+ "usage": {
+  "in": 3272,
+  "out": 159
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "091486815ac8ae6669d7e568bf065539_1",
+ "goal": "I need a full GAMS code for network data envelopment analysis with sample parameter values. The code should include the following details: \n\n- A set for decision-making units (DMUs) with at least 4 DMUs.\n- A set for inputs with at least 2 inputs.\n- A set for outputs with at least 3 outputs.\n- A network structure that defines the relationships between the DMUs.\n- Sample parameter values for input quantities (x(i,j)) and output quantities (y(i,k)) for each DMU.\n- A distance measure (d(i,h,i)) between the DMUs.\n- The optimization problem should maximize an objective function (z) using linear programming (lp).\n- The output should display the efficiency score for each DMU.\n\nPlease provide the complete code with these specifications.",
+ "usage": {
+  "in": 1309,
+  "out": 163
+ }
+}

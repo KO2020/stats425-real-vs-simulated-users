@@ -1,0 +1,8 @@
+{
+ "moment_id": "ffb2dec403168f018467bde67a6bee0a_1",
+ "goal": "Fix my code so that it correctly retrieves and returns the names of the main document, quality plot, selected section, and selected model information. The code should handle cases where any of these items are not found, ensuring that the return values are properly set to \"Not found\" or null as appropriate. Specifically, I want to ensure that if `$mainDoc`, `$qualityPlot`, or `$selectedModel` are not found, the corresponding return values should be null or \"Not found\" instead of causing an error.",
+ "usage": {
+  "in": 640,
+  "out": 103
+ }
+}

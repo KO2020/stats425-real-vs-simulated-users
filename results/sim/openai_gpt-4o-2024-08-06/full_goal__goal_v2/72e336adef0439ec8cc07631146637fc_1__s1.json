@@ -1,0 +1,15 @@
+{
+ "moment_id": "72e336adef0439ec8cc07631146637fc_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I want to create a game where you shoot arrows at a target. It should run on a webpage, but that's all I've got planned so far. Can you help with that?",
+ "terminated": false,
+ "thought": "The AI needs more information about the type of game. I should provide some details about the shooting arrows game with a canvas on a webpage because that's what I need help with. However, I'll keep it minimal to see if the AI can guide me further.",
+ "current_answer": "The AI asked what kind of game I want to build.",
+ "usage": {
+  "in": 978,
+  "out": 117
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "c6c537af53bb9d0387c65688d4b04f0e_11",
+ "goal": "I need help creating a realistic smooth ragdoll script for Roblox Lua that is event-based and togglable. The ragdoll effect should be influenced by gravity, with heavier parts like the head falling faster than lighter parts. The script should listen for an event called ToggleRagdoll located in ReplicatedStorage, which activates or deactivates the ragdoll effect on a player's character. Additionally, I want to know how to trigger this toggleRagdoll function from another script by passing in the target player object. Please provide the complete code for this functionality.",
+ "usage": {
+  "in": 1930,
+  "out": 115
+ }
+}

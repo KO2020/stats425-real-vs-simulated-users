@@ -1,0 +1,8 @@
+{
+ "moment_id": "d6d76a9e98afb385f65e3e4af4c1374a_1",
+ "goal": "I need help modifying my Dart function `generateRandom` so that the `length` parameter is required, and the `seed`, `rangeStart`, and `rangeEnd` parameters have default values assigned to them: `seed` should default to 42069, `rangeStart` should default to 2, and `rangeEnd` should default to 8. The function should still generate a list of random integers based on these parameters. Here is the original function for reference:\n\n```dart\nList<int> generateRandom(int seed, int length, int rangeStart, int rangeEnd) {\n  final List<int> result = [];\n  int current = seed;\n  \n  for (int i = 0; i < length; i++) {\n    current = ((current * 0x41C64E6D) ^ current) >> 30;\n    int randomNumber = rangeStart + (current.abs() % (rangeEnd - rangeStart));\n    result.add(randomNumber);\n  }\n\n  return result;\n}\n```",
+ "usage": {
+  "in": 970,
+  "out": 208
+ }
+}

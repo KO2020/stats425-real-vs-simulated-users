@@ -1,0 +1,15 @@
+{
+ "moment_id": "b00f80cc0a82c146773a502784dcd9de_1",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I'm trying to highlight rows where a specific column, let's say column 'B', has the values 'yes', 'maybe', or 'no'. Can you help with setting this up?",
+ "terminated": false,
+ "thought": "The AI is looking for more details on my goal with conditional formatting in Excel. I should clarify what I'm trying to achieve without putting too much effort into detailing. Maybe I can mention that I'm looking to format cells based on specific values in another column.",
+ "current_answer": "The AI is asking for more details to provide the correct solution for using conditional formatting in Excel.",
+ "usage": {
+  "in": 881,
+  "out": 128
+ }
+}

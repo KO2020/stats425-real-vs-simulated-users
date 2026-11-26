@@ -1,0 +1,8 @@
+{
+ "moment_id": "64562962f3bff6e42b5a0650a454ac31_1",
+ "goal": "I need a complete Python code for an AI assistant that does not require an OpenAI API key. The assistant must use an SQLite database to store data, access my webcam and audio, and have a learning capability to store information in the database so it doesn't need to use the internet. It should be able to find what it needs through my computer's documents, PDFs, and videos, and have access to all my computer's resources. Please include all necessary imports, database setup, and functions for audio input, webcam capture, and file searching.",
+ "usage": {
+  "in": 1500,
+  "out": 109
+ }
+}

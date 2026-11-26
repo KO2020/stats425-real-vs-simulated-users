@@ -1,0 +1,15 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "It seems like the generated resume content doesn't reflect my actual roles and accomplishments. Can you focus on specific job titles, companies, and detailed achievements from my LinkedIn profile to ensure alignment? If you have questions or need specifics, let me know.",
+ "terminated": false,
+ "thought": "The AI seems to be generating the resume content based on general job descriptions rather than the specific information in my LinkedIn profile. I need to guide the AI to focus more closely on the specific roles and accomplishments from the LinkedIn profile. It's important to clarify that I expect the resume to reflect those elements accurately.",
+ "current_answer": "The AI has generated an updated ATS optimized resume adapting the applicant's LinkedIn profile, but it still doesn't accurately match the experience details from the LinkedIn profile.",
+ "usage": {
+  "in": 2803,
+  "out": 165
+ }
+}

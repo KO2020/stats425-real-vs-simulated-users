@@ -1,0 +1,15 @@
+{
+ "moment_id": "27ba3e038f173024c34115c9750711bb_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Uh, let's do something with vampires and werewolves. Maybe they're fighting or something. Can you start it, and I'll add to it later?",
+ "terminated": false,
+ "thought": "The AI is ready to help with a story, but I haven't been specific about what kind of story I want. I'll respond with a vague or broad idea to see if it can come up with something interesting or prompt me further.",
+ "current_answer": "The AI is asking what kind of story you would like to create.",
+ "usage": {
+  "in": 1757,
+  "out": 107
+ }
+}

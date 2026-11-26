@@ -1,0 +1,8 @@
+{
+ "moment_id": "61ceb11bf50041a5df7ca0e8db4c2c23_7",
+ "goal": "I need help writing a Python script that retrieves event details from my Google Calendar and enters them into my web application \"valant\". The script should extract the name, start time, and end time of the events. I want to follow these steps: \n\n1. Set up a project in Google Cloud Console with access to the Google Calendar API.\n2. Install the required Python libraries to connect to the Google Calendar and \"valant\" API.\n3. Build the Python script that retrieves the event details from the Google Calendar API and sends them to the \"valant\" API to create events.\n4. Provide instructions on how to run the script.\n\nPlease include any necessary code snippets and detailed instructions for each step.",
+ "usage": {
+  "in": 1306,
+  "out": 143
+ }
+}

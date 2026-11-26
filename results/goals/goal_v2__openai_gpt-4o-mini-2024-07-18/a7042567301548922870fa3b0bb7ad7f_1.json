@@ -1,0 +1,8 @@
+{
+ "moment_id": "a7042567301548922870fa3b0bb7ad7f_1",
+ "goal": "I need help designing the functions for my open-world platformer game about a character named \"Scroggy,\" a female dog who is lost in unknown territory and must get back to her family. I want to create satisfying game physics for different modes of traversal, implement AI and dialogue systems for other characters that drive the story and offer help, and include memorable music for each level. I have experience as a self-taught music producer, creative writer, entry-level 3D low poly modeler, and amateur level designer, but I have little experience with coding and struggle with the proper code implementation needed for character interactions. Please guide me through the process of designing each function my game needs and provide recommendations based on my skills and experience.",
+ "usage": {
+  "in": 1212,
+  "out": 147
+ }
+}

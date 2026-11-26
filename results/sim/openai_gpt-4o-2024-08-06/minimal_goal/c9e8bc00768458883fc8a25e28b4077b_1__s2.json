@@ -1,0 +1,15 @@
+{
+ "moment_id": "c9e8bc00768458883fc8a25e28b4077b_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I haven't finished the whole book yet, but I plan to cover topics like fitness routines, mental toughness, and nutrition. Maybe you can help with an index based on these areas?",
+ "terminated": false,
+ "thought": "The AI is asking for more details about the book. I haven't provided a table of contents or an outline yet, which seems necessary for creating an index. I want to resolve this quickly without spending too much time outlining everything, and I'm not entirely sure what specifics are needed for an index.",
+ "current_answer": "The AI cannot provide an index without more information about the book's contents.",
+ "usage": {
+  "in": 897,
+  "out": 127
+ }
+}

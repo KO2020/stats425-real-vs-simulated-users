@@ -1,0 +1,15 @@
+{
+ "moment_id": "4d224d1d5f355ce4d01201c690ef5bd4_1",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, sorry about that. Let's say I have 'let's catch up later' and I want it to sound more professional. How would you change that?",
+ "terminated": false,
+ "thought": "I haven't provided the words yet because I want to see how the AI handles vague requests. However, I need to give it something to work with so it can proceed. I'll provide a small example to keep the effort minimal and see how the AI responds.",
+ "current_answer": "The AI is requesting more information, specifically the words or phrases that need to be made more professional.",
+ "usage": {
+  "in": 859,
+  "out": 125
+ }
+}

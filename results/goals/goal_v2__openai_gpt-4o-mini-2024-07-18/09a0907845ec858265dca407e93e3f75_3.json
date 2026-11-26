@@ -1,0 +1,8 @@
+{
+ "moment_id": "09a0907845ec858265dca407e93e3f75_3",
+ "goal": "I need help writing a SQL query to calculate the average movie length and count the number of movies in each genre. Please return the genre title, average time, and number of movies for each genre. I also need to know the structure of the \"genre\" and \"movie\" tables, including their column names and any relevant data.",
+ "usage": {
+  "in": 1076,
+  "out": 67
+ }
+}

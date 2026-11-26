@@ -1,0 +1,15 @@
+{
+ "moment_id": "48da4a8d69fa57067fc8dc195083f02e_3",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm thinking something about adventure or maybe a mysterious theme. Can you do that?",
+ "terminated": false,
+ "thought": "I need to give a bit more direction on the type of song I want, but not too much detail. I might go with a theme that interests me instead of a specific mood or type. This way, the AI can still contribute creatively.",
+ "current_answer": "The AI is asking what kind of song I would like.",
+ "usage": {
+  "in": 875,
+  "out": 99
+ }
+}

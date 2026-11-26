@@ -1,0 +1,15 @@
+{
+ "moment_id": "a098a246666ebbe83970167a6e326e89_1",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I have a dataset with sales figures. Can you help me aggregate this data somehow?",
+ "terminated": false,
+ "thought": "I need to provide some specifics about the data I am working with, but I want to keep it vague initially. I should mention the type of data I have without going into too much detail so the AI can guide me further.",
+ "current_answer": "The AI is asking for more details about the type or nature of the aggregation you wish to perform.",
+ "usage": {
+  "in": 877,
+  "out": 105
+ }
+}

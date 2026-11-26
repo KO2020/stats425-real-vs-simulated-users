@@ -1,0 +1,15 @@
+{
+ "moment_id": "7c00c2444a89865c03f9eeb936670482_3",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm thinking maybe a short story or an article. Can you do something like that?",
+ "terminated": false,
+ "thought": "I should provide a bit more information, but keep it vague. Maybe I'll ask for something simple like a short story or an article, but won't give too many details yet.",
+ "current_answer": "The AI is offering to create some written content but needs more details on what type of content is required.",
+ "usage": {
+  "in": 867,
+  "out": 91
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "a8717cead46fe618bc43a5e354d755d3_3",
+ "goal": "I need help decoding the hexadecimal string \"05bea1fa3d8acb98c9d7794dbe2f8c4229e3d950d589fe73549fec7133b88a6c7a\" into a valid internet link. It seems like it might represent a link, but I'm not sure how to convert it properly.",
+ "usage": {
+  "in": 697,
+  "out": 76
+ }
+}

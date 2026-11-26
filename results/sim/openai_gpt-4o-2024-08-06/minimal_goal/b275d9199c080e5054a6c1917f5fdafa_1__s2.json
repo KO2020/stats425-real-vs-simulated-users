@@ -1,0 +1,15 @@
+{
+ "moment_id": "b275d9199c080e5054a6c1917f5fdafa_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, right! Sorry about that. Here's the text: 'The company's revenue increased last year.' Could you expand on that for me?",
+ "terminated": false,
+ "thought": "The AI has asked for the text that I want expanded, but I haven't provided it yet. I should send the text that needs expanding so the AI can proceed with the task.",
+ "current_answer": "The AI is asking for the text that needs to be expanded.",
+ "usage": {
+  "in": 856,
+  "out": 95
+ }
+}

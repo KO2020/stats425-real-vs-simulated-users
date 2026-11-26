@@ -1,0 +1,8 @@
+{
+ "moment_id": "747ec249c312f7f3271168da12bef00f_1",
+ "goal": "I need help refactoring my Java code to squash all white spaces in a string. The original code I have is `Pattern.compile(\"\\\\S+\").matcher(str).replaceAll(\" \");`. Please provide the refactored version that replaces all occurrences of consecutive whitespace characters with a single whitespace character.",
+ "usage": {
+  "in": 646,
+  "out": 59
+ }
+}

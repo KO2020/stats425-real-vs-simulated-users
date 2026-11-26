@@ -1,0 +1,15 @@
+{
+ "moment_id": "de63fd24f986aadd074d711a932e7f78_1",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I was thinking of a park in the evening. As for their appearance, maybe one is tall with dark hair and the other has a bright smile and curly hair. Does that work?",
+ "terminated": false,
+ "thought": "I need to provide a bit more information so the AI can start creating the story. However, I'll keep it general so I don't have to put much effort into details.",
+ "current_answer": "The AI has asked for details about the public place and the physical attributes of the strangers involved in the romantic encounter.",
+ "usage": {
+  "in": 1603,
+  "out": 116
+ }
+}

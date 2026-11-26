@@ -1,0 +1,15 @@
+{
+ "moment_id": "f015085e74f0ce1e6e7e77637629bda6_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Sure, here's my original work experience text: \nOffice administrator | Wise Earth Property Group | Jan. 2022-Jun. 2022 \n• Responsible for answering customer rental questions.\n• Managing and maintaining customer information in system\n• Editing and updating advertisements for sale and rental properties on platforms \n• Answering phone calls and assisting in office daily affairs",
+ "terminated": false,
+ "thought": "I need to show the AI the text I want help with. I can see the text in the prompt, so I should paste that for the AI to work on.",
+ "current_answer": "The AI is asking to provide the work experience text that needs rewriting.",
+ "usage": {
+  "in": 1215,
+  "out": 145
+ }
+}

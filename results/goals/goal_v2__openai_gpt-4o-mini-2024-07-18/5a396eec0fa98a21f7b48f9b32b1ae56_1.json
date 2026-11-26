@@ -1,0 +1,8 @@
+{
+ "moment_id": "5a396eec0fa98a21f7b48f9b32b1ae56_1",
+ "goal": "用python 随机生成一个列表，plot the histogram (add a vertical line to the plot to show where the mean is) [并且给定一个dataframe]。",
+ "usage": {
+  "in": 702,
+  "out": 37
+ }
+}

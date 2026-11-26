@@ -1,0 +1,15 @@
+{
+ "moment_id": "bb048f0e4bc8e4a704ee3cc227aee3c5_3",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I need to find the document first. Are there any common things people usually specify for proofreading, like certain style guides or anything?",
+ "terminated": false,
+ "thought": "The AI is ready to start the proofreading task but needs the document and any specific requirements I have. I need to provide a document, but I'm not sure if I have any specific requirements for now. I should mention that I'll send it soon and maybe ask if there are any common things that I can specify for such tasks.",
+ "current_answer": "The AI has asked for the document that needs to be proofread and any specific requirements.",
+ "usage": {
+  "in": 888,
+  "out": 127
+ }
+}

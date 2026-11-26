@@ -1,0 +1,8 @@
+{
+ "moment_id": "bb62ca436c2de0541399ed89ea9a09ed_5",
+ "goal": "I want to send an email to the customer asking if they are satisfied with the service they received. I would like to mention that they may receive a survey to provide feedback, and I want to encourage them to email my manager with their feedback. Please include a polite and professional tone in the email.",
+ "usage": {
+  "in": 1027,
+  "out": 60
+ }
+}

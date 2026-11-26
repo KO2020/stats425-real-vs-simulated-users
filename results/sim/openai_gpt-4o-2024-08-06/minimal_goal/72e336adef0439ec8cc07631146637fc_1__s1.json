@@ -1,0 +1,15 @@
+{
+ "moment_id": "72e336adef0439ec8cc07631146637fc_1",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Hmm, maybe a simple puzzle game? I'm not sure how it works though.",
+ "terminated": false,
+ "thought": "I should give a basic idea of what type of game I'm interested in to help the AI get started. I don't want to go into too much detail yet, maybe just mention a simple genre or concept.",
+ "current_answer": "The AI is asking what kind of game I want to build.",
+ "usage": {
+  "in": 858,
+  "out": 92
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "e49b4a7535da9db6cd6b3b73f3bfe255_11",
+ "goal": "Complete the paragraph: How many white married couples are there in the U.S.? I want to know the most recent statistics available, including the percentage of non-Hispanic white individuals among married couples.",
+ "usage": {
+  "in": 997,
+  "out": 40
+ }
+}

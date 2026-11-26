@@ -1,0 +1,15 @@
+{
+ "moment_id": "0c58d37ee03b1adf77c40ead6ab6df4c_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I think a dystopian world in the future sounds interesting. Let's go with that setting.",
+ "terminated": false,
+ "thought": "The AI has provided setting options, which I need to choose from. I should decide on one to help move the story creation process forward. I'm leaning towards a dystopian world because those settings tend to be intriguing with lots of societal issues to explore.",
+ "current_answer": "The AI is asking about the setting options for the science fiction story.",
+ "usage": {
+  "in": 921,
+  "out": 100
+ }
+}

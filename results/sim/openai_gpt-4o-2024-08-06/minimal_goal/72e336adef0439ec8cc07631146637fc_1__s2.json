@@ -1,0 +1,15 @@
+{
+ "moment_id": "72e336adef0439ec8cc07631146637fc_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I'm not sure what kind of game. Can you give me some examples of simple games we could make?",
+ "terminated": false,
+ "thought": "I need to decide on a type of game. I should ask about different game types to get some ideas. I'm not sure if I want a board game, puzzle, or maybe something else. Asking for options might help clarify what I'm looking for.",
+ "current_answer": "The AI is asking what type of simple game I would like to build.",
+ "usage": {
+  "in": 858,
+  "out": 108
+ }
+}

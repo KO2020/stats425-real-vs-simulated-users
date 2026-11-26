@@ -1,0 +1,15 @@
+{
+ "moment_id": "27ba3e038f173024c34115c9750711bb_5",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Let's go with a fantasy adventure. Can we start with a mysterious ancient forest?",
+ "terminated": false,
+ "thought": "The AI wants to know more about the kind of story I want to create. I should give a little information without being too specific so that it can guide me through the process. I can mention a preference to maybe take this towards a fantasy or adventure theme.",
+ "current_answer": "The AI has asked what kind of story I would like to create.",
+ "usage": {
+  "in": 1654,
+  "out": 100
+ }
+}

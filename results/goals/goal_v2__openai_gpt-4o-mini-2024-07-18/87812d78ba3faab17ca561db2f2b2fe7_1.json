@@ -1,0 +1,8 @@
+{
+ "moment_id": "87812d78ba3faab17ca561db2f2b2fe7_1",
+ "goal": "I need help resolving the error \"com.android.tools.r8.errors.a:Attribute Signature requires InnerClasses attribute. Check -keepattributes directive\" in my Android Studio project. Please provide guidance on how to fix this issue, including any necessary changes to my Proguard rules in the build.gradle file. Specifically, I want to know how to add the `InnerClasses` attribute in my Proguard rules and ensure that all required attributes are correctly defined. If there are any additional steps I should take regarding third-party libraries or temporarily disabling Proguard, please include those as well.",
+ "usage": {
+  "in": 848,
+  "out": 114
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "926869fa63ae6d630e2fdf6143f73fd7_1",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Her name is Alya, and she shares a lot of personal growth stories and practical IT tips. She stands out because she's very relatable and mixes tech insights with everyday life challenges. Mostly she posts articles and short videos.",
+ "terminated": false,
+ "thought": "The AI is asking for more information to personalize the post. I'll give a bit of an answer, but not too detailed, to see what the AI does with it and if it asks for more.",
+ "current_answer": "The AI asked for the blogger's name, unique aspects of her lifestyle, content types, and what sets her apart from others in the niche.",
+ "usage": {
+  "in": 1343,
+  "out": 131
+ }
+}

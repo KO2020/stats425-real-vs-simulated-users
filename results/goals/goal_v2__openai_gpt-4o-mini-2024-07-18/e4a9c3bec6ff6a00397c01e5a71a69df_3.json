@@ -1,0 +1,8 @@
+{
+ "moment_id": "e4a9c3bec6ff6a00397c01e5a71a69df_3",
+ "goal": "I need help writing a data entry app for production batches using Python and Kivy. The app should allow me to input different measurements about various production batches. I want to be able to click on a specific batch ID icon, open its form, fill in the measurements I've taken so far, close it, and then open a different batch ID to do the same, repeating this process until all measurements have been taken over several days. The working conditions are extremely wet, dirty, and fast, so I need something quick and accessible on my phone. Please provide example code to help me get started with this app.",
+ "usage": {
+  "in": 1060,
+  "out": 122
+ }
+}

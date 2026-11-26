@@ -1,0 +1,8 @@
+{
+ "moment_id": "f1ee9d4f421a2aed439b7f040d8a9c5c_1",
+ "goal": "I need help choosing a method in JavaScript that will return a single value from an array. I have an array of cities: `const cities = ['Orlando', 'Dubai', 'Edinburgh', 'Chennai', 'Accra', 'Denver', 'Eskisehir', 'Medellin', 'Yokohama'];`. I want to know which method I should use to achieve this, and I would like examples of how to use it.",
+ "usage": {
+  "in": 998,
+  "out": 93
+ }
+}

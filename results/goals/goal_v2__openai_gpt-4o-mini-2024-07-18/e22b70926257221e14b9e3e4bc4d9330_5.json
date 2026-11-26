@@ -1,0 +1,8 @@
+{
+ "moment_id": "e22b70926257221e14b9e3e4bc4d9330_5",
+ "goal": "I need you to extract the key elements from the \"Background\" section of the document at this link: https://www.dropbox.com/scl/fi/pljezchd45n1x537jujrn/Unemployment-Insurance-Inception-Report-with-track-changes.docx?dl=0&rlkey=3wz119th7o4f7uqcvxijwrep8. After extracting the key elements, please create a slide summarizing those points. Make sure to include important details such as the unemployment rate in Bangladesh, the government's goals regarding the Unemployment Insurance (UI) system, and any initiatives currently in place to support unemployed workers. Additionally, use icons, graphs, or relevant images to make the slide visually appealing.",
+ "usage": {
+  "in": 1609,
+  "out": 154
+ }
+}

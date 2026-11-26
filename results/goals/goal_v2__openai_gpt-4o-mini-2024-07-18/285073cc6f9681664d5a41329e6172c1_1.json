@@ -1,0 +1,8 @@
+{
+ "moment_id": "285073cc6f9681664d5a41329e6172c1_1",
+ "goal": "Write me a Scala file for a musical temperament that has 14 tones separated by just intervals. The temperament should define a base frequency and include the specific ratios for each tone in just intervals, as well as the tuning of each tone in cents relative to the base frequency.",
+ "usage": {
+  "in": 752,
+  "out": 54
+ }
+}

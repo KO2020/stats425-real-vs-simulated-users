@@ -1,0 +1,8 @@
+{
+ "moment_id": "1c373dbef747933a5576b1e0fae0ac98_5",
+ "goal": "I need help with my backward elimination code. I have the following functions:\n\n```python\ndef train_model(variables):\n    model = LinearRegression()\n    model.fit(train_X[variables], train_y)\n    return model\n\ndef score_model(model, variables):\n    return AIC_score(train_y, model.predict(train_X[variables]), model)\n```\n\nI want to run the `backward_elimination` function created by the author and shown in Ch06, but I'm missing one line of code to do that. I need you to provide the correct line of code to call the `backward_elimination` function and save the best subset of variables in `best_variables`. The line should also include the necessary parameters for the function. \n\nFinally, I want to print the best subset with the line:\n\n```python\nprint(\"Best Subset:\", best_variables)\n``` \n\nPlease make sure the line of code you provide is correct.",
+ "usage": {
+  "in": 774,
+  "out": 188
+ }
+}

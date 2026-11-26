@@ -1,0 +1,8 @@
+{
+ "moment_id": "4f64e6539930ef0f48dfc92e2fc7d4e6_7",
+ "goal": "I need help completing my Python code for partitioning data into training (60%) and validation (40%) sets for a regression model. Here are the details:\n\n1. I have a list of predictors: `predictors = ['CRIM', 'ZN', 'INDUS', 'CHAS', 'NOX', 'RM', 'AGE', 'DIS', 'RAD', 'TAX', 'PTRATIO', 'LSTAT']`\n2. The outcome variable is: `outcome = 'MEDV'`\n\nI need to fill in the missing lines of code for the following tasks:\n\n- Create a dataframe called `X` with the columns in the `predictors` list and ensure to turn text columns (categorical) into dummy variable columns. [MISSING 1 line of code]\n- Create a dataframe (technically a Series) called `y` containing the outcome column. [MISSING 1 line of code]\n- Split the data into 40/60 validation and training datasets with a random state of 1. [MISSING 1 line of code]\n\nAfter that, I want to fit the regression model `y` on `X` and print the intercept, predictor column names, and coefficients. I also need to print performance measures for both the training and validation sets.\n\nPlease provide the missing lines of code to complete these tasks.",
+ "usage": {
+  "in": 2445,
+  "out": 276
+ }
+}

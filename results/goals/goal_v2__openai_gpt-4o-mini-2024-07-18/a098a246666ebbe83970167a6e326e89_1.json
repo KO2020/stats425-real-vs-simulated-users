@@ -1,0 +1,8 @@
+{
+ "moment_id": "a098a246666ebbe83970167a6e326e89_1",
+ "goal": "I need help analyzing the data from an online course test. I have data for each participant that includes their ID, name, total points, result (Passed or Failed), date, and duration. I also have data for each question that includes points and duration. I want to perform aggregations based on the test as a whole, not on individual participants. Specifically, I want to calculate the following:\n\n1. Average points scored by all participants in the test.\n2. Pass rate based on unique participants, since I have 61 unique participants but 84 attempts. I want to calculate the pass rate using the number of unique participants who passed the test.\n3. Distribution of points scored by participants.\n4. Average duration of the test taken by all participants.\n5. Average duration spent on each question.\n\nPlease provide guidance on how to perform these calculations.",
+ "usage": {
+  "in": 955,
+  "out": 171
+ }
+}

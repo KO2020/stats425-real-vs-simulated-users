@@ -17,3 +17,4 @@ setuptools==84.2.1
 # imported by collabllm.reward (MR, step 6)
 torch==2.15.0
 transformers==5.22.2
+matplotlib==3.11.2

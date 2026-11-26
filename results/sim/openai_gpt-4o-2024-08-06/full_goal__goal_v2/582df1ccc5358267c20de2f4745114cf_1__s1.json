@@ -1,0 +1,15 @@
+{
+ "moment_id": "582df1ccc5358267c20de2f4745114cf_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, sorry about that! Here's the text for editing: To whom it may concern, regarding my immunization form and Tdap vaccine, I asked the vaccination center. They referred me to my physician because I showed allergy symptoms after the Td shot. My doctor banned me from giving the Tdap shot. I attached her letter to this email. Please let me know if I have to do anything more. Best regards.",
+ "terminated": false,
+ "thought": "I realize the AI needs the text to perform the editing task I've asked for. I should share the original text for the document editing I want. I don't need to spend too much effort explaining, just provide the text directly.",
+ "current_answer": "The AI has asked for the original text to edit but I didn't provide it yet.",
+ "usage": {
+  "in": 938,
+  "out": 168
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "27ba3e038f173024c34115c9750711bb_5",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Hmm, let's go with something supernatural...maybe a vampire and a werewolf? But I want it to have a funny twist. How do we start?",
+ "terminated": false,
+ "thought": "The AI wants to know more about the kind of story I'm interested in creating. I need to give it some direction but not too much detail at once to keep my effort minimal. Since I have an idea about a vampire and werewolf story, I could mention that as the theme.",
+ "current_answer": "AI is ready to help create a story, seeking more details on what kind of story the user wants to create.",
+ "usage": {
+  "in": 1757,
+  "out": 129
+ }
+}

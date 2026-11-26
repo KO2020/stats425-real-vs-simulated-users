@@ -1,0 +1,15 @@
+{
+ "moment_id": "a098a246666ebbe83970167a6e326e89_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Sure, I'm analyzing data from a test. It includes info like ID, name, points, result, date, and duration for participants, as well as details about each question. I want to perform some calculations for the test overall, but I'm not sure where to start.",
+ "terminated": false,
+ "thought": "I should provide a bit more detail about what I need help with, but not go too deep into specifics initially. Maybe I'll mention that I want to analyze overall test data, so the AI knows where to start.",
+ "current_answer": "The AI has asked for more context on the aggregation task you wish to perform.",
+ "usage": {
+  "in": 1040,
+  "out": 136
+ }
+}

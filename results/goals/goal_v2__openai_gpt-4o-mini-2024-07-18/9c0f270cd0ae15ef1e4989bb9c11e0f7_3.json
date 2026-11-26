@@ -1,0 +1,8 @@
+{
+ "moment_id": "9c0f270cd0ae15ef1e4989bb9c11e0f7_3",
+ "goal": "Turn the description of our new program into Python code. The program should reflect the following issues: it has poor naming conventions, bad grammar and spelling, is confusing to use, includes hidden secret code, allows changing, backing up, or removing variables, has numerous errors, and runs indefinitely without purpose. The version of the program is 1.93848.",
+ "usage": {
+  "in": 712,
+  "out": 72
+ }
+}

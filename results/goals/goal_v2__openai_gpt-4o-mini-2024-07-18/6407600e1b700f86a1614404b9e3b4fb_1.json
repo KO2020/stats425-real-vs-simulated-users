@@ -1,0 +1,8 @@
+{
+ "moment_id": "6407600e1b700f86a1614404b9e3b4fb_1",
+ "goal": "I need you to interpret beautifully the following statistical information from Table 2, titled \"Sufficiency of Information\": \n\nMean: 75.000  \nStandard Deviation: 35.355  \nSkewness: 01.414  \nKurtosis: 01.500  \n\nPlease provide a detailed interpretation of these values and what they suggest about the sufficiency of information.",
+ "usage": {
+  "in": 622,
+  "out": 77
+ }
+}

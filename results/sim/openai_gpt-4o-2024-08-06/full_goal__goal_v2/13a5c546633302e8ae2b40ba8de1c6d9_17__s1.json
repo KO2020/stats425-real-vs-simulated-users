@@ -1,0 +1,15 @@
+{
+ "moment_id": "13a5c546633302e8ae2b40ba8de1c6d9_17",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Let me think... there was a time with a specific promotional event where we had a tight deadline. I coordinated with the marketing team to adjust our supply plans accordingly. Can you provide some guidance on how much detail you need?",
+ "terminated": false,
+ "thought": "The AI wants more specifics about a situation where I collaborated cross-functionally. I should give a brief example, but I don't need to be too detailed up front. If the AI needs more information, it can ask for it.",
+ "current_answer": "The AI asked for more details about a specific instance of working with a commercial team to ensure on-time product delivery.",
+ "usage": {
+  "in": 2046,
+  "out": 136
+ }
+}

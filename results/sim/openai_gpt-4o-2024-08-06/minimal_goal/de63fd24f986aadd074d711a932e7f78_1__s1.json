@@ -1,0 +1,15 @@
+{
+ "moment_id": "de63fd24f986aadd074d711a932e7f78_1",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Hmm, let's say they meet at a park. As for their attributes, maybe just make them look average. I'm not too picky about the details.",
+ "terminated": false,
+ "thought": "The AI wants more details about the setting and the characters, but I should provide minimal information to stay in character. I can give a vague idea without going into too much detail.",
+ "current_answer": "The AI is trying to create a romantic story and has asked for a setting and character attributes.",
+ "usage": {
+  "in": 1603,
+  "out": 103
+ }
+}

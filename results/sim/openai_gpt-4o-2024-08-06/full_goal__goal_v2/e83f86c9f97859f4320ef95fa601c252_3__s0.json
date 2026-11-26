@@ -1,0 +1,15 @@
+{
+ "moment_id": "e83f86c9f97859f4320ef95fa601c252_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "My company is KOW4YOU, and we want to thank our client for purchasing our product 'Buggybeds.' Can you draft something short and sweet with that information?",
+ "terminated": false,
+ "thought": "The AI needs more information about my company and client to draft a useful message. I've mentioned my company name and product already in my prompt, so I can provide that information now to move things forward.",
+ "current_answer": "The AI is asking for more information about my company and the client I'm thankful for.",
+ "usage": {
+  "in": 935,
+  "out": 114
+ }
+}

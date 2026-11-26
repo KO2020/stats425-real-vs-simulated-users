@@ -1,0 +1,15 @@
+{
+ "moment_id": "f015085e74f0ce1e6e7e77637629bda6_5",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, right! Let me think... So, I worked as a retail assistant for 3 years, where I managed inventory, assisted customers, and collaborated with team members. Maybe use that as a starting point?",
+ "terminated": false,
+ "thought": "I need to give an example of the work experience I want rephrased. The AI won't be able to help until I provide that information. Since I want to keep my effort minimal, I should mention only a few essential details. I might misspell or be vague to see if the AI can fill in some gaps.",
+ "current_answer": "The AI has asked for the work experience details that need rewriting.",
+ "usage": {
+  "in": 1209,
+  "out": 143
+ }
+}

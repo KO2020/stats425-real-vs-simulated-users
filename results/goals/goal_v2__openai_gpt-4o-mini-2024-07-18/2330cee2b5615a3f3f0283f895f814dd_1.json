@@ -1,0 +1,8 @@
+{
+ "moment_id": "2330cee2b5615a3f3f0283f895f814dd_1",
+ "goal": "I need help generating a VS Code extension that allows me to select code in VS Code and shows what possible errors it has. The extension should use an API to detect errors in the selected code and display them as error messages. Please provide me with example code for this extension, including how to get the selected code from the active text editor and how to send it to the error detection API.",
+ "usage": {
+  "in": 1086,
+  "out": 78
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "fe992f135db8e99d6114cd7f15f9cda3_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Sure, here’s my current query. Could you look into it and optimize for performance? It's using Greenplum, and here it is:",
+ "terminated": false,
+ "thought": "I need the AI to see the specific SQL query I have been working on so it can help optimize it. The AI asked for the SQL query, so it's reasonable to provide it now. I should share the query but keep the details brief.",
+ "current_answer": "The AI is requesting to see the SQL query that you would like optimized.",
+ "usage": {
+  "in": 1247,
+  "out": 115
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "4b17c5a9df88107c3c2b4fd5fca9b054_5",
+ "goal": "I need a script that uses Restic to back up my computer to the cloud. I am too tired to write it myself. Please make sure the script is suitable for my operating system and specify which cloud provider to use.",
+ "usage": {
+  "in": 711,
+  "out": 45
+ }
+}

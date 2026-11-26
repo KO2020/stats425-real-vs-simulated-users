@@ -1,0 +1,15 @@
+{
+ "moment_id": "cdc83aadb7596bc4a4ce2280142549da_3",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm thinking of a rogue character. Maybe something mysterious with a troubled past? Not sure beyond that. What do you suggest?",
+ "terminated": false,
+ "thought": "I need to provide some basic details about my character to help the AI start creating a backstory. I should give a vague description or ask some clarifying questions to avoid putting in too much effort.",
+ "current_answer": "The AI is asking for more details about the type of character you want to create and any specific ideas you have for their backstory.",
+ "usage": {
+  "in": 890,
+  "out": 114
+ }
+}

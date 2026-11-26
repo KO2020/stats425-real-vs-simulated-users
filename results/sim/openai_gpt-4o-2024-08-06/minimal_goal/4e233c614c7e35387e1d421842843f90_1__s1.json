@@ -1,0 +1,15 @@
+{
+ "moment_id": "4e233c614c7e35387e1d421842843f90_1",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "It's about a work matter. I got a request from a colleague and need to respond. Can you help with that?",
+ "terminated": false,
+ "thought": "I need to provide more context about the letter, but I'll keep it brief since I'm trying to put in minimal effort. Maybe just mention what the letter is about generally, like if it's for work or personal reasons.",
+ "current_answer": "The AI has asked for more details about the letter in order to help craft a response.",
+ "usage": {
+  "in": 882,
+  "out": 107
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "45202cc4673acdf693e0dd0c1fce56ae_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I have the job offer document, but can you tell me what kind of edits you usually suggest for job offers?",
+ "terminated": false,
+ "thought": "The AI needs to see the job offer document before it can help with the editing. I should provide a vague description of the document or indicate I will share it. I'm trying to keep my effort minimal, so I'll mention that I can access it but won't share details right now.",
+ "current_answer": "The AI is asking for the document of the job offer to proceed with editing.",
+ "usage": {
+  "in": 872,
+  "out": 117
+ }
+}

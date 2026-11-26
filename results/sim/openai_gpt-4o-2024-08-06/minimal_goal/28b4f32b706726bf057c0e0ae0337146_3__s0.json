@@ -1,0 +1,15 @@
+{
+ "moment_id": "28b4f32b706726bf057c0e0ae0337146_3",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, I actually just have some bullet points from my last role. I can share them if that helps. What kind of things should I focus on to improve them?",
+ "terminated": false,
+ "thought": "The AI is asking for my resume to provide detailed suggestions, but I haven't given it yet. I should mention if there's any part of my resume that I specifically want feedback on or if there are any sections I haven’t drafted yet. I'll also keep my response brief as I'm trying to minimize effort.",
+ "current_answer": "The AI has asked for a copy of the resume to provide specific feedback on the bullet points.",
+ "usage": {
+  "in": 1297,
+  "out": 131
+ }
+}

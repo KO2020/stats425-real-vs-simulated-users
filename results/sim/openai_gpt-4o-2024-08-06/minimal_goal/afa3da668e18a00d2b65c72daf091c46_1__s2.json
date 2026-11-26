@@ -1,0 +1,15 @@
+{
+ "moment_id": "afa3da668e18a00d2b65c72daf091c46_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm thinking of something about nature or maybe something inspirational. Not too long though. Could you help with that?",
+ "terminated": false,
+ "thought": "I need help writing a passage, but I haven't yet told the AI what it should be about. I should provide a broad topic or some general ideas so it can assist me effectively. I don't want to put too much effort into this, so I'll keep it vague.",
+ "current_answer": "The AI has asked for more details about the passage topic.",
+ "usage": {
+  "in": 875,
+  "out": 110
+ }
+}

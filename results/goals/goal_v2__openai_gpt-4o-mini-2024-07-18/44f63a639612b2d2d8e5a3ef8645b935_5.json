@@ -1,0 +1,8 @@
+{
+ "moment_id": "44f63a639612b2d2d8e5a3ef8645b935_5",
+ "goal": "I need help creating a program about how to create an intelligent AI using Python. Please provide me with a simple example code that demonstrates the basic steps involved in building a machine learning model, including loading a dataset, splitting it into training and testing sets, creating a model, fitting it on the training data, making predictions, and calculating the model's accuracy.",
+ "usage": {
+  "in": 1089,
+  "out": 71
+ }
+}

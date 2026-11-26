@@ -1,0 +1,8 @@
+{
+ "moment_id": "b275d9199c080e5054a6c1917f5fdafa_1",
+ "goal": "I need an explanation of why optimizing the cost at every stage of the Software Development Lifecycle (SDLC) is the best way to cut Cloud Infrastructure costs. Please include reasons such as identifying inefficiencies early, evaluating Cloud Infrastructure requirements, improving financial forecasting and budget management, and how this approach helps in maximizing return on investment in cloud technologies.",
+ "usage": {
+  "in": 775,
+  "out": 67
+ }
+}

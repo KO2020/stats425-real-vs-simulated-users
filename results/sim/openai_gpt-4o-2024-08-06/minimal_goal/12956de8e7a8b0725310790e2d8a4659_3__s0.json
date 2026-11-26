@@ -1,0 +1,15 @@
+{
+ "moment_id": "12956de8e7a8b0725310790e2d8a4659_3",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I don't have my resume on hand right now. Can you suggest some key points or sections I should include for a manufacturing and process engineer resume?",
+ "terminated": false,
+ "thought": "I need to send a resume for the AI to review, but I don't want to provide too many details just yet. I should consider sending only some general information about my experience.",
+ "current_answer": "The AI is offering to review my current resume to make improvements.",
+ "usage": {
+  "in": 905,
+  "out": 96
+ }
+}

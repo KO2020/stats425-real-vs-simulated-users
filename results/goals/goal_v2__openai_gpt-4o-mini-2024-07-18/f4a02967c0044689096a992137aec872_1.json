@@ -1,0 +1,8 @@
+{
+ "moment_id": "f4a02967c0044689096a992137aec872_1",
+ "goal": "I need help drafting an email to inquire about the requirements and procedure for providing supervision for MSc students. Here’s what I have so far:\n\nDear Ben,\n\nHello.\n\nI attended the info day this past Saturday and met with some MSc students. During our conversation, I learned that they’re reaching the final phase of finding a supervisor for their final year project. That got me thinking, could I potentially provide supervision for MSc students? I was wondering if you could provide me with information on the requirements and procedure for this role.\n\nI appreciate any guidance you can provide on this matter.\n\nBest regards,  \n<PRESIDIO_ANONYMIZED_PERSON>\n\nAlso, I would like a suitable title for this email.",
+ "usage": {
+  "in": 706,
+  "out": 141
+ }
+}

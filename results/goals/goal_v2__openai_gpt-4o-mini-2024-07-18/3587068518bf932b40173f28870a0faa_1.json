@@ -1,0 +1,8 @@
+{
+ "moment_id": "3587068518bf932b40173f28870a0faa_1",
+ "goal": "I need help improving the flow of my email. Here is the text I want to enhance:\n\n\"I hope this email finds you well. My name is <PRESIDIO_ANONYMIZED_PERSON>, and I am the recently appointed Regional Hospital Manager for Kedrion Biopharma. I have been following the recent e-mail chain regarding pricing around Kedrab for the Rochester Regional Hospital system. I would love to have the opportunity to speak with you about the information that has been shared with you, to ensure that your facility is able to access the best pricing. We appreciate the opportunity to partner with the Rochester Regional Health system.\n\nWould you have any time available to meet with me this coming week, possibly on Wednesday?\" \n\nPlease help me make it sound more professional and engaging.",
+ "usage": {
+  "in": 767,
+  "out": 156
+ }
+}

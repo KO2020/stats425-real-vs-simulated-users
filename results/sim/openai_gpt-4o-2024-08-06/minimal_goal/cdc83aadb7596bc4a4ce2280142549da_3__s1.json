@@ -1,0 +1,15 @@
+{
+ "moment_id": "cdc83aadb7596bc4a4ce2280142549da_3",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm thinking of playing a rogue, maybe with a mysterious past? I don't have any specific guidelines in mind, but I want something intriguing.",
+ "terminated": false,
+ "thought": "The AI wants to know what kind of character I'm playing and if I have any specific ideas. I should give a bit more information to guide it, but not too much so it can ask further questions if needed.",
+ "current_answer": "The AI is asking for details about the DnD character to help with creating a backstory.",
+ "usage": {
+  "in": 890,
+  "out": 113
+ }
+}

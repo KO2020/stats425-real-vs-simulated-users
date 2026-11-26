@@ -1,0 +1,8 @@
+{
+ "moment_id": "62d8327242f8b543175a0926a3eb8bb1_3",
+ "goal": "I want to create an indicator in TradingView that includes the following features: \n\n- Input for entry price \n- Input for quantity \n\nThe indicator should calculate and display the following levels based on the entry price:\n- Stop loss at 20% below the entry price\n- Take profit 1 at 40% above the entry price\n- Take profit 2 at 60% above the entry price\n- Take profit 3 at 80% above the entry price\n- Take profit 4 at 100% above the entry price\n\nI want all these levels to be plotted on the chart with lines and labels for each level.",
+ "usage": {
+  "in": 903,
+  "out": 129
+ }
+}

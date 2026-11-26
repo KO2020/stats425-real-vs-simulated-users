@@ -1,0 +1,15 @@
+{
+ "moment_id": "33f99e570a534aad227b7341b3301f04_1",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Sorry about that. I need this contract document translated into formal Arabic. It's a standard business contract.",
+ "terminated": false,
+ "thought": "The AI needs more information to proceed. I should give a bit more detail about the text or document I want to be translated to Arabic.",
+ "current_answer": "The AI is asking for more context or specific information to understand what needs to be converted to Arabic.",
+ "usage": {
+  "in": 880,
+  "out": 90
+ }
+}

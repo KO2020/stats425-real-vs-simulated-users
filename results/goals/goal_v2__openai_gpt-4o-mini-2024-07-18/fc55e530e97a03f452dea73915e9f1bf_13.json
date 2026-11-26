@@ -1,0 +1,8 @@
+{
+ "moment_id": "fc55e530e97a03f452dea73915e9f1bf_13",
+ "goal": "I need help with my Lua code for a camera system in Love2D that keeps a point fixed at the left-up corner of the screen while zooming in and out. Currently, I have this code:\n\n```\nzoom = zoom * dz\ncamera_x = center_x + (camera_x - center_x) * dz\ncamera_y = center_y + (camera_y - center_y) * dz\n```\n\nHowever, the camera flies off to millions of coordinates away when I zoom in. I understand that `zoom` is calculated as `zoom = zoom * dz`, which means that `new_zoom` is equal to the current `zoom`, and `old_zoom` is `zoom / dz`. This leads to `zoom_ratio = new_zoom / old_zoom` simplifying to `zoom_ratio = dz`.\n\nI can't use `love.graphics.push()` or any other function that changes the transformation matrix because it doesn't work with the shader I'm using. Please provide a solution that correctly updates the camera position based on the zoom level while keeping the left-up corner fixed, without using any transformation matrix functions.",
+ "usage": {
+  "in": 3442,
+  "out": 220
+ }
+}

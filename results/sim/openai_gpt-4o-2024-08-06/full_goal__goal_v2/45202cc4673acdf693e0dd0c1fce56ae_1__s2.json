@@ -1,0 +1,15 @@
+{
+ "moment_id": "45202cc4673acdf693e0dd0c1fce56ae_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, sorry about that. I'm looking to make some changes to the terms, like the start date and working hours. Can you help with that?",
+ "terminated": false,
+ "thought": "I haven't provided the original document yet. I'll need to communicate what specific edits or changes I'm looking for in the job offer. The AI is waiting for me to give more information before it can help, so I should mention what needs to be edited without giving all the details at once.",
+ "current_answer": "The AI is unable to proceed without seeing the original job offer document.",
+ "usage": {
+  "in": 1149,
+  "out": 123
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "228145ecacdbfdcb733f53e369461cf0_3",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "My name is Alex, and I have a background in biology. Does that help?",
+ "terminated": false,
+ "thought": "I need to provide some basic information for the AI to create a bio. However, I want to keep my effort minimal and provide only a little at a time. I'll mention my name and a little about my educational background to start with.",
+ "current_answer": "The AI is asking for personal details to help create a bio for a PhD interview.",
+ "usage": {
+  "in": 908,
+  "out": 105
+ }
+}

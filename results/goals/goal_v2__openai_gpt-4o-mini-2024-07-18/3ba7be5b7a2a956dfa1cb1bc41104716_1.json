@@ -1,0 +1,8 @@
+{
+ "moment_id": "3ba7be5b7a2a956dfa1cb1bc41104716_1",
+ "goal": "I need help fixing my VBA code so that it correctly copies all rows from the active sheet where column C has the value \"REP\" and pastes them into a new worksheet named \"Results\". Currently, the code is only copying one result and duplicating it several times, and then it gives a \"subscript out of range\" error when trying to activate a sheet based on the active cell value. Here is my current code:\n\n```vba\nSub CopyAllREP()\nDim lastRow As Long\nDim i As Long\n\nShell \"notepad.exe\", vbNormalFocus\nApplication.Wait Now + TimeValue(\"00:00:01\")\n'Get the last row of data in column C\nlastRow = Range(\"C\" & Rows.count).End(xlUp).Row\n'Loop through each cell in column C\nFor i = 1 To lastRow\nIf Range(\"C\" & i).Value = \"REP\" Then\n'Copy the row values of column A to K\nRange(\"A\" & i & \":K\" & i).Copy\nSendKeys \"^V\"\nSendKeys \"{ENTER}\"\nSendKeys vbCrLf\nEnd If\nNext i\n\n'Activate the sheet with the active cell value once the loop is finished\nApplication.Wait Now + TimeValue(\"00:00:02\")\nThisWorkbook.Sheets(ActiveCell.Value).Activate\nEnd Sub\n```\n\nPlease provide an updated version of this code that resolves these issues.",
+ "usage": {
+  "in": 1333,
+  "out": 297
+ }
+}

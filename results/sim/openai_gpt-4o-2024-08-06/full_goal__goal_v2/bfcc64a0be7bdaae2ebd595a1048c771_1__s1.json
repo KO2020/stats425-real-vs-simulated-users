@@ -1,0 +1,15 @@
+{
+ "moment_id": "bfcc64a0be7bdaae2ebd595a1048c771_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "The email is about expanding access to APIs for cloud partners. I need to craft a response that expresses our interest and provides some contact information.",
+ "terminated": false,
+ "thought": "I should give a bit more information about the email I received and what I need help with, but not too much. I want to see if the AI can guide me with limited details at first.",
+ "current_answer": "The AI is asking for more details about the email that needs a response.",
+ "usage": {
+  "in": 1034,
+  "out": 101
+ }
+}

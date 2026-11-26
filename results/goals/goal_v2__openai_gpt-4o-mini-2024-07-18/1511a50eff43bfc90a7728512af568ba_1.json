@@ -1,0 +1,8 @@
+{
+ "moment_id": "1511a50eff43bfc90a7728512af568ba_1",
+ "goal": "I need help fixing my Lua code for a Roblox game. The code is supposed to return specific tools to a player's inventory when they die, but it's not working. Here’s the code I have:\n\n```lua\nlocal toolNames = { \n\t\"BodySwapPotion\",\n\t\"FuseBomb\",\n\t\"GrappleHook\",\n\t\"GrimAxe\",\n\t\"HalloweenBow\",\n\t\"KnightSword\",\n\t\"PurplePotion\",\n\t\"StaffOfHealing\"\n}\n\ngame.Players.PlayerAdded:Connect(function(player)\n\tplayer.CharacterAdded:Connect(function(character)\n\t\tlocal function removeTools()\n\t\t\tfor _, toolName in ipairs(toolNames) do\n\t\t\t\tlocal tool = player.Character:FindFirstChild(toolName)\n\t\t\t\tif tool then\n\t\t\t\t\tlocal clone = tool:Clone()\n\t\t\t\t\tclone.Parent = player.Backpack\n\t\t\t\t\ttool:Destroy()\n\t\t\t\tend\n\t\t\tend\n\t\tend\n\t\t\n\t\tcharacter:WaitForChild(\"Humanoid\").Died:Connect(removeTools)\n\t\tplayer.CharacterRemoving:Connect(removeTools)\n\tend)\nend)\n```\n\nThe problem is that when my character dies, the tools do not come back to my inventory. I tried using the `CharacterRemoving` event, but it still doesn't work. Please provide a corrected version of the code that ensures the tools are returned to the player's backpack when they die.",
+ "usage": {
+  "in": 1134,
+  "out": 271
+ }
+}

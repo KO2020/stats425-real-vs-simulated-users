@@ -1,0 +1,15 @@
+{
+ "moment_id": "6e5dd7effb17945e34e356071048e8ad_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I need the code to use spaCy for extracting info from resumes and store it in MongoDB. Also, I want it to allow users to upload files via Gradio. Can you help with these changes?",
+ "terminated": false,
+ "thought": "The AI is looking for more specifics on the changes I need. I should provide a bit more detail about the features I want to implement, like using spaCy for NLP, storing data in MongoDB, and using Gradio for file input. I need to make sure these aspects are clear.",
+ "current_answer": "The AI is asking for more details on how I want to modify the code.",
+ "usage": {
+  "in": 3561,
+  "out": 139
+ }
+}

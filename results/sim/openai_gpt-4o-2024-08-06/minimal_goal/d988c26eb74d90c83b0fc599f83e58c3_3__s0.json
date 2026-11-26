@@ -1,0 +1,15 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Okay, my name is Alex and I've been working at a local garage for a few years. I went to high school, but didn't do any special mechanic courses. Does that help?",
+ "terminated": false,
+ "thought": "I should provide some basic information but keep it minimal to follow the guidelines. I might need to clarify later if the AI needs more details.",
+ "current_answer": "The AI is asking for detailed information to tailor a mechanic resume.",
+ "usage": {
+  "in": 895,
+  "out": 96
+ }
+}

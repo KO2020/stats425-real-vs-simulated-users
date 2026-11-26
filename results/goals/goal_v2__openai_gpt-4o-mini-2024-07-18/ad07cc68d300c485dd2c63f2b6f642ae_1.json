@@ -1,0 +1,8 @@
+{
+ "moment_id": "ad07cc68d300c485dd2c63f2b6f642ae_1",
+ "goal": "I need help with my Docker setup. I have a limitation in place about the subnets that can be used for bridge networks in Docker, and I've configured the default network in the Docker daemon accordingly. However, when I use Docker Compose, it ignores this setting and creates bridge networks with the wrong IP ranges. How can I ensure that Docker Compose uses the correct subnet for the bridge networks?",
+ "usage": {
+  "in": 811,
+  "out": 78
+ }
+}

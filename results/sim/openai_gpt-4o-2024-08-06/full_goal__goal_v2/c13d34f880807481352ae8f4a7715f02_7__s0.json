@@ -1,0 +1,15 @@
+{
+ "moment_id": "c13d34f880807481352ae8f4a7715f02_7",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I used to plan for a master's program at a university ranked 350, but now I'm pursuing a PhD at one ranked 190. Can you help me summarize this transition?",
+ "terminated": false,
+ "thought": "I need to get back to the main task, which is helping the AI understand my change in academic plans. I should offer a bit more information about the academic change without overwhelming the AI.",
+ "current_answer": "The assistant asked for more context to help in crafting a concise sentence about the change in academic plans.",
+ "usage": {
+  "in": 1182,
+  "out": 116
+ }
+}

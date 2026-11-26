@@ -1,0 +1,15 @@
+{
+ "moment_id": "4e233c614c7e35387e1d421842843f90_1",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "It's from my bank about a recent transaction. Not too sure what to say.",
+ "terminated": false,
+ "thought": "I need to think about what information to provide without doing too much work. I should mention something minimal about the letter. Maybe just say who it's from or what it's about broadly, without going into specifics. This might help the AI narrow down the type of response I need to draft.",
+ "current_answer": "The AI is asking for more details about the letter that needs a response.",
+ "usage": {
+  "in": 882,
+  "out": 110
+ }
+}

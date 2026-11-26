@@ -1,0 +1,8 @@
+{
+ "moment_id": "2342356d9b7c764f459c6381d206f570_1",
+ "goal": "I need help figuring out why my code doesn't work. Here is the code I'm using: [the user's code snippet that is not provided in the conversation]. Please let me know what might be causing the issue.",
+ "usage": {
+  "in": 360,
+  "out": 42
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "367d94fcf3f45db1a978893380c99f12_3",
+ "goal": "I need you to create a UML class diagram and a UML state diagram using all the classes I've provided: `ControlPanel`, `HumidityControl`, `MoistureControl`, `TemperatureControl`, and `Initialize`. Make sure to include the correct arrows and relationships between the classes in the class diagram. For the state diagram, focus on the states and transitions for `HumidityControl`, `MoistureControl`, and `TemperatureControl`. Note that `ControlPanel` mainly initializes components and does not have significant state changes, so it may not need a state diagram.",
+ "usage": {
+  "in": 2103,
+  "out": 113
+ }
+}

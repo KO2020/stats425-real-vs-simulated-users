@@ -1,0 +1,15 @@
+{
+ "moment_id": "08f190b4a57ce345ba90518348910cc3_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oops, I forgot to copy the text. Let me get it and paste it here for you.",
+ "terminated": false,
+ "thought": "I need to paste the text that I want summarized, since the AI can't do anything without it. I should find and copy the text quickly so that I can get the summary I need.",
+ "current_answer": "The AI has asked for me to provide the text I want summarized.",
+ "usage": {
+  "in": 886,
+  "out": 94
+ }
+}

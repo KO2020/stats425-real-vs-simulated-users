@@ -1,0 +1,8 @@
+{
+ "moment_id": "2e79319d57097243bd27c2bd74144afd_5",
+ "goal": "I need help writing a formal email to inform a customer about their move out from Office B20 and the return of their deposit. The email should include the following details: \n\n- The restoration fee is 1,000THB\n- Coffee capsules cost 60THB\n- Copy print service costs 120THB\n- The deposit for Room B20 is 11,500THB\n- The returning amount after deductions is 5,000THB\n\nPlease make sure the tone is formal and professional.",
+ "usage": {
+  "in": 963,
+  "out": 105
+ }
+}

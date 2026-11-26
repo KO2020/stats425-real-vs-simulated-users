@@ -1,0 +1,8 @@
+{
+ "moment_id": "60d73aff95af53cff5935147778fe7c1_3",
+ "goal": "I need help understanding the variable `name` in the line of code `app = Flask(name)`. Specifically, I want to know what `name` refers to in this context and how it relates to the Flask application. Is it an optional argument, and what happens if I don't provide it?",
+ "usage": {
+  "in": 1015,
+  "out": 60
+ }
+}

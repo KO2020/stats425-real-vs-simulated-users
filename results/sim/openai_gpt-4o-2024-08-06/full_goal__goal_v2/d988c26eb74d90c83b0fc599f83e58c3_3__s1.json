@@ -1,0 +1,15 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "My name is Alex and my contact info is alex123@email.com. I already mentioned my work experience earlier. For education, I have a high school diploma.",
+ "terminated": false,
+ "thought": "I should provide my name and contact information. I've already mentioned my work experience but need to include it again as requested. But I'll keep it brief and let the AI ask for details if required.",
+ "current_answer": "The AI is asking for your name, contact information, work experience, and education to draft your resume as a mechanic.",
+ "usage": {
+  "in": 946,
+  "out": 117
+ }
+}

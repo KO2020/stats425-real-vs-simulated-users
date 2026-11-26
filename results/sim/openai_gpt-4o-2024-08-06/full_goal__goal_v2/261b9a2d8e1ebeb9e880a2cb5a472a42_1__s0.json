@@ -1,0 +1,15 @@
+{
+ "moment_id": "261b9a2d8e1ebeb9e880a2cb5a472a42_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I was thinking about how Drake might be associated with March Madness. Maybe some of his songs that are often played during the tournament or any events he attended?",
+ "terminated": false,
+ "thought": "The AI seems a bit confused and hasn't started drafting the script yet. I need to provide it with more context about what I want. Specifically, I should mention Drake's connection to March Madness and maybe reference some of his songs. But, I want to give minimal details to see if the AI can guide me.",
+ "current_answer": "The AI is asking for more details or specific instructions for creating a script.",
+ "usage": {
+  "in": 925,
+  "out": 118
+ }
+}

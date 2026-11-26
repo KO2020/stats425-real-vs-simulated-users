@@ -1,0 +1,15 @@
+{
+ "moment_id": "12956de8e7a8b0725310790e2d8a4659_3",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I don't have the full document handy right now. Can I share some key sections or points with you? Also, how will you tailor it for a manufacturing and process engineering job?",
+ "terminated": false,
+ "thought": "I need to know if sending the resume in parts would still help, or if they need the entire document. I'll also ask how they can make it more tailored to my desired role.",
+ "current_answer": "The AI has asked for my current resume to review and suggest improvements for a manufacturing and process engineering role.",
+ "usage": {
+  "in": 905,
+  "out": 116
+ }
+}

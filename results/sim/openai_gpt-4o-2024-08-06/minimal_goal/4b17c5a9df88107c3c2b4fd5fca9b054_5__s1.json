@@ -1,0 +1,15 @@
+{
+ "moment_id": "4b17c5a9df88107c3c2b4fd5fca9b054_5",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I use Google Cloud. My computer is running Windows 10. Can you work with that?",
+ "terminated": false,
+ "thought": "The AI is trying to gather more specific information to tailor the script. I should answer the questions about the cloud provider and operating system to help it proceed. I'm not very technical, so I'll provide what I know and hope that's enough for the AI to help me.",
+ "current_answer": "The AI is asking for information about the cloud provider and operating system to help write a Restic backup script.",
+ "usage": {
+  "in": 1193,
+  "out": 112
+ }
+}

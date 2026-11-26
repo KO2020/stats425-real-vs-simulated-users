@@ -1,0 +1,8 @@
+{
+ "moment_id": "e400981d64cda9c99043b509c187d07b_7",
+ "goal": "I need the dialogue from the first conversation between Lord Hideo and his adviser Fujimoto, but I want it written in simple Japanese. Please include only the words spoken by the characters, without any additional context or descriptions.",
+ "usage": {
+  "in": 2233,
+  "out": 44
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "27ba3e038f173024c34115c9750711bb_5",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm thinking of a story about a vampire and a werewolf. I want it to be funny and include detailed fight scenes. Can you help with that?",
+ "terminated": false,
+ "thought": "I need help expanding my story about vampires and werewolves into a 50-page book as outlined earlier. It's not clear yet if the AI understands what I need, but I should start by giving a basic outline of what I'm aiming for so it can help me get started.",
+ "current_answer": "The AI is asking what kind of story I'd like to create.",
+ "usage": {
+  "in": 1757,
+  "out": 117
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "37feb72f0e7b9ec91570bf73fe4612fa_11",
+ "goal": "If a gear is attached to a horizontal gear bar and can rotate, what distance would the center of the gear move if the upper bar were to shift half a meter? Please consider the geometry of the system and how the rotation of the gear affects the movement of its center.",
+ "usage": {
+  "in": 2438,
+  "out": 55
+ }
+}

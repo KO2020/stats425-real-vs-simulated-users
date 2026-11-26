@@ -1,0 +1,8 @@
+{
+ "moment_id": "a298abdf0d5c04461f58b28f6d9e3b8d_1",
+ "goal": "I need help fixing my JavaScript code because I'm getting an error that says \"cannot read null values of text content.\" My code includes a function to increment, reset, and decrement a value displayed in an HTML element with the ID \"valueChange.\" I want to make sure that the code correctly accesses the element and updates its text content without throwing this error. Please check if I need to adjust the placement of my script or if there's something else I should do to ensure the element is available when the script runs.",
+ "usage": {
+  "in": 807,
+  "out": 103
+ }
+}

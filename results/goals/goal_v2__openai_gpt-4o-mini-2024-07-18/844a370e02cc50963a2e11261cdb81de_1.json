@@ -1,0 +1,8 @@
+{
+ "moment_id": "844a370e02cc50963a2e11261cdb81de_1",
+ "goal": "I need help with my Python function `split_audio_by_size`. The function takes a file path as a string, a slice size in kilobytes (default is 5120), and an output path (default is \"./cut\"). I want to ensure that this function correctly splits an audio file into smaller segments based on the specified slice size. Please help me complete the function so that it reads the audio file, splits it into chunks of the specified size, and saves those chunks to the output path. If there are any errors or improvements needed in the code, please point those out as well.",
+ "usage": {
+  "in": 410,
+  "out": 120
+ }
+}

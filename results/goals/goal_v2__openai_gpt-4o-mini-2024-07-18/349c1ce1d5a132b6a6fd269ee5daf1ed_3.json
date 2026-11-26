@@ -1,0 +1,8 @@
+{
+ "moment_id": "349c1ce1d5a132b6a6fd269ee5daf1ed_3",
+ "goal": "I want to code in Pine Script v5 to get live data of price for a specific stock. I need a script that retrieves the current trading price, the opening price, and the volume for the stock Apple (AAPL) from the Nasdaq Stock Exchange. The script should use the `request.security()` function to get this live data and plot the current price, opening price, and volume on the chart. Please provide the complete code for this functionality.",
+ "usage": {
+  "in": 879,
+  "out": 91
+ }
+}

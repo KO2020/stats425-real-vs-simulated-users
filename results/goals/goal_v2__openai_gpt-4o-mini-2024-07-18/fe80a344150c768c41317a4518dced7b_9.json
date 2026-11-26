@@ -1,0 +1,8 @@
+{
+ "moment_id": "fe80a344150c768c41317a4518dced7b_9",
+ "goal": "I need help reviewing and editing the following text for grammar, vocabulary, and spelling: \n\n\"The Rb/Sr ratio is considered a reliable proxy for climatic changes (Jeong et al., 2006; Du et al., 2011; Chang et al., 2013; Liu et al. 2014). A high Rb/Sr ratio is generally indicative of warm and humid climates, in which Sr is often lost due to high precipitation. In contrast, a low Rb/Sr ratio indicates arid climate conditions (Jun et al., 2000; Zuo et al. 2020), since little Sr is lost in low-precipitation environment. Generally, Sr/Ba values > 1 and < 1 indicate arid and humid climatic conditions, respectively (Dai et al., 2020).\" \n\nPlease do not add anything to my text.",
+ "usage": {
+  "in": 1919,
+  "out": 181
+ }
+}

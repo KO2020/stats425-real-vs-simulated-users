@@ -1,0 +1,15 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "My name is Alex, and I've got a high school diploma. Do you need anything else?",
+ "terminated": false,
+ "thought": "The AI needs more information to create my resume, but I want to keep my input minimal. I've already provided some work experience details. I should respond with my name and education, but I don't want to give too much information yet.",
+ "current_answer": "The AI is asking for my name, contact information, work experience, and education to draft a mechanic resume.",
+ "usage": {
+  "in": 946,
+  "out": 110
+ }
+}

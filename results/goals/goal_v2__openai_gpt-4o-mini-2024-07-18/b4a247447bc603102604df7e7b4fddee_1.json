@@ -1,0 +1,8 @@
+{
+ "moment_id": "b4a247447bc603102604df7e7b4fddee_1",
+ "goal": "I need you to summarize a text for me. Please provide the text or topic that needs to be summarized.",
+ "usage": {
+  "in": 350,
+  "out": 22
+ }
+}

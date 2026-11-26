@@ -1,0 +1,8 @@
+{
+ "moment_id": "b033c21d387d448ddcd186370997dc20_1",
+ "goal": "I need help completing my Python code that uses sockets and SSL. Here’s the code I have so far:\n\n```python\nclient = socket.socket(socket.AF_INET, socket.SOCK_STREAM)\n\nif headers[\"Method\"] == \"CONNECT\":\n    client = ssl.wrap_socket(client)\n\n    try:\n        client.connect(( headers[\"Host\"], headers[\"Port\"] ))\n        reply = \"HTTP/1.0 200 Connection established\\r\\n\"\n        reply += \"Proxy-agent: Pyx\\r\\n\"\n        reply += \"\\r\\n\"\n        browser.sendall( reply.encode() )\n    except socket.error as err:\n        print(err)\n        break\n\n    while True:\n        now not sure\n```\n\nI need to know what to put inside the `while True:` loop and how to properly exit it. Please provide an example of what I should include in that loop and any conditions I should check to exit the loop.",
+ "usage": {
+  "in": 833,
+  "out": 184
+ }
+}

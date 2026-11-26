@@ -1,0 +1,8 @@
+{
+ "moment_id": "3fa344d28f79f94ad764ac723b4d57cd_3",
+ "goal": "I need help understanding how to handle errors in Power BI when importing data. Specifically, I want to know what happens when I click on the error link after my data is loaded. I understand that Power BI highlights errors in different views, but I want a clear explanation of the process and how to effectively manage these errors to prevent them from occurring again when the data is refreshed.",
+ "usage": {
+  "in": 1043,
+  "out": 75
+ }
+}

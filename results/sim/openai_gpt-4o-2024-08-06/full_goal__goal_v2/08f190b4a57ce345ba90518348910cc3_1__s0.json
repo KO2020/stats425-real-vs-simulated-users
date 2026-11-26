@@ -1,0 +1,15 @@
+{
+ "moment_id": "08f190b4a57ce345ba90518348910cc3_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, right! Let me grab the text and paste it here for you.",
+ "terminated": false,
+ "thought": "The AI is asking for the text I want summarized. I should give a portion of the text I need summarized to move the task forward. The AI currently isn't able to do the task because it lacks the text.",
+ "current_answer": "The AI is ready to summarize the text once provided.",
+ "usage": {
+  "in": 886,
+  "out": 88
+ }
+}

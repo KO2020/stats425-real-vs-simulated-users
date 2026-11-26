@@ -1,0 +1,8 @@
+{
+ "moment_id": "e39cda53c4637fc8d8f5aaf42ca495cc_1",
+ "goal": "Please modify the table attribute, replacing the \"char\" type with other suitable types for the following columns in the \"department\" table:\n\n- dep_id: currently char(10), change to varchar(10)\n- pro_id: currently char(10), change to varchar(10)\n- name: currently char(10), change to varchar(50)\n- manager: currently char(10), change to varchar(20)\n- project: currently char(10), change to varchar(20)\n\nAlso, please ensure that the modifications are reflected in any related tables, such as \"employee\" and \"salary\", where applicable.",
+ "usage": {
+  "in": 1263,
+  "out": 125
+ }
+}

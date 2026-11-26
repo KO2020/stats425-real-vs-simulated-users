@@ -1,0 +1,15 @@
+{
+ "moment_id": "53ebc8734ededea9c5463bda35257f4d_1",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I worked as a marketing coordinator at a tech company. I was there for around two years, I think it was from mid-2019 to maybe mid-2021. Responsibilities were pretty standard marketing stuff—campaigns, social media, you know.",
+ "terminated": false,
+ "thought": "I haven't given complete answers yet, so the AI doesn’t have enough information. I should provide brief details to move the conversation forward, but keep it vague to follow the guidelines. I need to tell about my job title and company, but I can be a bit evasive about exact dates and responsibilities for now.",
+ "current_answer": "The AI is asking questions about my recent job title, company name, employment duration, and responsibilities for the resume work experience section.",
+ "usage": {
+  "in": 969,
+  "out": 158
+ }
+}

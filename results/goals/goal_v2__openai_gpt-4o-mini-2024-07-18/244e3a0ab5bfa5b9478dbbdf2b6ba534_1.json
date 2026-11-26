@@ -1,0 +1,8 @@
+{
+ "moment_id": "244e3a0ab5bfa5b9478dbbdf2b6ba534_1",
+ "goal": "I need the code to delete a specific line in Python on the Windows command interpreter. Please provide a complete example that shows how to open the command prompt, execute a command, capture the output, and then delete a specific line from that output.",
+ "usage": {
+  "in": 721,
+  "out": 49
+ }
+}

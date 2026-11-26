@@ -1,0 +1,8 @@
+{
+ "moment_id": "388e422b50cd377777903ed5debb05ef_1",
+ "goal": "Проверь на грамматические ошибки: OK, and in configuration files for the workspace you need to specify \nSetup.sysGroups: All/Weight\nSetup.usePDFSys: 1\nHowever, as I understand it, sysGroups depends on the tags in systematic.xml. If it doesn't cause any problems, you can change it.",
+ "usage": {
+  "in": 761,
+  "out": 68
+ }
+}

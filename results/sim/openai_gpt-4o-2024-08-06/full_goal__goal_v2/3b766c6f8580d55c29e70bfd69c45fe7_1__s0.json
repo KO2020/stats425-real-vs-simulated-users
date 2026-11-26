@@ -1,0 +1,15 @@
+{
+ "moment_id": "3b766c6f8580d55c29e70bfd69c45fe7_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh sure, let me give you the text to rephrase: 'First, recognize that every person has value—no matter their niche, skills, size, status, and such. So I'm not referring to whether they are important as a person. Instead, I mean what's most important in the context of your podcast content and your audience.'",
+ "terminated": false,
+ "thought": "I should provide the text that needs rephrasing, as the AI is currently unable to proceed without it. Let me type out the original text, although I'll try not to be too detailed when doing so.",
+ "current_answer": "The AI is waiting for me to provide the original text to rephrase.",
+ "usage": {
+  "in": 935,
+  "out": 148
+ }
+}

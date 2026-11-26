@@ -1,0 +1,15 @@
+{
+ "moment_id": "afa3da668e18a00d2b65c72daf091c46_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm looking to write something about the significance of the number 'three' in some Chinese classics. What are your thoughts on that?",
+ "terminated": false,
+ "thought": "The AI is asking for more details about the passage I want to write. It seems they need more clarification on what the content should cover. I should mention that it's about the significance of 'three' in Chinese classics, but keep it a bit vague so the AI can guide the conversation.",
+ "current_answer": "The AI is ready to help with writing a passage but needs more details about the content.",
+ "usage": {
+  "in": 1105,
+  "out": 120
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "470528fdd8edd7fef89d72bff51fda74_1",
+ "goal": "I need help creating a Java Swing application for a pizza ordering system. The application should have a main window where customers can select different types of pizzas and drinks. The order should allow for the following:\n\n- Customers can choose from 2 Small pizzas with 6 toppings, 1 Large pizza with 2 toppings, 2 juices, and 2 pops.\n- There should be a button to add different types of pizza.\n- Once the order is finished, a \"Pay\" button should open a second window displaying the order details.\n- A \"Total\" button should calculate and display the invoice with taxes (13%).\n- A \"Close\" button should allow users to close the second window and return to the main window to take another order.\n\nHere are the prices for the menu:\n- Pizza Prices:\n  - Small: $6.79\n  - Medium: $8.29\n  - Large: $9.49\n  - Extra Large: $10.29\n  - Party Square: $15.99\n- Topping Prices:\n  - Small: $1.20\n  - Medium: $1.40\n  - Large: $1.60\n  - Extra Large: $1.80\n  - Party: $2.30\n- Drink Prices:\n  - Pop: $1.10\n  - Juice: $1.35\n  - Water: $1.00\n\nPlease provide the complete code for this application.",
+ "usage": {
+  "in": 747,
+  "out": 300
+ }
+}

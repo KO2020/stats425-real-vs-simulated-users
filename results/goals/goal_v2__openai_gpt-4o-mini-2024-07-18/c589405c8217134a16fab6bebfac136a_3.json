@@ -1,0 +1,8 @@
+{
+ "moment_id": "c589405c8217134a16fab6bebfac136a_3",
+ "goal": "I need help with three search algorithms that can be used under the condition that certain nodes need to be visited before reaching multiple goal nodes. I want to consider two scenarios: in one, we do not know which nodes need to be visited until we reach them, and in another, we do know which nodes need to be visited. The specific nodes that need to be visited contain values of 10, 20, and 30. As we reach the required nodes, their values will be stored, and we have a limit of 40. If we reach close to or exactly 40, we must reach any one of the goal nodes to reset the value back to 0. There are three goal nodes, and we need to visit any one of these three goal nodes an unlimited number of times until all the required nodes are visited. The algorithm should stop when all the required nodes have been visited and must end at a goal node. Please provide detailed pseudocode for each algorithm and then the corresponding code implementation.",
+ "usage": {
+  "in": 1597,
+  "out": 203
+ }
+}

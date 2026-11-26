@@ -1,0 +1,15 @@
+{
+ "moment_id": "f015085e74f0ce1e6e7e77637629bda6_5",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, sorry about that! Could you help me emphasize my skills more on organization and multitasking in a previous office job, maybe? I'm not really sure how to word it.",
+ "terminated": false,
+ "thought": "I haven't provided the work experience details yet, so the AI is waiting to rewrite something I haven't shared. To move forward, I should at least give a vague prompt or hint about what I'm looking for in a rewrite. Alternatively, I need to think about whether I want something specific like job roles or skills emphasized.",
+ "current_answer": "The AI offered a revised version of the work experience but is waiting for the specific details to rewrite.",
+ "usage": {
+  "in": 1209,
+  "out": 141
+ }
+}

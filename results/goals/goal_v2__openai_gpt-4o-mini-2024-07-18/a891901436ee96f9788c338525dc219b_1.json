@@ -1,0 +1,8 @@
+{
+ "moment_id": "a891901436ee96f9788c338525dc219b_1",
+ "goal": "I want to write a reply to the following email: \n\n\"Dear Hossameldien,\n\nI hope you are doing well?\n\nWe have been now for more than 3 months into our mentoring program, and it appears that you did not have any session as yet with your mentor (or if you had, you did not share the information with us).\n\nCould you please let us know if you are facing any difficulty to participate in the program? Is there anything we can do to help you?\n\nIn case you are not interested anymore in participating in the program, we would appreciate that you inform us as well.\n\nLooking forward to hearing from you!\n\nKind regards,\n\n<PRESIDIO_ANONYMIZED_PERSON>\nVP Project Delivery\"\n\nIn my reply, I want to apologize for the delay in scheduling a session with my mentor, explain that I had some unexpected personal issues, express my appreciation for their assistance, confirm that I am still interested in participating in the program, and mention that I look forward to scheduling a session with my mentor as soon as possible.",
+ "usage": {
+  "in": 661,
+  "out": 212
+ }
+}

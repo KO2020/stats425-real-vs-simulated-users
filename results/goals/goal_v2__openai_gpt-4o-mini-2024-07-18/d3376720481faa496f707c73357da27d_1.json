@@ -1,0 +1,8 @@
+{
+ "moment_id": "d3376720481faa496f707c73357da27d_1",
+ "goal": "I need help using Faerun's `add_scatter` function to create a scatterplot. I want the plot to display labels as text for each point. Please provide guidance on how to implement this, including any necessary code examples or parameters I should use.",
+ "usage": {
+  "in": 384,
+  "out": 53
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "d1f3f704f907195f34887534581d99b2_5",
+ "goal": "I need an example code in Python that creates a GUI to display the contents of a file containing several CCSDS packets. The GUI should show the CCSDS packets as single lines, with the fields of the packets displayed in columns. Additionally, the GUI must have a menu from which I can select the file to load. I also want to ensure that the menu bar is visible when the application runs. If there are any issues with the code, please help me troubleshoot them.",
+ "usage": {
+  "in": 1557,
+  "out": 95
+ }
+}

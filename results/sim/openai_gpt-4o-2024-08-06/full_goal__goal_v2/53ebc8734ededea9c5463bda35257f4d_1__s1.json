@@ -1,0 +1,15 @@
+{
+ "moment_id": "53ebc8734ededea9c5463bda35257f4d_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I worked as a Marketing Coordinator at a startup called FreshTech for a little over a year. I started around early 2021. My main tasks were managing social media accounts and assisting in product launches.",
+ "terminated": false,
+ "thought": "The AI asked about my most recent job title and company, but it also wants to know about the duration and responsibilities. I should respond with some general information, but not too detailed, so the AI will ask for clarification. I'll give a summary of my job position, company, and an approximate time frame.",
+ "current_answer": "The AI is asking questions about my previous job positions, including job title, duration, and responsibilities.",
+ "usage": {
+  "in": 978,
+  "out": 141
+ }
+}

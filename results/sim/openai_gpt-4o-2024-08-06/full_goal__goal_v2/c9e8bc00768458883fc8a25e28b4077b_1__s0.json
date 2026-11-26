@@ -1,0 +1,15 @@
+{
+ "moment_id": "c9e8bc00768458883fc8a25e28b4077b_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I don't have an outline, but maybe it could cover things like physical exercises, mental toughness, and diet tips? Anything else you think should be there?",
+ "terminated": false,
+ "thought": "The AI is asking for more detail. I don't have anything specific prepared, so I should mention this but maybe give a vague idea of some topics that could be covered in the book. This way, I can still avoid putting in too much effort, and let the AI assist me more.",
+ "current_answer": "The AI requests an outline or table of contents to generate a book index.",
+ "usage": {
+  "in": 924,
+  "out": 122
+ }
+}

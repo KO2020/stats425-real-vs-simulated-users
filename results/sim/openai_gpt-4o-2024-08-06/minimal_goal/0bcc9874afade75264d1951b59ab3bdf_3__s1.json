@@ -1,0 +1,15 @@
+{
+ "moment_id": "0bcc9874afade75264d1951b59ab3bdf_3",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, sorry! One of the titles is 'The Great Gatsby'. Can you start with that?",
+ "terminated": false,
+ "thought": "I haven't provided the titles the AI requested. I need to share those titles for it to help me effectively. I should try to list the titles, even if I can only remember one or two of them right now.",
+ "current_answer": "The AI is asking for more information about the titles but hasn't received them yet.",
+ "usage": {
+  "in": 909,
+  "out": 98
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "683d04f996cd55dca832b7bcfbcfcc9b_7",
+ "goal": "Convert the following information into fill-in-the-blank questions:\n\n1. What are the differences in the anatomy of both systems?\n   - Parasympathetic Nervous System:\n     - Originates from __________ nerves (cranial \"from the brain\" and sacral nerves \"from spinal cord\"):\n       - Cranial nerves III (__________), VII (__________), IX (__________), X (__________) & sacral region (S2 to S4) of the spinal cord.\n     - Long __________ fibers.\n     - Short __________ fibers.\n     - Ganglia is near or on the __________ organ.\n     - Make synaptic connections in __________.\n     - Ach is the NT in ganglia & post-ganglia.\n\n2. What are the receptors activated in both systems?\n   - 1- Cholinergic receptors which are stimulated or activated by Ach:\n     - __________ (Nn, Nm)\n     - __________ (M1, M2, M3, M4, M5)\n   - 2- Adrenergic receptors which are stimulated or activated by NA & A:\n     - Alfa receptors ---- __________, __________\n     - Beta receptors ---- __________, __________, __________\n\n3. What type of fibers are shorter in the parasympathetic nervous system?\n   - __________ fibers.\n\n4. Where are the ganglia located in the sympathetic nervous system?\n   - In the __________ chain on either side of the spinal cord.\n\n5. What type of neurotransmitter is used in ganglia of the sympathetic nervous system?\n   - __________ & __________ are the NT in post-ganglia.\n\n6. Cholinergic and adrenergic drugs act by either stimulating (__________) or blocking (__________) receptors of the ANS.",
+ "usage": {
+  "in": 2541,
+  "out": 349
+ }
+}

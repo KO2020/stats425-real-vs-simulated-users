@@ -1,0 +1,15 @@
+{
+ "moment_id": "0c58d37ee03b1adf77c40ead6ab6df4c_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Hmm, I'm not sure yet. Can you tell me a bit more about each setting option? Maybe give me some ideas for each one to help me decide?",
+ "terminated": false,
+ "thought": "I should choose a setting, but I'm not quite sure which one to go with yet. I like the idea of exploring something new and intriguing, but I don't want to commit to a direction just yet. Maybe I should express my uncertainty and see if the AI can provide more details or help me lean towards one option.",
+ "current_answer": "The AI is asking for my preference regarding the setting of the science fiction story.",
+ "usage": {
+  "in": 921,
+  "out": 134
+ }
+}

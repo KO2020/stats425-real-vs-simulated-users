@@ -1,0 +1,15 @@
+{
+ "moment_id": "13a5c546633302e8ae2b40ba8de1c6d9_17",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Hmm, let me think. There was a time when we launched a new skin care product. We had to sync our stock levels with the marketing plans and made sure the logistics team was ready to handle a large uptick in shipments. Beyond that, I'm not sure what specifics to share. Could you guide me on what areas to focus on?",
+ "terminated": false,
+ "thought": "The AI wants a more detailed story, but I want to minimize my effort. I should provide just enough details to continue the conversation but not a full detailed account.",
+ "current_answer": "The AI is asking for specific details about a situation where I worked with a commercial team to ensure on-time delivery of a product.",
+ "usage": {
+  "in": 1998,
+  "out": 150
+ }
+}

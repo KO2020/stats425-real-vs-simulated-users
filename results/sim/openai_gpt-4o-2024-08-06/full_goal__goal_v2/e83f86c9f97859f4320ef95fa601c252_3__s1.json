@@ -1,0 +1,15 @@
+{
+ "moment_id": "e83f86c9f97859f4320ef95fa601c252_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh right, my company's called KOW4YOU and the client ordered 'Buggybeds.' Can you help with something short that shows our appreciation?",
+ "terminated": false,
+ "thought": "I should give a little more information about my company, like the name and maybe the product we're thanking them for, but still keep it vague to get the AI to guide more of the conversation.",
+ "current_answer": "The AI is asking for more information about my company and the client to help craft the message.",
+ "usage": {
+  "in": 935,
+  "out": 110
+ }
+}

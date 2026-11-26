@@ -1,0 +1,15 @@
+{
+ "moment_id": "48da4a8d69fa57067fc8dc195083f02e_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm looking for a political song. Can you help with that?",
+ "terminated": false,
+ "thought": "The AI needs more specifics to start crafting the song. I should mention that I'm interested in a political song so that it can create something that aligns with my interest.",
+ "current_answer": "The AI is asking for more details about the type of song I want.",
+ "usage": {
+  "in": 879,
+  "out": 83
+ }
+}

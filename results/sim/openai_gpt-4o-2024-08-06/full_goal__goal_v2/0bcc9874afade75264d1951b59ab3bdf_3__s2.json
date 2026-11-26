@@ -1,0 +1,15 @@
+{
+ "moment_id": "0bcc9874afade75264d1951b59ab3bdf_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, sorry about that. The titles are 'The Philippines a Century Hence,' 'Letter to the Young Women of Malolos,' 'The Indolence of the Filipino,' and 'Jose Rizal and Philippine Nationalism.' Can you help with those?",
+ "terminated": false,
+ "thought": "I need to provide the titles I want summarised for the AI to help me. Since it asked for more context, it's probably expecting me to mention the specific titles again. I should provide those titles to help it understand my request better.",
+ "current_answer": "The AI requested more context because it cannot see the titles mentioned.",
+ "usage": {
+  "in": 970,
+  "out": 134
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "0d2780db0d725f186a7822897f702d37_3",
+ "goal": "I need you to code a program in Python that validates bulk phone numbers using regular expressions. The program should define a function called `validate_phone_numbers` that takes a list of phone numbers as input and returns a list of valid phone numbers. The regular expression should match phone numbers that start with a plus sign ('+') followed by 1 to 3 digits, and then followed by 9 digits. Please include a sample usage of the function with a list of phone numbers, and ensure that the output shows only the valid phone numbers.",
+ "usage": {
+  "in": 730,
+  "out": 107
+ }
+}

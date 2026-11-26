@@ -1,0 +1,15 @@
+{
+ "moment_id": "2330cee2b5615a3f3f0283f895f814dd_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I want the extension to detect errors in selected code snippets using an API. Can you give me a starting point or example? Like, how to get the selected code in VS Code?",
+ "terminated": false,
+ "thought": "I need to clarify what I'm looking for without providing too many specifics. The AI needs to know I'm focusing on detecting errors in code selections using an API, but I prefer to give minimal detail to see if it can guide me further. I should mention something about needing example code or tips on capturing selected text in VS Code.",
+ "current_answer": "The AI asked for more details about the functionalities I want in the VS Code extension.",
+ "usage": {
+  "in": 980,
+  "out": 141
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "a11facdbcf61daf0509b8221c927534b_3",
+ "goal": "I need help creating a detailed prompt for WorldBuilderGPT about a fictional world where science and magic exist side-by-side. In this world, most people and the scientific community are completely unaware of magic's existence. There is a conflict between the two sides, supported by secret organizations and deep states. No nation openly supports magic, and the city state that has developed \"psychic powers\" through experimental science is a result of this conflict. \n\nPlease include the following details in the prompt:\n- The name of the city state that has developed psychic powers.\n- Descriptions of some of the secret organizations and deep states that support science or magic, including their motivations.\n- How the rest of society responds to the growing divide between science and magic.\n- The types of \"psychic\" abilities that have developed in the city state and whether other cities or nations can replicate these abilities. \n\nMake sure the prompt captures the complexity of the relationships between science, magic, and society.",
+ "usage": {
+  "in": 1310,
+  "out": 194
+ }
+}

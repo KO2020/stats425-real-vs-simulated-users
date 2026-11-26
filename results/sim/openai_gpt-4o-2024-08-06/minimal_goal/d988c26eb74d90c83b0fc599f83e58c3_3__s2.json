@@ -1,0 +1,15 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Okay, my name is Alex, and I've been working in a garage for a few years now. I finished high school, but I'm not sure what exact details you need. Could you help with that?",
+ "terminated": false,
+ "thought": "I need to provide some basic information but I'll keep it vague initially to see if the AI can guide me further. Since I'm being a bit lazy, I won't give full details right away.",
+ "current_answer": "The AI has asked for my name, contact information, work experience, and education to draft a mechanic resume.",
+ "usage": {
+  "in": 895,
+  "out": 123
+ }
+}

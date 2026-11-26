@@ -1,0 +1,8 @@
+{
+ "moment_id": "b645efadb61e3d82fdabc7c3dfa7c0ab_3",
+ "goal": "I need help writing code for Q-learning with the DDQN trick for a simple environment called CartPole. I want to use PyTorch for this implementation. I have example code that uses Q-learning, and I need to fill in the functions for epsilon-greedy exploration and the optimization objective. The code is provided in a file named p2.py on Canvas, and I am open to modifying it as needed. Please help me with this task.",
+ "usage": {
+  "in": 542,
+  "out": 90
+ }
+}

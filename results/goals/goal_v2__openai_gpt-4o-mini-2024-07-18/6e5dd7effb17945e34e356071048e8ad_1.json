@@ -1,0 +1,8 @@
+{
+ "moment_id": "6e5dd7effb17945e34e356071048e8ad_1",
+ "goal": "I need help modifying my existing code to build a system that can automatically extract relevant information from resumes and store it in a structured format, such as a database. The code I have is:\n\n```python\nimport gradio as gr\nimport os\nimport sys\nimport json \nimport requests\n\nMODEL = \"gpt-3.5-turbo\"\nAPI_URL = os.getenv(\"API_URL\")\nDISABLED = os.getenv(\"DISABLED\") == 'True'\nOPENAI_API_KEY = os.getenv(\"OPENAI_API_KEY\")\nNUM_THREADS = int(os.getenv(\"NUM_THREADS\"))\n\nprint (NUM_THREADS)\n\ndef exception_handler(exception_type, exception, traceback):\n    print(\"%s: %s\" % (exception_type.__name__, exception))\nsys.excepthook = exception_handler\nsys.tracebacklimit = 0\n\ndef parse_codeblock(text):\n    lines = text.split(\"\\n\")\n    for i, line in enumerate(lines):\n        if \"```\" in line:\n            if line != \"```\":\n                lines[i] = f'<pre><cod\n```\n\nI want to modify it to include the following features:\n\n1. Use an NLP library (like spaCy) to extract named entities such as names, email addresses, phone numbers, educational qualifications, work experience, skills, and interests from resumes.\n2. Store the extracted information in a database (like MongoDB).\n3. Allow users to upload resume files instead of text inputs using Gradio's file input feature.\n4. Track the extracted named entities across multiple resumes and merge them into a single structured format.\n\nPlease provide the final code that incorporates these modifications.",
+ "usage": {
+  "in": 1478,
+  "out": 328
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "d8bc13c400165b84bd7f41a455027f06_3",
+ "goal": "I need help using environment variables in my React component. Specifically, I want to know how to correctly import and use the `dotenv` package to access my environment variables defined in the `.env` file. Please provide a complete example of how to set this up, including any necessary imports and function calls. Also, clarify if I need to do anything special to ensure the environment variables are accessible in my component.",
+ "usage": {
+  "in": 1366,
+  "out": 82
+ }
+}

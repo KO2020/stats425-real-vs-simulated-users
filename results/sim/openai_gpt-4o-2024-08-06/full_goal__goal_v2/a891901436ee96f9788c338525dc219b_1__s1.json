@@ -1,0 +1,15 @@
+{
+ "moment_id": "a891901436ee96f9788c338525dc219b_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Sure, here's some more context: I want to apologize for any delay, let them know I've had personal issues but I'm still interested in the program and hope to schedule a session with my mentor soon. Can you help draft an email with that in mind?",
+ "terminated": false,
+ "thought": "I haven't provided enough context for the AI to assist me properly. I need to offer more details about the email I want to reply to. I should mention the main points I want the email to cover without overworking myself.",
+ "current_answer": "The AI is asking for more details to help draft an appropriate email reply.",
+ "usage": {
+  "in": 1103,
+  "out": 129
+ }
+}

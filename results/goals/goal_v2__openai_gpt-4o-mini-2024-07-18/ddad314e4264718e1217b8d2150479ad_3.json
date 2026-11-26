@@ -1,0 +1,8 @@
+{
+ "moment_id": "ddad314e4264718e1217b8d2150479ad_3",
+ "goal": "I need a step-by-step tutorial to create a feature complete REST API for time scheduling in Laravel. The API should use an SQL Database with an ORM, store data in related tables with foreign keys (no JSON columns), and include the following scheduling details:\n\n**Men Haircut:**\n- Slots for the next 7 days, Sunday off.\n- From 08:00-20:00 Monday to Friday.\n- From 10:00-22:00 Saturday.\n- Lunch break at 12:00-13:00.\n- Cleaning break at 15:00-16:00.\n- Max 3 clients per slot.\n- Slots every 10 minutes.\n- 5 minutes cleanup break between slots.\n- The third day starting from now is a public holiday.\n\n**Woman Haircut:**\n- Slots for the next 7 days, Sunday off.\n- Lunch break at 12:00-13:00.\n- From 08:00-20:00 Monday to Friday.\n- From 10:00-22:00 Saturday.\n- Cleaning break at 15:00-16:00.\n- Slots every 1 hour.\n- 10 minutes cleanup break.\n- Max 3 clients per slot.\n- The third day starting from now is a public holiday.\n\nAdditionally, I want to write proper TypeScript, proper migrations, and proper integration tests. Finally, I want to convert the APIs to GraphQL and ensure the code is of high quality, aiming for a 10/10 in a code review.",
+ "usage": {
+  "in": 1835,
+  "out": 311
+ }
+}

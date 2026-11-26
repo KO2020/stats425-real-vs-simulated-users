@@ -1,0 +1,15 @@
+{
+ "moment_id": "7c00c2444a89865c03f9eeb936670482_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I need help with an 'About Us' page for my business. It should be welcoming and mention our mission, team expertise, and how we value customer relationships.",
+ "terminated": false,
+ "thought": "I haven't clearly stated what I want yet. The AI seems open to writing whatever I need, so I should give a hint of what I'm looking for without too much detail, to keep the conversation going. Maybe I can mention the 'about us' page and some key points I want covered.",
+ "current_answer": "The AI is ready to help write content but needs more specifics about the type of content required.",
+ "usage": {
+  "in": 924,
+  "out": 129
+ }
+}

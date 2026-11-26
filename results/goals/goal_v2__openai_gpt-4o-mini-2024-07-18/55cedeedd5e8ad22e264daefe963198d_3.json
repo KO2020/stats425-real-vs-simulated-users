@@ -1,0 +1,8 @@
+{
+ "moment_id": "55cedeedd5e8ad22e264daefe963198d_3",
+ "goal": "I want to extract specific content from a set of codes and convert that content into a PDF file. I need to know how to identify which parts of the codes to extract and the steps to create the PDF. Please provide guidance on both the extraction process and the PDF creation.",
+ "usage": {
+  "in": 398,
+  "out": 55
+ }
+}

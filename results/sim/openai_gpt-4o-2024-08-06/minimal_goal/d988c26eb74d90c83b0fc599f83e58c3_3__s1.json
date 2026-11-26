@@ -1,0 +1,15 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Okay, my name is John Doe, and you can reach me at johndoe@example.com. I worked at a local garage for a while after finishing high school, and that's about it.",
+ "terminated": false,
+ "thought": "I need to provide some basic information for the resume, but I'll keep it brief so that I don't put in too much effort. I can mention my name and contact info, but I might be vague about the work experience and education. If necessary, I can give more details later.",
+ "current_answer": "The AI is asking for my name, contact information, work experience, and education details to draft a mechanic resume.",
+ "usage": {
+  "in": 895,
+  "out": 141
+ }
+}

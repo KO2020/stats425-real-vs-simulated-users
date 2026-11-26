@@ -1,0 +1,8 @@
+{
+ "moment_id": "65424acd855f3116b6c327371171c8dd_1",
+ "goal": "I need help describing Sam's special favourite socks. Please include details about their color, pattern, material, and any unique features that make them special to Sam.",
+ "usage": {
+  "in": 363,
+  "out": 32
+ }
+}

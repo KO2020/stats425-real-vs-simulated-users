@@ -1,0 +1,8 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "goal": "I need an ATS optimized resume that is aligned to this job posting (https://www.linkedin.com/jobs/view/3600161677/) and highlights the benefits of the applicant with the following LinkedIn profile (<PRESIDIO_ANONYMIZED_URL>). The experience section of the resume should leverage information from the corresponding section of the LinkedIn profile provided. Use the most relevant keywords from the job description and ensure the resume is engaging and informative. Please ask me any questions you like before you begin.",
+ "usage": {
+  "in": 2225,
+  "out": 100
+ }
+}

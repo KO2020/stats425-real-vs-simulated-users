@@ -1,0 +1,15 @@
+{
+ "moment_id": "4891e347f0af6b5a125ce2ffbdb05fab_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I think I want to add a feature that emails me whenever a specific event happens in my app. Is that enough info to start with?",
+ "terminated": false,
+ "thought": "The AI needs more specifics on what I want to add to the script. I should give a general idea but not get into too much detail right away, maybe mention a feature or functionality I'm interested in.",
+ "current_answer": "The AI is asking for details on the functionality to add to the Python script.",
+ "usage": {
+  "in": 922,
+  "out": 103
+ }
+}

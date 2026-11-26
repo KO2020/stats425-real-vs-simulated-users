@@ -1,0 +1,15 @@
+{
+ "moment_id": "e75de8cafdf1cc60e8bf203ddc133768_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Okay, here's a sample of the text: 'This research explore the impact of climate change on polar bear habitat. The data collected over the 10 years provide insight into adaptation strategies.' Can you help with this part?",
+ "terminated": false,
+ "thought": "The AI needs the actual text I want edited. I guess I should give it a part of what I'm working on, but I want to keep it simple and not too long for now. This way, I can see how it edits before I give more details.",
+ "current_answer": "The AI is requesting the specific text that needs editing.",
+ "usage": {
+  "in": 899,
+  "out": 130
+ }
+}

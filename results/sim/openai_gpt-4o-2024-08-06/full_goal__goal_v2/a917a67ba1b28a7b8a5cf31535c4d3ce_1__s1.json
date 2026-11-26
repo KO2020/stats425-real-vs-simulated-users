@@ -1,0 +1,15 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Sure! Here are some key responsibilities from my current job that I'd like to refine: initiating contact with potential merchants, providing guidance for new merchants, suggesting operational strategies, leading strategic projects, collaborating with cross-functional teams, determining Go-To-Market strategies, and establishing cooperation with live streaming MCN. I want to emphasize my expertise in operational strategies and customer experience. Can we start there?",
+ "terminated": false,
+ "thought": "I should give a bit more information about what I'm looking for. I'll share some bits about my current responsibilities and how I want to highlight certain aspects on my resume. Maybe mention that I'm interested in emphasizing strategies and customer experience.",
+ "current_answer": "The AI asked for more details about your resume and the specific areas you'd like to improve.",
+ "usage": {
+  "in": 1136,
+  "out": 159
+ }
+}

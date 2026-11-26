@@ -1,0 +1,15 @@
+{
+ "moment_id": "13a5c546633302e8ae2b40ba8de1c6d9_17",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "We had a situation where we launched a new skincare product, and I worked closely with the marketing and production teams. We had weekly meetings to sync up on promotional events, which helped us anticipate a 20% spike in demand. By increasing the initial production batch size and adjusting our logistics planning, we managed to deliver on time for the launch, meeting all delivery expectations and avoiding stockouts.",
+ "terminated": false,
+ "thought": "The AI is trying to get a more detailed example from me about a situation where I worked with a commercial team. I remember a project where we launched a new product and had to coordinate extensively to meet demand spikes. I should provide some specific actions and outcomes from that experience.",
+ "current_answer": "The AI is asking for a specific example of how I worked with a commercial team to ensure on-time delivery and what actions I took.",
+ "usage": {
+  "in": 1998,
+  "out": 178
+ }
+}

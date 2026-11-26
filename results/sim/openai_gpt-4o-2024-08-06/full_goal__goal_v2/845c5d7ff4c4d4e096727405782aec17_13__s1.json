@@ -1,0 +1,15 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Could you focus on using the exact job titles and responsibilities as listed on the LinkedIn profile? It seems like the current experience sections don't reflect the LinkedIn information accurately. If possible, double-check the titles and bullet points to ensure they match.",
+ "terminated": false,
+ "thought": "The AI is not capturing the information accurately from the LinkedIn profile. I need to guide it more specifically about which sections or details from the profile to include in the resume. However, I'll avoid being too detailed to keep my effort minimal. I should prompt the AI to correctly align the experience with the LinkedIn profile.",
+ "current_answer": "The AI revised the resume, but it's still generating data that does not align with the LinkedIn profile provided.",
+ "usage": {
+  "in": 2824,
+  "out": 157
+ }
+}

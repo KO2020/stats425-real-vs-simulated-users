@@ -1,0 +1,15 @@
+{
+ "moment_id": "0bcc9874afade75264d1951b59ab3bdf_3",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oops, sorry! Here are the titles: 'The Industrial Revolution,' 'Climate Change Effects,' and 'Artificial Intelligence.' Can you help with these?",
+ "terminated": false,
+ "thought": "I should provide the AI with the titles that need summarization but keep it minimal, as I prefer short answers and don't want to spend too much time detailing my request.",
+ "current_answer": "The AI cannot see the titles I need summarized and is asking for more context.",
+ "usage": {
+  "in": 909,
+  "out": 102
+ }
+}

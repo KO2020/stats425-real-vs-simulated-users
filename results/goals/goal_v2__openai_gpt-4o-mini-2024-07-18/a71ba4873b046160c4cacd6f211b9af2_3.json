@@ -1,0 +1,8 @@
+{
+ "moment_id": "a71ba4873b046160c4cacd6f211b9af2_3",
+ "goal": "I need help understanding how to implement a chatbot similar to chatGPT4. Can you provide me with a high-level overview of the architecture and key components involved in building such a model? Additionally, if there are any resources or frameworks you recommend for developing a chatbot, please include those as well.",
+ "usage": {
+  "in": 401,
+  "out": 59
+ }
+}

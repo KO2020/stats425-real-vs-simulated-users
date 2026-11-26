@@ -1,0 +1,15 @@
+{
+ "moment_id": "08f190b4a57ce345ba90518348910cc3_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh right, I haven’t given you the text yet. Let me grab that and paste it here for you.",
+ "terminated": false,
+ "thought": "I need to give the AI the text I want summarized. Without it, it can't proceed with the summarization.",
+ "current_answer": "The AI is ready to summarize once the user provides the text.",
+ "usage": {
+  "in": 886,
+  "out": 68
+ }
+}

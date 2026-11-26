@@ -1,0 +1,8 @@
+{
+ "moment_id": "18272649c21c514497824fda568d6dc3_11",
+ "goal": "I need help calculating the appropriate sample size for the following cases using the standard sample size formula. \n\n1. For a confidence level of 95%, with a value of p = 65% and an allowable error of ±3.5%, what is the required sample size?\n2. For a confidence level of 99%, with a value of p = 75% and an allowable error of ±3.5%, what is the required sample size? \n\nPlease provide the calculations and the final sample sizes for both cases.",
+ "usage": {
+  "in": 2131,
+  "out": 106
+ }
+}

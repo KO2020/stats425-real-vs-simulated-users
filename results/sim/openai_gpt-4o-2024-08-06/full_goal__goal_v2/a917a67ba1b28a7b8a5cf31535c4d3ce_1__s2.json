@@ -1,0 +1,15 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm trying to highlight my expertise in developing and executing operational strategies, optimizing processes, and ensuring seamless customer experiences. Can you help with how to structure these elements effectively on my resume?",
+ "terminated": false,
+ "thought": "The AI wants more information to help refine my resume. I should give it some information about my current job responsibilities or what I'm trying to achieve with the resume, but not all the details right away. I'll start by telling it about the key areas I'm focusing on, like operational strategies.",
+ "current_answer": "The AI is asking for more details about the resume and the specific areas you need help with.",
+ "usage": {
+  "in": 1136,
+  "out": 130
+ }
+}

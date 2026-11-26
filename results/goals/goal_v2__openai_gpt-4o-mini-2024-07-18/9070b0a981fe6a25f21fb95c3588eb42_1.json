@@ -1,0 +1,8 @@
+{
+ "moment_id": "9070b0a981fe6a25f21fb95c3588eb42_1",
+ "goal": "I need help correcting my CSS animation so that it properly alternates infinitely. Currently, I have this transition: \n\n```\ntransition: background-color 5s, color 5s infinite alternate-reverse;\n```\n\nbut it doesn't iterate infinitely as I want. I want to achieve a continuously alternating effect between two states for the background color and text color. Please provide a solution using CSS that allows both the background color and text color to alternate infinitely.",
+ "usage": {
+  "in": 1002,
+  "out": 91
+ }
+}

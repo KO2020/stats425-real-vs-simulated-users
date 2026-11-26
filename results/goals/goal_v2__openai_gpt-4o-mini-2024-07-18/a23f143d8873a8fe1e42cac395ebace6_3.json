@@ -1,0 +1,8 @@
+{
+ "moment_id": "a23f143d8873a8fe1e42cac395ebace6_3",
+ "goal": "I need help with getting the number of days from a Pandas Timedelta object. Specifically, I want to know how to use the `days` attribute to retrieve the total number of days, and if possible, how to include fractional days using the `total_seconds()` method. Please provide an example that demonstrates both methods.",
+ "usage": {
+  "in": 845,
+  "out": 66
+ }
+}

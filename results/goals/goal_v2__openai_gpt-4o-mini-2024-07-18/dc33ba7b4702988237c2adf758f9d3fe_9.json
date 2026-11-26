@@ -1,0 +1,8 @@
+{
+ "moment_id": "dc33ba7b4702988237c2adf758f9d3fe_9",
+ "goal": "Develop a matrix-based system that can be customized based on a user specification section that includes options for writing style and tag types such as newline tags. The system should read inputted data and generate other data based on the provided information.\n\nThe matrix system will use a format that includes brackets for labeling elements, such as [type: data] and [type2: data]. The user specification section should be sufficiently detailed but concise. Consider implementing a preview feature that allows the user to see how their input will be formatted before generating the final content.",
+ "usage": {
+  "in": 1720,
+  "out": 108
+ }
+}

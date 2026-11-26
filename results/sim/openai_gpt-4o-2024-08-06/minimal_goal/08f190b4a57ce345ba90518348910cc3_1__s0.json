@@ -1,0 +1,15 @@
+{
+ "moment_id": "08f190b4a57ce345ba90518348910cc3_1",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, right! Let me grab the text I want summarized. Here it is: [Insert text here] Can you work with this?",
+ "terminated": false,
+ "thought": "I need to provide the text I want summarized so the AI can proceed. I'm a bit unsure about how much of my text can fit into two paragraphs, but I'll just start by pasting part of it.",
+ "current_answer": "The AI has requested the user to provide the text they want summarized, as it can't predict or summarize without it.",
+ "usage": {
+  "in": 889,
+  "out": 115
+ }
+}

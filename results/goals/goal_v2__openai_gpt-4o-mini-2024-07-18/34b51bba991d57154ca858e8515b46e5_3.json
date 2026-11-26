@@ -1,0 +1,8 @@
+{
+ "moment_id": "34b51bba991d57154ca858e8515b46e5_3",
+ "goal": "I need help with my React Native code where I'm trying to shorten a description to 100 symbols. I'm currently using the following code:\n\n```javascript\n<Text style={gStyle.FutureMKdescription}>\n    {mkData.description &&\n    mkData.description.length > 100\n    ? mkData.description.substring(0, 100) + '...'\n    : mkData.description || ''}\n</Text>\n```\n\nHowever, I'm encountering an error: `TypeError: Cannot read property 'split' of undefined`. I want to ensure that the description is shortened correctly to 100 symbols, but I also need to handle cases where `mkData.description` might be undefined. Can you help me fix this issue?",
+ "usage": {
+  "in": 1986,
+  "out": 142
+ }
+}

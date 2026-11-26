@@ -1,0 +1,8 @@
+{
+ "moment_id": "72b8afda83580a141449de8fc1abcc87_3",
+ "goal": "I need help writing code for using custom emojis in Discord.js. Specifically, I want to know how to send a custom emoji in a message and how to add a custom emoji as a reaction to a message. Please provide sample code for both cases, and make sure to include instructions on replacing placeholders with the actual emoji name or ID. Also, let me know if there are any permissions my bot needs to use custom emojis.",
+ "usage": {
+  "in": 872,
+  "out": 85
+ }
+}

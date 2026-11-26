@@ -1,0 +1,8 @@
+{
+ "moment_id": "1c7b21d9d1534448d94d52b1f7b50d92_5",
+ "goal": "I need a Python class that aggregates new features for fraud detection based on my raw data about fraudulent financial transactions. My raw data consists of the following fields: time of transactions (just hour in 24h format), amount of transaction, type of item transaction, job of user, user id, user latitude, user longitude, merchant id, merchant latitude, merchant longitude, and type of transactions. The class should include methods to calculate the following features: \n\n1. Transaction amount deviation from the user's average transaction amount.\n2. Distance between the user and merchant.\n3. Time difference between the last transaction and the current transaction.\n4. Total amount of transactions made by the user in the last 24 hours.\n5. Geographic distance between the user and merchant's previous transactions.\n6. Average transaction amount for the specific type of item purchased.\n7. Total number of failed transactions attempted by the user.\n8. Percentage of transactions that involve a new merchant or a new type of item for the user.\n9. Average transaction amount for the specific type of transaction.\n10. Difference in transaction amount from the merchant's average transaction amount.\n\nThe class should initialize with the raw data and have a method to create a new DataFrame with these features added.",
+ "usage": {
+  "in": 948,
+  "out": 249
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "de63fd24f986aadd074d711a932e7f78_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "How about a bustling café in the city? One character could be a tall, dark-haired man with green eyes, and the other could be a petite woman with curly blonde hair and blue eyes. Can we work with that?",
+ "terminated": false,
+ "thought": "It seems like the AI is looking for more details on the setting and character attributes. I should give a little more information to help move the story along. I should mention the bustling café and a brief description of the characters based on the input information. This should provide enough context for the AI to start the story.",
+ "current_answer": "The AI has asked for more setting details and character attributes for the story.",
+ "usage": {
+  "in": 1338,
+  "out": 141
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "28b4f32b706726bf057c0e0ae0337146_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, sorry! I was a bit unclear. How should I share my resume with you? Do you need any specific details before I send it over?",
+ "terminated": false,
+ "thought": "The AI seems helpful and ready to provide feedback, but I haven't actually provided my resume yet. By doing so, the AI can give more tailored suggestions. I should confirm if they need any other specific information or how I can share my current resume with them.",
+ "current_answer": "The AI has asked for a copy of my resume to provide specific feedback and suggestions.",
+ "usage": {
+  "in": 1538,
+  "out": 118
+ }
+}

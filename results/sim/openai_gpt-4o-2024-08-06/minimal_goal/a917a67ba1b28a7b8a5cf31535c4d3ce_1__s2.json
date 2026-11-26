@@ -1,0 +1,15 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Sure, my resume feels a bit cluttered. I'd like it to be more concise, especially in the work experience section. Any tips?",
+ "terminated": false,
+ "thought": "I haven't provided my resume or specific details yet. The AI can't refine it without more information. I should give it a little more to work with, but I'll keep it vague to see if it can guide me further.",
+ "current_answer": "The AI is asking for more details about the current resume and specific areas for improvement.",
+ "usage": {
+  "in": 894,
+  "out": 111
+ }
+}

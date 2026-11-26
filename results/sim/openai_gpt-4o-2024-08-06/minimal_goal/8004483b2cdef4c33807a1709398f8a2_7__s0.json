@@ -1,0 +1,15 @@
+{
+ "moment_id": "8004483b2cdef4c33807a1709398f8a2_7",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Well, I often have to format a report in Excel. I want the macro to quickly sort data and apply some basic styling. I prefer the code to have comments explaining the steps too.",
+ "terminated": false,
+ "thought": "I should provide a bit more information about the task I want to automate, but not too much, to see if the AI can handle vague instructions. Maybe mention what the task involves at a high level and any personal preferences.",
+ "current_answer": "The AI is currently asking for more details about the task I frequently perform to help create a VBA macro.",
+ "usage": {
+  "in": 939,
+  "out": 126
+ }
+}

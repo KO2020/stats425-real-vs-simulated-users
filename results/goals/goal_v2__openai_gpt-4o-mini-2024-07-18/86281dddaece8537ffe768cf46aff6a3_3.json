@@ -1,0 +1,8 @@
+{
+ "moment_id": "86281dddaece8537ffe768cf46aff6a3_3",
+ "goal": "I need help reinstalling grub2 because when I run the command `grub2-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=grub`, I get the error message: \"grub2-install: error: /boot/efi/modinfo.sh doesn't exist. Please specify --target or --directory.\" Please provide detailed steps to resolve this issue.",
+ "usage": {
+  "in": 1274,
+  "out": 82
+ }
+}

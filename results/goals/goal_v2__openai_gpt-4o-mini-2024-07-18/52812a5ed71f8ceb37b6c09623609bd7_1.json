@@ -1,0 +1,8 @@
+{
+ "moment_id": "52812a5ed71f8ceb37b6c09623609bd7_1",
+ "goal": "I need help with my Nix app that includes the following code:\n\n{\n  pkgs,\n  flake-uri,\n  ...\n}: let\n  script-name = \"unwrap-sops-key\";\nin {\n  type = \"app\";\n  program = builtins.toString (pkgs.writeShellScript script-name ''\n    if [ $# -lt 1 ]; then\n      echo \"Usage: nix run .#${script-name} <hostname>\"\n      exit 1\n    fi\n\n    ${pkgs.clevis}/bin/clevis decrypt tpm2 '{}' > ''${1}.age.key < hosts/''${1}/sopskey.enc\n  '');\n}\n\nI want to ensure that the script correctly decrypts a Sops encrypted key for a given hostname and that it handles errors properly. Specifically, I want to verify that the usage message is displayed when no hostname is provided, and I need to confirm that the decrypted key is saved with the correct filename format in the hosts directory. Please help me fix any issues or improve the script if necessary.",
+ "usage": {
+  "in": 613,
+  "out": 215
+ }
+}

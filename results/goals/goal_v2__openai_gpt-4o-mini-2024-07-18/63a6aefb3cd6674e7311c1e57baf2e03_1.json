@@ -1,0 +1,8 @@
+{
+ "moment_id": "63a6aefb3cd6674e7311c1e57baf2e03_1",
+ "goal": "I need help writing a complete React component using styled-components that includes a mobile responsive style. Here’s what I want:\n\n1. Import React and styled-components.\n2. Define a type `MobileProps` with two properties: `key` (string) and `value` (string).\n3. Create a function `mobile` that takes `MobileProps` as an argument and returns a CSS media query for screens with a max-width of 380px, applying the property and value from `MobileProps`.\n4. Create a styled button component that has a blue background and white text.\n5. Use the `mobile` function to set the font size of the button to \"1.2rem\" for mobile devices.\n6. Create an `App` component that renders the styled button.\n\nHere’s the code I have so far, but I need it to be complete and correct:\n\n```javascript\ntype MobileProps = { key: string; value: string };\nexport const mobile: React.FC<MobileProps> = (props) => {\n  return css`\n    @media only screen and (max-width: 380) {\n      ${props}\n    }\n  `;\n};\n```\n\nPlease provide the full code with all the necessary imports and components.",
+ "usage": {
+  "in": 970,
+  "out": 252
+ }
+}

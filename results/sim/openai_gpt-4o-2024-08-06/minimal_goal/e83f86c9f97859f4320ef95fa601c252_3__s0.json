@@ -1,0 +1,15 @@
+{
+ "moment_id": "e83f86c9f97859f4320ef95fa601c252_3",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "It's a small tech firm, and we want to thank a long-term client for their continued support. What kind of info do you need?",
+ "terminated": false,
+ "thought": "The AI is looking for more information about my company and the client to help draft the message. I should provide some basic information but keep it minimal since I want to minimize my effort. I'm not really sure what specific details are needed, so I'll just give a brief overview.",
+ "current_answer": "The AI is asking for more information about the user's company and the client to help draft a thankful message.",
+ "usage": {
+  "in": 891,
+  "out": 126
+ }
+}

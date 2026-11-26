@@ -1,0 +1,8 @@
+{
+ "moment_id": "5511f1abcae73ab5f3e277c38fe4c4c2_13",
+ "goal": "I need help creating a trading indicator for MetaTrader5 that generates a \"buy\" signal for the S&P500. The indicator should combine the following elements:\n\n1. A 200-day simple moving average (SMA) and a 20-day SMA to identify short-term and long-term market trends.\n2. A volume-weighted moving average to determine if there has been more buying volume than selling volume.\n3. A cumulative delta calculation to assess whether buyers or sellers are more active in the market.\n4. An analysis of the bid-ask spread to identify whether there are more buyers or sellers.\n\nThe indicator should generate a \"buy\" signal when:\n- The 200-day and 20-day moving averages indicate a bullish trend.\n- There is high buying volume.\n- The cumulative delta is positive.\n- The bid-ask spread is narrowing.\n\nPlease provide the code for this custom trading indicator in MQL5.",
+ "usage": {
+  "in": 1542,
+  "out": 185
+ }
+}

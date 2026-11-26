@@ -1,0 +1,8 @@
+{
+ "moment_id": "888e58fa26739f6ce1a325998c2ea1ac_5",
+ "goal": "I need help with my SCILAB Xcos simulation model. I am making a logic loop using an SR flip-flop, and its output is called Q, which is of type int(8). I want to know how to view the value of Q. Additionally, I am getting an error that says \"Invalid index\" when I try to set up the \"Scope\" block to display Q. How do I fix this error?",
+ "usage": {
+  "in": 1097,
+  "out": 88
+ }
+}

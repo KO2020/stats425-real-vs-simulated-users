@@ -1,0 +1,15 @@
+{
+ "moment_id": "45202cc4673acdf693e0dd0c1fce56ae_1",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, right! Here it is: 'Job Title: Software Engineer. We offer competitive compensation, flexible hours, and a dynamic work environment. Responsibilities include developing, testing, and maintaining software applications.' Can you help improve this?",
+ "terminated": false,
+ "thought": "I need to provide the job offer text for editing, but I can keep it brief to minimize effort. I should copy a portion of the job offer for the AI to work on.",
+ "current_answer": "The AI is asking for the original job offer document to assist with editing.",
+ "usage": {
+  "in": 872,
+  "out": 120
+ }
+}

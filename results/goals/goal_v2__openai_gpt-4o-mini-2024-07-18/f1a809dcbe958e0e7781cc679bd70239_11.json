@@ -1,0 +1,8 @@
+{
+ "moment_id": "f1a809dcbe958e0e7781cc679bd70239_11",
+ "goal": "Extract the text of the song from the YouTube link: https://youtu.be/Gv1P9PhBAaI.",
+ "usage": {
+  "in": 1326,
+  "out": 26
+ }
+}

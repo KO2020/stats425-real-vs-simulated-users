@@ -1,0 +1,15 @@
+{
+ "moment_id": "285073cc6f9681664d5a41329e6172c1_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I'm looking for a temperament with 14 tones using just intervals. Can you help with that?",
+ "terminated": false,
+ "thought": "The AI is asking for more specifics. I need to guide it with my requirements but without being too detailed. I should mention something about the 14 tones or just intervals to help the AI get on the right track.",
+ "current_answer": "The AI needs more details about the specific musical temperament the user wants.",
+ "usage": {
+  "in": 927,
+  "out": 95
+ }
+}

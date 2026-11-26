@@ -1,0 +1,8 @@
+{
+ "moment_id": "d83b439d8309aba45043c88cdc2cdb56_7",
+ "goal": "I need help calculating how many years it will take for a laptop computer, purchased for $1700, to be worth $800 or less. Each year, its value is 80% of its value from the previous year. Please show me the steps to solve this problem.",
+ "usage": {
+  "in": 2411,
+  "out": 56
+ }
+}

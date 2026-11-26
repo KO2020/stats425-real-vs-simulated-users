@@ -1,0 +1,15 @@
+{
+ "moment_id": "53ebc8734ededea9c5463bda35257f4d_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Okay, my most recent job was as a project manager. I started sometime in 2019 and worked there for about two years. I was involved in coordinating projects and stuff.",
+ "terminated": false,
+ "thought": "I need to provide some information for each question the AI asked, but I will keep it vague to minimize my effort and allow the AI to ask for more details if needed. This will ensure I don't spend too much time or effort upfront.",
+ "current_answer": "The AI is asking for job title, company, duration of employment, and key responsibilities for the work experience section.",
+ "usage": {
+  "in": 978,
+  "out": 129
+ }
+}

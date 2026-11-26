@@ -1,0 +1,8 @@
+{
+ "moment_id": "c1cd2428ecaaa81f437c7b76eb6708e2_1",
+ "goal": "I need help with the following calculations based on the data for ABC Company Sales for November 2023:\n\nData:\n- Beginning inventory: 10 units at $7 each\n- November 1: Purchase 15 units at $9, Sale 20 units at $15 each\n- November 2: Purchase 20 units at $10, Sale 12 units at $15 each\n- November 3: Purchase 12 units at $11, Sale 10 units at $16 each\n- On November 30, a physical count reveals 15 units on hand\n\nPlease answer the following questions:\n1. Calculate ending inventory for ABC Company assuming the perpetual moving weighted average cost method is being used.\n2. Calculate gross margin for ABC Company sales assuming the perpetual moving weighted average cost method is being used.\n3. Calculate ending inventory for ABC Company sales assuming the perpetual FIFO cost method is being used.\n4. Calculate gross margin for ABC Company sales assuming the perpetual FIFO cost method is being used.",
+ "usage": {
+  "in": 989,
+  "out": 202
+ }
+}

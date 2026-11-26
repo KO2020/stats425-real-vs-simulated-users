@@ -1,0 +1,15 @@
+{
+ "moment_id": "524776e0377e7e1a2365df4f666e1333_3",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "It's for an event we hosted recently. Can you help me keep the language formal?",
+ "terminated": false,
+ "thought": "I need to keep it brief while providing some information about the event. I might also include a bit about the occasion if it doesn't take much effort. It's important for the letter to sound formal.",
+ "current_answer": "The AI is asking for more information about the purpose of the appreciation letter and the specific dignitaries to address.",
+ "usage": {
+  "in": 902,
+  "out": 101
+ }
+}

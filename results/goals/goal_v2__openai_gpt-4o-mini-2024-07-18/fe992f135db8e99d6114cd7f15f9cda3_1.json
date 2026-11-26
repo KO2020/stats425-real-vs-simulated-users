@@ -1,0 +1,8 @@
+{
+ "moment_id": "fe992f135db8e99d6114cd7f15f9cda3_1",
+ "goal": "I need help optimizing my SQL query for Greenplum. Here is my current query:\n\n```sql\nWITH events AS (\n  SELECT *\n  FROM crm.summary_table_event\n  WHERE mainproductid::uuid IN (\n    SELECT new_main_product_id::uuid\n    FROM crm.new_main_product_extension_base\n    WHERE new_nr IN (\n      SELECT vmds.main_product_number AS id\n      FROM crm_dm.v_mainproduct_set vmds\n      LEFT JOIN crm_dm.v_mainproduct_group_set vmgs ON vmds.mainproduct_group_id = vmgs.id\n      WHERE vmgs.id = '527fc985-6827-ed11-bbbc-bcda0251696c'::uuid\n    )\n  )\n),\nclients AS (\n  SELECT *\n  FROM crm.contact_base\n  LEFT JOIN crm.contact_extension_base ceb USING (\"ContactId\")\n),\nconn AS (\n  SELECT account_id, user_contact_id, \"CreatedOn\", \"ConnectionId\"\n  FROM crm_dm.v_account_user_contact uc\n  LEFT JOIN ...\n),\nSELECT e.*, \n  cb.\"advt_categoryid\",\n  cb.\"advt_customertype\",\n  imo.\"Url\",\n  imo.\"Utm\",\n  imo.\"UtmSource\",\n  imo.\"UtmMedium\",\n  imo.\"UtmCampaign\",\n  imo.\"UtmContent\",\n  imo.\"UtmTerm\",\n  imo.\"ScheduledCallDate\",\n  imo.\"Comment\"\nFROM \n  events e\nLEFT JOIN clients cb ON cb.\"ContactId\" = e.\"Customerid_ph\"\nLEFT JOIN clients ca ON cb.\"headcontactid\" = ca.\"ContactId\"\nLEFT JOIN crm_dm.v_eventimportonline imo ON e.\"KeyId2\" = imo.\"Id\"\nLEFT JOIN accs ON cb.\"ContactId\" = accs.user_contact_id;\n```\n\nPlease rewrite my query with optimizations for performance.",
+ "usage": {
+  "in": 1317,
+  "out": 378
+ }
+}

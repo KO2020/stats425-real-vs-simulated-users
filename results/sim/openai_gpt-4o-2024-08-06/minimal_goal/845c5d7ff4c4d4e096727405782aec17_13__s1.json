@@ -1,0 +1,15 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "The experience sections still don't align with the LinkedIn profile. I need the exact positions, responsibilities, and achievements from the LinkedIn profile reflected in the resume. Can you try using more specific data points from that?",
+ "terminated": false,
+ "thought": "The AI is generating experience sections that do not match the LinkedIn profile. I need to make it clear that I'm looking for an exact representation of the profile, not assumptions. I've made a few requests, but it seems like there's still a disconnect between what I provided and what the AI is delivering.",
+ "current_answer": "The AI has attempted to craft a resume using the LinkedIn profile, but it's not matching my expectations based on the profile provided.",
+ "usage": {
+  "in": 2803,
+  "out": 147
+ }
+}

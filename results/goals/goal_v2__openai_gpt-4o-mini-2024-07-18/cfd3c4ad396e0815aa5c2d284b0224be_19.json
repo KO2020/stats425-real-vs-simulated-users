@@ -1,0 +1,8 @@
+{
+ "moment_id": "cfd3c4ad396e0815aa5c2d284b0224be_19",
+ "goal": "Find both the compound amount and the interest on $8000 at 12% for 3 years, with interest compounded quarterly.",
+ "usage": {
+  "in": 2287,
+  "out": 26
+ }
+}

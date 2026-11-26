@@ -1,0 +1,8 @@
+{
+ "moment_id": "61e61fb03ff23d64b42b45c6716034ca_3",
+ "goal": "Write a batch script which outputs the current timestamp in the format yyyy-mm-dd_hhMM. Make the function independent of system locale. Save the result in a variable and append _test to the result. Ensure that all double quotes in the script are standard double quotes (\").",
+ "usage": {
+  "in": 906,
+  "out": 55
+ }
+}

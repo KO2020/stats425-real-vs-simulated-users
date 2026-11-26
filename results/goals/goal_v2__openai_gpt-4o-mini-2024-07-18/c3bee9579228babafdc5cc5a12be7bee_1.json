@@ -1,0 +1,8 @@
+{
+ "moment_id": "c3bee9579228babafdc5cc5a12be7bee_1",
+ "goal": "I need help inserting the proper citations for the following references:\n\nAurelius, M. (1997). Meditations. Retrieved from [insert citation]\n\nNietzsche, F. (1886). Beyond Good and Evil. Retrieved from [insert citation]\n\nPlease provide the specific citation details for both sources, including the name of the website or database where they were retrieved.",
+ "usage": {
+  "in": 721,
+  "out": 74
+ }
+}

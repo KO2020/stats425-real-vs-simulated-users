@@ -1,0 +1,15 @@
+{
+ "moment_id": "48da4a8d69fa57067fc8dc195083f02e_3",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Hmm, maybe something happy? I'm not sure, just something upbeat I guess.",
+ "terminated": false,
+ "thought": "The AI seems to need more details about the type of song I want. I should give a vague preference to keep the conversation going without putting in too much effort.",
+ "current_answer": "The AI has asked what kind of song I'd like: a love song, a sad song, or something different.",
+ "usage": {
+  "in": 875,
+  "out": 94
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "85d00425f12a77853ab11afbd242b32a_13",
+ "goal": "I need help adding a function to my Binance trade bot that checks if the coin has been sold when it hits the stop-loss value. The bot should not stop running other functions when this happens; instead, it should just print a message indicating that the coin was sold at the stop-loss price. \n\nHere’s the relevant part of my code where I want to implement this functionality:\n\n```python\ndef update_stop(self):\n    current_price = self.binance_client.get_price(self.market)\n    if not self.has_sold and current_price <= self.stop_loss_price:\n        amount = self.binance_client.get_balance(self.market.split(\"/\")[0])\n        price = self.binance_client.get_price(self.market)\n        self.binance_client.sell(self.market, amount, price)\n        self.buyback_price = current_price * (1 + self.buyback_percentage)\n        self.has_sold = True\n        print(\"Sold asset %s at price %.8f due to %.2f%% decrease\" % (self.market, current_price, self.stop_loss_percentage * 100))\n    elif self.has_sold and current_price < self.stop_loss_price: \n        print(f\"{self.market} sold at stop-loss price of {self.stop_loss_price:.8f}.\")\n```\n\nPlease help me modify this function so that it meets these requirements.",
+ "usage": {
+  "in": 1933,
+  "out": 269
+ }
+}

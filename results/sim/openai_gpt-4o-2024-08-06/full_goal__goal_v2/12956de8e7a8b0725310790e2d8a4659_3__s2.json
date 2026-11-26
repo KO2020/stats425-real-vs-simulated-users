@@ -1,0 +1,15 @@
+{
+ "moment_id": "12956de8e7a8b0725310790e2d8a4659_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I already shared my resume in detail earlier. Could you go ahead and make it more concise and impactful now?",
+ "terminated": false,
+ "thought": "The AI asked for my current resume. I provided it already, so maybe this is just a misunderstanding. I should tell the AI I already shared my resume, so it can begin making improvements.",
+ "current_answer": "The AI is ready to help improve my resume but needs the document to begin offering suggestions.",
+ "usage": {
+  "in": 1291,
+  "out": 101
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "b00f80cc0a82c146773a502784dcd9de_1",
+ "goal": "I need to implement conditional formatting in Excel based on values in another column. Specifically, I want to format cells in one column if the corresponding cells in another column contain certain specified values. Please provide detailed steps on how to do this.",
+ "usage": {
+  "in": 627,
+  "out": 47
+ }
+}

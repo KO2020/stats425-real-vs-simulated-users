@@ -1,0 +1,8 @@
+{
+ "moment_id": "3c4481142fab958a1f89fa3d94c80aaa_9",
+ "goal": "Given the increasing growth of digital technologies, what is the role of IT capabilities in the digital transformation of hospitals based on a resource-based view? In particular, is the physical IT infrastructure still a capability or has it been transformed into a resource?",
+ "usage": {
+  "in": 709,
+  "out": 48
+ }
+}

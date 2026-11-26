@@ -1,0 +1,8 @@
+{
+ "moment_id": "0e62da5649a041942b5af71d505be3b2_3",
+ "goal": "I need help creating a Python program for forensic investigation that can carve fragmented doc and docx files using machine learning. The program should train a model to identify and classify files according to their binary file signatures (BFA and BFD). The dataset for training will be stored in a folder, which the program should access to extract the necessary signatures. After training, the program should analyze a forensic image or a specific folder to identify fragmented files, classify them using the trained model, reconstruct the fragmented files, and save them in a designated location. Please write the complete Python program for this task.",
+ "usage": {
+  "in": 1117,
+  "out": 118
+ }
+}

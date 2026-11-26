@@ -1,0 +1,15 @@
+{
+ "moment_id": "d2b0c9a1e3a7ab4615ab0256cbe1bd74_5",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "It's for a job application, starting with 'Dear Hiring Manager,'",
+ "terminated": false,
+ "thought": "The AI needs the draft to help with the letter editing. I should provide it but keep it brief on purpose, as I'm trying to minimize my efforts. Maybe I can just give the opening lines or mention the general topic, so the AI can probe for more details if needed.",
+ "current_answer": "The AI is asking for the draft of the letter to improve it.",
+ "usage": {
+  "in": 900,
+  "out": 106
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "582df1ccc5358267c20de2f4745114cf_1",
+ "condition": "minimal_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, sorry! Here's the text: 'The quick brown fox jumps over the lazy dog.' Could you edit this for clarity and conciseness?",
+ "terminated": false,
+ "thought": "I haven't provided the text I need edited yet. I should give them the text so they can start working on it. I want to see their editing style first, so I'll provide just a short text.",
+ "current_answer": "The AI asked for the original text to be edited.",
+ "usage": {
+  "in": 854,
+  "out": 104
+ }
+}

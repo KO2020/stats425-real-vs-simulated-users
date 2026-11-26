@@ -1,0 +1,8 @@
+{
+ "moment_id": "6192b3ae0816e6d5722fa5af8937d9de_1",
+ "goal": "I need help fixing an error I'm encountering while creating a Decky Loader plugin. The error message I'm getting is: \n\n```\nUncaught TypeError: Cannot read property 'ipcRenderer' of undefined\n    at handleInstallClick (eval at importReactPlugin (chunk-053bdc24.js:5547), <anonymous>:114:27)\n    ...\n```\n\nHere is my `renderer.js` code:\n\n```javascript\nimport React from 'react';\nimport ReactDOM from 'react-dom';\nimport { OptionsList } from './src/OptionsList';\n\nconsole.log('window.electron:', window.electron);\n\nReactDOM.render(<OptionsList />, document.getElementById('root'));\n```\n\nIt seems like the `ipcRenderer` object is undefined, and I need to understand how to properly define it in my environment or how to redesign my application to avoid using Electron-specific APIs. Can you help me resolve this issue?",
+ "usage": {
+  "in": 1405,
+  "out": 187
+ }
+}

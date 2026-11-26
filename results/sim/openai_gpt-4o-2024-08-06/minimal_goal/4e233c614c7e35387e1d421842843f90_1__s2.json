@@ -1,0 +1,15 @@
+{
+ "moment_id": "4e233c614c7e35387e1d421842843f90_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "It's from my landlord about renewing my lease. They want a decision by next week.",
+ "terminated": false,
+ "thought": "The AI needs more context about the letter to help formulate a response. I should provide a basic detail about the letter, but not too much since I'm trying to minimize my effort. Maybe I'll mention who it's from or what it's about in a general sense.",
+ "current_answer": "The AI is asking for more details about the letter that needs a response.",
+ "usage": {
+  "in": 882,
+  "out": 105
+ }
+}

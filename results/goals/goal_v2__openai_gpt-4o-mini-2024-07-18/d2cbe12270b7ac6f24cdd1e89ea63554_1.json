@@ -1,0 +1,8 @@
+{
+ "moment_id": "d2cbe12270b7ac6f24cdd1e89ea63554_1",
+ "goal": "I need help fixing the error \"Cannot read property 'apps' of undefined\" in my FirebaseConfig.js file for my React Native app. I want to ensure that Firebase is correctly initialized and that I'm using the right API key and configuration values. Should I use the API key from the google-services.json file or from the Firebase console? I noticed they are not the same. Please provide guidance on how to properly set up Firebase in my project.",
+ "usage": {
+  "in": 1250,
+  "out": 89
+ }
+}

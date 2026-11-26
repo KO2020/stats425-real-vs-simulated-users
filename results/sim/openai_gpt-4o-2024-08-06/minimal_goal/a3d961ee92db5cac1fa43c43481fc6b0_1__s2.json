@@ -1,0 +1,15 @@
+{
+ "moment_id": "a3d961ee92db5cac1fa43c43481fc6b0_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Oh, right! Let me grab that for you. Just a sec...",
+ "terminated": false,
+ "thought": "The AI needs the article to proceed, but I want to minimize my effort. I should send the article without too much detail or effort on my part. Maybe they'll ask more specific questions if needed.",
+ "current_answer": "The AI is requesting to see the article so it can provide corrections.",
+ "usage": {
+  "in": 863,
+  "out": 87
+ }
+}

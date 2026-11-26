@@ -1,0 +1,15 @@
+{
+ "moment_id": "12956de8e7a8b0725310790e2d8a4659_3",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I don't have my resume with me right now, but can you give me some general tips on how I could enhance it for a manufacturing and process engineer role?",
+ "terminated": false,
+ "thought": "The AI needs my resume to make improvements for a manufacturing and process engineer position, but I'm not sure if I should provide the whole document or just the relevant parts. I need to decide how much information to share and if there's a way to describe key aspects of my resume without sharing too much detail.",
+ "current_answer": "The AI is asking for my current resume to review it for improvements.",
+ "usage": {
+  "in": 905,
+  "out": 128
+ }
+}

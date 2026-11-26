@@ -1,0 +1,8 @@
+{
+ "moment_id": "b5d484f1f50b3960bc114fd2ca47e295_1",
+ "goal": "I need to check the version of the package `sbms_rp_const_templ_aqf_bis` in Oracle. Please provide me with the SQL query or command to do this.",
+ "usage": {
+  "in": 373,
+  "out": 39
+ }
+}

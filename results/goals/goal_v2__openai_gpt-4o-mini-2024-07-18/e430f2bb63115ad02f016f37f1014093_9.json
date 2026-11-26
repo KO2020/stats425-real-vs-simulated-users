@@ -1,0 +1,8 @@
+{
+ "moment_id": "e430f2bb63115ad02f016f37f1014093_9",
+ "goal": "I need help fixing my Python code because I'm getting a `SyntaxError: invalid syntax` on line 64, which has the `else:` statement. Here is the relevant part of my code:\n\n```python\nelse:\n  correct_artist = second_artist\n\n if guess_artist.lower() == correct_artist.lower():\n   print(f\"You guessed correctly! {correct_artist.title()} had {int(artists_listeners[correct_artist] / 1e6):,}M monthly Spotify listeners and {first_artist.title()} has {int(artists_listeners[second_artist] / 1e6):,}M monthly Spotify listeners.\")\nscore += 1\nbreak\n else:\n  print(f\"\\nSorry, you guessed incorrectly. {first_artist.title()} had {int(artists_listeners[first_artist] / 1e6):,}M monthly Spotify listeners and {second_artist.title()} has {int(artists_listeners[second_artist] / 1e6):,}M monthly Spotify listeners.\\n\")\nscore = 0\n\n play_again = input(\"Would you like to play again? (y/n) \")\nif play_again.lower() == 'n':\n print(\"Thanks for playing!\")\nquit()\n\n print(f\"\\nYour score is {score}.\")\n```\n\nI need you to correct the indentation issues in this code so that it runs without errors. Please provide the corrected version of the entire code, including the necessary imports and any other relevant parts.",
+ "usage": {
+  "in": 2945,
+  "out": 296
+ }
+}
