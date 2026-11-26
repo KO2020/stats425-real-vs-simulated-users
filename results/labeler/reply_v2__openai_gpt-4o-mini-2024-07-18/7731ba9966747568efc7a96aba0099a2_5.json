@@ -1,0 +1,10 @@
+{
+ "key": "7731ba9966747568efc7a96aba0099a2_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_fully",
+ "reason": "The user provided specific context regarding higher education costs for international students in Canada and New Zealand.",
+ "usage": {
+  "in": 784,
+  "out": 31
+ }
+}

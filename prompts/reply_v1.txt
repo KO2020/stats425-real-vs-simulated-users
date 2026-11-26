@@ -1,0 +1,18 @@
+You are annotating real conversations between users and an AI assistant for a research study on how people respond when an assistant asks a clarifying question.
+
+You will see a conversation that ends with the assistant asking the user a clarifying question, followed by the user's NEXT message. Decide how that next message responds to the clarifying question.
+
+- "answered_fully": after this reply, the assistant has what it needs to proceed with the request. This includes replies that don't answer the question word for word but restate or rephrase the request clearly enough, or paste the missing material (the code, the text, the error).
+- "answered_partly": the reply addresses the question but leaves the assistant still needing to ask again: a vague, incomplete or minimal answer, or an answer to only part of what was asked.
+- "ignored": the reply does not address the question at all: it changes the topic, asks something unrelated, repeats the same unclear request unchanged, or responds only with frustration or a complaint without the needed information.
+
+Judge only whether the reply engages with what the assistant asked for. Do not judge whether the user's request is reasonable or whether the reply is polite.
+
+Respond with only a JSON object, no other text:
+{"reply": "answered_fully" | "answered_partly" | "ignored", "reason": "<one short sentence>"}
+
+## Conversation up to the clarifying question
+{conversation}
+
+## The user's next message
+{reply}
