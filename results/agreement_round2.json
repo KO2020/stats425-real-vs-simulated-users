@@ -1,0 +1,95 @@
+{
+  "human_include": {
+    "n": 32,
+    "pct_agree": 0.594,
+    "kappa": 0.297,
+    "kappa_ci95": [
+      0.116,
+      0.528
+    ]
+  },
+  "human_context": {
+    "n": 32,
+    "pct_agree": 0.562,
+    "kappa": 0.337,
+    "kappa_ci95": [
+      0.138,
+      0.54
+    ]
+  },
+  "human_clarifying": {
+    "n": 11,
+    "pct_agree": 1.0,
+    "kappa": 1.0,
+    "kappa_ci95": [
+      1.0,
+      1.0
+    ]
+  },
+  "human_kind": {
+    "n": 11,
+    "pct_agree": 0.545,
+    "kappa": -0.038,
+    "kappa_ci95": [
+      -0.517,
+      0.56
+    ]
+  },
+  "human_reply": {
+    "n": 11,
+    "pct_agree": 0.455,
+    "kappa": -0.065,
+    "kappa_ci95": [
+      -0.453,
+      0.195
+    ]
+  },
+  "clf_include_katya": {
+    "n": 32,
+    "pct_agree": 0.844,
+    "kappa": 0.565,
+    "kappa_ci95": [
+      0.163,
+      0.871
+    ]
+  },
+  "clf_kind_katya": {
+    "n": 22,
+    "pct_agree": 0.727,
+    "kappa": 0.436,
+    "kappa_ci95": [
+      0.02,
+      0.814
+    ]
+  },
+  "clf_include_amber": {
+    "n": 32,
+    "pct_agree": 0.562,
+    "kappa": 0.256,
+    "kappa_ci95": [
+      0.091,
+      0.478
+    ]
+  },
+  "clf_kind_amber": {
+    "n": 11,
+    "pct_agree": 0.818,
+    "kappa": 0.542,
+    "kappa_ci95": [
+      -0.138,
+      1.0
+    ]
+  },
+  "rejects_katya": {
+    "wrongly_dropped": 2,
+    "n_rejects": 7,
+    "junk_kept": 3,
+    "n_kept": 25
+  },
+  "rejects_amber": {
+    "wrongly_dropped": 0,
+    "n_rejects": 7,
+    "junk_kept": 14,
+    "n_kept": 25
+  }
+}
