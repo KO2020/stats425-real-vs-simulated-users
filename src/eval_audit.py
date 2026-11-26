@@ -77,5 +77,39 @@ def main() -> None:
     print(f"\nsaved {OUT}")
 
 
+AUDIT2_LLM = Path("results/labeler/reply_v3__openai_gpt-4o-mini-2024-07-18__audit2_input.jsonl")
+OUT2 = Path("results/audit2_reply_v3.json")
+
+
+def main_batch6() -> None:
+    """Re-audit on the narrowed (collab_like) population: uniform draw, so raw
+    agreement estimates reliability directly (no reweighting)."""
+    meta = {m["item"]: m for m in json.load(HANDLABEL.open()) if m["batch"] == 6}
+    hand = {r["item"]: r for r in map(json.loads, HAND.open()) if r["labeler"] == "katya" and r["item"] in meta}
+    to3 = {"answered_fully": "answered", "answered_partly": "answered"}
+    llm_by = {r["key"]: to3.get(r["reply"], r["reply"]) for r in map(json.loads, AUDIT2_LLM.open()) if "reply" in r}
+    items = sorted(i for i in meta if hand.get(i, {}).get("audit"))
+    kat = [hand[i]["audit"] for i in items]
+    llm = [llm_by[meta[i]["source_moment_id"]] for i in items]
+    bin_k = ["answered" if x == "answered" else "not" for x in kat]
+    bin_l = ["answered" if x == "answered" else "not" for x in llm]
+    print(f"re-audit (batch 6, collab_like, uniform): n={len(items)}")
+    print(f"3-way: agree {pct(kat, llm):.0%}  kappa {kappa(kat, llm):.2f}")
+    print(f"answered vs not: agree {pct(bin_k, bin_l):.0%}  kappa {kappa(bin_k, bin_l):.2f}")
+    print(table(kat, llm, CATS).replace("katya \\ amber", "katya \\ LLM"))
+    print(f"Katya's mix: {dict(Counter(kat))} | LLM's mix: {dict(Counter(llm))}")
+    for k, i in enumerate(items):
+        if kat[k] != llm[k]:
+            m = meta[i]
+            print(f"  item {i}: katya={kat[k]}  LLM={llm[k]}")
+            print(f"     Q: ...{m['history'][-1]['content'][-110:]!r}")
+            print(f"     REPLY: {(m['real_next_user'] or '')[:130]!r}")
+    json.dump({"n": len(items), "agree3": round(pct(kat, llm), 3), "kappa3": round(kappa(kat, llm), 3),
+               "agree_bin": round(pct(bin_k, bin_l), 3), "kappa_bin": round(kappa(bin_k, bin_l), 3),
+               "katya_mix": dict(Counter(kat)), "llm_mix": dict(Counter(llm))}, OUT2.open("w"), indent=2)
+    print(f"saved {OUT2}")
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    main_batch6() if "--batch6" in sys.argv else main()

@@ -1,0 +1,17 @@
+{
+  "n": 20,
+  "agree3": 0.65,
+  "kappa3": 0.307,
+  "agree_bin": 0.65,
+  "kappa_bin": 0.205,
+  "katya_mix": {
+    "answered": 13,
+    "ignored": 6,
+    "switched": 1
+  },
+  "llm_mix": {
+    "answered": 14,
+    "switched": 4,
+    "ignored": 2
+  }
+}
