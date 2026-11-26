@@ -1,0 +1,10 @@
+{
+ "key": "02018a784766172fb8aa8a11f5dcca7b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provides some context but does not clarify what they mean by 'Clu speech'.",
+ "usage": {
+  "in": 518,
+  "out": 32
+ }
+}

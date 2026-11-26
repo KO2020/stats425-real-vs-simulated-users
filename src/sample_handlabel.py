@@ -23,6 +23,16 @@ Batch 4 (items 131-162): the joint round (Katya + Amber), codebook v2.
     conversations in batches 1-3. Batch 3 (Katya only, in the end) stays as
     answer-key data.
 
+Batch 5 (items 163-192): reply audit, Katya only, one question ("did the user
+    answer what was asked, switch to a different request, or neither?").
+    Re-shows held-out moments from batches 1-4 that have a real reply, chosen
+    by the reply labeler v3's label so every category is checked: 10 switched,
+    8 ignored, 12 answered (fully or partly), shuffled. The LLM label is kept
+    in `drawn_as` (handlabel.json only, never on the page). moment_id gets a
+    "#audit" suffix (`source_moment_id` / `audit_of` point to the original) and
+    split is "audit", so scripts that look up the original items or load
+    dev/test never pick these up.
+
 Batches 1-2 are uniform draws from the v1 pool (data/candidates_v1.jsonl,
 filter before the round-1 fixes); batch 2 excludes batch 1. Each batch is
 drawn exactly as originally, so adding a batch doesn't change earlier ones.
@@ -51,6 +61,10 @@ N_BATCH3 = 30
 SEED_BATCH4 = 428
 N_BATCH4_IN = 25
 N_BATCH4_OUT = 7
+
+SEED_BATCH5 = 431
+N_BATCH5 = {"switched": 10, "ignored": 8, "answered": 12}
+REPLY_V3_TEST = Path("results/labeler/reply_v3__openai_gpt-4o-mini-2024-07-18__test.jsonl")
 
 CANDIDATES = Path("data/candidates_v1.jsonl")   # batches 1-2
 CANDIDATES_V2 = Path("data/candidates.jsonl")   # batch 3
@@ -108,11 +122,32 @@ def main() -> None:
     out += [dict(record(start + k + 1, m, 4, "test"), drawn_as="included" if m["included"] else "excluded")
             for k, m in enumerate(b4)]
 
+    # Batch 5: reply audit of held-out items, stratified by the v3 labeler's call.
+    llm = {r["key"]: r["reply"] for r in map(json.loads, REPLY_V3_TEST.open()) if "reply" in r}
+    by_id = {o["moment_id"]: o for o in out if o["split"] == "test" and not o["left"]}
+    groups: dict[str, list] = {"switched": [], "ignored": [], "answered": []}
+    for mid in sorted(llm):
+        if mid in by_id:
+            g = llm[mid] if llm[mid] in ("switched", "ignored") else "answered"
+            groups[g].append(by_id[mid])
+    rng5 = random.Random(SEED_BATCH5)
+    b5 = []
+    for g, n in N_BATCH5.items():
+        b5 += [(g, o) for o in rng5.sample(groups[g], n)]
+    rng5.shuffle(b5)
+    start = len(out)
+    for k, (g, o) in enumerate(b5):
+        rec = record(start + k + 1, o, 5, "audit")
+        rec.update(moment_id=o["moment_id"] + "#audit", source_moment_id=o["moment_id"],
+                   audit_of=o["item"], drawn_as=g)
+        out.append(rec)
+
     OUT_FULL.parent.mkdir(parents=True, exist_ok=True)
     json.dump(out, OUT_FULL.open("w"), ensure_ascii=False)
 
     # Page copy: one record per line, no split or drawn_as, "<" escaped.
-    page = [{k: v for k, v in o.items() if k not in ("split", "drawn_as")} for o in out]
+    page = [{k: v for k, v in o.items() if k not in ("split", "drawn_as", "audit_of", "source_moment_id")}
+            for o in out]
     OUT_PAGE.parent.mkdir(parents=True, exist_ok=True)
     OUT_PAGE.write_text(
         "[\n"
@@ -120,7 +155,7 @@ def main() -> None:
         + "\n]\n"
     )
 
-    for b in (1, 2, 3, 4):
+    for b in (1, 2, 3, 4, 5):
         xs = [o for o in out if o["batch"] == b]
         print(f"batch {b}: {len(xs)} moments ({sum(o['left'] for o in xs)} left), "
               f"{sum(o['split'] == 'dev' for o in xs)} dev / {sum(o['split'] == 'test' for o in xs)} test")

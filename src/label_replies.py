@@ -1,7 +1,8 @@
-"""Step 2: LLM reply labeler (answered_fully / answered_partly / ignored).
+"""Step 2: LLM reply labeler (answered_fully / answered_partly / switched / ignored).
 
-The main outcome merges answered_fully + answered_partly into `answered`
-(see CLAUDE.md decisions); `left` (no reply) is never sent to the model.
+The main outcome merges answered_fully + answered_partly into `answered`:
+answered / switched / ignored / left (see CLAUDE.md decisions); `left`
+(no reply) is never sent to the model.
 The same labeler, unchanged, labels the real replies and the simulator replies.
 
 Inputs (--items):
@@ -38,11 +39,13 @@ from classify import render  # same conversation rendering as the classifier
 litellm.suppress_debug_info = True
 
 DEFAULT_MODEL = "openai/gpt-4o-mini-2024-07-18"
-DEFAULT_PROMPT = Path("prompts/reply_v1.txt")
+DEFAULT_PROMPT = Path("prompts/reply_v3.txt")
 HANDLABEL = Path("data/labels/handlabel.json")
 MOMENTS = Path("data/moments.jsonl")
 OUT_ROOT = Path("results/labeler")
-REPLIES = {"answered_fully", "answered_partly", "ignored"}
+# v1/v2 prompts: fully / partly / ignored. v3 adds "switched" (dropped the
+# question for a different request): main outcome answered / switched / ignored / left.
+REPLIES = {"answered_fully", "answered_partly", "switched", "ignored"}
 MAX_REPLY = 2500
 
 

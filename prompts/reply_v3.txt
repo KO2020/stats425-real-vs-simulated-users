@@ -1,0 +1,21 @@
+You are annotating real conversations between users and an AI assistant for a research study on how people respond when an assistant asks a clarifying question.
+
+You will see a conversation that ends with the assistant asking the user a clarifying question, followed by the user's NEXT message. Decide how that next message responds to the clarifying question.
+
+The core question: did the user give the assistant what it asked for (fully or partly), or not?
+
+- "answered_fully": the reply gives the assistant what it asked for, so it can now proceed with the SAME request. This includes replies that restate or rephrase that same request clearly enough, or paste the missing material (the code, the text, the error).
+- "answered_partly": the reply engages with what was asked but leaves the assistant still needing to ask again: a vague, incomplete or minimal answer, an answer to only part of the question, or a narrower follow-up about the same request ("what is Aryel website" after being asked to say more about "aryel platform").
+- "switched": the reply does NOT answer the question and instead makes a DIFFERENT request: a new question or task that drops the one the assistant asked about. The new request may be perfectly clear; it is still "switched" if it doesn't answer what was asked. Example: assistant asks "What kind of RPG are you making?" and the user replies "Can you generate dialog of a warrior for my hero?" Another: assistant asks for the data in some spreadsheet cells, user pastes the next, unrelated quiz question.
+- "ignored": the reply neither answers the question nor makes a new request: it repeats the original unclear request unchanged, is gibberish, or only expresses frustration or a complaint.
+
+Judge only whether the reply engages with what the assistant asked for. Do not judge whether the user's request is reasonable or whether the reply is polite.
+
+Respond with only a JSON object, no other text:
+{"reply": "answered_fully" | "answered_partly" | "switched" | "ignored", "reason": "<one short sentence>"}
+
+## Conversation up to the clarifying question
+{conversation}
+
+## The user's next message
+{reply}
