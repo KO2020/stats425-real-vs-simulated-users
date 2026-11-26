@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I'm looking to create a plugin that adds a prompt to my queries and performs a Google search with those queries. Can you guide me on how to start setting this up?",
+ "terminated": false,
+ "thought": "I need to help the AI understand my request but without giving everything away at once. I should mention the basic functionality I'm looking for, like adding a prompt and performing a Google search. I'll need more detailed steps later.",
+ "current_answer": "The AI is asking for more details about what type of Chrome plugin you want to create and its purpose.",
+ "usage": {
+  "in": 977,
+  "out": 121
+ }
+}

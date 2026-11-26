@@ -1,0 +1,8 @@
+{
+ "moment_id": "bbe45e7c4df3daf7301af3f8269eacf9_13",
+ "goal": "```plaintext\nI need help implementing a live chat support functionality on our ASP.NET MVC website. The feature should allow clients to click on a chat icon located at the bottom right of the website, which will connect them to a support agent managing the website. The chat session should start immediately when the client clicks the icon, enabling real-time text bubble conversations between the client and the support agent. Both parties should have the ability to end the conversation by closing the chat popup. If there is existing code or a library that can facilitate this, please use that and integrate it into our ASP.NET MVC website.\n```",
+ "usage": {
+  "in": 6860,
+  "out": 121
+ }
+}

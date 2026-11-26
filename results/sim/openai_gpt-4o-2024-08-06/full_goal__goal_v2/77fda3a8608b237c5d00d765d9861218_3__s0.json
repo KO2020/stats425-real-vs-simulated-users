@@ -1,0 +1,15 @@
+{
+ "moment_id": "77fda3a8608b237c5d00d765d9861218_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "A rap love song, in Serbian, about a girl who left me.",
+ "terminated": false,
+ "thought": "The AI wants more details about the song. I should tell it it's a rap love song in Serbian about a breakup, but I want to keep my response simple and let the AI guide more of the conversation.",
+ "current_answer": "The AI has asked what kind of song I would like to write.",
+ "usage": {
+  "in": 883,
+  "out": 89
+ }
+}

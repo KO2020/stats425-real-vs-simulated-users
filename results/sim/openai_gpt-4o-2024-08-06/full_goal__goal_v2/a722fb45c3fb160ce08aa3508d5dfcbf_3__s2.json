@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I want the plugin to take my search queries and fetch the top 20 Google search results, then add the HTML content of those results to my original query somehow. Can you help with that?",
+ "terminated": false,
+ "thought": "I haven't explained exactly what the plugin should do. I need to give a little more information so it understands the basic function I'm looking for, but I should keep it vague to avoid too much effort on my part.",
+ "current_answer": "The AI is asking for more details about the type and purpose of the Chrome plugin.",
+ "usage": {
+  "in": 961,
+  "out": 121
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "bbe45e7c4df3daf7301af3f8269eacf9_13",
+ "goal": "I need a script for a phone gatekeeper based on the following details: \n\nAgent: Hi, may I please speak with the person responsible for managing your business's online presence? My name is Anthony and I'm a business development specialist.\n\nGatekeeper: May I ask what this is regarding?\n\nAgent: Of course. I noticed that your business has incredible potential, but its online reviews on Google Maps could be improved to drive more customers to you. I'd like to discuss how we can help your business grow and keep up with competitors by increasing your positive reviews.\n\nGatekeeper: Alright, I can connect you with [Manager's Name]. Please hold on for a moment.\n\n[If the gatekeeper insists on taking a message or says the manager is unavailable:]\n\nAgent: I understand that [Manager's Name] might be busy at the moment. Could you please take a message for them regarding their business's online presence, and they can get back to me at their convenience? \n\nGatekeeper: Yes, you can leave a message, and I will pass it along.\n\nAgent: Thank you. Please let [Manager's Name] know that Anthony, a business development specialist, has identified that their business has untapped potential in terms of Google reviews. Our service can help increase positive Google reviews and attract more customers, as studies show that 72% of them take action after reading a positive review. I'd appreciate the opportunity to discuss this further. They can reach me at [Your Phone Number] or [Your Email Address]. Thank you for your time!\n\nGatekeeper: I'll pass along the message. Have a great day.\n\nAgent: Thank you, and you as well! Goodbye.",
+ "usage": {
+  "in": 4726,
+  "out": 336
+ }
+}

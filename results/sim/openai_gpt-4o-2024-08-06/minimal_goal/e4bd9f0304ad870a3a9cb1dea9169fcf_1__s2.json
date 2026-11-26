@@ -1,0 +1,15 @@
+{
+ "moment_id": "e4bd9f0304ad870a3a9cb1dea9169fcf_1",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I'm not entirely sure how to create a flowchart or outline for the system. Could you provide some examples of what kind of details or features you're looking for in the momentum system, like specific actions or movements I should describe?",
+ "terminated": false,
+ "thought": "The AI needs more information to help with my request. However, I'm not very familiar with how to outline or flowchart the system, and I was hoping the AI could guide me more. I'll ask for simpler guidance on what specific details are needed about the momentum system, since I'm not sure how to provide an outline.",
+ "current_answer": "The AI is asking for more details or a flowchart to better understand how to create the momentum system.",
+ "usage": {
+  "in": 915,
+  "out": 152
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "moment_id": "e4bd9f0304ad870a3a9cb1dea9169fcf_1",
+ "goal": "Script for me an advanced momentum system in a Roblox studio script, sort of like Apex Legend’s momentum system. The momentum system should retain the character's momentum until it dies out. Include constants for maximum speed, acceleration, friction, jump force, and ground check distance. Make sure the script applies momentum based on user input and updates the character's velocity accordingly, while checking if the character is on the ground and allowing it to jump if it is.",
+ "usage": {
+  "in": 782,
+  "out": 90
+ }
+}

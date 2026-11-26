@@ -1,0 +1,15 @@
+{
+ "moment_id": "77fda3a8608b237c5d00d765d9861218_3",
+ "condition": "minimal_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm not sure yet, maybe something upbeat or pop? What do you think might be a good idea?",
+ "terminated": false,
+ "thought": "I need to think about what kind of song I'm interested in, but I want to keep it broad initially. Maybe I could mention a genre or mood to start with. That way, I can see what the AI suggests and narrow down from there.",
+ "current_answer": "The AI asked what kind of song you want to write.",
+ "usage": {
+  "in": 869,
+  "out": 105
+ }
+}

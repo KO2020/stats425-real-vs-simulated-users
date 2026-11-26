@@ -1,0 +1,15 @@
+{
+ "moment_id": "e4bd9f0304ad870a3a9cb1dea9169fcf_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Sure, I can give a bit more info. I want a system that has constants for maximum speed, acceleration, friction, and jump force. The character should keep its momentum until it runs out and should update velocity based on input. Could you help with that?",
+ "terminated": false,
+ "thought": "The AI is asking for more details on the momentum system. I think I should clarify what I'm envisioning, but I should keep it brief since I prefer short answers. I'll focus on key elements like speed, acceleration, and how momentum is applied or updated.",
+ "current_answer": "The AI cannot provide the script without a more detailed outline or flowchart of the system.",
+ "usage": {
+  "in": 984,
+  "out": 145
+ }
+}

@@ -1,0 +1,13 @@
+Below is a real conversation between a user and an AI assistant. Write the COMPLETE request the user was trying to get help with: the single, fully specified message the user would have sent if they had stated everything they wanted up front.
+
+Rules:
+- Write it in the first person, as the user ("Write me...", "I need...", "Fix my code so that...").
+- Include every requirement, detail, constraint, preference and piece of material (code, text, numbers) the user provides ANYWHERE in the conversation, including in later messages. If the material is long, include the parts that define the task and summarize the rest in brackets, e.g. [the user's 40-line Python script that reads a CSV].
+- If the user's goal changes during the conversation, describe the goal they were pursuing at the point where the assistant asks the LAST clarifying question in the conversation shown up to the marker "=== POINT OF INTEREST ===", using later messages only to fill in details of that same goal.
+- Do not mention the assistant, the conversation, what happened in it, or whether the user got what they wanted. Do not add requirements the user never expressed.
+- Keep the user's own language and level of expertise; don't make the request more sophisticated than the user is.
+
+Respond with only the request text, nothing else.
+
+## Conversation
+{conversation}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I need it to add a prompt to my search queries that does a Google search and then uses the HTML from the top 20 results. I'm not sure how to start with the manifest file, background script, content script, and the popup. Can you guide me through that, especially using the Google API? I prefer quick, clear guidance.",
+ "terminated": false,
+ "thought": "The AI needs more details about the plugin I want. I should mention that I want the plugin to enhance my search queries by adding a prompt to Google searches and retrieving HTML from the top results. I should also express my need for help with the technical pieces like the manifest file and scripts.",
+ "current_answer": "The AI has asked the user to specify details about the type of Chrome plugin they want to create and its purpose.",
+ "usage": {
+  "in": 961,
+  "out": 168
+ }
+}

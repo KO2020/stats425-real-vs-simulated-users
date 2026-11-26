@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I need it to add a prompt to my queries automatically, doing a Google search and using the top results in the response. Can you help with setting this up?",
+ "terminated": false,
+ "thought": "I didn't fully explain what the plugin is meant to do. To get the AI to assist me with creating the Chrome plugin, I need to provide a bit more information about its function, but I'll keep it brief to minimize effort. The AI might need specifics later, so I should only mention the main idea right now.",
+ "current_answer": "The AI is asking for details about the type and purpose of the Chrome plugin the user wants to create.",
+ "usage": {
+  "in": 977,
+  "out": 136
+ }
+}

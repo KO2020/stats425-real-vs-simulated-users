@@ -1,0 +1,15 @@
+{
+ "moment_id": "e4bd9f0304ad870a3a9cb1dea9169fcf_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I don't have a detailed outline, but I want the momentum system to feel smooth and natural, like in Apex Legends. It should retain the character's speed when moving and jumping and gradually decrease over time. Does that help?",
+ "terminated": false,
+ "thought": "The AI needs more context to help me with the momentum system, but I don't have a detailed outline. I'm not fully sure what specifics they need, but I do know I want the system to keep momentum until it dies out. Maybe I should mention that I'd like it to feel natural and smooth like in Apex Legends, focusing on retaining speed when moving and jumping.",
+ "current_answer": "The AI is asking for a more detailed outline or flowchart of the momentum system.",
+ "usage": {
+  "in": 930,
+  "out": 157
+ }
+}

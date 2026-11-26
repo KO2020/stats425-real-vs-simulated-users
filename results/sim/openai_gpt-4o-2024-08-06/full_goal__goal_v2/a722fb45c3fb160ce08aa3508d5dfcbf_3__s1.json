@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I want the plugin to perform Google searches and use the results. Can you help with that? And maybe tell me how to use the Google API?",
+ "terminated": false,
+ "thought": "I should give a bit more information about my project, but not too much at once. I want the plugin to use Google search results, so I need to mention that. Maybe I can ask about using the Google API as well.",
+ "current_answer": "The AI is asking for more details about the type of Chrome plugin and its purpose.",
+ "usage": {
+  "in": 961,
+  "out": 116
+ }
+}

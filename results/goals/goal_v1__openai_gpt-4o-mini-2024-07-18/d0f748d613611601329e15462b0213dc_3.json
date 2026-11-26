@@ -1,0 +1,8 @@
+{
+ "moment_id": "d0f748d613611601329e15462b0213dc_3",
+ "goal": "I need a format to help me specify details about clothing items, including bras. Here’s what I want:\n\nItem: [e.g., T-shirt, shoes, gloves, bra]\nColor: [specify the color of the item]\nSize (as assumed by character): [specify the assumed size, such as small, medium, large, etc.]\nUS men's size: [leave this part blank for me to calculate based on the given size]\nAssumed bra size: [specify the assumed bra size, such as 34B, 36C, etc., but only include this when the item is a bra]\nAdditional Details: [include any additional details or specifications about the item if applicable]\n\nPlease provide this format so I can fill in the specifics for different items.",
+ "usage": {
+  "in": 888,
+  "out": 158
+ }
+}

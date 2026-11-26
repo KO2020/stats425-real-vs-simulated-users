@@ -1,0 +1,8 @@
+{
+ "moment_id": "2c5acab71ce8415e320defa7f1c3a548_5",
+ "goal": "I need help with the following physics problems:\n\n14. Work out the acceleration of a man that runs at 7 m/s and four seconds later his speed is 9 m/s. \n\n15. A car is capable of increasing its speed from 0 to 100 km/h in five seconds. What is the acceleration? (Please convert the speed into m/s)\n\n16. A dog accelerates steadily from 2 m/s to 6 m/s in 5 seconds. Find its acceleration. \n\n17. Complete the table and explain what is happening in each section of the graph speed/time. \n\n[Include a table with time, speed, and acceleration values for the speed/time graph.]",
+ "usage": {
+  "in": 1503,
+  "out": 139
+ }
+}

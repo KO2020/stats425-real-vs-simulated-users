@@ -1,0 +1,15 @@
+{
+ "moment_id": "77fda3a8608b237c5d00d765d9861218_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm thinking of something like a rap, maybe about love. Can you help with that?",
+ "terminated": false,
+ "thought": "The AI doesn't know yet that I want a rap love song in Serbian. I should mention my preference for a rap song and that it's a love song, but I shouldn't give away too much detail just yet. Let's see how the AI reacts.",
+ "current_answer": "The AI has asked what kind of song I want to write.",
+ "usage": {
+  "in": 883,
+  "out": 98
+ }
+}

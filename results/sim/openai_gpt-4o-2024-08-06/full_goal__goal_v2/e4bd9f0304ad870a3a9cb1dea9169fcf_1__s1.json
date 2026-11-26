@@ -1,0 +1,15 @@
+{
+ "moment_id": "e4bd9f0304ad870a3a9cb1dea9169fcf_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I'm not really sure about the details myself. Can you tell me what kind of information or specifics you need to create the momentum system?",
+ "terminated": false,
+ "thought": "I think the AI needs more specifics to understand exactly what I'm looking for. I'm not sure what details would help, though, so maybe I can ask what kind of information they need.",
+ "current_answer": "The AI is asking for more details, like a flowchart or specific system outline.",
+ "usage": {
+  "in": 930,
+  "out": 95
+ }
+}

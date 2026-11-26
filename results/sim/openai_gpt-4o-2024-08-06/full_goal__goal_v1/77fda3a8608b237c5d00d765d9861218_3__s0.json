@@ -1,0 +1,15 @@
+{
+ "moment_id": "77fda3a8608b237c5d00d765d9861218_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm thinking of a rap song. Can you help with that?",
+ "terminated": false,
+ "thought": "I need to guide the AI toward writing a rap love song about a breakup in Serbian. I'll mention I'm looking for a rap song to narrow it down a bit, but I'll still keep it vague to see what kind of ideas the AI offers.",
+ "current_answer": "The AI is ready to help create a song but needs more details about the kind of song.",
+ "usage": {
+  "in": 884,
+  "out": 103
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "minimal_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I want a plugin that blocks distracting websites. Can you guide me from here?",
+ "terminated": false,
+ "thought": "I need to provide some basic information about the plugin, but I prefer to keep it vague for now. I'm not exactly sure about all the details and functionalities I want yet. Maybe I'll mention something simple or straightforward.",
+ "current_answer": "The AI is asking for details about the type of Chrome plugin I want to create and its purpose.",
+ "usage": {
+  "in": 886,
+  "out": 101
+ }
+}

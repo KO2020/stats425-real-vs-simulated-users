@@ -1,0 +1,8 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "goal": "I need you to create a Chrome plugin that automatically adds a prompt to my queries. The prompt should perform a Google search and feed the HTML of the top 20 results into my original prompt. Please provide details on how to create the manifest file, background script, content script, and popup for the plugin, as well as how to use the Google API to retrieve the search results.",
+ "usage": {
+  "in": 732,
+  "out": 77
+ }
+}
