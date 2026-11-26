@@ -18,12 +18,17 @@ No model training. Inference only.
    - Kind: `couldnt_parse` (assistant couldn't restate the request) vs `needs_details` (request clear, something missing). Report the real-vs-simulator comparison separately for each: `needs_details` is the fair comparison for CollabLLM's setting (vague-on-purpose users); most real WildChat clarifying questions are `couldnt_parse`.
    - Reply: `answered_fully` = assistant now has what it needs to proceed, even if the user rephrased; `answered_partly` = assistant would still have to ask again.
    - Round 1 (v1 codebook, batch 1): kappa 0.43 on include, 0.22 on kind, 0.53 on reply (`src/agreement.py`, `results/agreement.json`). Disagreements were systematic: "no real request" used differently (Amber also used it for roleplay and empty messages), and confusion/preference had no home for "needs details". Report round 1 as-is; round 2 (batch 3, 30 fresh items) measures the v2 codebook.
+   - Joint round 2 (batch 4, v2 codebook, `src/agreement_round2.py`, `results/agreement_round2.json`): include kappa 0.30 [0.12, 0.53], context 0.34; clarifying given both say task 11/11; kind ~0 (n=11); reply 3-level ~0 (n=11). All 13 include disagreements: Katya=task, Amber=not_task/no_request (Amber excluded 21/32, Katya 8/32), often casual openers followed by a real request (items 138, 158, 161), some borderline "testing the assistant" (143). Classifier include vs Katya 84% (kappa 0.57), vs Amber 56%; hidden rejects: Katya would include 2/7, Amber 0/7.
+   - **DECISIONS (2026-11-25, after round 2):**
+     - **Task scope = broad** (codebook wording "judge the whole conversation"; Katya's reading; what the classifier does). Keep classifier_v2 include as is. Report the task boundary as the main source of human disagreement and that it doesn't affect the clarifying judgment (11/11).
+     - **Main outcome = `answered` / `ignored` / `left`** (merge answered_fully + answered_partly; 10/11 agreement; `left` needs no judgment). Fully vs partly only as a secondary breakdown with a caveat (Katya systematically stricter, both rounds).
+     - **Kind split = exploratory** (report, don't headline; small-n caveat). kind_v4 vs Katya 73% (kappa 0.44, n=22).
    Original plan: Both teammates hand-label the same 50 (batch 1), compute Cohen's kappa, then an LLM labeler does the rest. Katya also labels 50 more alone (batch 2) so there are enough gold labels to validate the LLM labeler: in batch 1 only 33/50 were true clarifying questions (30 with a real request).
 3. **Run the simulator** on the same histories, cut at the same point. Two conditions:
    - `full_goal`: `single_turn_prompt` = a full request reconstructed by an LLM from the whole real conversation (close to the paper's setup)
    - `minimal_goal`: `single_turn_prompt` = only the real first user message
    - 3 to 5 samples per moment at temperature 1.0. Label with the same labeler.
-4. **Compare** reply-type distributions, real vs each condition. Chi-square plus bootstrap CIs per category. Headline chart.
+4. **Compare** reply-type distributions, real vs each condition. Chi-square plus bootstrap CIs per category. Headline chart. Main categories: answered / ignored / left (see step 2 decisions); split by kind only as exploratory.
 5. **Calibrate.** 3 or 4 persona variants of the simulator prompt (terse, ignores questions, bails early). Fit mixture weights on a train split to match the real distribution; report on held-out split.
 6. **Flip test.** For ~50 moments, generate 2 or 3 candidate assistant replies (ask first vs draft first), score MR under original vs calibrated simulator, report how often the top-ranked candidate changes. Pilot on 10 first.
 
