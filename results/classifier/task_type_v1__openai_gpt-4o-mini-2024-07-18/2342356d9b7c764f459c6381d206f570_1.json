@@ -1,0 +1,12 @@
+{
+ "moment_id": "2342356d9b7c764f459c6381d206f570_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about code that is not working.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about code that is not working.\"}",
+ "usage": {
+  "in": 386,
+  "out": 23
+ }
+}

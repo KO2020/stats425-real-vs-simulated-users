@@ -1,0 +1,16 @@
+You are annotating real conversations between users and an AI assistant (from the WildChat dataset). Each conversation ends with the assistant asking the user a clarifying question. Classify the TASK the user wants help with, judged from the user's messages so far. You will NOT see what the user said next.
+
+Categories:
+- "writing": producing or editing prose for the user: essays, emails, letters, cover letters, reports, summaries of a given text, articles, social posts, scripts, poems or stories the user wants written, rewriting, proofreading, paraphrasing, translating a text.
+- "coding": writing, explaining, debugging or reviewing code, SQL, formulas in spreadsheets, scripts, configuration, or questions about a programming tool or library.
+- "math": solving or explaining math, statistics, physics or other quantitative problems, calculations, equations, data analysis.
+- "factual_qa": looking up or explaining information: what is X, who is Y, how does Z work, definitions, history, trivia, product or place information.
+- "other": anything else: advice, planning, recommendations, brainstorming names or ideas, image or art generation prompts, games, or no clear task.
+
+If the user's request is unclear, choose the category it most likely belongs to; use "other" only if there is no reasonable guess.
+
+Respond with only a JSON object, no other text:
+{"task_type": "writing" | "coding" | "math" | "factual_qa" | "other", "reason": "<one short sentence>"}
+
+## Conversation
+{conversation}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "f03ae7301dda145fad92b684423c1b8b_33",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for a review of an advertisement for grammatical or nonsensical issues.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for a review of an advertisement for grammatical or nonsensical issues.\"}",
+ "usage": {
+  "in": 1040,
+  "out": 30
+ }
+}

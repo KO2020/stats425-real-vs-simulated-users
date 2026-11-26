@@ -1,0 +1,14 @@
+{
+ "moment_id": "2ae6d5f4ace059fcba2e4e2a1c353415_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for clarification on the programming language to be used.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant is asking for clarification on the programming language to be used.\"\n}",
+ "usage": {
+  "in": 1128,
+  "out": 44
+ }
+}

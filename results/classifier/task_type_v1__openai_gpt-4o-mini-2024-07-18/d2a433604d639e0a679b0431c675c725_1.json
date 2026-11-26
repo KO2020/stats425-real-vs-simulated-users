@@ -1,0 +1,12 @@
+{
+ "moment_id": "d2a433604d639e0a679b0431c675c725_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for a description of a specific scenario involving wedding guests.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for a description of a specific scenario involving wedding guests.\"}",
+ "usage": {
+  "in": 379,
+  "out": 30
+ }
+}

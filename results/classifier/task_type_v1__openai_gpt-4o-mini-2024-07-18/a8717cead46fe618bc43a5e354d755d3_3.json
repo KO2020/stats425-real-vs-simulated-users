@@ -1,0 +1,12 @@
+{
+ "moment_id": "a8717cead46fe618bc43a5e354d755d3_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with decoding a hexadecimal string.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with decoding a hexadecimal string.\"}",
+ "usage": {
+  "in": 590,
+  "out": 24
+ }
+}

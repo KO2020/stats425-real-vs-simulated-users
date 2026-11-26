@@ -1,0 +1,12 @@
+{
+ "moment_id": "75f822ae19715d0b7d9b27c7085d8aa8_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about antennas, specifically a type they referred to as 'hor antenna', which seems unclear.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about antennas, specifically a type they referred to as 'hor antenna', which seems unclear.\"}",
+ "usage": {
+  "in": 853,
+  "out": 39
+ }
+}

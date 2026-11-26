@@ -1,0 +1,14 @@
+{
+ "moment_id": "f231acace482bc8306e6f6d44620d3ff_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The request for the poem is not clear or relevant to the assistant's capabilities.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The request for the poem is not clear or relevant to the assistant's capabilities.\"}",
+ "usage": {
+  "in": 1214,
+  "out": 43
+ }
+}

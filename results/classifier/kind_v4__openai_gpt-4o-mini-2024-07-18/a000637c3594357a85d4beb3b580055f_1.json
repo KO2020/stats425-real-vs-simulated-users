@@ -1,0 +1,12 @@
+{
+ "moment_id": "a000637c3594357a85d4beb3b580055f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'anitation' is unclear and may be a misspelling.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'anitation' is unclear and may be a misspelling.\"}",
+ "usage": {
+  "in": 556,
+  "out": 29
+ }
+}

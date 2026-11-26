@@ -1,0 +1,12 @@
+{
+ "moment_id": "3bedd1187a3dd75f9ea6af7ff4246969_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking assistance in generating a prompt for gathering information about their goals and objectives.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking assistance in generating a prompt for gathering information about their goals and objectives.\"}",
+ "usage": {
+  "in": 790,
+  "out": 30
+ }
+}

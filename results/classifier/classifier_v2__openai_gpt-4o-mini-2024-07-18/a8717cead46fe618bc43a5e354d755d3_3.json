@@ -1,0 +1,14 @@
+{
+ "moment_id": "a8717cead46fe618bc43a5e354d755d3_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about the encryption/encoding method used.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more information about the encryption/encoding method used.\"\n}",
+ "usage": {
+  "in": 1000,
+  "out": 43
+ }
+}

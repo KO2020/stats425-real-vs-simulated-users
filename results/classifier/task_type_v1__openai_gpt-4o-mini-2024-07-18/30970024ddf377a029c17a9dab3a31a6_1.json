@@ -1,0 +1,12 @@
+{
+ "moment_id": "30970024ddf377a029c17a9dab3a31a6_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for a description, which doesn't fit neatly into the other categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for a description, which doesn't fit neatly into the other categories.\"}",
+ "usage": {
+  "in": 405,
+  "out": 29
+ }
+}

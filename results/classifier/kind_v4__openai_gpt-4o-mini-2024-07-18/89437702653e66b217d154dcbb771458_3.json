@@ -1,0 +1,12 @@
+{
+ "moment_id": "89437702653e66b217d154dcbb771458_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'langchain' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'langchain' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 576,
+  "out": 25
+ }
+}

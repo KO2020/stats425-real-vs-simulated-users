@@ -1,0 +1,12 @@
+{
+ "moment_id": "0517adbfaaec8e404146a1e50ab53f0d_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is seeking help to complete and improve a cover letter.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is seeking help to complete and improve a cover letter.\"}",
+ "usage": {
+  "in": 1153,
+  "out": 25
+ }
+}

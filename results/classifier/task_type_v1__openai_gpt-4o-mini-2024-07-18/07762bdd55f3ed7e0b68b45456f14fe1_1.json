@@ -1,0 +1,12 @@
+{
+ "moment_id": "07762bdd55f3ed7e0b68b45456f14fe1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is providing historical information about a TV series and the assistant is seeking clarification on which series it is.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is providing historical information about a TV series and the assistant is seeking clarification on which series it is.\"}",
+ "usage": {
+  "in": 495,
+  "out": 37
+ }
+}

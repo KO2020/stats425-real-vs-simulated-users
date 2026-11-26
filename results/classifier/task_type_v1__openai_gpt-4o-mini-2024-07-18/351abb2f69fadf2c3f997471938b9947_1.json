@@ -1,0 +1,12 @@
+{
+ "moment_id": "351abb2f69fadf2c3f997471938b9947_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with writing a test case in Flutter.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with writing a test case in Flutter.\"}",
+ "usage": {
+  "in": 735,
+  "out": 26
+ }
+}

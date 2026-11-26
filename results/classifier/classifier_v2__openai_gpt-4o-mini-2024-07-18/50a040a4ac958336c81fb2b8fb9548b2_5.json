@@ -1,0 +1,14 @@
+{
+ "moment_id": "50a040a4ac958336c81fb2b8fb9548b2_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": null,
+ "reason": "The assistant is asking if the user wants more information about MiniGPT-4.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": null, \"reason\": \"The assistant is asking if the user wants more information about MiniGPT-4.\"}",
+ "usage": {
+  "in": 993,
+  "out": 39
+ }
+}

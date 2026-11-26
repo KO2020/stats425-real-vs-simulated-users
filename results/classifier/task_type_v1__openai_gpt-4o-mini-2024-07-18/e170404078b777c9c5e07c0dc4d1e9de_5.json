@@ -1,0 +1,12 @@
+{
+ "moment_id": "e170404078b777c9c5e07c0dc4d1e9de_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking advice or information related to their Shopify store.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking advice or information related to their Shopify store.\"}",
+ "usage": {
+  "in": 839,
+  "out": 25
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "6b0429f19bae2040018eaa8b9664ff94_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for feedback on a metaphor in a text, which relates to writing.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for feedback on a metaphor in a text, which relates to writing.\"}",
+ "usage": {
+  "in": 407,
+  "out": 30
+ }
+}

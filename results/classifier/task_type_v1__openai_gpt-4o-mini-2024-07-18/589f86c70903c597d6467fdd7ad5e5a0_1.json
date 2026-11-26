@@ -1,0 +1,12 @@
+{
+ "moment_id": "589f86c70903c597d6467fdd7ad5e5a0_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is attempting to stringify a JavaScript object.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is attempting to stringify a JavaScript object.\"}",
+ "usage": {
+  "in": 399,
+  "out": 23
+ }
+}

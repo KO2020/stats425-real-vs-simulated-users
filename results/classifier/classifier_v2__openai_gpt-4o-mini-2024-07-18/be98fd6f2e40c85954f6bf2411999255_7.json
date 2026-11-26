@@ -1,0 +1,14 @@
+{
+ "moment_id": "be98fd6f2e40c85954f6bf2411999255_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "yes",
+ "kind": null,
+ "reason": "The user is repeatedly stating disagreement without providing context or a specific request.",
+ "raw": "{\n  \"context\": \"no_request\",\n  \"clarifying\": \"yes\",\n  \"kind\": null,\n  \"reason\": \"The user is repeatedly stating disagreement without providing context or a specific request.\"\n}",
+ "usage": {
+  "in": 923,
+  "out": 43
+ }
+}

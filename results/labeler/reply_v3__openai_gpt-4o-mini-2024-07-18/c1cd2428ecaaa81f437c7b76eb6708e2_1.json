@@ -1,0 +1,10 @@
+{
+ "key": "c1cd2428ecaaa81f437c7b76eb6708e2_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "ignored",
+ "reason": "The user did not provide the requested data and only indicated they would provide it later.",
+ "usage": {
+  "in": 524,
+  "out": 28
+ }
+}

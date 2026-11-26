@@ -1,0 +1,14 @@
+{
+ "moment_id": "129122a0091d2e13b28eb97e067fce27_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant cannot interpret 'H8ti' and needs clarification.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The assistant cannot interpret 'H8ti' and needs clarification.\"\n}",
+ "usage": {
+  "in": 968,
+  "out": 44
+ }
+}

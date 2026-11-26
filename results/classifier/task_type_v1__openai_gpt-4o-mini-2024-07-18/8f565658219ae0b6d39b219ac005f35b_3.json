@@ -1,0 +1,12 @@
+{
+ "moment_id": "8f565658219ae0b6d39b219ac005f35b_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about a specific match between two players.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about a specific match between two players.\"}",
+ "usage": {
+  "in": 420,
+  "out": 29
+ }
+}

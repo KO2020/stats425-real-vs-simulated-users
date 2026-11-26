@@ -1,0 +1,14 @@
+{
+ "moment_id": "1534ef4b548a2afb0f7e509f99997d1b_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the user to provide the headings from the document to create the requested outline.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the user to provide the headings from the document to create the requested outline.\"}",
+ "usage": {
+  "in": 1532,
+  "out": 43
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "7319beccea356b388de1fe30c167d592_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's reference to 'AirFox 24l' lacks clarity and context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's reference to 'AirFox 24l' lacks clarity and context.\"}",
+ "usage": {
+  "in": 857,
+  "out": 29
+ }
+}

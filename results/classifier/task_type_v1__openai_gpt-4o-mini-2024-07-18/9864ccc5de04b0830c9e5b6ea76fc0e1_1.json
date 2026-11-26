@@ -1,0 +1,12 @@
+{
+ "moment_id": "9864ccc5de04b0830c9e5b6ea76fc0e1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user seems to be asking for creative ideas or speculation about a fictional story.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user seems to be asking for creative ideas or speculation about a fictional story.\"}",
+ "usage": {
+  "in": 402,
+  "out": 28
+ }
+}

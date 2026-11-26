@@ -1,0 +1,12 @@
+{
+ "moment_id": "d3376720481faa496f707c73357da27d_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with a specific coding function related to creating a scatterplot.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with a specific coding function related to creating a scatterplot.\"}",
+ "usage": {
+  "in": 410,
+  "out": 30
+ }
+}

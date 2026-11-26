@@ -1,0 +1,12 @@
+{
+ "moment_id": "53ebc8734ededea9c5463bda35257f4d_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide specific job titles, companies, or details about their work experiences.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide specific job titles, companies, or details about their work experiences.\"}",
+ "usage": {
+  "in": 621,
+  "out": 30
+ }
+}

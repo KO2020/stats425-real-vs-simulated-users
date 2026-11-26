@@ -1,0 +1,12 @@
+{
+ "moment_id": "f791e07fe985ee6bf079c0d9c66c566c_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with fixing logic in C#, indicating a coding task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with fixing logic in C#, indicating a coding task.\"}",
+ "usage": {
+  "in": 784,
+  "out": 29
+ }
+}

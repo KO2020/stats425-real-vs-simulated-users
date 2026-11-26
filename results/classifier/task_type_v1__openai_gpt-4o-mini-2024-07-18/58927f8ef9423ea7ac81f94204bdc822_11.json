@@ -1,0 +1,12 @@
+{
+ "moment_id": "58927f8ef9423ea7ac81f94204bdc822_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for clarification on legal defenses related to Philippine law.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for clarification on legal defenses related to Philippine law.\"}",
+ "usage": {
+  "in": 913,
+  "out": 29
+ }
+}

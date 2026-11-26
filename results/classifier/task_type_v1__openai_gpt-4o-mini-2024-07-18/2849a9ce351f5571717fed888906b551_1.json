@@ -1,0 +1,12 @@
+{
+ "moment_id": "2849a9ce351f5571717fed888906b551_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is discussing concepts related to market analysis and may need help with writing or structuring content for an exam.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is discussing concepts related to market analysis and may need help with writing or structuring content for an exam.\"}",
+ "usage": {
+  "in": 561,
+  "out": 35
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "d5f57421f832aa53cfc686732b2beb8f_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about grammatical word stress patterns.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about grammatical word stress patterns.\"}",
+ "usage": {
+  "in": 640,
+  "out": 27
+ }
+}

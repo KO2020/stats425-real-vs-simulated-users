@@ -1,0 +1,12 @@
+{
+ "moment_id": "61ceb11bf50041a5df7ca0e8db4c2c23_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is seeking help with automating a task involving programming and API integration.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is seeking help with automating a task involving programming and API integration.\"}",
+ "usage": {
+  "in": 670,
+  "out": 28
+ }
+}

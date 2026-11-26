@@ -1,0 +1,12 @@
+{
+ "moment_id": "b81f403d5583ebba4006f7be2b423ca6_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user is asking for different choices to detail a specific confederation, but hasn't specified what aspects they want to focus on.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user is asking for different choices to detail a specific confederation, but hasn't specified what aspects they want to focus on.\"}",
+ "usage": {
+  "in": 1379,
+  "out": 38
+ }
+}

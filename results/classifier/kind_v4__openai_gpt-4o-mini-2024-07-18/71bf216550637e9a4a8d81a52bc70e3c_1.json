@@ -1,0 +1,12 @@
+{
+ "moment_id": "71bf216550637e9a4a8d81a52bc70e3c_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's phrase does not make sense or is not recognizable.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's phrase does not make sense or is not recognizable.\"}",
+ "usage": {
+  "in": 576,
+  "out": 25
+ }
+}

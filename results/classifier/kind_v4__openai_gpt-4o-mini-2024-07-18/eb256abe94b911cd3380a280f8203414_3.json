@@ -1,0 +1,12 @@
+{
+ "moment_id": "eb256abe94b911cd3380a280f8203414_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the area or subject for mentorship.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the area or subject for mentorship.\"}",
+ "usage": {
+  "in": 574,
+  "out": 24
+ }
+}

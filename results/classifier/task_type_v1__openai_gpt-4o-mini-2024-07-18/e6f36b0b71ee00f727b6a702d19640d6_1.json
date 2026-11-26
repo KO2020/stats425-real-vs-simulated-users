@@ -1,0 +1,12 @@
+{
+ "moment_id": "e6f36b0b71ee00f727b6a702d19640d6_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be asking for answers related to a listening exercise about an apartment in the city center.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be asking for answers related to a listening exercise about an apartment in the city center.\"}",
+ "usage": {
+  "in": 390,
+  "out": 36
+ }
+}

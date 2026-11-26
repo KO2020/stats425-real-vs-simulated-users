@@ -1,0 +1,12 @@
+{
+ "moment_id": "5ac77fab0dc65c513f08f2f33778601f_19",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for steps related to managing objects in a storage bucket, which involves coding commands.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for steps related to managing objects in a storage bucket, which involves coding commands.\"}",
+ "usage": {
+  "in": 882,
+  "out": 32
+ }
+}

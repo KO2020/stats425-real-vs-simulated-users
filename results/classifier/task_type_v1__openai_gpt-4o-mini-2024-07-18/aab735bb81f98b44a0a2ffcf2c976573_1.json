@@ -1,0 +1,12 @@
+{
+ "moment_id": "aab735bb81f98b44a0a2ffcf2c976573_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking about soil texture and water retention, which involves factual information.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking about soil texture and water retention, which involves factual information.\"}",
+ "usage": {
+  "in": 393,
+  "out": 31
+ }
+}

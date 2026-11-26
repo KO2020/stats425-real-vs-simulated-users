@@ -1,0 +1,12 @@
+{
+ "moment_id": "de0a6385a44f4cd30571b37f1320a3dc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is inquiring about information related to stable diffusion.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is inquiring about information related to stable diffusion.\"}",
+ "usage": {
+  "in": 379,
+  "out": 27
+ }
+}

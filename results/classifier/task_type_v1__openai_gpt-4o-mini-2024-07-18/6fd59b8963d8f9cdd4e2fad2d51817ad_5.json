@@ -1,0 +1,12 @@
+{
+ "moment_id": "6fd59b8963d8f9cdd4e2fad2d51817ad_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting help with drafting social media posts.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting help with drafting social media posts.\"}",
+ "usage": {
+  "in": 1216,
+  "out": 23
+ }
+}

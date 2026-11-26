@@ -1,0 +1,12 @@
+{
+ "moment_id": "2330cee2b5615a3f3f0283f895f814dd_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is requesting help with generating code for a VS Code extension.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is requesting help with generating code for a VS Code extension.\"}",
+ "usage": {
+  "in": 419,
+  "out": 26
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "dfb24d19e89f87fdccdba2174a7172bd_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with converting HTML to CSV using JavaScript.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with converting HTML to CSV using JavaScript.\"}",
+ "usage": {
+  "in": 866,
+  "out": 27
+ }
+}

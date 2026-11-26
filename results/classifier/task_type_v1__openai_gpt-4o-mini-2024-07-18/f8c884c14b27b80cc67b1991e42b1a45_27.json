@@ -1,0 +1,12 @@
+{
+ "moment_id": "f8c884c14b27b80cc67b1991e42b1a45_27",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is discussing technical details related to CPU interrupts and controller implementation, indicating a coding-related task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is discussing technical details related to CPU interrupts and controller implementation, indicating a coding-related task.\"}",
+ "usage": {
+  "in": 905,
+  "out": 32
+ }
+}

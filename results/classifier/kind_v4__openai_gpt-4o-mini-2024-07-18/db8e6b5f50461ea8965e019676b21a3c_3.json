@@ -1,0 +1,12 @@
+{
+ "moment_id": "db8e6b5f50461ea8965e019676b21a3c_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Firstest Language' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Firstest Language' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 686,
+  "out": 26
+ }
+}

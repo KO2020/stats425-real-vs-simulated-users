@@ -1,0 +1,12 @@
+{
+ "moment_id": "eccc06d15a6b358e2d1f890417efff19_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is trying to recall the name of a game and is seeking information to help identify it.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is trying to recall the name of a game and is seeking information to help identify it.\"}",
+ "usage": {
+  "in": 719,
+  "out": 35
+ }
+}

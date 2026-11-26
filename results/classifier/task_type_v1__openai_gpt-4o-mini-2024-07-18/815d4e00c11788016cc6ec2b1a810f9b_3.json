@@ -1,0 +1,12 @@
+{
+ "moment_id": "815d4e00c11788016cc6ec2b1a810f9b_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting help to create a concise LinkedIn post.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting help to create a concise LinkedIn post.\"}",
+ "usage": {
+  "in": 863,
+  "out": 25
+ }
+}

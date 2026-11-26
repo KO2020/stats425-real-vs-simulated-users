@@ -1,0 +1,12 @@
+{
+ "moment_id": "f03ae7301dda145fad92b684423c1b8b_33",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs the specific ad to review for grammatical or nonsensical issues.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs the specific ad to review for grammatical or nonsensical issues.\"}",
+ "usage": {
+  "in": 1216,
+  "out": 28
+ }
+}

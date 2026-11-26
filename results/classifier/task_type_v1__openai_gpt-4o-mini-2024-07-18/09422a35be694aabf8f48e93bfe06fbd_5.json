@@ -1,0 +1,12 @@
+{
+ "moment_id": "09422a35be694aabf8f48e93bfe06fbd_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking clarification on the impact of inflation on businesses, indicating a need for detailed information.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking clarification on the impact of inflation on businesses, indicating a need for detailed information.\"}",
+ "usage": {
+  "in": 975,
+  "out": 35
+ }
+}

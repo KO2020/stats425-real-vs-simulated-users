@@ -1,0 +1,14 @@
+{
+ "moment_id": "a0d92acefaad726cf32c229222426f6f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked about a political ideology but did not specify which one.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user asked about a political ideology but did not specify which one.\"}",
+ "usage": {
+  "in": 799,
+  "out": 39
+ }
+}

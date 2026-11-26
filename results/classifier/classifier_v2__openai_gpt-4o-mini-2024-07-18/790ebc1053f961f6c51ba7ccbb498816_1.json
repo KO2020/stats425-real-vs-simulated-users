@@ -1,0 +1,14 @@
+{
+ "moment_id": "790ebc1053f961f6c51ba7ccbb498816_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user requested a response but did not specify the context or subject.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user requested a response but did not specify the context or subject.\"}",
+ "usage": {
+  "in": 801,
+  "out": 39
+ }
+}

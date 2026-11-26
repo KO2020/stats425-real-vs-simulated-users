@@ -1,0 +1,12 @@
+{
+ "moment_id": "b275d9199c080e5054a6c1917f5fdafa_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user wants to expand a text while maintaining its meaning.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user wants to expand a text while maintaining its meaning.\"}",
+ "usage": {
+  "in": 364,
+  "out": 24
+ }
+}

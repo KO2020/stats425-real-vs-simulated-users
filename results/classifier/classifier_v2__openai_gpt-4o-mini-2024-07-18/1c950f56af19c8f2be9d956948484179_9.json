@@ -1,0 +1,14 @@
+{
+ "moment_id": "1c950f56af19c8f2be9d956948484179_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant could not make sense of the term 'mgt' in the user's request.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The assistant could not make sense of the term 'mgt' in the user's request.\"\n}",
+ "usage": {
+  "in": 1868,
+  "out": 49
+ }
+}

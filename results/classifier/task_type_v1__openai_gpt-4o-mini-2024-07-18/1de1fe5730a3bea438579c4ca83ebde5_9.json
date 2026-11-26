@@ -1,0 +1,12 @@
+{
+ "moment_id": "1de1fe5730a3bea438579c4ca83ebde5_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking detailed information about labor laws and employee protections.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking detailed information about labor laws and employee protections.\"}",
+ "usage": {
+  "in": 719,
+  "out": 28
+ }
+}

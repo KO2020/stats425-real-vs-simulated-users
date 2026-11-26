@@ -1,0 +1,12 @@
+{
+ "moment_id": "09a0de2dd75d6d0824c3ef32355dbe2e_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is working with SVG code and asking for modifications related to a 3D model.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is working with SVG code and asking for modifications related to a 3D model.\"}",
+ "usage": {
+  "in": 1071,
+  "out": 31
+ }
+}

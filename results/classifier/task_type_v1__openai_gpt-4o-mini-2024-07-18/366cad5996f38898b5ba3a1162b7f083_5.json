@@ -1,0 +1,12 @@
+{
+ "moment_id": "366cad5996f38898b5ba3a1162b7f083_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is developing a fictional governance system and discussing its structure and policies.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is developing a fictional governance system and discussing its structure and policies.\"}",
+ "usage": {
+  "in": 966,
+  "out": 27
+ }
+}

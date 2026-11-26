@@ -1,0 +1,14 @@
+{
+ "moment_id": "7117fd5715740a8811aae460f9153c44_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is asking for a friendly tone in a summary.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is asking for a friendly tone in a summary.\"}",
+ "usage": {
+  "in": 1444,
+  "out": 35
+ }
+}

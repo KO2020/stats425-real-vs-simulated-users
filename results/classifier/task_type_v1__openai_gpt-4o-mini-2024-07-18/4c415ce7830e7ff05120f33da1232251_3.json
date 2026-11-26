@@ -1,0 +1,12 @@
+{
+ "moment_id": "4c415ce7830e7ff05120f33da1232251_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user initially presented a multiplication problem.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user initially presented a multiplication problem.\"}",
+ "usage": {
+  "in": 405,
+  "out": 20
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "a2d25bb2d4c60de48b9c63f9c1e2b98e_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about Martain Oei.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about Martain Oei.\"}",
+ "usage": {
+  "in": 537,
+  "out": 27
+ }
+}

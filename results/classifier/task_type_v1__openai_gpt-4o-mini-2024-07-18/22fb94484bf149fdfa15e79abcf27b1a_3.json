@@ -1,0 +1,12 @@
+{
+ "moment_id": "22fb94484bf149fdfa15e79abcf27b1a_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is engaging in a playful interaction with Morse code rather than seeking specific information or assistance.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is engaging in a playful interaction with Morse code rather than seeking specific information or assistance.\"}",
+ "usage": {
+  "in": 459,
+  "out": 31
+ }
+}

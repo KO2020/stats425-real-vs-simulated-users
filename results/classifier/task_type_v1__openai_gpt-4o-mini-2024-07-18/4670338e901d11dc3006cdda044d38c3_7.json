@@ -1,0 +1,12 @@
+{
+ "moment_id": "4670338e901d11dc3006cdda044d38c3_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about the members of a band.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about the members of a band.\"}",
+ "usage": {
+  "in": 648,
+  "out": 28
+ }
+}

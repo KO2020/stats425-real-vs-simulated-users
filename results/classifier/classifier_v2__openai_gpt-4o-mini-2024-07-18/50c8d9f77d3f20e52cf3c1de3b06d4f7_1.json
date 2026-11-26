@@ -1,0 +1,14 @@
+{
+ "moment_id": "50c8d9f77d3f20e52cf3c1de3b06d4f7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more context about Elaine Paul to provide relevant information.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for more context about Elaine Paul to provide relevant information.\"}",
+ "usage": {
+  "in": 828,
+  "out": 40
+ }
+}

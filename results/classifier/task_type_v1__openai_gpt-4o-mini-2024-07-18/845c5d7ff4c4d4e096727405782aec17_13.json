@@ -1,0 +1,12 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting revisions to a resume based on a LinkedIn profile.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting revisions to a resume based on a LinkedIn profile.\"}",
+ "usage": {
+  "in": 1199,
+  "out": 27
+ }
+}

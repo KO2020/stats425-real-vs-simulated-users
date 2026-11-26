@@ -1,0 +1,12 @@
+{
+ "moment_id": "3d8424b97b1c1755de59b540cb166602_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user mentioned 'calculator' but did not specify a clear task related to it.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user mentioned 'calculator' but did not specify a clear task related to it.\"}",
+ "usage": {
+  "in": 356,
+  "out": 29
+ }
+}

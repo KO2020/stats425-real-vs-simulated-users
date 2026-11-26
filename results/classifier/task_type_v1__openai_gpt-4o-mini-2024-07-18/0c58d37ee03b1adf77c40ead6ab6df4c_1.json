@@ -1,0 +1,12 @@
+{
+ "moment_id": "0c58d37ee03b1adf77c40ead6ab6df4c_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user wants to collaboratively create a science fiction story.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user wants to collaboratively create a science fiction story.\"}",
+ "usage": {
+  "in": 391,
+  "out": 23
+ }
+}

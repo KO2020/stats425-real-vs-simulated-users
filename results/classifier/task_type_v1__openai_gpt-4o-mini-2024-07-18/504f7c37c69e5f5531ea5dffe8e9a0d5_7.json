@@ -1,0 +1,12 @@
+{
+ "moment_id": "504f7c37c69e5f5531ea5dffe8e9a0d5_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for clarification on SQL code and its connections between tables.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for clarification on SQL code and its connections between tables.\"}",
+ "usage": {
+  "in": 994,
+  "out": 27
+ }
+}

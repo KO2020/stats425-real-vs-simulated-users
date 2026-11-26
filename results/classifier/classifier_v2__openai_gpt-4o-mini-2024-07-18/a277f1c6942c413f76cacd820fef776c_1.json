@@ -1,0 +1,14 @@
+{
+ "moment_id": "a277f1c6942c413f76cacd820fef776c_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user input is gibberish with no real request.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user input is gibberish with no real request.\"}",
+ "usage": {
+  "in": 855,
+  "out": 36
+ }
+}

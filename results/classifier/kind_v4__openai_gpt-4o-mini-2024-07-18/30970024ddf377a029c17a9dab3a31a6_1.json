@@ -1,0 +1,12 @@
+{
+ "moment_id": "30970024ddf377a029c17a9dab3a31a6_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's request is unclear and contains misspellings.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request is unclear and contains misspellings.\"}",
+ "usage": {
+  "in": 581,
+  "out": 24
+ }
+}

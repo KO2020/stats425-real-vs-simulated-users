@@ -1,0 +1,12 @@
+{
+ "moment_id": "c30f7e7f38e93ef602839319a7be6994_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is looking for help with subtitles for a book, which falls under writing tasks.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is looking for help with subtitles for a book, which falls under writing tasks.\"}",
+ "usage": {
+  "in": 383,
+  "out": 30
+ }
+}

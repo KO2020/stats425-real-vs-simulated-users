@@ -1,0 +1,12 @@
+{
+ "moment_id": "adbcbfb8fe6ef3632a6f32263af3379f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is requesting help with creating XML code for a mobile Android app interface.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is requesting help with creating XML code for a mobile Android app interface.\"}",
+ "usage": {
+  "in": 444,
+  "out": 28
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "e46c8dc321260b95b5d1ee256fd96262_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's request is unclear due to repetition without a change in context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request is unclear due to repetition without a change in context.\"}",
+ "usage": {
+  "in": 965,
+  "out": 27
+ }
+}

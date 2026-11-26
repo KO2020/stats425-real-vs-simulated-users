@@ -1,0 +1,12 @@
+{
+ "moment_id": "a360c6f95f40dd98ce157e967a1bf8f0_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help in crafting a response to a message, indicating a need for writing assistance.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help in crafting a response to a message, indicating a need for writing assistance.\"}",
+ "usage": {
+  "in": 838,
+  "out": 33
+ }
+}

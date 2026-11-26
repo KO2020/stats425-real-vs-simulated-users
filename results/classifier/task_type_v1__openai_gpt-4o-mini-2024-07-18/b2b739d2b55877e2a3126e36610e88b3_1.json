@@ -1,0 +1,12 @@
+{
+ "moment_id": "b2b739d2b55877e2a3126e36610e88b3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is likely asking about configuration content related to coding or server setup.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is likely asking about configuration content related to coding or server setup.\"}",
+ "usage": {
+  "in": 392,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "dd49126417dc49ce233c216e58d8aec8_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking information about the significance of helicoids in a research context.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking information about the significance of helicoids in a research context.\"}",
+ "usage": {
+  "in": 392,
+  "out": 31
+ }
+}

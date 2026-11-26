@@ -1,0 +1,12 @@
+{
+ "moment_id": "16a8b9c95bf510d9759a5b6f8aee55f3_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The word 'Qingque' is unclear or may not be recognized.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The word 'Qingque' is unclear or may not be recognized.\"}",
+ "usage": {
+  "in": 600,
+  "out": 28
+ }
+}

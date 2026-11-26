@@ -1,0 +1,12 @@
+{
+ "moment_id": "dd96207e8b0f408fb68c72bd2542b132_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for modifications to a code related to plotting and matrix generation.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for modifications to a code related to plotting and matrix generation.\"}",
+ "usage": {
+  "in": 500,
+  "out": 28
+ }
+}

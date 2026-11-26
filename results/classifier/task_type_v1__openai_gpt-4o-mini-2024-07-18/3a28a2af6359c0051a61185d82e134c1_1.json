@@ -1,0 +1,12 @@
+{
+ "moment_id": "3a28a2af6359c0051a61185d82e134c1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking for help with plotting a series and analyzing its trend, which involves quantitative analysis.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking for help with plotting a series and analyzing its trend, which involves quantitative analysis.\"}",
+ "usage": {
+  "in": 422,
+  "out": 32
+ }
+}

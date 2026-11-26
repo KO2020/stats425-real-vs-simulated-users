@@ -1,0 +1,12 @@
+{
+ "moment_id": "c931ae034b79ee9939d74882c64acccc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about what a Pikachu is.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about what a Pikachu is.\"}",
+ "usage": {
+  "in": 457,
+  "out": 28
+ }
+}

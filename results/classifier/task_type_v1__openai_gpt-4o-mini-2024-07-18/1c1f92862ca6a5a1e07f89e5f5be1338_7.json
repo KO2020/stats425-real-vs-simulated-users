@@ -1,0 +1,12 @@
+{
+ "moment_id": "1c1f92862ca6a5a1e07f89e5f5be1338_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help with creating a CV.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help with creating a CV.\"}",
+ "usage": {
+  "in": 1013,
+  "out": 23
+ }
+}

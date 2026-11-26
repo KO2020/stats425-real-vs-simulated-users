@@ -1,0 +1,12 @@
+{
+ "moment_id": "5a347789b2e4c6daf789d182a4e31084_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting social media texts to be written in a specific style.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting social media texts to be written in a specific style.\"}",
+ "usage": {
+  "in": 903,
+  "out": 27
+ }
+}

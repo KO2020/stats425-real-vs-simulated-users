@@ -1,0 +1,12 @@
+{
+ "moment_id": "c17407b9d8a80b29d52bc0f5b36d95ee_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'Naruto original style' lacks clarity and context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'Naruto original style' lacks clarity and context.\"}",
+ "usage": {
+  "in": 621,
+  "out": 26
+ }
+}

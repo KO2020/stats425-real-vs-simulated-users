@@ -1,0 +1,14 @@
+{
+ "moment_id": "48d8e90235d7c397d9ccbf9401f35f86_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's reference to '3.5 or 4' is unclear.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's reference to '3.5 or 4' is unclear.\"}",
+ "usage": {
+  "in": 917,
+  "out": 42
+ }
+}

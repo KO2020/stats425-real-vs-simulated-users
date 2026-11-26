@@ -1,0 +1,12 @@
+{
+ "moment_id": "142ceea6de22696180763ee8d469f82e_29",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a program with a C icon but did not specify its name.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a program with a C icon but did not specify its name.\"}",
+ "usage": {
+  "in": 928,
+  "out": 28
+ }
+}

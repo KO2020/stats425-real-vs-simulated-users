@@ -112,6 +112,23 @@ def parse_kind(raw: str) -> dict:
     return {"kind": d["kind"], "reason": d.get("reason", "")}
 
 
+TASK_TYPES = {"writing", "coding", "math", "factual_qa", "other"}
+
+
+def parse_task(raw: str) -> dict:
+    """Task-type prompts (prompts/task_type_*.txt)."""
+    m = re.search(r"\{[\s\S]*\}", raw or "")
+    if not m:
+        raise ValueError("no JSON object in response")
+    d = json.loads(m.group(0))
+    if d.get("task_type") not in TASK_TYPES:
+        raise ValueError(f"invalid task_type: {d}")
+    return {"task_type": d["task_type"], "reason": d.get("reason", "")}
+
+
+PARSERS = {"full": parse, "kind": parse_kind, "task": parse_task}
+
+
 def classify_one(moment: dict, prompt_tmpl: str, model: str, cache_dir: Path, mode: str = "full") -> dict:
     path = cache_dir / f"{moment['moment_id']}.json"
     if path.exists():
@@ -132,7 +149,7 @@ def classify_one(moment: dict, prompt_tmpl: str, model: str, cache_dir: Path, mo
                 "moment_id": moment["moment_id"],
                 "model": model,
                 "prompt": cache_dir.name.split("__")[0],
-                **(parse_kind(raw) if mode == "kind" else parse(raw)),
+                **PARSERS[mode](raw),
                 "raw": raw,
                 "usage": {"in": r.usage.prompt_tokens, "out": r.usage.completion_tokens},
             }
@@ -144,9 +161,9 @@ def classify_one(moment: dict, prompt_tmpl: str, model: str, cache_dir: Path, mo
     return {"moment_id": moment["moment_id"], "error": f"{type(last_err).__name__}: {str(last_err)[:200]}"}
 
 
-def load_items(which: str) -> list[dict]:
+def load_items(which: str, pool: Path = POOL) -> list[dict]:
     if which == "pool":
-        return [json.loads(l) for l in POOL.open()]
+        return [json.loads(l) for l in pool.open()]
     items = json.load(HANDLABEL.open())
     if which == "dev":
         return [x for x in items if x["split"] == "dev"]
@@ -164,11 +181,14 @@ def main() -> None:
     ap.add_argument("--limit", type=int)
     ap.add_argument("--final", action="store_true",
                     help="required for test/pool: the prompt must be locked first")
-    ap.add_argument("--mode", choices=["full", "kind"], default="full",
-                    help="kind: kind-only prompt, run on moments a full run already included")
+    ap.add_argument("--mode", choices=["full", "kind", "task"], default="full",
+                    help="kind / task: kind-only or task-type prompt, run on moments a full run already included")
     ap.add_argument("--only-included", type=Path,
                     help="full-run results file; keep only moments it included (task + clarifying)")
     ap.add_argument("--ids", type=Path, help="file of moment_ids (one per line) to restrict to")
+    ap.add_argument("--pool", type=Path, default=POOL,
+                    help="candidate file for --items pool (default data/candidates.jsonl; "
+                         "other files get their own output name, e.g. __candidates_extra.jsonl)")
     args = ap.parse_args()
     if args.items != "dev" and not args.final:
         raise SystemExit("Refusing to run on test/pool without --final: lock the prompt on dev first.")
@@ -177,7 +197,7 @@ def main() -> None:
         if args.model.startswith(prefix) and var not in os.environ:
             raise SystemExit(f"{var} missing: put it in .env at the project root.")
 
-    items = load_items(args.items)
+    items = load_items(args.items, args.pool)
     if args.only_included:
         keep = {r["moment_id"] for r in map(json.loads, args.only_included.open())
                 if r.get("context") == "task" and r.get("clarifying") == "yes"}
@@ -201,7 +221,8 @@ def main() -> None:
 
     order = {m["moment_id"]: k for k, m in enumerate(items)}
     results.sort(key=lambda r: order[r["moment_id"]])
-    out = OUT_ROOT / f"{run}__{args.items}.jsonl"
+    name = args.items if (args.items != "pool" or args.pool == POOL) else args.pool.stem
+    out = OUT_ROOT / f"{run}__{name}.jsonl"
     with out.open("w") as f:
         for r in results:
             f.write(json.dumps({k: v for k, v in r.items() if k != "raw"}, ensure_ascii=False) + "\n")

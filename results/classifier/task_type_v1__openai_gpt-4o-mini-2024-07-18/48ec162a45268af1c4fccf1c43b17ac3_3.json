@@ -1,0 +1,12 @@
+{
+ "moment_id": "48ec162a45268af1c4fccf1c43b17ac3_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for help with a quiz but hasn't provided specific details.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for help with a quiz but hasn't provided specific details.\"}",
+ "usage": {
+  "in": 432,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "37feb72f0e7b9ec91570bf73fe4612fa_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking about the movement of a gear in relation to a distance shift, which involves calculations.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking about the movement of a gear in relation to a distance shift, which involves calculations.\"}",
+ "usage": {
+  "in": 973,
+  "out": 33
+ }
+}

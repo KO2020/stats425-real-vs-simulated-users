@@ -1,0 +1,12 @@
+{
+ "moment_id": "0ca72705930eb24ba1913f91f5334a1e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about implementing email verification in a coding context using Jetpack Compose and Firebase.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about implementing email verification in a coding context using Jetpack Compose and Firebase.\"}",
+ "usage": {
+  "in": 395,
+  "out": 31
+ }
+}

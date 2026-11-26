@@ -1,0 +1,12 @@
+{
+ "moment_id": "1dc0e28cd8e726e26a41594323128047_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a flowered version but did not specify which flower or provide an image.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a flowered version but did not specify which flower or provide an image.\"}",
+ "usage": {
+  "in": 689,
+  "out": 30
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "e996b8d7c786f722a4d693792230ab29_21",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to provide the name of the item to proceed.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to provide the name of the item to proceed.\"}",
+ "usage": {
+  "in": 1008,
+  "out": 25
+ }
+}

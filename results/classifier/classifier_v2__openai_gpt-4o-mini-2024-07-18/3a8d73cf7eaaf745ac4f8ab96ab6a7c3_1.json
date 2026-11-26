@@ -1,0 +1,14 @@
+{
+ "moment_id": "3a8d73cf7eaaf745ac4f8ab96ab6a7c3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "yes",
+ "kind": null,
+ "reason": "The user is sharing information about a fictional species rather than requesting assistance.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"yes\", \"kind\": null, \"reason\": \"The user is sharing information about a fictional species rather than requesting assistance.\"}",
+ "usage": {
+  "in": 876,
+  "out": 38
+ }
+}

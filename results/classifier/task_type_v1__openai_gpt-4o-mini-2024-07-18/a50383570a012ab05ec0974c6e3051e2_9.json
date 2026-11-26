@@ -1,0 +1,12 @@
+{
+ "moment_id": "a50383570a012ab05ec0974c6e3051e2_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user's request is unclear and seems to be asking for assistance with posting something.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user's request is unclear and seems to be asking for assistance with posting something.\"}",
+ "usage": {
+  "in": 1184,
+  "out": 28
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "f51a5ba64827526fe451b543e844d308_35",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about the acronym 'QSMP'.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about the acronym 'QSMP'.\"}",
+ "usage": {
+  "in": 653,
+  "out": 29
+ }
+}

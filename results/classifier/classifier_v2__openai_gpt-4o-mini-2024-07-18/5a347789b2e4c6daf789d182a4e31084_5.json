@@ -1,0 +1,14 @@
+{
+ "moment_id": "5a347789b2e4c6daf789d182a4e31084_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user did not provide a new story link.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user did not provide a new story link.\"}",
+ "usage": {
+  "in": 1313,
+  "out": 36
+ }
+}

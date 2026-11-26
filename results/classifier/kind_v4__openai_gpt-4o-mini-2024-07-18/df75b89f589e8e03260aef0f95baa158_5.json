@@ -1,0 +1,12 @@
+{
+ "moment_id": "df75b89f589e8e03260aef0f95baa158_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The word 'nikos' does not convey a clear request or meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The word 'nikos' does not convey a clear request or meaning.\"}",
+ "usage": {
+  "in": 804,
+  "out": 28
+ }
+}

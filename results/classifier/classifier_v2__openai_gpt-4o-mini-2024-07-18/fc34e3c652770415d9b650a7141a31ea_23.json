@@ -1,0 +1,14 @@
+{
+ "moment_id": "fc34e3c652770415d9b650a7141a31ea_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'convet' is unclear and cannot be interpreted.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'convet' is unclear and cannot be interpreted.\"}",
+ "usage": {
+  "in": 1131,
+  "out": 40
+ }
+}

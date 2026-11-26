@@ -1,0 +1,12 @@
+{
+ "moment_id": "2e0a5afe0c8a18d22cd272de3fe0f8bd_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is engaging in a game and requesting a specific format for the game board.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is engaging in a game and requesting a specific format for the game board.\"}",
+ "usage": {
+  "in": 569,
+  "out": 29
+ }
+}

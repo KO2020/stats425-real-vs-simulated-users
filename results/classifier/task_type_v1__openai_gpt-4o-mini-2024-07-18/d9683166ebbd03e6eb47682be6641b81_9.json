@@ -1,0 +1,12 @@
+{
+ "moment_id": "d9683166ebbd03e6eb47682be6641b81_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help with making inferences about a text using a graphic organizer.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help with making inferences about a text using a graphic organizer.\"}",
+ "usage": {
+  "in": 819,
+  "out": 30
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "86f71ed002cfdfc650613c37a0a02959_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking about specific game mechanics in Dragalia Lost.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking about specific game mechanics in Dragalia Lost.\"}",
+ "usage": {
+  "in": 401,
+  "out": 28
+ }
+}

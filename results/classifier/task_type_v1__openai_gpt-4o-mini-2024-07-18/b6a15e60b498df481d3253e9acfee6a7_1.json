@@ -1,0 +1,12 @@
+{
+ "moment_id": "b6a15e60b498df481d3253e9acfee6a7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting help to write a birthday quote.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting help to write a birthday quote.\"}",
+ "usage": {
+  "in": 400,
+  "out": 23
+ }
+}

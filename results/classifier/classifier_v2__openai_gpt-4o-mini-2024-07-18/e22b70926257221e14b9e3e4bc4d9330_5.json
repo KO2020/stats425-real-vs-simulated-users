@@ -1,0 +1,14 @@
+{
+ "moment_id": "e22b70926257221e14b9e3e4bc4d9330_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information to generate the slide since it cannot access the document.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more information to generate the slide since it cannot access the document.\"\n}",
+ "usage": {
+  "in": 1586,
+  "out": 46
+ }
+}

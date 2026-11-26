@@ -1,0 +1,12 @@
+{
+ "moment_id": "23f0654ecbb856f25d2d8220f18cefb2_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help with phrasing a message in English.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help with phrasing a message in English.\"}",
+ "usage": {
+  "in": 932,
+  "out": 26
+ }
+}

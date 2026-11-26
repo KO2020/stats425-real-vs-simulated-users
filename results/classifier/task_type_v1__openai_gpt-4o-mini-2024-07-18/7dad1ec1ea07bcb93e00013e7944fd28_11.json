@@ -1,0 +1,12 @@
+{
+ "moment_id": "7dad1ec1ea07bcb93e00013e7944fd28_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user wants assistance in writing a cover letter based on their resume and job description.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user wants assistance in writing a cover letter based on their resume and job description.\"}",
+ "usage": {
+  "in": 1147,
+  "out": 29
+ }
+}

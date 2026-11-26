@@ -1,0 +1,12 @@
+{
+ "moment_id": "0647ef3fbf93f30db17f5ee75c632d9a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide the sentence to be corrected.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide the sentence to be corrected.\"}",
+ "usage": {
+  "in": 540,
+  "out": 23
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "736157aa8c6f469a06a2b1dd6276da3d_19",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for help with pronunciation, which involves explaining how to say specific words.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for help with pronunciation, which involves explaining how to say specific words.\"}",
+ "usage": {
+  "in": 658,
+  "out": 33
+ }
+}

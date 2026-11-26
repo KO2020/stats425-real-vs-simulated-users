@@ -1,0 +1,12 @@
+{
+ "moment_id": "6d8e49c5283df77530a4cd716045e92a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message does not provide enough information to understand what they want to know about 'midjourney'.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message does not provide enough information to understand what they want to know about 'midjourney'.\"}",
+ "usage": {
+  "in": 568,
+  "out": 35
+ }
+}

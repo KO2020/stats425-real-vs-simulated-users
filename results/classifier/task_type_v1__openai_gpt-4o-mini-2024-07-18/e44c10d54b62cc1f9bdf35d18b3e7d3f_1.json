@@ -1,0 +1,12 @@
+{
+ "moment_id": "e44c10d54b62cc1f9bdf35d18b3e7d3f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be asking for information or clarification about 'chunk-vendors'.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be asking for information or clarification about 'chunk-vendors'.\"}",
+ "usage": {
+  "in": 396,
+  "out": 32
+ }
+}

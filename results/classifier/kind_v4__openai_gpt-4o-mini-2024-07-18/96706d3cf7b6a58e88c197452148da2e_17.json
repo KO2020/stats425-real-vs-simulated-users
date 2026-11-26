@@ -1,0 +1,12 @@
+{
+ "moment_id": "96706d3cf7b6a58e88c197452148da2e_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify which 'English in Action' workbook they are referring to.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify which 'English in Action' workbook they are referring to.\"}",
+ "usage": {
+  "in": 965,
+  "out": 29
+ }
+}

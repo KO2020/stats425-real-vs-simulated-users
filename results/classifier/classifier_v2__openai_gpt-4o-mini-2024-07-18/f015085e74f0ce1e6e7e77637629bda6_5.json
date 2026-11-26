@@ -1,0 +1,14 @@
+{
+ "moment_id": "f015085e74f0ce1e6e7e77637629bda6_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the specific work experience text to rewrite.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the specific work experience text to rewrite.\"}",
+ "usage": {
+  "in": 1052,
+  "out": 36
+ }
+}

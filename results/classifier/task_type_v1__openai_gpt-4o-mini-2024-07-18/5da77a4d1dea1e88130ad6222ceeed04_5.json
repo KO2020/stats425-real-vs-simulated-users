@@ -1,0 +1,12 @@
+{
+ "moment_id": "5da77a4d1dea1e88130ad6222ceeed04_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about SQL implementations and types of joins, indicating a coding-related task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about SQL implementations and types of joins, indicating a coding-related task.\"}",
+ "usage": {
+  "in": 538,
+  "out": 30
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "e76755b60f552c0c3768c7f188de6b39_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking advice on handling a serious workplace issue.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking advice on handling a serious workplace issue.\"}",
+ "usage": {
+  "in": 645,
+  "out": 24
+ }
+}

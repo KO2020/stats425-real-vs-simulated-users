@@ -1,0 +1,12 @@
+{
+ "moment_id": "f9a70555b2fa925e7880f2f4974707b7_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with converting code from Python to Java.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with converting code from Python to Java.\"}",
+ "usage": {
+  "in": 397,
+  "out": 26
+ }
+}

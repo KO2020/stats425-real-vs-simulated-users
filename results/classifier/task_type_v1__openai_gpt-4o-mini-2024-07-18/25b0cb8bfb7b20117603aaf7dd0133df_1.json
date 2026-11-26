@@ -1,0 +1,12 @@
+{
+ "moment_id": "25b0cb8bfb7b20117603aaf7dd0133df_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for help in generating descriptive prompts for an image based on specific requirements.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for help in generating descriptive prompts for an image based on specific requirements.\"}",
+ "usage": {
+  "in": 795,
+  "out": 30
+ }
+}

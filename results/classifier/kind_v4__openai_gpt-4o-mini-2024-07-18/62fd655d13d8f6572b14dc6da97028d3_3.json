@@ -1,0 +1,12 @@
+{
+ "moment_id": "62fd655d13d8f6572b14dc6da97028d3_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to provide details about the sponsorship and reasons for appreciation.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to provide details about the sponsorship and reasons for appreciation.\"}",
+ "usage": {
+  "in": 583,
+  "out": 26
+ }
+}

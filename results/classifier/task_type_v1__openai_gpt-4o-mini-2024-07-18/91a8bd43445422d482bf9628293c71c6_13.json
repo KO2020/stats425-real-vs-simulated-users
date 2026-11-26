@@ -1,0 +1,12 @@
+{
+ "moment_id": "91a8bd43445422d482bf9628293c71c6_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking about ratios and percentages, which are mathematical concepts.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking about ratios and percentages, which are mathematical concepts.\"}",
+ "usage": {
+  "in": 590,
+  "out": 26
+ }
+}

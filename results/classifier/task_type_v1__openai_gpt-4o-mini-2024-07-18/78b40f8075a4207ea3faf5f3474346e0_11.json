@@ -1,0 +1,12 @@
+{
+ "moment_id": "78b40f8075a4207ea3faf5f3474346e0_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for an explanation of a specific question related to study designs in research.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for an explanation of a specific question related to study designs in research.\"}",
+ "usage": {
+  "in": 800,
+  "out": 33
+ }
+}

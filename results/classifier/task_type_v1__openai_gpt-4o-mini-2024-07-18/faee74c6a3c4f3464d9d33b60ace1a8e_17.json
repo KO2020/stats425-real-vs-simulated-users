@@ -1,0 +1,12 @@
+{
+ "moment_id": "faee74c6a3c4f3464d9d33b60ace1a8e_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is looking for brainstorming and speculative ideas, which doesn't fit into the other specific categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is looking for brainstorming and speculative ideas, which doesn't fit into the other specific categories.\"}",
+ "usage": {
+  "in": 799,
+  "out": 31
+ }
+}

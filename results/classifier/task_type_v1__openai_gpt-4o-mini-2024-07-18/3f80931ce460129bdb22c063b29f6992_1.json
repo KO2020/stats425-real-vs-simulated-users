@@ -1,0 +1,12 @@
+{
+ "moment_id": "3f80931ce460129bdb22c063b29f6992_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user seems to be referencing query arguments, which suggests a coding-related task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user seems to be referencing query arguments, which suggests a coding-related task.\"}",
+ "usage": {
+  "in": 383,
+  "out": 28
+ }
+}

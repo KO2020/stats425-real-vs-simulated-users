@@ -1,0 +1,12 @@
+{
+ "moment_id": "e5571a934b54c6b7e13555b04a613c07_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for specific information about online sandboxes related to stable diffusion and a term they mentioned.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for specific information about online sandboxes related to stable diffusion and a term they mentioned.\"}",
+ "usage": {
+  "in": 820,
+  "out": 36
+ }
+}

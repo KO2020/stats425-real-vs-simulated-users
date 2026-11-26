@@ -1,0 +1,12 @@
+{
+ "moment_id": "50a040a4ac958336c81fb2b8fb9548b2_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user asked for information about MiniGPT-4 but did not specify what details they are interested in.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user asked for information about MiniGPT-4 but did not specify what details they are interested in.\"}",
+ "usage": {
+  "in": 759,
+  "out": 33
+ }
+}

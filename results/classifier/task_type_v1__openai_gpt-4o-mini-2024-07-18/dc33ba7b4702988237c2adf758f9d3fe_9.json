@@ -1,0 +1,12 @@
+{
+ "moment_id": "dc33ba7b4702988237c2adf758f9d3fe_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is focused on developing a system for writing short stories with specific formatting and customization options.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is focused on developing a system for writing short stories with specific formatting and customization options.\"}",
+ "usage": {
+  "in": 1222,
+  "out": 31
+ }
+}

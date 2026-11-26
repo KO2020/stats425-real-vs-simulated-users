@@ -1,0 +1,12 @@
+{
+ "moment_id": "f09c48510789bfa68d01eff033c05b97_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for an evaluation but hasn't specified what needs to be evaluated.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for an evaluation but hasn't specified what needs to be evaluated.\"}",
+ "usage": {
+  "in": 1511,
+  "out": 28
+ }
+}

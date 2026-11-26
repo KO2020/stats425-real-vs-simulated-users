@@ -1,0 +1,12 @@
+{
+ "moment_id": "621bd1e2262e9440e0f55f692b1fbe93_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about a specific concept or feature in Scala, indicating a coding-related inquiry.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about a specific concept or feature in Scala, indicating a coding-related inquiry.\"}",
+ "usage": {
+  "in": 795,
+  "out": 31
+ }
+}

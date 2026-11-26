@@ -1,0 +1,14 @@
+{
+ "moment_id": "86962a8f0dc0b931fedb2cf3028942b2_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information to identify the correct Karthick Raj.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more information to identify the correct Karthick Raj.\"\n}",
+ "usage": {
+  "in": 1073,
+  "out": 44
+ }
+}

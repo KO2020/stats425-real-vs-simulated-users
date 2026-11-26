@@ -1,0 +1,12 @@
+{
+ "moment_id": "a1cb30b6652741e2b35b6aa718d7c614_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The RGB value provided is invalid and cannot be interpreted correctly.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The RGB value provided is invalid and cannot be interpreted correctly.\"}",
+ "usage": {
+  "in": 655,
+  "out": 25
+ }
+}

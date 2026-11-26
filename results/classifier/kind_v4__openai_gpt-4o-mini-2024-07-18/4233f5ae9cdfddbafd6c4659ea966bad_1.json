@@ -1,0 +1,12 @@
+{
+ "moment_id": "4233f5ae9cdfddbafd6c4659ea966bad_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'high slope crossover' lacks clear meaning or context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'high slope crossover' lacks clear meaning or context.\"}",
+ "usage": {
+  "in": 559,
+  "out": 26
+ }
+}

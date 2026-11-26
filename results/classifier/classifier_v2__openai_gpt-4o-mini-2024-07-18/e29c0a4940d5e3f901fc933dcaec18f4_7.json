@@ -1,0 +1,14 @@
+{
+ "moment_id": "e29c0a4940d5e3f901fc933dcaec18f4_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant cannot identify the town due to a possible misspelling.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant cannot identify the town due to a possible misspelling.\"}",
+ "usage": {
+  "in": 1346,
+  "out": 40
+ }
+}

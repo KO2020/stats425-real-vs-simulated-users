@@ -1,0 +1,12 @@
+{
+ "moment_id": "a65fd01bcaf8723387af1318ebe10b88_27",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about the likelihood of a specific health risk.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about the likelihood of a specific health risk.\"}",
+ "usage": {
+  "in": 841,
+  "out": 30
+ }
+}

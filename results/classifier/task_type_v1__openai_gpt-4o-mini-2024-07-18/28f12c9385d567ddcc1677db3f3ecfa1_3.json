@@ -1,0 +1,12 @@
+{
+ "moment_id": "28f12c9385d567ddcc1677db3f3ecfa1_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help with reformatting a motivation letter.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help with reformatting a motivation letter.\"}",
+ "usage": {
+  "in": 439,
+  "out": 26
+ }
+}

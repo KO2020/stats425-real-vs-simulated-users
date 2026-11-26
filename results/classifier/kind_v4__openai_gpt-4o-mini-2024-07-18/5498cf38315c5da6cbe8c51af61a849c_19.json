@@ -1,0 +1,12 @@
+{
+ "moment_id": "5498cf38315c5da6cbe8c51af61a849c_19",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Outtee tool' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Outtee tool' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 1021,
+  "out": 26
+ }
+}

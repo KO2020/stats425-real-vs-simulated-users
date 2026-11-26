@@ -1,0 +1,14 @@
+{
+ "moment_id": "acb5d908586dd6877e38de7490170682_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked for information but did not specify the event.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user asked for information but did not specify the event.\"}",
+ "usage": {
+  "in": 791,
+  "out": 37
+ }
+}

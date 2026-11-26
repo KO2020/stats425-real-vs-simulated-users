@@ -1,0 +1,12 @@
+{
+ "moment_id": "003f555e9076234a361c84dcd984c622_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Imbatukam' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Imbatukam' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 1073,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "89ec794325e603bdd1909cc8d4a3eed7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned songs but did not provide their names.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned songs but did not provide their names.\"}",
+ "usage": {
+  "in": 559,
+  "out": 23
+ }
+}

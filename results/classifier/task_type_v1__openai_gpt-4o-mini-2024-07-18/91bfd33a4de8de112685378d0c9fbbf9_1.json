@@ -1,0 +1,12 @@
+{
+ "moment_id": "91bfd33a4de8de112685378d0c9fbbf9_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for a clarification or explanation about a difference, which suggests a factual inquiry.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for a clarification or explanation about a difference, which suggests a factual inquiry.\"}",
+ "usage": {
+  "in": 379,
+  "out": 34
+ }
+}

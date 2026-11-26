@@ -1,0 +1,12 @@
+{
+ "moment_id": "766ee9fefe6a4ec9782247a229be1ed2_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking to refine the characteristics of a fictional comedian's humor.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking to refine the characteristics of a fictional comedian's humor.\"}",
+ "usage": {
+  "in": 926,
+  "out": 27
+ }
+}

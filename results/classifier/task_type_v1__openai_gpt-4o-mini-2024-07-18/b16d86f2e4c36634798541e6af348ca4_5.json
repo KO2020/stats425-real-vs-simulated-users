@@ -1,0 +1,12 @@
+{
+ "moment_id": "b16d86f2e4c36634798541e6af348ca4_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is requesting assistance with writing SystemVerilog code.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is requesting assistance with writing SystemVerilog code.\"}",
+ "usage": {
+  "in": 436,
+  "out": 24
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "fe992f135db8e99d6114cd7f15f9cda3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the actual SQL query to proceed with optimization.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the actual SQL query to proceed with optimization.\"}",
+ "usage": {
+  "in": 796,
+  "out": 37
+ }
+}

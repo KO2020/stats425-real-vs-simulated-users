@@ -1,0 +1,12 @@
+{
+ "moment_id": "f6f1deba493efcdc219305eecbf32205_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned 'Robbie and Sly' without providing context or details about who or what they are.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned 'Robbie and Sly' without providing context or details about who or what they are.\"}",
+ "usage": {
+  "in": 1018,
+  "out": 34
+ }
+}

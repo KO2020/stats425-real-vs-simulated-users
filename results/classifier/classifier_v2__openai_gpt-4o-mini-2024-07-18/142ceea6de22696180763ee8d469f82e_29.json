@@ -1,0 +1,14 @@
+{
+ "moment_id": "142ceea6de22696180763ee8d469f82e_29",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more information about the program with a C icon.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant is asking for more information about the program with a C icon.\"\n}",
+ "usage": {
+  "in": 1162,
+  "out": 45
+ }
+}

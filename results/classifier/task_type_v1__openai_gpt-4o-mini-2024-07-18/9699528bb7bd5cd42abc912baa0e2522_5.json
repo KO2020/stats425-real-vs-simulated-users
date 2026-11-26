@@ -1,0 +1,12 @@
+{
+ "moment_id": "9699528bb7bd5cd42abc912baa0e2522_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is requesting an image creation, which doesn't fit into the other specified categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is requesting an image creation, which doesn't fit into the other specified categories.\"}",
+ "usage": {
+  "in": 432,
+  "out": 29
+ }
+}

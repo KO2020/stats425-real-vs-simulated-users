@@ -1,0 +1,12 @@
+{
+ "moment_id": "592ad7f94284f6161b8c8096bd923234_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message is incomplete and lacks clear intent.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message is incomplete and lacks clear intent.\"}",
+ "usage": {
+  "in": 575,
+  "out": 23
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "4341cf64646fd77447876bceec60180a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user requested a question related to a bar graph.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user requested a question related to a bar graph.\"}",
+ "usage": {
+  "in": 852,
+  "out": 34
+ }
+}

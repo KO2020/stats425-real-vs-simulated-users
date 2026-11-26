@@ -1,0 +1,14 @@
+{
+ "moment_id": "0d8b1cc6a2e092f308291f6cc923467e_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs clarification on the term 'domin' to provide an accurate response.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs clarification on the term 'domin' to provide an accurate response.\"}",
+ "usage": {
+  "in": 1404,
+  "out": 41
+ }
+}

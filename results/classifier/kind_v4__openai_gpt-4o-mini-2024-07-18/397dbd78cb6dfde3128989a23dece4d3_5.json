@@ -1,0 +1,12 @@
+{
+ "moment_id": "397dbd78cb6dfde3128989a23dece4d3_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs to know the user's availability for the meeting.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs to know the user's availability for the meeting.\"}",
+ "usage": {
+  "in": 819,
+  "out": 24
+ }
+}

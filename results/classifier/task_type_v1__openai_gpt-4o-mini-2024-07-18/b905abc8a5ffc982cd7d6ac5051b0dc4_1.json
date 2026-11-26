@@ -1,0 +1,12 @@
+{
+ "moment_id": "b905abc8a5ffc982cd7d6ac5051b0dc4_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for context about previous messages, which does not fit into the other categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for context about previous messages, which does not fit into the other categories.\"}",
+ "usage": {
+  "in": 402,
+  "out": 31
+ }
+}

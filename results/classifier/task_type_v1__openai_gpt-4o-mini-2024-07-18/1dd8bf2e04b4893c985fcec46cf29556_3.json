@@ -1,0 +1,12 @@
+{
+ "moment_id": "1dd8bf2e04b4893c985fcec46cf29556_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking for a mathematical combination involving numbers.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking for a mathematical combination involving numbers.\"}",
+ "usage": {
+  "in": 445,
+  "out": 23
+ }
+}

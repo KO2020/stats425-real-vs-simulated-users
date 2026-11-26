@@ -1,0 +1,12 @@
+{
+ "moment_id": "232da47b4510e1a5cfb57ee8d2bb0658_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is sharing code related to entities in a programming context.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is sharing code related to entities in a programming context.\"}",
+ "usage": {
+  "in": 648,
+  "out": 25
+ }
+}

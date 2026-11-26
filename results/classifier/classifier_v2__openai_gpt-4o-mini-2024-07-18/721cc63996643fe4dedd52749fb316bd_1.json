@@ -1,0 +1,14 @@
+{
+ "moment_id": "721cc63996643fe4dedd52749fb316bd_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is asking for advice on questions to ask a landscape contractor.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is asking for advice on questions to ask a landscape contractor.\"}",
+ "usage": {
+  "in": 967,
+  "out": 37
+ }
+}

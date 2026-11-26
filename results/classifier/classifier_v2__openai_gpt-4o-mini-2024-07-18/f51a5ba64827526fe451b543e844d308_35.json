@@ -1,0 +1,14 @@
+{
+ "moment_id": "f51a5ba64827526fe451b543e844d308_35",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about the acronym 'QSMP' to assist the user.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information about the acronym 'QSMP' to assist the user.\"}",
+ "usage": {
+  "in": 1063,
+  "out": 42
+ }
+}

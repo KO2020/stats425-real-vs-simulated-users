@@ -1,0 +1,12 @@
+{
+ "moment_id": "81ab9c664b09553d795fd6f2467946fb_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's request contains an invalid or incomplete regex pattern.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request contains an invalid or incomplete regex pattern.\"}",
+ "usage": {
+  "in": 879,
+  "out": 24
+ }
+}

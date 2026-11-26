@@ -1,0 +1,12 @@
+{
+ "moment_id": "f742cf1befabc84bdf29c752bc0c7707_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is discussing a project topic but hasn't specified what kind of help they need.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is discussing a project topic but hasn't specified what kind of help they need.\"}",
+ "usage": {
+  "in": 385,
+  "out": 29
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "4b17c5a9df88107c3c2b4fd5fca9b054_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is requesting a script to automate a backup process using Restic.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is requesting a script to automate a backup process using Restic.\"}",
+ "usage": {
+  "in": 620,
+  "out": 27
+ }
+}

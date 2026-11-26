@@ -1,0 +1,12 @@
+{
+ "moment_id": "6614fddfd461a9ba8ce7c793622ba974_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for a poetic expression, which falls under creative writing.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for a poetic expression, which falls under creative writing.\"}",
+ "usage": {
+  "in": 398,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "ac00411ffe64612eca0e0b8761c2c636_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking for help with solving equations involving variables.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking for help with solving equations involving variables.\"}",
+ "usage": {
+  "in": 745,
+  "out": 24
+ }
+}

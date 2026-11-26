@@ -1,0 +1,12 @@
+{
+ "moment_id": "c1f3fce3fb89cf648e8f73d7561c2367_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting help with creating titles and hashtags for social media posts.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting help with creating titles and hashtags for social media posts.\"}",
+ "usage": {
+  "in": 684,
+  "out": 27
+ }
+}

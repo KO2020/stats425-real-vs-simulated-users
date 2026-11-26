@@ -1,0 +1,12 @@
+{
+ "moment_id": "fe992f135db8e99d6114cd7f15f9cda3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with optimizing an SQL query.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with optimizing an SQL query.\"}",
+ "usage": {
+  "in": 386,
+  "out": 24
+ }
+}

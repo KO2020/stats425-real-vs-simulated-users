@@ -1,0 +1,14 @@
+{
+ "moment_id": "592ad7f94284f6161b8c8096bd923234_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's request is unclear due to incomplete information.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's request is unclear due to incomplete information.\"}",
+ "usage": {
+  "in": 809,
+  "out": 36
+ }
+}

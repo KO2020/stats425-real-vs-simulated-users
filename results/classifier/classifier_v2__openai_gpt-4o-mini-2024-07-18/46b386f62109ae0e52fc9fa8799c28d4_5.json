@@ -1,0 +1,14 @@
+{
+ "moment_id": "46b386f62109ae0e52fc9fa8799c28d4_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context to understand the term '1girl' in relation to Stable Diffusion.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context to understand the term '1girl' in relation to Stable Diffusion.\"}",
+ "usage": {
+  "in": 1135,
+  "out": 45
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "74da0efeee10f2f40f5c04f1aabc908f_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user explicitly requested assistance with a mathematic task.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user explicitly requested assistance with a mathematic task.\"}",
+ "usage": {
+  "in": 614,
+  "out": 22
+ }
+}

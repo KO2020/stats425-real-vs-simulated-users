@@ -1,0 +1,12 @@
+{
+ "moment_id": "ad79a03817d107ce59c1c3cc50d3ad38_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for clarification or information related to a command in RadiusManager.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for clarification or information related to a command in RadiusManager.\"}",
+ "usage": {
+  "in": 687,
+  "out": 31
+ }
+}

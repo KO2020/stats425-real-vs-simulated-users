@@ -1,0 +1,12 @@
+{
+ "moment_id": "0b50ff8683534c696fd21d02441f36cc_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help in writing a title and year painted for an artwork.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help in writing a title and year painted for an artwork.\"}",
+ "usage": {
+  "in": 877,
+  "out": 29
+ }
+}

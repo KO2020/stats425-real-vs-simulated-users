@@ -1,0 +1,12 @@
+{
+ "moment_id": "01e35fdca8b556fa497df10f34636361_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a specific topic but did not provide enough context or details about the 'shrinking serum set'.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a specific topic but did not provide enough context or details about the 'shrinking serum set'.\"}",
+ "usage": {
+  "in": 569,
+  "out": 35
+ }
+}

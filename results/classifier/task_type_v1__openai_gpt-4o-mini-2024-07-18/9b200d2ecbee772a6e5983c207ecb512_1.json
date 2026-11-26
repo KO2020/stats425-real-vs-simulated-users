@@ -1,0 +1,12 @@
+{
+ "moment_id": "9b200d2ecbee772a6e5983c207ecb512_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help in improving the wording of a message.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help in improving the wording of a message.\"}",
+ "usage": {
+  "in": 381,
+  "out": 26
+ }
+}

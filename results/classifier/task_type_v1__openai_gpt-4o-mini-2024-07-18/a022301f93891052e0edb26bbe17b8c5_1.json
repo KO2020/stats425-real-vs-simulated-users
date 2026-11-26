@@ -1,0 +1,12 @@
+{
+ "moment_id": "a022301f93891052e0edb26bbe17b8c5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for help with creating a list, which is not specific to writing, coding, math, or factual questions.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for help with creating a list, which is not specific to writing, coding, math, or factual questions.\"}",
+ "usage": {
+  "in": 365,
+  "out": 38
+ }
+}

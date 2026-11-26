@@ -1,0 +1,14 @@
+{
+ "moment_id": "050341b1557a21b691c846f245f65c06_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for specific game ROMs the user is interested in.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for specific game ROMs the user is interested in.\"}",
+ "usage": {
+  "in": 1069,
+  "out": 40
+ }
+}

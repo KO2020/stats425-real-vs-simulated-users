@@ -1,0 +1,14 @@
+{
+ "moment_id": "b3a2bcce8019b7501689fcce823d1481_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is sharing information about their family lineage without a specific request.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is sharing information about their family lineage without a specific request.\"}",
+ "usage": {
+  "in": 1216,
+  "out": 38
+ }
+}

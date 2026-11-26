@@ -1,0 +1,12 @@
+{
+ "moment_id": "6dfb435b5d58c33b2f539be9a8f0517d_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for translations of phrases from English to Armenian.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for translations of phrases from English to Armenian.\"}",
+ "usage": {
+  "in": 585,
+  "out": 25
+ }
+}

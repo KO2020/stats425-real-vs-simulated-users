@@ -1,0 +1,14 @@
+{
+ "moment_id": "23de2a39ea901a6f34f0e2c3f61b7db6_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about the HTML structure to assist with extracting the PDF link.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more information about the HTML structure to assist with extracting the PDF link.\"\n}",
+ "usage": {
+  "in": 1279,
+  "out": 47
+ }
+}

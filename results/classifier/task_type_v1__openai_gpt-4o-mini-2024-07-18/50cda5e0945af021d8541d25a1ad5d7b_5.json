@@ -1,0 +1,12 @@
+{
+ "moment_id": "50cda5e0945af021d8541d25a1ad5d7b_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with calculating the similarity score of call graphs, which involves coding and algorithms.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with calculating the similarity score of call graphs, which involves coding and algorithms.\"}",
+ "usage": {
+  "in": 969,
+  "out": 33
+ }
+}

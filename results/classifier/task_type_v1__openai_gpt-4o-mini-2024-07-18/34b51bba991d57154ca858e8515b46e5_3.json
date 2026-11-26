@@ -1,0 +1,12 @@
+{
+ "moment_id": "34b51bba991d57154ca858e8515b46e5_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is debugging a coding issue related to JavaScript and React Native.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is debugging a coding issue related to JavaScript and React Native.\"}",
+ "usage": {
+  "in": 917,
+  "out": 27
+ }
+}

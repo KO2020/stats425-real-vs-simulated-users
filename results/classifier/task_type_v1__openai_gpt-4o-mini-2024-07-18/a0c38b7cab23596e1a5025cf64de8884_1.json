@@ -1,0 +1,12 @@
+{
+ "moment_id": "a0c38b7cab23596e1a5025cf64de8884_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for information about a game.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for information about a game.\"}",
+ "usage": {
+  "in": 390,
+  "out": 22
+ }
+}

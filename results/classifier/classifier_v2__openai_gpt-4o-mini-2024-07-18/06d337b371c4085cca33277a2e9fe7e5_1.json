@@ -1,0 +1,14 @@
+{
+ "moment_id": "06d337b371c4085cca33277a2e9fe7e5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user provided a string of numbers without a clear request.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user provided a string of numbers without a clear request.\"}",
+ "usage": {
+  "in": 777,
+  "out": 36
+ }
+}

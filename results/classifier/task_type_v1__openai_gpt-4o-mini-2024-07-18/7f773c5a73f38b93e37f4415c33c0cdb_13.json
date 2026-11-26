@@ -1,0 +1,12 @@
+{
+ "moment_id": "7f773c5a73f38b93e37f4415c33c0cdb_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is working with HTML and JavaScript code.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is working with HTML and JavaScript code.\"}",
+ "usage": {
+  "in": 560,
+  "out": 23
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "a2e3d2f8067adae4447e122e3162ddec_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is likely seeking information about CRTs from 1998.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is likely seeking information about CRTs from 1998.\"}",
+ "usage": {
+  "in": 404,
+  "out": 29
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "b46028cca90f1de9ec128b406d71a686_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking insights into a fictional character's personality based on their description.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking insights into a fictional character's personality based on their description.\"}",
+ "usage": {
+  "in": 502,
+  "out": 28
+ }
+}

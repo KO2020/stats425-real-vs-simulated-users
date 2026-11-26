@@ -1,0 +1,12 @@
+{
+ "moment_id": "613747cc47537d8bc7502087398efce7_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about specific oracle cards and their meanings.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about specific oracle cards and their meanings.\"}",
+ "usage": {
+  "in": 478,
+  "out": 29
+ }
+}

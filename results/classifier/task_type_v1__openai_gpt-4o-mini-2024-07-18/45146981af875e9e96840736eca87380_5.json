@@ -1,0 +1,12 @@
+{
+ "moment_id": "45146981af875e9e96840736eca87380_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for the title of a song from a specific video.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for the title of a song from a specific video.\"}",
+ "usage": {
+  "in": 585,
+  "out": 30
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "f3c38771e9e442d7af55168b2ade1f80_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for clarification on how to access the transportation and temporary housing resources.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant is asking for clarification on how to access the transportation and temporary housing resources.\"\n}",
+ "usage": {
+  "in": 1211,
+  "out": 47
+ }
+}

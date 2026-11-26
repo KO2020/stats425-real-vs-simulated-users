@@ -1,0 +1,12 @@
+{
+ "moment_id": "ad14e14361814d8bf6428a473eb222bb_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for clarification on a specific term or concept.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for clarification on a specific term or concept.\"}",
+ "usage": {
+  "in": 504,
+  "out": 28
+ }
+}

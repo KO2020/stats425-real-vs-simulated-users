@@ -1,0 +1,12 @@
+{
+ "moment_id": "8f813093cd2374afccf9dec18631d57a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for a description based on a visual image.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for a description based on a visual image.\"}",
+ "usage": {
+  "in": 405,
+  "out": 28
+ }
+}

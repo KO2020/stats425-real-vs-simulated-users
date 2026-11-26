@@ -1,0 +1,14 @@
+{
+ "moment_id": "566870d363ce8eb4c1b23288237bdb07_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is asking for questions related to heritability and religion.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is asking for questions related to heritability and religion.\"}",
+ "usage": {
+  "in": 1031,
+  "out": 37
+ }
+}

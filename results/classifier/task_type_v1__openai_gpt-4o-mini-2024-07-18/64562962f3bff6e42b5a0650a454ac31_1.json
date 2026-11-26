@@ -1,0 +1,12 @@
+{
+ "moment_id": "64562962f3bff6e42b5a0650a454ac31_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for alternatives to a code snippet related to database and audio input handling.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for alternatives to a code snippet related to database and audio input handling.\"}",
+ "usage": {
+  "in": 741,
+  "out": 30
+ }
+}

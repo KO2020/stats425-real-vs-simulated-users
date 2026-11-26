@@ -1,0 +1,12 @@
+{
+ "moment_id": "60fdacb7032d099db2b459a0a0c3f669_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help in writing a farewell note using specific keywords.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help in writing a farewell note using specific keywords.\"}",
+ "usage": {
+  "in": 925,
+  "out": 27
+ }
+}

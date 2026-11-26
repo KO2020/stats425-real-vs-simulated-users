@@ -1,0 +1,12 @@
+{
+ "moment_id": "d5e80a80be5c275ac8b0abb3be50f3e1_21",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is interacting with a Linux terminal and issuing commands related to web requests.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is interacting with a Linux terminal and issuing commands related to web requests.\"}",
+ "usage": {
+  "in": 680,
+  "out": 28
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "77b5f887141a52d1cbbe892a1560ebcc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is likely seeking a summary of the content from the provided links.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is likely seeking a summary of the content from the provided links.\"}",
+ "usage": {
+  "in": 444,
+  "out": 27
+ }
+}

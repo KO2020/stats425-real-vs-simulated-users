@@ -1,0 +1,12 @@
+{
+ "moment_id": "1c21e6ca227f7ae42a7b34f3dbae25f7_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking to transcribe a list of words.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking to transcribe a list of words.\"}",
+ "usage": {
+  "in": 1412,
+  "out": 24
+ }
+}

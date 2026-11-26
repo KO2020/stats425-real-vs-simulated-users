@@ -1,0 +1,14 @@
+{
+ "moment_id": "55cedeedd5e8ad22e264daefe963198d_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more information about the codes and the extraction process.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for more information about the codes and the extraction process.\"}",
+ "usage": {
+  "in": 834,
+  "out": 40
+ }
+}

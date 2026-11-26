@@ -1,0 +1,12 @@
+{
+ "moment_id": "b70a346813f77d05ee04b7cc20241afe_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is seeking help to rewrite a statement for a job application.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is seeking help to rewrite a statement for a job application.\"}",
+ "usage": {
+  "in": 627,
+  "out": 26
+ }
+}

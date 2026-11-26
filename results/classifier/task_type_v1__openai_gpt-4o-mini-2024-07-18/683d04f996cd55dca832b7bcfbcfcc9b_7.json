@@ -1,0 +1,12 @@
+{
+ "moment_id": "683d04f996cd55dca832b7bcfbcfcc9b_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking to convert information into fill-in-the-blank questions.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking to convert information into fill-in-the-blank questions.\"}",
+ "usage": {
+  "in": 2427,
+  "out": 27
+ }
+}

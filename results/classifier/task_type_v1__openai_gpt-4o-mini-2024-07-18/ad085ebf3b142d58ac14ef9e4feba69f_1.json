@@ -1,0 +1,12 @@
+{
+ "moment_id": "ad085ebf3b142d58ac14ef9e4feba69f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be discussing a scientific concept related to space and relativity.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be discussing a scientific concept related to space and relativity.\"}",
+ "usage": {
+  "in": 406,
+  "out": 31
+ }
+}

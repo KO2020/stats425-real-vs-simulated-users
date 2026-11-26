@@ -1,0 +1,12 @@
+{
+ "moment_id": "82135cacab5986a1926746b885558c57_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking about image capabilities, which does not fit into the other specified categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking about image capabilities, which does not fit into the other specified categories.\"}",
+ "usage": {
+  "in": 529,
+  "out": 30
+ }
+}

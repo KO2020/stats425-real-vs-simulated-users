@@ -1,0 +1,12 @@
+{
+ "moment_id": "fbc97316660bb2e456dfc8555f9e52af_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for an explanation of how something works.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for an explanation of how something works.\"}",
+ "usage": {
+  "in": 365,
+  "out": 27
+ }
+}

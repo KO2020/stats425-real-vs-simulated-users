@@ -1,0 +1,12 @@
+{
+ "moment_id": "7a68726118e29b2e8f3bb2225552429e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about a specific issue in their code related to the tax variable.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about a specific issue in their code related to the tax variable.\"}",
+ "usage": {
+  "in": 669,
+  "out": 29
+ }
+}

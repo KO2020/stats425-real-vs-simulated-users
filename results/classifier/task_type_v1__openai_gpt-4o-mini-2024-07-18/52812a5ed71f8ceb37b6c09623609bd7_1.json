@@ -1,0 +1,12 @@
+{
+ "moment_id": "52812a5ed71f8ceb37b6c09623609bd7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is discussing a nix app, which suggests a coding-related inquiry.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is discussing a nix app, which suggests a coding-related inquiry.\"}",
+ "usage": {
+  "in": 379,
+  "out": 27
+ }
+}

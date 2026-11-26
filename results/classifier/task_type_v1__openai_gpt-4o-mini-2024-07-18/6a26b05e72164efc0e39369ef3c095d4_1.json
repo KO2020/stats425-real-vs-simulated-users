@@ -1,0 +1,12 @@
+{
+ "moment_id": "6a26b05e72164efc0e39369ef3c095d4_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about SQLAlchemy, which relates to coding and database queries.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about SQLAlchemy, which relates to coding and database queries.\"}",
+ "usage": {
+  "in": 377,
+  "out": 28
+ }
+}

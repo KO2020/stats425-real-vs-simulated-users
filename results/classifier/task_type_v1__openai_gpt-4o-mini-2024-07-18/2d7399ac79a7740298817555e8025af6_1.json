@@ -1,0 +1,12 @@
+{
+ "moment_id": "2d7399ac79a7740298817555e8025af6_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about a function related to dateTime in C# WPF, indicating a coding task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about a function related to dateTime in C# WPF, indicating a coding task.\"}",
+ "usage": {
+  "in": 389,
+  "out": 34
+ }
+}

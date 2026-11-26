@@ -1,0 +1,12 @@
+{
+ "moment_id": "e832ee78c0b7886d107d3fd6c8f537e5_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be asking for information or analysis related to the top 100 companies, likely in the context of the previous dataset.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be asking for information or analysis related to the top 100 companies, likely in the context of the previous dataset.\"}",
+ "usage": {
+  "in": 1380,
+  "out": 42
+ }
+}

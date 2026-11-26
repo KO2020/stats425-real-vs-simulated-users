@@ -1,0 +1,12 @@
+{
+ "moment_id": "e060e6a84828deeff22d0879641871cd_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is sharing HTML and JavaScript code related to a music sequencer.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is sharing HTML and JavaScript code related to a music sequencer.\"}",
+ "usage": {
+  "in": 896,
+  "out": 28
+ }
+}

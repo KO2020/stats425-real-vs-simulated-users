@@ -1,0 +1,12 @@
+{
+ "moment_id": "2c5acab71ce8415e320defa7f1c3a548_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking for help with plotting a graph and calculating speed based on provided data.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking for help with plotting a graph and calculating speed based on provided data.\"}",
+ "usage": {
+  "in": 547,
+  "out": 30
+ }
+}

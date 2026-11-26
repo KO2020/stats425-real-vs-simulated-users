@@ -1,0 +1,12 @@
+{
+ "moment_id": "b18da2e0770da77ffa8576d007de917b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is discussing complications with a project but hasn't specified the nature of the project.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is discussing complications with a project but hasn't specified the nature of the project.\"}",
+ "usage": {
+  "in": 376,
+  "out": 29
+ }
+}

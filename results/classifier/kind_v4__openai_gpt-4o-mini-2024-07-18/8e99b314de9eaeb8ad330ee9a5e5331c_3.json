@@ -1,0 +1,12 @@
+{
+ "moment_id": "8e99b314de9eaeb8ad330ee9a5e5331c_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide specific details about their trip preferences.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide specific details about their trip preferences.\"}",
+ "usage": {
+  "in": 610,
+  "out": 24
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "94ab48a23ff064c028e333051040c2b9_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about a specific challenge or opportunity related to Abro Lynos.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about a specific challenge or opportunity related to Abro Lynos.\"}",
+ "usage": {
+  "in": 397,
+  "out": 34
+ }
+}

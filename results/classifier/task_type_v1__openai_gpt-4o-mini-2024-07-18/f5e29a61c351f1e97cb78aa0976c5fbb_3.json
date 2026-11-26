@@ -1,0 +1,12 @@
+{
+ "moment_id": "f5e29a61c351f1e97cb78aa0976c5fbb_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is likely asking for help with a script, which falls under writing.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is likely asking for help with a script, which falls under writing.\"}",
+ "usage": {
+  "in": 382,
+  "out": 28
+ }
+}

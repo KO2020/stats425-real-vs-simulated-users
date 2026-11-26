@@ -1,0 +1,12 @@
+{
+ "moment_id": "ba15464b5d5d4d68cbd1440e2cc61a32_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking clarification on the translation of a Yiddish phrase.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking clarification on the translation of a Yiddish phrase.\"}",
+ "usage": {
+  "in": 518,
+  "out": 29
+ }
+}

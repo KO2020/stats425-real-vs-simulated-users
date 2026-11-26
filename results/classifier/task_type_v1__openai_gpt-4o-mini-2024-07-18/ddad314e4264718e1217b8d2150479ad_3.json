@@ -1,0 +1,12 @@
+{
+ "moment_id": "ddad314e4264718e1217b8d2150479ad_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for guidance on creating a REST API using specific frameworks and technologies.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for guidance on creating a REST API using specific frameworks and technologies.\"}",
+ "usage": {
+  "in": 1540,
+  "out": 29
+ }
+}

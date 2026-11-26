@@ -1,0 +1,12 @@
+{
+ "moment_id": "8c4e0c2db5021c0397c241e7b10c90c1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is working on an SQL query and encountering a syntax error.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is working on an SQL query and encountering a syntax error.\"}",
+ "usage": {
+  "in": 851,
+  "out": 26
+ }
+}

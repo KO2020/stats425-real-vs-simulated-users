@@ -1,0 +1,12 @@
+{
+ "moment_id": "6540db23c03724f3b70f964a3fa1aa9c_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is requesting assistance with creating a test, which does not fit into the other specified categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is requesting assistance with creating a test, which does not fit into the other specified categories.\"}",
+ "usage": {
+  "in": 812,
+  "out": 32
+ }
+}

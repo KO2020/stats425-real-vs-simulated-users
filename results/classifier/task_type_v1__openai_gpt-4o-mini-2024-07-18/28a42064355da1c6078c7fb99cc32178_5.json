@@ -1,0 +1,12 @@
+{
+ "moment_id": "28a42064355da1c6078c7fb99cc32178_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking specific information about Cloudflare R2.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking specific information about Cloudflare R2.\"}",
+ "usage": {
+  "in": 663,
+  "out": 27
+ }
+}

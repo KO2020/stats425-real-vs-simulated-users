@@ -1,0 +1,12 @@
+{
+ "moment_id": "f0f3eb6cbaeae9ab55e1d678a22f4e52_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'verzion numbers' is unclear and may be misspelled.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'verzion numbers' is unclear and may be misspelled.\"}",
+ "usage": {
+  "in": 562,
+  "out": 29
+ }
+}

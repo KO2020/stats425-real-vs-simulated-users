@@ -1,0 +1,12 @@
+{
+ "moment_id": "371e3d882dc9614256f46e8a16bb4af2_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide the specific input to check.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide the specific input to check.\"}",
+ "usage": {
+  "in": 563,
+  "out": 23
+ }
+}

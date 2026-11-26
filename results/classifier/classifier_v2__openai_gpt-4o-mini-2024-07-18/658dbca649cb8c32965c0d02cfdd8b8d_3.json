@@ -1,0 +1,14 @@
+{
+ "moment_id": "658dbca649cb8c32965c0d02cfdd8b8d_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's message is unclear and contains abbreviations that are not defined.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The user's message is unclear and contains abbreviations that are not defined.\"\n}",
+ "usage": {
+  "in": 1080,
+  "out": 45
+ }
+}

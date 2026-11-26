@@ -1,0 +1,12 @@
+{
+ "moment_id": "9707ef6a34937e8cd6c96d54f1ec712f_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking about the behavior of an ion in electric and magnetic fields.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking about the behavior of an ion in electric and magnetic fields.\"}",
+ "usage": {
+  "in": 1088,
+  "out": 31
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "20bebf8912fa0e1673bbe6888581f089_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with SQLAlchemy and FastAPI code.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with SQLAlchemy and FastAPI code.\"}",
+ "usage": {
+  "in": 1608,
+  "out": 26
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "06947c3c06295cd5e2e7a0c3780c7704_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant cannot interpret the term 'فهئث' as a valid Python module.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The assistant cannot interpret the term 'فهئث' as a valid Python module.\"\n}",
+ "usage": {
+  "in": 1436,
+  "out": 48
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "bb7cbf4ea72e687334e9f3d56543102a_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with coding a pin script for TradingView.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with coding a pin script for TradingView.\"}",
+ "usage": {
+  "in": 400,
+  "out": 27
+ }
+}

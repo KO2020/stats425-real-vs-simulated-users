@@ -1,0 +1,12 @@
+{
+ "moment_id": "06947c3c06295cd5e2e7a0c3780c7704_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's mention of 'فهئث' does not correspond to any known Python module.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's mention of 'فهئث' does not correspond to any known Python module.\"}",
+ "usage": {
+  "in": 1202,
+  "out": 31
+ }
+}

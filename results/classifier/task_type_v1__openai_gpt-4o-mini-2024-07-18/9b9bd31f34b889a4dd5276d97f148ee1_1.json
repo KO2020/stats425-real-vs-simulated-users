@@ -1,0 +1,12 @@
+{
+ "moment_id": "9b9bd31f34b889a4dd5276d97f148ee1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about the ICMS pattern.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about the ICMS pattern.\"}",
+ "usage": {
+  "in": 395,
+  "out": 27
+ }
+}

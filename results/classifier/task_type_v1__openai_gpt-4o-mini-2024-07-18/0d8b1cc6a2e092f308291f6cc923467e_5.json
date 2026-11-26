@@ -1,0 +1,12 @@
+{
+ "moment_id": "0d8b1cc6a2e092f308291f6cc923467e_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for clarification on biological terms and their differences.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for clarification on biological terms and their differences.\"}",
+ "usage": {
+  "in": 994,
+  "out": 28
+ }
+}

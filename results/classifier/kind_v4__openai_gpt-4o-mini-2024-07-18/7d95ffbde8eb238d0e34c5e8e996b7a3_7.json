@@ -1,0 +1,12 @@
+{
+ "moment_id": "7d95ffbde8eb238d0e34c5e8e996b7a3_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned 'Dipsey' without providing context or details about what it refers to.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned 'Dipsey' without providing context or details about what it refers to.\"}",
+ "usage": {
+  "in": 1033,
+  "out": 30
+ }
+}

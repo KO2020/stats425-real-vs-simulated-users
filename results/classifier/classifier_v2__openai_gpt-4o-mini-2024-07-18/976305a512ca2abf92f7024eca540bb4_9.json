@@ -1,0 +1,14 @@
+{
+ "moment_id": "976305a512ca2abf92f7024eca540bb4_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is requesting sentences with a specific structure.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is requesting sentences with a specific structure.\"}",
+ "usage": {
+  "in": 1439,
+  "out": 33
+ }
+}

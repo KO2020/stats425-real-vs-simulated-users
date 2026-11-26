@@ -1,0 +1,12 @@
+{
+ "moment_id": "f60faa956ed0209799aaab43c334efa2_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is brainstorming ideas related to a game level.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is brainstorming ideas related to a game level.\"}",
+ "usage": {
+  "in": 430,
+  "out": 23
+ }
+}

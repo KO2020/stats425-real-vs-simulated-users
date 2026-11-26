@@ -1,0 +1,12 @@
+{
+ "moment_id": "ba75927bedbafe78751a45dfe7139ca7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user provided a link to a document but did not include the key points needed for slide creation.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user provided a link to a document but did not include the key points needed for slide creation.\"}",
+ "usage": {
+  "in": 645,
+  "out": 32
+ }
+}

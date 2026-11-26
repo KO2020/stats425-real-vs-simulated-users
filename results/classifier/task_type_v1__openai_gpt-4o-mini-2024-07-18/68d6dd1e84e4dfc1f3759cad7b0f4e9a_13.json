@@ -1,0 +1,12 @@
+{
+ "moment_id": "68d6dd1e84e4dfc1f3759cad7b0f4e9a_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for specific titles of episodes in different languages.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for specific titles of episodes in different languages.\"}",
+ "usage": {
+  "in": 973,
+  "out": 28
+ }
+}

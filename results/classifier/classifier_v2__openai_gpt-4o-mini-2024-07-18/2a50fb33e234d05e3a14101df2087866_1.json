@@ -1,0 +1,14 @@
+{
+ "moment_id": "2a50fb33e234d05e3a14101df2087866_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'pipebkmb' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'pipebkmb' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 789,
+  "out": 39
+ }
+}

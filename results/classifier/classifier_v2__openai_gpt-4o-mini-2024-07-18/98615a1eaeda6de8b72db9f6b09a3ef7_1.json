@@ -1,0 +1,14 @@
+{
+ "moment_id": "98615a1eaeda6de8b72db9f6b09a3ef7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the country or region to provide accurate information.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the country or region to provide accurate information.\"}",
+ "usage": {
+  "in": 812,
+  "out": 37
+ }
+}

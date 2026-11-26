@@ -1,0 +1,12 @@
+{
+ "moment_id": "0b718989e65c0e743a6a939a2ed99a57_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned 'Celma' without providing any context about who or what Celma is.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned 'Celma' without providing any context about who or what Celma is.\"}",
+ "usage": {
+  "in": 642,
+  "out": 31
+ }
+}

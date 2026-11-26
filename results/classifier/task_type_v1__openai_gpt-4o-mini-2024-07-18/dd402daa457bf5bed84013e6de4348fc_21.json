@@ -1,0 +1,12 @@
+{
+ "moment_id": "dd402daa457bf5bed84013e6de4348fc_21",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for specific information about a concert event.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for specific information about a concert event.\"}",
+ "usage": {
+  "in": 1022,
+  "out": 27
+ }
+}

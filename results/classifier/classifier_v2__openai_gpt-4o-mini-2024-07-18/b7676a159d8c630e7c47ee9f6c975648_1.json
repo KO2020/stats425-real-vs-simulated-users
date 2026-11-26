@@ -1,0 +1,14 @@
+{
+ "moment_id": "b7676a159d8c630e7c47ee9f6c975648_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's input is gibberish and unclear.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's input is gibberish and unclear.\"}",
+ "usage": {
+  "in": 786,
+  "out": 37
+ }
+}

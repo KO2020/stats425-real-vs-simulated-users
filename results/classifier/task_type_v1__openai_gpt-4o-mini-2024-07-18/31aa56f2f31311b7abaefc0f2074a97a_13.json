@@ -1,0 +1,12 @@
+{
+ "moment_id": "31aa56f2f31311b7abaefc0f2074a97a_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting a brief summary of a PowerPoint presentation.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting a brief summary of a PowerPoint presentation.\"}",
+ "usage": {
+  "in": 828,
+  "out": 25
+ }
+}

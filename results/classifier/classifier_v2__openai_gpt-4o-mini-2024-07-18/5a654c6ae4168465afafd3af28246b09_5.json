@@ -1,0 +1,14 @@
+{
+ "moment_id": "5a654c6ae4168465afafd3af28246b09_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Narotica' is unclear and needs more context.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'Narotica' is unclear and needs more context.\"}",
+ "usage": {
+  "in": 836,
+  "out": 41
+ }
+}

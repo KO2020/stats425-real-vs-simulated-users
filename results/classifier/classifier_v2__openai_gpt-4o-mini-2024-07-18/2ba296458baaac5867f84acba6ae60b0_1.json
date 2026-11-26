@@ -1,0 +1,14 @@
+{
+ "moment_id": "2ba296458baaac5867f84acba6ae60b0_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked for the current date, but the assistant needs the user to provide it.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user asked for the current date, but the assistant needs the user to provide it.\"}",
+ "usage": {
+  "in": 789,
+  "out": 43
+ }
+}

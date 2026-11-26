@@ -1,0 +1,14 @@
+{
+ "moment_id": "0a148e226cf11ac403b19d61df438890_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is asking for questions to ask an interviewer, which is a clear task.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is asking for questions to ask an interviewer, which is a clear task.\"}",
+ "usage": {
+  "in": 1046,
+  "out": 40
+ }
+}

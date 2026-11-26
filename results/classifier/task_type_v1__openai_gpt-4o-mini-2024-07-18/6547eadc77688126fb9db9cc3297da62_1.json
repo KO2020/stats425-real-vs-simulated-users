@@ -1,0 +1,12 @@
+{
+ "moment_id": "6547eadc77688126fb9db9cc3297da62_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is requesting drawings based on a 3D object, which does not fit into the specified categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is requesting drawings based on a 3D object, which does not fit into the specified categories.\"}",
+ "usage": {
+  "in": 400,
+  "out": 34
+ }
+}

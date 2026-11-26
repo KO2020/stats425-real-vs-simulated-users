@@ -1,0 +1,14 @@
+{
+ "moment_id": "5b1bf5e6afbb10069b1462ab4dec3022_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs to know which country's National People's Assembly the user is asking about.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs to know which country's National People's Assembly the user is asking about.\"}",
+ "usage": {
+  "in": 1245,
+  "out": 41
+ }
+}

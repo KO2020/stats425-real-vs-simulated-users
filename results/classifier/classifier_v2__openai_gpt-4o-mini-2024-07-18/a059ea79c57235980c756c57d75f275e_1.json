@@ -1,0 +1,14 @@
+{
+ "moment_id": "a059ea79c57235980c756c57d75f275e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs to know which game or mod the user is referring to.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs to know which game or mod the user is referring to.\"}",
+ "usage": {
+  "in": 1353,
+  "out": 40
+ }
+}

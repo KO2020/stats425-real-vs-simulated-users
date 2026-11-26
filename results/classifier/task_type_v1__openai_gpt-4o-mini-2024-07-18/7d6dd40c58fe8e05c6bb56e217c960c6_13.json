@@ -1,0 +1,12 @@
+{
+ "moment_id": "7d6dd40c58fe8e05c6bb56e217c960c6_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about the current day.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about the current day.\"}",
+ "usage": {
+  "in": 525,
+  "out": 26
+ }
+}

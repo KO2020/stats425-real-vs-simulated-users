@@ -1,0 +1,12 @@
+{
+ "moment_id": "8514cfaa5ca9df7abe668a3728c8b32e_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is developing a prompt for an AI tool focused on world-building.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is developing a prompt for an AI tool focused on world-building.\"}",
+ "usage": {
+  "in": 1306,
+  "out": 27
+ }
+}

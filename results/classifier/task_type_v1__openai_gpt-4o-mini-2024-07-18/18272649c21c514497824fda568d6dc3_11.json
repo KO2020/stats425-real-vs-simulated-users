@@ -1,0 +1,12 @@
+{
+ "moment_id": "18272649c21c514497824fda568d6dc3_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking for calculations related to sample size based on different survey questions.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking for calculations related to sample size based on different survey questions.\"}",
+ "usage": {
+  "in": 1160,
+  "out": 28
+ }
+}

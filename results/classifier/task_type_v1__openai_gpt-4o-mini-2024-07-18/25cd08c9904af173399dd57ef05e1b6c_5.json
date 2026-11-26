@@ -1,0 +1,12 @@
+{
+ "moment_id": "25cd08c9904af173399dd57ef05e1b6c_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for clarification about whether their current digital interface is a video game.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for clarification about whether their current digital interface is a video game.\"}",
+ "usage": {
+  "in": 509,
+  "out": 32
+ }
+}

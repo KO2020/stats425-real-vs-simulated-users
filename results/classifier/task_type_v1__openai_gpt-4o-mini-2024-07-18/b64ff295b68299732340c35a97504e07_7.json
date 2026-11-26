@@ -1,0 +1,12 @@
+{
+ "moment_id": "b64ff295b68299732340c35a97504e07_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with designing a specific digital circuit, which involves coding concepts.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with designing a specific digital circuit, which involves coding concepts.\"}",
+ "usage": {
+  "in": 1015,
+  "out": 30
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "0e24904b8462d465a5edb98cc6c80c11_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for creative keywords and names for a shirt design, which falls outside standard categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for creative keywords and names for a shirt design, which falls outside standard categories.\"}",
+ "usage": {
+  "in": 699,
+  "out": 32
+ }
+}

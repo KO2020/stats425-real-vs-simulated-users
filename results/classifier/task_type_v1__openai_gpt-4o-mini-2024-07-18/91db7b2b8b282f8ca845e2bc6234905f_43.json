@@ -1,0 +1,12 @@
+{
+ "moment_id": "91db7b2b8b282f8ca845e2bc6234905f_43",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting assistance with writing an SEO-friendly review article.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting assistance with writing an SEO-friendly review article.\"}",
+ "usage": {
+  "in": 620,
+  "out": 25
+ }
+}

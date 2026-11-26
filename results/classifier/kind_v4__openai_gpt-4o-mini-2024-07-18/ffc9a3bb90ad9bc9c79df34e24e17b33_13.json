@@ -1,0 +1,12 @@
+{
+ "moment_id": "ffc9a3bb90ad9bc9c79df34e24e17b33_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'topnoch compay' is unclear and may contain misspellings.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'topnoch compay' is unclear and may contain misspellings.\"}",
+ "usage": {
+  "in": 774,
+  "out": 30
+ }
+}

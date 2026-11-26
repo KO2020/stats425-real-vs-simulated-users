@@ -1,0 +1,12 @@
+{
+ "moment_id": "3ab569fa4e5240f20470390c049c0f13_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for a plot summary of a manga, which involves producing or editing prose.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for a plot summary of a manga, which involves producing or editing prose.\"}",
+ "usage": {
+  "in": 1024,
+  "out": 31
+ }
+}

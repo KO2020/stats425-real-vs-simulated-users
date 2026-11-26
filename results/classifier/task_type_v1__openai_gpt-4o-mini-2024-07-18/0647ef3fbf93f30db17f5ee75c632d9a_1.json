@@ -1,0 +1,12 @@
+{
+ "moment_id": "0647ef3fbf93f30db17f5ee75c632d9a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for a correction of a sentence, which falls under writing tasks.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for a correction of a sentence, which falls under writing tasks.\"}",
+ "usage": {
+  "in": 364,
+  "out": 29
+ }
+}

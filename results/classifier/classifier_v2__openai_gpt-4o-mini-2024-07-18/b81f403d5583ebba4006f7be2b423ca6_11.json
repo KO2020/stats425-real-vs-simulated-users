@@ -1,0 +1,14 @@
+{
+ "moment_id": "b81f403d5583ebba4006f7be2b423ca6_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more specific details to enhance the user's fictional confederation.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant is asking for more specific details to enhance the user's fictional confederation.\"\n}",
+ "usage": {
+  "in": 1613,
+  "out": 47
+ }
+}

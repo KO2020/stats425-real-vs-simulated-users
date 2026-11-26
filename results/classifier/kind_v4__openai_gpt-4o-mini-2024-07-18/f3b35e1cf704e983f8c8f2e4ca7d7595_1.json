@@ -1,0 +1,12 @@
+{
+ "moment_id": "f3b35e1cf704e983f8c8f2e4ca7d7595_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message does not specify what information they are seeking about Season 7.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message does not specify what information they are seeking about Season 7.\"}",
+ "usage": {
+  "in": 571,
+  "out": 29
+ }
+}

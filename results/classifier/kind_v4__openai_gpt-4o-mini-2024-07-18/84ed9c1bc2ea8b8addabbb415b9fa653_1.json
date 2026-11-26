@@ -1,0 +1,12 @@
+{
+ "moment_id": "84ed9c1bc2ea8b8addabbb415b9fa653_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The terms 'arexvy' and 'abrysvo' are unclear and may be misspelled or not recognized.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The terms 'arexvy' and 'abrysvo' are unclear and may be misspelled or not recognized.\"}",
+ "usage": {
+  "in": 577,
+  "out": 38
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "13a5c546633302e8ae2b40ba8de1c6d9_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is crafting responses for interview questions.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is crafting responses for interview questions.\"}",
+ "usage": {
+  "in": 777,
+  "out": 21
+ }
+}

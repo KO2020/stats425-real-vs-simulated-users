@@ -1,0 +1,12 @@
+{
+ "moment_id": "ca978fa0d3e62fcf87c2ce6ba0d4329f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message does not specify what signal they are referring to.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message does not specify what signal they are referring to.\"}",
+ "usage": {
+  "in": 548,
+  "out": 26
+ }
+}

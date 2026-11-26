@@ -1,0 +1,14 @@
+{
+ "moment_id": "3d2a8b97ae91b9bada2e2da1e4f1e0e9_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked for a reply but did not specify the question or context.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user asked for a reply but did not specify the question or context.\"}",
+ "usage": {
+  "in": 787,
+  "out": 40
+ }
+}

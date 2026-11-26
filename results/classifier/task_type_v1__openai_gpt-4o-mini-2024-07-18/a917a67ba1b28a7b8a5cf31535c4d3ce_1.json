@@ -1,0 +1,12 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is seeking assistance with refining their resume, which involves editing and improving written content.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is seeking assistance with refining their resume, which involves editing and improving written content.\"}",
+ "usage": {
+  "in": 405,
+  "out": 30
+ }
+}

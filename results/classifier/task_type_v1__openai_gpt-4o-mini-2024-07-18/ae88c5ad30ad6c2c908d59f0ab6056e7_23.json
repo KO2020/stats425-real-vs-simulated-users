@@ -1,0 +1,12 @@
+{
+ "moment_id": "ae88c5ad30ad6c2c908d59f0ab6056e7_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about the charge of an ion based on given electron configurations.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about the charge of an ion based on given electron configurations.\"}",
+ "usage": {
+  "in": 574,
+  "out": 33
+ }
+}

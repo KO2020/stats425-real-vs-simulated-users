@@ -1,0 +1,12 @@
+{
+ "moment_id": "4f6b5d8a4d712975663d2721e90b469a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user appears to be referencing sports results and may be seeking clarification or information about them.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user appears to be referencing sports results and may be seeking clarification or information about them.\"}",
+ "usage": {
+  "in": 413,
+  "out": 33
+ }
+}

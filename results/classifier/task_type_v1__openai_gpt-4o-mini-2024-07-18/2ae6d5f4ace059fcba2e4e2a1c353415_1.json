@@ -1,0 +1,12 @@
+{
+ "moment_id": "2ae6d5f4ace059fcba2e4e2a1c353415_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is requesting detailed code implementation and architecture for a programming project.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is requesting detailed code implementation and architecture for a programming project.\"}",
+ "usage": {
+  "in": 718,
+  "out": 26
+ }
+}

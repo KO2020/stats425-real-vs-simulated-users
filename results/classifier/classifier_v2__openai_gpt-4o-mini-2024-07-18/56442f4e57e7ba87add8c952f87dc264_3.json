@@ -1,0 +1,14 @@
+{
+ "moment_id": "56442f4e57e7ba87add8c952f87dc264_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user seems to be asking about a domain but hasn't provided enough information.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user seems to be asking about a domain but hasn't provided enough information.\"}",
+ "usage": {
+  "in": 819,
+  "out": 40
+ }
+}

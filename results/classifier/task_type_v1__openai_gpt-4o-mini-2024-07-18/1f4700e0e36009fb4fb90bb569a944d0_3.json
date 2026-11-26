@@ -1,0 +1,12 @@
+{
+ "moment_id": "1f4700e0e36009fb4fb90bb569a944d0_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for an explanation of topics related to poetry.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for an explanation of topics related to poetry.\"}",
+ "usage": {
+  "in": 668,
+  "out": 28
+ }
+}

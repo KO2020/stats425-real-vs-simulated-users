@@ -1,0 +1,12 @@
+{
+ "moment_id": "98c8d3ade9821792d5abade33165274c_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for the meaning or explanation of an abbreviation.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for the meaning or explanation of an abbreviation.\"}",
+ "usage": {
+  "in": 389,
+  "out": 28
+ }
+}

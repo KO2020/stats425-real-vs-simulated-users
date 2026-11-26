@@ -33,6 +33,12 @@ Batch 5 (items 163-192): reply audit, Katya only, one question ("did the user
     split is "audit", so scripts that look up the original items or load
     dev/test never pick these up.
 
+Batch 6 (items 193-212): reply re-audit on the narrowed population, Katya only,
+    same one question as batch 5. 20 replied `collab_like` moments drawn
+    uniformly (not stratified, so agreement directly estimates reliability in
+    the study population), skipping hand-labeled conversations and the study
+    sample (data/moments.jsonl). split "audit"; "#audit" moment_id suffix.
+
 Batches 1-2 are uniform draws from the v1 pool (data/candidates_v1.jsonl,
 filter before the round-1 fixes); batch 2 excludes batch 1. Each batch is
 drawn exactly as originally, so adding a batch doesn't change earlier ones.
@@ -65,6 +71,9 @@ N_BATCH4_OUT = 7
 SEED_BATCH5 = 431
 N_BATCH5 = {"switched": 10, "ignored": 8, "answered": 12}
 REPLY_V3_TEST = Path("results/labeler/reply_v3__openai_gpt-4o-mini-2024-07-18__test.jsonl")
+SEED_BATCH6 = 432
+N_BATCH6 = 20
+STUDY = Path("data/moments.jsonl")
 
 CANDIDATES = Path("data/candidates_v1.jsonl")   # batches 1-2
 CANDIDATES_V2 = Path("data/candidates.jsonl")   # batch 3
@@ -113,7 +122,8 @@ def main() -> None:
     # Batch 4: joint round from the classified study pool, hidden rejects mixed in.
     seen |= {m["conversation_hash"] for m in b3}
     pool = [json.loads(line) for line in STUDY_POOL.open()]
-    pool = [m for m in pool if m["conversation_hash"] not in seen]
+    # only the original pool (shards 0-2): rows from later pools must not change this draw
+    pool = [m for m in pool if m.get("pool", "pool") == "pool" and m["conversation_hash"] not in seen]
     rng4 = random.Random(SEED_BATCH4)
     b4 = rng4.sample([m for m in pool if m["included"]], N_BATCH4_IN) \
         + rng4.sample([m for m in pool if not m["included"]], N_BATCH4_OUT)
@@ -142,6 +152,19 @@ def main() -> None:
                    audit_of=o["item"], drawn_as=g)
         out.append(rec)
 
+    # Batch 6: re-audit on the narrowed (collab_like) population, uniform draw.
+    seen |= {m["conversation_hash"] for m in b4}
+    study = {json.loads(l)["conversation_hash"] for l in STUDY.open()}
+    full_pool = [json.loads(line) for line in STUDY_POOL.open()]
+    cand6 = [m for m in full_pool if m["collab_like"] and not m["left"]
+             and m["conversation_hash"] not in seen and m["conversation_hash"] not in study]
+    b6 = random.Random(SEED_BATCH6).sample(cand6, N_BATCH6)
+    start = len(out)
+    for k, m in enumerate(b6):
+        rec = record(start + k + 1, m, 6, "audit")
+        rec.update(moment_id=m["moment_id"] + "#audit", source_moment_id=m["moment_id"])
+        out.append(rec)
+
     OUT_FULL.parent.mkdir(parents=True, exist_ok=True)
     json.dump(out, OUT_FULL.open("w"), ensure_ascii=False)
 
@@ -155,7 +178,7 @@ def main() -> None:
         + "\n]\n"
     )
 
-    for b in (1, 2, 3, 4, 5):
+    for b in (1, 2, 3, 4, 5, 6):
         xs = [o for o in out if o["batch"] == b]
         print(f"batch {b}: {len(xs)} moments ({sum(o['left'] for o in xs)} left), "
               f"{sum(o['split'] == 'dev' for o in xs)} dev / {sum(o['split'] == 'test' for o in xs)} test")

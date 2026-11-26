@@ -1,0 +1,12 @@
+{
+ "moment_id": "4a48ef028832ef7c3d3a946823d56d94_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be asking for clarification on a concept related to geography or global phenomena.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be asking for clarification on a concept related to geography or global phenomena.\"}",
+ "usage": {
+  "in": 387,
+  "out": 33
+ }
+}

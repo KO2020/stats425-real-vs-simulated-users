@@ -1,0 +1,12 @@
+{
+ "moment_id": "eb208f0d0af0d30589997e67e3ea132b_31",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about rinderpest and the accuracy of provided URLs.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about rinderpest and the accuracy of provided URLs.\"}",
+ "usage": {
+  "in": 836,
+  "out": 33
+ }
+}

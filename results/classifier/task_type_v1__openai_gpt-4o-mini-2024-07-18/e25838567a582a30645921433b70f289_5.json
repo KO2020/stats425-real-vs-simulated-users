@@ -1,0 +1,12 @@
+{
+ "moment_id": "e25838567a582a30645921433b70f289_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for verification of information regarding teaching methods.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for verification of information regarding teaching methods.\"}",
+ "usage": {
+  "in": 1009,
+  "out": 27
+ }
+}

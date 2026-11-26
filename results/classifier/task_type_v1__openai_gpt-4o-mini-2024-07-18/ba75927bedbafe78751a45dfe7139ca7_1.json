@@ -1,0 +1,12 @@
+{
+ "moment_id": "ba75927bedbafe78751a45dfe7139ca7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user wants to extract key points from a document to create slides.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user wants to extract key points from a document to create slides.\"}",
+ "usage": {
+  "in": 469,
+  "out": 26
+ }
+}

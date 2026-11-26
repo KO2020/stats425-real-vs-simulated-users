@@ -1,0 +1,12 @@
+{
+ "moment_id": "a059ea79c57235980c756c57d75f275e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is listing NPCs and SNPCs, likely seeking information about them.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is listing NPCs and SNPCs, likely seeking information about them.\"}",
+ "usage": {
+  "in": 943,
+  "out": 32
+ }
+}

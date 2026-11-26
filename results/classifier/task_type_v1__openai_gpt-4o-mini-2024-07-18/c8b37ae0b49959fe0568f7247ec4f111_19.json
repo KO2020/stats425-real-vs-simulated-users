@@ -1,0 +1,12 @@
+{
+ "moment_id": "c8b37ae0b49959fe0568f7247ec4f111_19",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is focused on creating and refining prompts for ChatGPT.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is focused on creating and refining prompts for ChatGPT.\"}",
+ "usage": {
+  "in": 1363,
+  "out": 25
+ }
+}

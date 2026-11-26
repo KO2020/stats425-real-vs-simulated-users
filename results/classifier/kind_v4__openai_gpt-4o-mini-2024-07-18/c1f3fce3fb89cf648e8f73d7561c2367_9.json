@@ -1,0 +1,12 @@
+{
+ "moment_id": "c1f3fce3fb89cf648e8f73d7561c2367_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user requested titles and hashtags for a specific product posting but did not specify the desired tone or style.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user requested titles and hashtags for a specific product posting but did not specify the desired tone or style.\"}",
+ "usage": {
+  "in": 860,
+  "out": 33
+ }
+}

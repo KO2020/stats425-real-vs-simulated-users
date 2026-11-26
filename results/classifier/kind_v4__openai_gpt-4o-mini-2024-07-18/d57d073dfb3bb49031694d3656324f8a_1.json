@@ -1,0 +1,12 @@
+{
+ "moment_id": "d57d073dfb3bb49031694d3656324f8a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide the specific IB grading scale or conversion formula needed for the calculation.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide the specific IB grading scale or conversion formula needed for the calculation.\"}",
+ "usage": {
+  "in": 572,
+  "out": 30
+ }
+}

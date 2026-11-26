@@ -1,0 +1,14 @@
+{
+ "moment_id": "96690dca45beba96c29b436104c041ed_29",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs a list of words to create a username.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs a list of words to create a username.\"}",
+ "usage": {
+  "in": 1045,
+  "out": 37
+ }
+}

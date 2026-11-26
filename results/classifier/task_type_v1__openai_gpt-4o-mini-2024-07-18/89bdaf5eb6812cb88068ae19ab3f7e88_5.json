@@ -1,0 +1,12 @@
+{
+ "moment_id": "89bdaf5eb6812cb88068ae19ab3f7e88_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is seeking help to rewrite product titles for Etsy SEO optimization.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is seeking help to rewrite product titles for Etsy SEO optimization.\"}",
+ "usage": {
+  "in": 962,
+  "out": 26
+ }
+}

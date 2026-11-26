@@ -1,0 +1,12 @@
+{
+ "moment_id": "fab52f6102b5fa2d884f07c10da6618f_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is attempting to generate an image prompt but is not clear in their request.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is attempting to generate an image prompt but is not clear in their request.\"}",
+ "usage": {
+  "in": 694,
+  "out": 29
+ }
+}

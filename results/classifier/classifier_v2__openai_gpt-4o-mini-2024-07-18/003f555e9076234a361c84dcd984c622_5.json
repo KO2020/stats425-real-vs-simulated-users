@@ -1,0 +1,14 @@
+{
+ "moment_id": "003f555e9076234a361c84dcd984c622_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Imbatukam' is unclear and needs further explanation.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The term 'Imbatukam' is unclear and needs further explanation.\"\n}",
+ "usage": {
+  "in": 1307,
+  "out": 46
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "f2d1eea6811091327d531d8657f5e73f_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking for a percentage calculation based on specific values in a dataset.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking for a percentage calculation based on specific values in a dataset.\"}",
+ "usage": {
+  "in": 1854,
+  "out": 28
+ }
+}

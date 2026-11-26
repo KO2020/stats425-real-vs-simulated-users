@@ -1,0 +1,12 @@
+{
+ "moment_id": "7d911d0f2b5ceef6b69e6ad0ad85df8a_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with JavaScript code related to intercepting network requests.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with JavaScript code related to intercepting network requests.\"}",
+ "usage": {
+  "in": 713,
+  "out": 29
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "494a4245b8d38f373a08e5920632fdc2_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is preparing for a negotiation and asking specific questions to gather useful information.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The user is preparing for a negotiation and asking specific questions to gather useful information.\"\n}",
+ "usage": {
+  "in": 1359,
+  "out": 44
+ }
+}

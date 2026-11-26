@@ -1,0 +1,14 @@
+{
+ "moment_id": "17c296c5c65894452e3a1661680241b6_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs a specific topic or theme to write the poem.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs a specific topic or theme to write the poem.\"\n}",
+ "usage": {
+  "in": 1090,
+  "out": 43
+ }
+}

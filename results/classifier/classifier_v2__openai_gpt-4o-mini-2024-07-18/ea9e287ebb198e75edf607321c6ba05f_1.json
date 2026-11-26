@@ -1,0 +1,14 @@
+{
+ "moment_id": "ea9e287ebb198e75edf607321c6ba05f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user provided an unclear input without a real request.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user provided an unclear input without a real request.\"}",
+ "usage": {
+  "in": 779,
+  "out": 35
+ }
+}

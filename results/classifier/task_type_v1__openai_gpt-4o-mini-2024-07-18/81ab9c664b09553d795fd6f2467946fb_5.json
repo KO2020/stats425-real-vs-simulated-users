@@ -1,0 +1,12 @@
+{
+ "moment_id": "81ab9c664b09553d795fd6f2467946fb_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is requesting the generation of regex patterns.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is requesting the generation of regex patterns.\"}",
+ "usage": {
+  "in": 703,
+  "out": 22
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "99680cec4af4d3a043367e5638a232fe_41",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking for a calculation related to outlier scores based on a dataset.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking for a calculation related to outlier scores based on a dataset.\"}",
+ "usage": {
+  "in": 744,
+  "out": 29
+ }
+}

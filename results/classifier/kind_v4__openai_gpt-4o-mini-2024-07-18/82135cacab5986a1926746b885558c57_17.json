@@ -1,0 +1,12 @@
+{
+ "moment_id": "82135cacab5986a1926746b885558c57_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify what kind of images they are looking for.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify what kind of images they are looking for.\"}",
+ "usage": {
+  "in": 705,
+  "out": 26
+ }
+}

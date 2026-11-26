@@ -1,0 +1,12 @@
+{
+ "moment_id": "b046c3ba92338aaa0df4fd800660af65_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned Zibarr but did not provide any context or details about it.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned Zibarr but did not provide any context or details about it.\"}",
+ "usage": {
+  "in": 546,
+  "out": 29
+ }
+}

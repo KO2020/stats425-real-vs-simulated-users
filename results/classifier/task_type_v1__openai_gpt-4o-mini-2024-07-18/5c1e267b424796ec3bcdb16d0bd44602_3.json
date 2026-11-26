@@ -1,0 +1,12 @@
+{
+ "moment_id": "5c1e267b424796ec3bcdb16d0bd44602_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking to apply a coding concept related to collision detection in a game context.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking to apply a coding concept related to collision detection in a game context.\"}",
+ "usage": {
+  "in": 855,
+  "out": 30
+ }
+}

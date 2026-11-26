@@ -1,0 +1,12 @@
+{
+ "moment_id": "f355fde7d8550bf1045ef6ab123185db_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'flow share use' is unclear and not recognized in programming.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'flow share use' is unclear and not recognized in programming.\"}",
+ "usage": {
+  "in": 667,
+  "out": 28
+ }
+}

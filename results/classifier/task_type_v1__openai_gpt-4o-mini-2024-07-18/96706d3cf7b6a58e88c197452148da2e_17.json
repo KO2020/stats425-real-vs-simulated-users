@@ -1,0 +1,12 @@
+{
+ "moment_id": "96706d3cf7b6a58e88c197452148da2e_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for specific information about the author of a workbook.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for specific information about the author of a workbook.\"}",
+ "usage": {
+  "in": 789,
+  "out": 29
+ }
+}

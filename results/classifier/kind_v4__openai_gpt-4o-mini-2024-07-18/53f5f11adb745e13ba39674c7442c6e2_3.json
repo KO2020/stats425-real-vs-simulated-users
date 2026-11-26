@@ -1,0 +1,12 @@
+{
+ "moment_id": "53f5f11adb745e13ba39674c7442c6e2_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a box of adverbs but did not provide the actual adverbs.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a box of adverbs but did not provide the actual adverbs.\"}",
+ "usage": {
+  "in": 731,
+  "out": 29
+ }
+}

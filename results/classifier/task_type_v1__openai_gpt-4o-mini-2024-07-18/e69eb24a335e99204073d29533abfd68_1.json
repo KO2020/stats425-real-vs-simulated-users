@@ -1,0 +1,12 @@
+{
+ "moment_id": "e69eb24a335e99204073d29533abfd68_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with adding methods to a codebase.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with adding methods to a codebase.\"}",
+ "usage": {
+  "in": 731,
+  "out": 26
+ }
+}

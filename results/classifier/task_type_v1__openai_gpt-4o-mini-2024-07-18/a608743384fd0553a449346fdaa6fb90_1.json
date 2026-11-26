@@ -1,0 +1,12 @@
+{
+ "moment_id": "a608743384fd0553a449346fdaa6fb90_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is discussing a coding issue related to a 3D cube figure and canvas manipulation.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is discussing a coding issue related to a 3D cube figure and canvas manipulation.\"}",
+ "usage": {
+  "in": 824,
+  "out": 31
+ }
+}

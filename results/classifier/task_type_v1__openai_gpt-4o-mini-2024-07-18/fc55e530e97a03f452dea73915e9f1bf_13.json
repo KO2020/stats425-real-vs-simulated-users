@@ -1,0 +1,12 @@
+{
+ "moment_id": "fc55e530e97a03f452dea73915e9f1bf_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is discussing code related to camera zoom functionality and seeking clarification on its implementation.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is discussing code related to camera zoom functionality and seeking clarification on its implementation.\"}",
+ "usage": {
+  "in": 1158,
+  "out": 29
+ }
+}

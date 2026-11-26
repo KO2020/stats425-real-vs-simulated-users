@@ -1,0 +1,12 @@
+{
+ "moment_id": "97f560a7bc60dcb367003df982e368a6_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about creating a database object, which involves coding and database management.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about creating a database object, which involves coding and database management.\"}",
+ "usage": {
+  "in": 633,
+  "out": 29
+ }
+}

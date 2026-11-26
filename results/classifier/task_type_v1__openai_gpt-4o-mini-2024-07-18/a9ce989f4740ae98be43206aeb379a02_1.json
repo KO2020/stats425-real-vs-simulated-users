@@ -1,0 +1,12 @@
+{
+ "moment_id": "a9ce989f4740ae98be43206aeb379a02_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user's request is too vague to determine a specific task.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user's request is too vague to determine a specific task.\"}",
+ "usage": {
+  "in": 364,
+  "out": 24
+ }
+}

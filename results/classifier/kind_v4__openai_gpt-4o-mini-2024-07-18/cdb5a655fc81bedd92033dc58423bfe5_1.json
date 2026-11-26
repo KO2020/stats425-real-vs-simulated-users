@@ -1,0 +1,12 @@
+{
+ "moment_id": "cdb5a655fc81bedd92033dc58423bfe5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a character strength but did not specify which character.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a character strength but did not specify which character.\"}",
+ "usage": {
+  "in": 566,
+  "out": 25
+ }
+}

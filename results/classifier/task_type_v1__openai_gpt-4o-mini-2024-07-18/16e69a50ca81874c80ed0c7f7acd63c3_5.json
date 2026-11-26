@@ -1,0 +1,12 @@
+{
+ "moment_id": "16e69a50ca81874c80ed0c7f7acd63c3_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is expressing concerns about their career and the implications of AI advancements, which falls under advice and exploration of feelings.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is expressing concerns about their career and the implications of AI advancements, which falls under advice and exploration of feelings.\"}",
+ "usage": {
+  "in": 705,
+  "out": 36
+ }
+}

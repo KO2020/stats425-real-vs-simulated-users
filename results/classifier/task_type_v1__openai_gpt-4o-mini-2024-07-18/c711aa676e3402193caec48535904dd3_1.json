@@ -1,0 +1,12 @@
+{
+ "moment_id": "c711aa676e3402193caec48535904dd3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is sharing code and seeking assistance with running or debugging it.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is sharing code and seeking assistance with running or debugging it.\"}",
+ "usage": {
+  "in": 791,
+  "out": 26
+ }
+}

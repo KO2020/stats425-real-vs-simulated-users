@@ -1,0 +1,12 @@
+{
+ "moment_id": "b2378e6fb1b953f3b855eefb96aaa2ee_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about the rapper Yeat.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about the rapper Yeat.\"}",
+ "usage": {
+  "in": 505,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "fbb287f6dc7a1b9c3ffa26f4f490a520_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'powerprint' is unclear and not commonly recognized.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'powerprint' is unclear and not commonly recognized.\"}",
+ "usage": {
+  "in": 768,
+  "out": 26
+ }
+}

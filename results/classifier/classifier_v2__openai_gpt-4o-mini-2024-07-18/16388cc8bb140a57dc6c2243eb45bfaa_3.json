@@ -1,0 +1,14 @@
+{
+ "moment_id": "16388cc8bb140a57dc6c2243eb45bfaa_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context or specific information about Anthony Nixon.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context or specific information about Anthony Nixon.\"}",
+ "usage": {
+  "in": 1005,
+  "out": 37
+ }
+}

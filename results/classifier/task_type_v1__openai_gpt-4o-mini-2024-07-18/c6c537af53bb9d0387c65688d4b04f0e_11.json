@@ -1,0 +1,12 @@
+{
+ "moment_id": "c6c537af53bb9d0387c65688d4b04f0e_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is seeking help with a coding error in their Roblox Lua script.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is seeking help with a coding error in their Roblox Lua script.\"}",
+ "usage": {
+  "in": 517,
+  "out": 27
+ }
+}

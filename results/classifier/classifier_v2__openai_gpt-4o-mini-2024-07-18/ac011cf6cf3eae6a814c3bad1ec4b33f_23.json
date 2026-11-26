@@ -1,0 +1,14 @@
+{
+ "moment_id": "ac011cf6cf3eae6a814c3bad1ec4b33f_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context to understand what 'BQN' refers to.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context to understand what 'BQN' refers to.\"}",
+ "usage": {
+  "in": 936,
+  "out": 40
+ }
+}

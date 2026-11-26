@@ -1,0 +1,12 @@
+{
+ "moment_id": "c37d0bffd0e1ad316c646906a2afef4e_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking information about China's child policy.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking information about China's child policy.\"}",
+ "usage": {
+  "in": 621,
+  "out": 25
+ }
+}

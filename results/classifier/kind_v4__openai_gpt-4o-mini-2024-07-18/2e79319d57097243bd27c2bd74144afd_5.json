@@ -1,0 +1,12 @@
+{
+ "moment_id": "2e79319d57097243bd27c2bd74144afd_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user is asking for an edit but hasn't specified which sentence needs editing.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user is asking for an edit but hasn't specified which sentence needs editing.\"}",
+ "usage": {
+  "in": 1165,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "9a17b663c396a47176811486fa1ed76c_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be asking for information related to the concepts of frequency, amplitude, and phases in a series.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be asking for information related to the concepts of frequency, amplitude, and phases in a series.\"}",
+ "usage": {
+  "in": 390,
+  "out": 38
+ }
+}

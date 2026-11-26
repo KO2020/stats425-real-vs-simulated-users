@@ -1,0 +1,12 @@
+{
+ "moment_id": "826594d978931735cc4ffe5207b6447a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'fayton calculator' is unclear and not recognized.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'fayton calculator' is unclear and not recognized.\"}",
+ "usage": {
+  "in": 570,
+  "out": 27
+ }
+}

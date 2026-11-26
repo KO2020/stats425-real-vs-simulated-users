@@ -1,0 +1,12 @@
+{
+ "moment_id": "bd213b1de9e8cb79cf25985ee1373671_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is seeking assistance with rewriting and editing text for grammatical correctness.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is seeking assistance with rewriting and editing text for grammatical correctness.\"}",
+ "usage": {
+  "in": 705,
+  "out": 26
+ }
+}

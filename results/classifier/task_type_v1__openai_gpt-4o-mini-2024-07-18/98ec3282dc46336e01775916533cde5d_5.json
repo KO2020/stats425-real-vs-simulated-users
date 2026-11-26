@@ -1,0 +1,12 @@
+{
+ "moment_id": "98ec3282dc46336e01775916533cde5d_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting worksheets related to a specific speech, indicating a need for educational material.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting worksheets related to a specific speech, indicating a need for educational material.\"}",
+ "usage": {
+  "in": 1021,
+  "out": 30
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "191039acc8231ea05d66e2b7c48de0ed_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is requesting assistance with scheduling a meeting.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is requesting assistance with scheduling a meeting.\"}",
+ "usage": {
+  "in": 373,
+  "out": 22
+ }
+}

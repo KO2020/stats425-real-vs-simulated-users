@@ -1,0 +1,14 @@
+{
+ "moment_id": "191039acc8231ea05d66e2b7c48de0ed_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant is asking for information that the user has not provided.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant is asking for information that the user has not provided.\"}",
+ "usage": {
+  "in": 783,
+  "out": 39
+ }
+}

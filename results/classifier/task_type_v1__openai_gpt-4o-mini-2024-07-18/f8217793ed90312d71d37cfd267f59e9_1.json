@@ -1,0 +1,12 @@
+{
+ "moment_id": "f8217793ed90312d71d37cfd267f59e9_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user wants help rephrasing a letter to improve its quality for an IELTS score.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user wants help rephrasing a letter to improve its quality for an IELTS score.\"}",
+ "usage": {
+  "in": 385,
+  "out": 30
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "6c1f7faad20a323d50669288119de0ab_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking a translation and clarification of a specific term related to architectural design.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking a translation and clarification of a specific term related to architectural design.\"}",
+ "usage": {
+  "in": 443,
+  "out": 32
+ }
+}

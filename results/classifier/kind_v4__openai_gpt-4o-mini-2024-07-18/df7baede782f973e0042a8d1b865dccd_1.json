@@ -1,0 +1,12 @@
+{
+ "moment_id": "df7baede782f973e0042a8d1b865dccd_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned false outcomes but did not specify what those outcomes are.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned false outcomes but did not specify what those outcomes are.\"}",
+ "usage": {
+  "in": 927,
+  "out": 26
+ }
+}

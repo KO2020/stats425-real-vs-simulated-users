@@ -1,0 +1,12 @@
+{
+ "moment_id": "cfdf1495f47912d54c634aaf4e565288_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking help with brainstorming ideas and processes for creating custom cosplay outfits.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking help with brainstorming ideas and processes for creating custom cosplay outfits.\"}",
+ "usage": {
+  "in": 1102,
+  "out": 28
+ }
+}

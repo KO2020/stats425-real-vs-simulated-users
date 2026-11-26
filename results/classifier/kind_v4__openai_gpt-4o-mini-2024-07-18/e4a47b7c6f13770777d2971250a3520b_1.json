@@ -1,0 +1,12 @@
+{
+ "moment_id": "e4a47b7c6f13770777d2971250a3520b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message is too vague and lacks clear intent.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message is too vague and lacks clear intent.\"}",
+ "usage": {
+  "in": 539,
+  "out": 24
+ }
+}

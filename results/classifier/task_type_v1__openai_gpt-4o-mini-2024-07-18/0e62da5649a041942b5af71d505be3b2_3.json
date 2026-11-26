@@ -1,0 +1,12 @@
+{
+ "moment_id": "0e62da5649a041942b5af71d505be3b2_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is requesting help with creating a Python program for forensic investigation.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is requesting help with creating a Python program for forensic investigation.\"}",
+ "usage": {
+  "in": 471,
+  "out": 26
+ }
+}

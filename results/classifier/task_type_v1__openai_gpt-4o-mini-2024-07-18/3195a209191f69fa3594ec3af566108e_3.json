@@ -1,0 +1,12 @@
+{
+ "moment_id": "3195a209191f69fa3594ec3af566108e_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking for a recalculation based on a specific airspeed.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking for a recalculation based on a specific airspeed.\"}",
+ "usage": {
+  "in": 515,
+  "out": 27
+ }
+}

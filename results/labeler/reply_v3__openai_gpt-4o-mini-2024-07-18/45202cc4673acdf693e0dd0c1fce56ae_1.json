@@ -1,0 +1,10 @@
+{
+ "key": "45202cc4673acdf693e0dd0c1fce56ae_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_fully",
+ "reason": "The user provided the original job offer document as requested by the assistant.",
+ "usage": {
+  "in": 777,
+  "out": 27
+ }
+}

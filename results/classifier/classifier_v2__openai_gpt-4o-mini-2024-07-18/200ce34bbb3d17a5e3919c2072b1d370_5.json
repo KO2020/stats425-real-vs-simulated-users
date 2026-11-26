@@ -1,0 +1,14 @@
+{
+ "moment_id": "200ce34bbb3d17a5e3919c2072b1d370_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context or details to provide relevant information about Lualhati Lamorin Se.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more context or details to provide relevant information about Lualhati Lamorin Se.\"\n}",
+ "usage": {
+  "in": 1591,
+  "out": 50
+ }
+}

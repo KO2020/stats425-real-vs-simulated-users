@@ -1,0 +1,12 @@
+{
+ "moment_id": "c9e8bc00768458883fc8a25e28b4077b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting help with creating an index for a book.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting help with creating an index for a book.\"}",
+ "usage": {
+  "in": 402,
+  "out": 25
+ }
+}

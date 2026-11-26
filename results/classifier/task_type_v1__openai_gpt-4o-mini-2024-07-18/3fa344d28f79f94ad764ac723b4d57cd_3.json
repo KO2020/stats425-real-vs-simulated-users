@@ -1,0 +1,12 @@
+{
+ "moment_id": "3fa344d28f79f94ad764ac723b4d57cd_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is discussing handling errors in data import, likely related to a coding or data processing task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is discussing handling errors in data import, likely related to a coding or data processing task.\"}",
+ "usage": {
+  "in": 574,
+  "out": 32
+ }
+}

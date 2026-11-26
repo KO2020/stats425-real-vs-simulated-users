@@ -1,0 +1,10 @@
+{
+ "key": "28b4f32b706726bf057c0e0ae0337146_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_partly",
+ "reason": "The user provided a job title but did not share the full resume needed for specific feedback.",
+ "usage": {
+  "in": 812,
+  "out": 31
+ }
+}

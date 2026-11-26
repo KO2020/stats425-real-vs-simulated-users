@@ -1,0 +1,12 @@
+{
+ "moment_id": "5e37e5369e8f39700a0203ac2449decf_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking recommendations for a game strategy, which falls outside the defined categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking recommendations for a game strategy, which falls outside the defined categories.\"}",
+ "usage": {
+  "in": 824,
+  "out": 29
+ }
+}

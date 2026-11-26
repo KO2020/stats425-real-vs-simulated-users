@@ -1,0 +1,14 @@
+{
+ "moment_id": "58c83f22406fa7f805cd242b40144f3d_27",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for confirmation or additional context about extending LPCI to longitudinal data.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant is asking for confirmation or additional context about extending LPCI to longitudinal data.\"\n}",
+ "usage": {
+  "in": 1505,
+  "out": 47
+ }
+}

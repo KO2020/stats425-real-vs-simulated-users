@@ -1,0 +1,12 @@
+{
+ "moment_id": "02623a125f8ce8a7493130749bc5adfc_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting a short composition, which falls under writing.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting a short composition, which falls under writing.\"}",
+ "usage": {
+  "in": 620,
+  "out": 25
+ }
+}

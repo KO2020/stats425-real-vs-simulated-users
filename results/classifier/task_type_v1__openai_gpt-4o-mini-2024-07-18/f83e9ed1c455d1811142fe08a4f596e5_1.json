@@ -1,0 +1,12 @@
+{
+ "moment_id": "f83e9ed1c455d1811142fe08a4f596e5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about a specific graphic card comparison.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about a specific graphic card comparison.\"}",
+ "usage": {
+  "in": 398,
+  "out": 28
+ }
+}

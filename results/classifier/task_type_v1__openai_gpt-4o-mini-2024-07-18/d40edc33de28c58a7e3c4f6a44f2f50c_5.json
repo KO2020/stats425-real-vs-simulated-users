@@ -1,0 +1,12 @@
+{
+ "moment_id": "d40edc33de28c58a7e3c4f6a44f2f50c_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking clarification on a political situation regarding Bosnia and Herzegovina.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking clarification on a political situation regarding Bosnia and Herzegovina.\"}",
+ "usage": {
+  "in": 984,
+  "out": 31
+ }
+}

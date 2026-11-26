@@ -1,0 +1,12 @@
+{
+ "moment_id": "c78beb25974b2165563d0010caeb33bc_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting a detailed research proposal.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting a detailed research proposal.\"}",
+ "usage": {
+  "in": 972,
+  "out": 21
+ }
+}

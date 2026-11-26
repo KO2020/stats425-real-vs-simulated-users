@@ -1,0 +1,12 @@
+{
+ "moment_id": "ba15464b5d5d4d68cbd1440e2cc61a32_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's phrase does not form a coherent expression.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's phrase does not form a coherent expression.\"}",
+ "usage": {
+  "in": 694,
+  "out": 23
+ }
+}

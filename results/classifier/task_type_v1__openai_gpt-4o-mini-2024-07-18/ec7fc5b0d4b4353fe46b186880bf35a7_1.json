@@ -1,0 +1,12 @@
+{
+ "moment_id": "ec7fc5b0d4b4353fe46b186880bf35a7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about a specific process in ArcGIS Model Builder, which involves coding or scripting.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about a specific process in ArcGIS Model Builder, which involves coding or scripting.\"}",
+ "usage": {
+  "in": 393,
+  "out": 32
+ }
+}

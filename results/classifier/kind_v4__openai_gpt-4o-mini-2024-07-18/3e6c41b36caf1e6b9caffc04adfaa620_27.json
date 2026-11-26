@@ -1,0 +1,12 @@
+{
+ "moment_id": "3e6c41b36caf1e6b9caffc04adfaa620_27",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify which language for translation.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify which language for translation.\"}",
+ "usage": {
+  "in": 1067,
+  "out": 22
+ }
+}

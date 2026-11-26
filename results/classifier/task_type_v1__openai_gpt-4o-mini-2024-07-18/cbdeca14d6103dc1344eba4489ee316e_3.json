@@ -1,0 +1,12 @@
+{
+ "moment_id": "cbdeca14d6103dc1344eba4489ee316e_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for clarification on a specific point related to wound care.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for clarification on a specific point related to wound care.\"}",
+ "usage": {
+  "in": 675,
+  "out": 30
+ }
+}

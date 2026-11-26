@@ -1,0 +1,12 @@
+{
+ "moment_id": "113623b510d2c0904ae5927286844409_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with a coding issue related to a DataGridView in VB.NET.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with a coding issue related to a DataGridView in VB.NET.\"}",
+ "usage": {
+  "in": 1248,
+  "out": 32
+ }
+}

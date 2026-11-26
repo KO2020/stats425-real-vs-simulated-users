@@ -1,0 +1,12 @@
+{
+ "moment_id": "b9f813dff19b092c2ca57f2c5a4690ab_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with checking and replacing values in a list, which involves coding logic.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with checking and replacing values in a list, which involves coding logic.\"}",
+ "usage": {
+  "in": 414,
+  "out": 32
+ }
+}

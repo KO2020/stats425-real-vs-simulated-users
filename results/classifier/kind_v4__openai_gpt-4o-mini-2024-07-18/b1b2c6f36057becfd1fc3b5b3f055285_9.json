@@ -1,0 +1,12 @@
+{
+ "moment_id": "b1b2c6f36057becfd1fc3b5b3f055285_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned an amber wheel without providing its location or context.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned an amber wheel without providing its location or context.\"}",
+ "usage": {
+  "in": 667,
+  "out": 25
+ }
+}

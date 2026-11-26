@@ -1,0 +1,12 @@
+{
+ "moment_id": "e3ad1953ab973c5936550fc284921d3d_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking about the ability to read base64, which is a factual question.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking about the ability to read base64, which is a factual question.\"}",
+ "usage": {
+  "in": 491,
+  "out": 33
+ }
+}

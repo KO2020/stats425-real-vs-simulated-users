@@ -1,0 +1,12 @@
+{
+ "moment_id": "d2cbe12270b7ac6f24cdd1e89ea63554_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is sharing code related to a React Native application and likely needs help with it.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is sharing code related to a React Native application and likely needs help with it.\"}",
+ "usage": {
+  "in": 840,
+  "out": 30
+ }
+}

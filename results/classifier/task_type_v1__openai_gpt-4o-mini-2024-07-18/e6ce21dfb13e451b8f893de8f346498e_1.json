@@ -1,0 +1,12 @@
+{
+ "moment_id": "e6ce21dfb13e451b8f893de8f346498e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is sharing code and the assistant is asking for clarification about an error.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is sharing code and the assistant is asking for clarification about an error.\"}",
+ "usage": {
+  "in": 804,
+  "out": 28
+ }
+}

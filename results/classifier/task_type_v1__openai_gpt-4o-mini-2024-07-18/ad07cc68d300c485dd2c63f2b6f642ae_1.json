@@ -1,0 +1,12 @@
+{
+ "moment_id": "ad07cc68d300c485dd2c63f2b6f642ae_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is seeking help with a specific problem related to their Docker setup.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is seeking help with a specific problem related to their Docker setup.\"}",
+ "usage": {
+  "in": 398,
+  "out": 27
+ }
+}

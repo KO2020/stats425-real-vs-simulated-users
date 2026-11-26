@@ -1,0 +1,12 @@
+{
+ "moment_id": "a0ae5b5bf2e7b12c415f92210dab6f55_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about the destination folder settings on their Xbox 360.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about the destination folder settings on their Xbox 360.\"}",
+ "usage": {
+  "in": 829,
+  "out": 32
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "df7baede782f973e0042a8d1b865dccd_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is seeking help with debugging VBA code.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is seeking help with debugging VBA code.\"}",
+ "usage": {
+  "in": 751,
+  "out": 22
+ }
+}

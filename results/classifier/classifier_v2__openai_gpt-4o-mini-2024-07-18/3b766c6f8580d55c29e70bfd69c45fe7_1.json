@@ -1,0 +1,14 @@
+{
+ "moment_id": "3b766c6f8580d55c29e70bfd69c45fe7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user requested a rephrase but did not provide the original text.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user requested a rephrase but did not provide the original text.\"}",
+ "usage": {
+  "in": 798,
+  "out": 39
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "1511a50eff43bfc90a7728512af568ba_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify what issue they are encountering with the code.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify what issue they are encountering with the code.\"}",
+ "usage": {
+  "in": 718,
+  "out": 26
+ }
+}

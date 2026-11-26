@@ -1,0 +1,12 @@
+{
+ "moment_id": "e22b70926257221e14b9e3e4bc4d9330_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user provided a link but did not specify what details to generate.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user provided a link but did not specify what details to generate.\"}",
+ "usage": {
+  "in": 1352,
+  "out": 26
+ }
+}

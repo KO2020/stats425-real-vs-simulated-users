@@ -1,0 +1,12 @@
+{
+ "moment_id": "1dfdad76311f77d75278521dcfd1f415_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about the character Leorio from 'HUNTER × HUNTER'.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about the character Leorio from 'HUNTER × HUNTER'.\"}",
+ "usage": {
+  "in": 1288,
+  "out": 37
+ }
+}

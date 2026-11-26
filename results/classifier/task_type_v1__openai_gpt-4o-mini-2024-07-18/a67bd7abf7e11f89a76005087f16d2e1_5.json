@@ -1,0 +1,12 @@
+{
+ "moment_id": "a67bd7abf7e11f89a76005087f16d2e1_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for a reminder of specific information about chord progressions.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for a reminder of specific information about chord progressions.\"}",
+ "usage": {
+  "in": 591,
+  "out": 30
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "af7d760e156c1a9bc4e4ec3ff3fcc100_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking clarification on a specific educational framework or curriculum related to LO2 update procedures.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking clarification on a specific educational framework or curriculum related to LO2 update procedures.\"}",
+ "usage": {
+  "in": 911,
+  "out": 34
+ }
+}

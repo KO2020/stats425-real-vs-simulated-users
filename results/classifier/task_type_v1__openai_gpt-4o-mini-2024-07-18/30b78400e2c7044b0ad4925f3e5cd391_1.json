@@ -1,0 +1,12 @@
+{
+ "moment_id": "30b78400e2c7044b0ad4925f3e5cd391_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is likely seeking information about the game WWE 2K24 and its eras mode.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is likely seeking information about the game WWE 2K24 and its eras mode.\"}",
+ "usage": {
+  "in": 393,
+  "out": 34
+ }
+}

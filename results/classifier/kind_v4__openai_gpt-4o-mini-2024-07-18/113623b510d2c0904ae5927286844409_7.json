@@ -1,0 +1,12 @@
+{
+ "moment_id": "113623b510d2c0904ae5927286844409_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message is a single letter and does not convey any clear intent or request.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message is a single letter and does not convey any clear intent or request.\"}",
+ "usage": {
+  "in": 1424,
+  "out": 30
+ }
+}

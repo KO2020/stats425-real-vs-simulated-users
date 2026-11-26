@@ -1,0 +1,12 @@
+{
+ "moment_id": "c65b4fbe316c0f367d7825121ca4f0e1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'enshittification' is unclear and not widely recognized.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'enshittification' is unclear and not widely recognized.\"}",
+ "usage": {
+  "in": 571,
+  "out": 28
+ }
+}

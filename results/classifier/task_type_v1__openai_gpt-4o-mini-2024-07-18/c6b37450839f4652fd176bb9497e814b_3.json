@@ -1,0 +1,12 @@
+{
+ "moment_id": "c6b37450839f4652fd176bb9497e814b_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is discussing their website and seeking feedback or clarification.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is discussing their website and seeking feedback or clarification.\"}",
+ "usage": {
+  "in": 466,
+  "out": 24
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "79128bbeaaebeeb88cb0f5784ea4a895_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for a prompt but it's unclear what type of prompt they need.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for a prompt but it's unclear what type of prompt they need.\"}",
+ "usage": {
+  "in": 464,
+  "out": 29
+ }
+}

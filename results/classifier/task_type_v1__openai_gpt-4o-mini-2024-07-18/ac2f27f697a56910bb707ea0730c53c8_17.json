@@ -1,0 +1,12 @@
+{
+ "moment_id": "ac2f27f697a56910bb707ea0730c53c8_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about cursor objects in Python based on a specific reference.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about cursor objects in Python based on a specific reference.\"}",
+ "usage": {
+  "in": 902,
+  "out": 32
+ }
+}

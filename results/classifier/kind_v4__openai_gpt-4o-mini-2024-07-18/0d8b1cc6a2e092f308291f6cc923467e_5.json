@@ -1,0 +1,12 @@
+{
+ "moment_id": "0d8b1cc6a2e092f308291f6cc923467e_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'domin' is unclear and may not be a recognized term in biology or chemistry.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'domin' is unclear and may not be a recognized term in biology or chemistry.\"}",
+ "usage": {
+  "in": 1170,
+  "out": 32
+ }
+}

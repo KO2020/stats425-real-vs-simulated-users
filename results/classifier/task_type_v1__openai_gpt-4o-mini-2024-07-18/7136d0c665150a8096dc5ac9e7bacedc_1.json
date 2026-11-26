@@ -1,0 +1,12 @@
+{
+ "moment_id": "7136d0c665150a8096dc5ac9e7bacedc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user appears to be asking about the climate impact, likely seeking information or clarification.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user appears to be asking about the climate impact, likely seeking information or clarification.\"}",
+ "usage": {
+  "in": 376,
+  "out": 32
+ }
+}

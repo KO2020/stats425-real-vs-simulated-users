@@ -1,0 +1,12 @@
+{
+ "moment_id": "15fb3fa53fd0d06b7fc4c9029e78116c_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs a description or key traits of Neera Li to provide a relevant response.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs a description or key traits of Neera Li to provide a relevant response.\"}",
+ "usage": {
+  "in": 1173,
+  "out": 30
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "c1ac8adba7665e0e391fdceaeb53ac79_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs to know the specific language to provide an accurate translation.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs to know the specific language to provide an accurate translation.\"}",
+ "usage": {
+  "in": 1344,
+  "out": 26
+ }
+}

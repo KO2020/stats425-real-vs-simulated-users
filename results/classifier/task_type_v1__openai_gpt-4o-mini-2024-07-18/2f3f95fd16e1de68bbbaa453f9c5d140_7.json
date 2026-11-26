@@ -1,0 +1,12 @@
+{
+ "moment_id": "2f3f95fd16e1de68bbbaa453f9c5d140_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking to update a piece of code related to a trading indicator.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking to update a piece of code related to a trading indicator.\"}",
+ "usage": {
+  "in": 1369,
+  "out": 28
+ }
+}

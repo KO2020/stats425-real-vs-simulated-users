@@ -1,0 +1,12 @@
+{
+ "moment_id": "e580fb989f0734991573f3ac603d6636_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for the main topic of two unspecified items, which suggests they are seeking information.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for the main topic of two unspecified items, which suggests they are seeking information.\"}",
+ "usage": {
+  "in": 392,
+  "out": 35
+ }
+}

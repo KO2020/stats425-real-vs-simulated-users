@@ -1,0 +1,12 @@
+{
+ "moment_id": "371e3d882dc9614256f46e8a16bb4af2_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with checking input for overlaps, which suggests a coding or programming task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with checking input for overlaps, which suggests a coding or programming task.\"}",
+ "usage": {
+  "in": 387,
+  "out": 32
+ }
+}

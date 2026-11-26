@@ -1,0 +1,12 @@
+{
+ "moment_id": "2d2c938946cec64d7e1e4fa3935bd64b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about commentary styles.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about commentary styles.\"}",
+ "usage": {
+  "in": 384,
+  "out": 25
+ }
+}

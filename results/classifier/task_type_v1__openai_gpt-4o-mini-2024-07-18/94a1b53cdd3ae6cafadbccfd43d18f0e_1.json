@@ -1,0 +1,12 @@
+{
+ "moment_id": "94a1b53cdd3ae6cafadbccfd43d18f0e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about the usage of 'int' in C#, which relates to programming concepts.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about the usage of 'int' in C#, which relates to programming concepts.\"}",
+ "usage": {
+  "in": 395,
+  "out": 32
+ }
+}

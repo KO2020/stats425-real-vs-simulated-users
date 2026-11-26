@@ -1,0 +1,12 @@
+{
+ "moment_id": "5521a5fe9c5ef067b39521571ac0cbc7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is discussing a React Native code snippet and mentioning an issue with an image.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is discussing a React Native code snippet and mentioning an issue with an image.\"}",
+ "usage": {
+  "in": 708,
+  "out": 29
+ }
+}

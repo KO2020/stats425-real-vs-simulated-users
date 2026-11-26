@@ -1,0 +1,14 @@
+{
+ "moment_id": "7319beccea356b388de1fe30c167d592_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context to understand what 'AirFox 24l' refers to.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context to understand what 'AirFox 24l' refers to.\"}",
+ "usage": {
+  "in": 1091,
+  "out": 43
+ }
+}

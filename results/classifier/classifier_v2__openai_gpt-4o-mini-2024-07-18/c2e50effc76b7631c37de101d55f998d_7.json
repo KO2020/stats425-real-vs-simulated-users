@@ -1,0 +1,14 @@
+{
+ "moment_id": "c2e50effc76b7631c37de101d55f998d_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is asking for more choices to develop their fictional country.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The user is asking for more choices to develop their fictional country.\"\n}",
+ "usage": {
+  "in": 1749,
+  "out": 41
+ }
+}

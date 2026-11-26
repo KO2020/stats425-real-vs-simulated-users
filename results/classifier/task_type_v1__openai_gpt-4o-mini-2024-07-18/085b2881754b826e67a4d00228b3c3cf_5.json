@@ -1,0 +1,12 @@
+{
+ "moment_id": "085b2881754b826e67a4d00228b3c3cf_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking about a charter flight but has not provided enough context to determine a specific task.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking about a charter flight but has not provided enough context to determine a specific task.\"}",
+ "usage": {
+  "in": 879,
+  "out": 32
+ }
+}

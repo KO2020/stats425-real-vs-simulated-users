@@ -1,0 +1,12 @@
+{
+ "moment_id": "1e37992a2c420ca0cbf79d62b1f4adca_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the type of credit card they want.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the type of credit card they want.\"}",
+ "usage": {
+  "in": 566,
+  "out": 25
+ }
+}

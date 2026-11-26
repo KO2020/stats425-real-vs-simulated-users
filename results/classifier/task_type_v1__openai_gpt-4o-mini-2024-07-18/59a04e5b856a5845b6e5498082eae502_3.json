@@ -1,0 +1,12 @@
+{
+ "moment_id": "59a04e5b856a5845b6e5498082eae502_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about specific video generation technologies.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about specific video generation technologies.\"}",
+ "usage": {
+  "in": 452,
+  "out": 27
+ }
+}

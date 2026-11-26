@@ -1,0 +1,12 @@
+{
+ "moment_id": "d878cca7d0e4a5d7af8f0e3c0c31072e_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned 'Act 25' without specifying its context or subject.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned 'Act 25' without specifying its context or subject.\"}",
+ "usage": {
+  "in": 1144,
+  "out": 27
+ }
+}

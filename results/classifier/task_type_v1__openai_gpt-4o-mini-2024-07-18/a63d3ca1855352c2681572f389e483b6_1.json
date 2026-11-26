@@ -1,0 +1,12 @@
+{
+ "moment_id": "a63d3ca1855352c2681572f389e483b6_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about PL/SQL code, which relates to programming.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about PL/SQL code, which relates to programming.\"}",
+ "usage": {
+  "in": 392,
+  "out": 27
+ }
+}

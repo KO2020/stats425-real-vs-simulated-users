@@ -1,0 +1,12 @@
+{
+ "moment_id": "027d30cfeff61df867d8ce689c2da240_27",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for more context, which suggests they are seeking information or clarification on a specific topic.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for more context, which suggests they are seeking information or clarification on a specific topic.\"}",
+ "usage": {
+  "in": 1070,
+  "out": 36
+ }
+}

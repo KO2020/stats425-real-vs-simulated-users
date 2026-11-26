@@ -1,0 +1,12 @@
+{
+ "moment_id": "4d1243e64be6805a45994e3b51ea5b73_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'K-poop' is unclear and may be a misspelling or misunderstanding.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'K-poop' is unclear and may be a misspelling or misunderstanding.\"}",
+ "usage": {
+  "in": 586,
+  "out": 32
+ }
+}

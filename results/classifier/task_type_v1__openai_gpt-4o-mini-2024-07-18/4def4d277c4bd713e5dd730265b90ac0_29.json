@@ -1,0 +1,12 @@
+{
+ "moment_id": "4def4d277c4bd713e5dd730265b90ac0_29",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is engaging in a game, which falls outside the other specified categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is engaging in a game, which falls outside the other specified categories.\"}",
+ "usage": {
+  "in": 785,
+  "out": 28
+ }
+}

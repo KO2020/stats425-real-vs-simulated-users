@@ -1,0 +1,12 @@
+{
+ "moment_id": "adced446f8f7acda938850ed2fdf6a40_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about 'free will fi', which seems to require clarification or explanation.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about 'free will fi', which seems to require clarification or explanation.\"}",
+ "usage": {
+  "in": 714,
+  "out": 35
+ }
+}

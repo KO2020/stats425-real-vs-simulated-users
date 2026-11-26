@@ -1,0 +1,12 @@
+{
+ "moment_id": "f1a809dcbe958e0e7781cc679bd70239_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user requested text extraction from a video link, but the assistant needs the actual text to assist.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user requested text extraction from a video link, but the assistant needs the actual text to assist.\"}",
+ "usage": {
+  "in": 1061,
+  "out": 32
+ }
+}

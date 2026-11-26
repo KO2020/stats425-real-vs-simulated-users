@@ -1,0 +1,12 @@
+{
+ "moment_id": "d5e6e4daf4dfaee53c667a279fce7b3f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for specific information about a secondary credit agency.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for specific information about a secondary credit agency.\"}",
+ "usage": {
+  "in": 397,
+  "out": 28
+ }
+}

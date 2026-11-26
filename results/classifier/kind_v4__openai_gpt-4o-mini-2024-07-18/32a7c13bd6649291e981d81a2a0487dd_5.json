@@ -1,0 +1,12 @@
+{
+ "moment_id": "32a7c13bd6649291e981d81a2a0487dd_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user provided incorrect information about the poem's publication date.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user provided incorrect information about the poem's publication date.\"}",
+ "usage": {
+  "in": 1376,
+  "out": 25
+ }
+}

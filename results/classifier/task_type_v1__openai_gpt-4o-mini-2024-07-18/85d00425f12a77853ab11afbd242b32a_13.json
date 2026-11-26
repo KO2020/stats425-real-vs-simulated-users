@@ -1,0 +1,12 @@
+{
+ "moment_id": "85d00425f12a77853ab11afbd242b32a_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is seeking help with a code related to a Binance trade bot.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is seeking help with a code related to a Binance trade bot.\"}",
+ "usage": {
+  "in": 714,
+  "out": 27
+ }
+}

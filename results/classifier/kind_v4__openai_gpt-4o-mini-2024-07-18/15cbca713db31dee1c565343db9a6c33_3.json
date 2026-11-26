@@ -1,0 +1,12 @@
+{
+ "moment_id": "15cbca713db31dee1c565343db9a6c33_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The terms 'Malvern' and 'Capital' are unclear and lack context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The terms 'Malvern' and 'Capital' are unclear and lack context.\"}",
+ "usage": {
+  "in": 659,
+  "out": 29
+ }
+}

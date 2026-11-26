@@ -1,0 +1,14 @@
+{
+ "moment_id": "e48cc72400fc70b112da38b7c4e7acb8_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "yes",
+ "kind": null,
+ "reason": "The user provided symbols without a clear request.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"yes\", \"kind\": null, \"reason\": \"The user provided symbols without a clear request.\"}",
+ "usage": {
+  "in": 805,
+  "out": 33
+ }
+}

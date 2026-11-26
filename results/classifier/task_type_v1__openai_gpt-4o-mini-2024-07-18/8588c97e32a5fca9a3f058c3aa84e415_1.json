@@ -1,0 +1,12 @@
+{
+ "moment_id": "8588c97e32a5fca9a3f058c3aa84e415_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user's message is unclear and seems to involve planning or discussing a visit.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user's message is unclear and seems to involve planning or discussing a visit.\"}",
+ "usage": {
+  "in": 433,
+  "out": 27
+ }
+}

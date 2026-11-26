@@ -1,0 +1,12 @@
+{
+ "moment_id": "268f2dd9081c1b41578917b7311748b7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's request lacks clarity about the context of the token limit.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request lacks clarity about the context of the token limit.\"}",
+ "usage": {
+  "in": 569,
+  "out": 26
+ }
+}

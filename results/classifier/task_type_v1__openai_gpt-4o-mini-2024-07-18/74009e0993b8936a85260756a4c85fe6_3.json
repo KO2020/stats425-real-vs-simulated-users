@@ -1,0 +1,12 @@
+{
+ "moment_id": "74009e0993b8936a85260756a4c85fe6_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is requesting help with developing a neural network-based AI player for a mobile game, which involves coding and technical implementation.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is requesting help with developing a neural network-based AI player for a mobile game, which involves coding and technical implementation.\"}",
+ "usage": {
+  "in": 1083,
+  "out": 37
+ }
+}

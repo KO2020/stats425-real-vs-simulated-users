@@ -1,0 +1,12 @@
+{
+ "moment_id": "4789ae6ecf9d49a0896d3342b46b7cd4_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking advice on how to earn money.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking advice on how to earn money.\"}",
+ "usage": {
+  "in": 534,
+  "out": 23
+ }
+}

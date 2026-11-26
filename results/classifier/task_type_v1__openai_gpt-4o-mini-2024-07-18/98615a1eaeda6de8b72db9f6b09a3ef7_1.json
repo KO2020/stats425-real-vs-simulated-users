@@ -1,0 +1,12 @@
+{
+ "moment_id": "98615a1eaeda6de8b72db9f6b09a3ef7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about a specific area code.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about a specific area code.\"}",
+ "usage": {
+  "in": 402,
+  "out": 27
+ }
+}

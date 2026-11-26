@@ -1,0 +1,14 @@
+{
+ "moment_id": "89699b627473c2b6e92d7a9d8edce3e5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user requested grammar correction but did not provide a specific sentence.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user requested grammar correction but did not provide a specific sentence.\"}",
+ "usage": {
+  "in": 784,
+  "out": 38
+ }
+}

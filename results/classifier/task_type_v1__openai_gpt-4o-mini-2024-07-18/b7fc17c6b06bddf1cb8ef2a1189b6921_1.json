@@ -1,0 +1,12 @@
+{
+ "moment_id": "b7fc17c6b06bddf1cb8ef2a1189b6921_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for clarification on the meaning of a scale related to clothing and nudity.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for clarification on the meaning of a scale related to clothing and nudity.\"}",
+ "usage": {
+  "in": 445,
+  "out": 34
+ }
+}

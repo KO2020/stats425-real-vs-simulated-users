@@ -1,0 +1,12 @@
+{
+ "moment_id": "c21eb14bf6bb2af0f8bfbe42ff979bda_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user's messages involve character design and abilities in games, which does not fit into the other specified categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user's messages involve character design and abilities in games, which does not fit into the other specified categories.\"}",
+ "usage": {
+  "in": 853,
+  "out": 33
+ }
+}

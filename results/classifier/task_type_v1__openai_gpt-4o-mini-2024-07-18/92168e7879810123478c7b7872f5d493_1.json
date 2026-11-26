@@ -1,0 +1,12 @@
+{
+ "moment_id": "92168e7879810123478c7b7872f5d493_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for a SQL query to select a record.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for a SQL query to select a record.\"}",
+ "usage": {
+  "in": 398,
+  "out": 25
+ }
+}

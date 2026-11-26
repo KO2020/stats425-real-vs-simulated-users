@@ -1,0 +1,14 @@
+{
+ "moment_id": "cd838bb242b0b5d6e9e922d9a044cab2_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant could not understand the request due to the unknown language.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant could not understand the request due to the unknown language.\"}",
+ "usage": {
+  "in": 1874,
+  "out": 39
+ }
+}

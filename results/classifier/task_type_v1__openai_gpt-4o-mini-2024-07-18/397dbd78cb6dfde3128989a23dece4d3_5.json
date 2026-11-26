@@ -1,0 +1,12 @@
+{
+ "moment_id": "397dbd78cb6dfde3128989a23dece4d3_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help in revising a professional message.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help in revising a professional message.\"}",
+ "usage": {
+  "in": 643,
+  "out": 25
+ }
+}

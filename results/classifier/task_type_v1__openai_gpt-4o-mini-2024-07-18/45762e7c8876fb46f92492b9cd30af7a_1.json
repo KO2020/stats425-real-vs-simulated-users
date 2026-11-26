@@ -1,0 +1,12 @@
+{
+ "moment_id": "45762e7c8876fb46f92492b9cd30af7a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about a nickname for Xi Jinping.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about a nickname for Xi Jinping.\"}",
+ "usage": {
+  "in": 384,
+  "out": 28
+ }
+}

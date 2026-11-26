@@ -1,0 +1,12 @@
+{
+ "moment_id": "400be12f522ed629a281cd6451190c56_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information and explanations based on a specific surgical textbook.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information and explanations based on a specific surgical textbook.\"}",
+ "usage": {
+  "in": 402,
+  "out": 30
+ }
+}

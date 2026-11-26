@@ -1,0 +1,12 @@
+{
+ "moment_id": "4428faa3e9e2de399bf8a4005823151b_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide the complete expression for which they want the complement.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide the complete expression for which they want the complement.\"}",
+ "usage": {
+  "in": 596,
+  "out": 27
+ }
+}

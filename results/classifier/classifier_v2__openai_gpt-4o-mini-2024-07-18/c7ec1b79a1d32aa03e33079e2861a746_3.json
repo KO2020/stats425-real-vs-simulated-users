@@ -1,0 +1,14 @@
+{
+ "moment_id": "c7ec1b79a1d32aa03e33079e2861a746_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user requested a combination of numbers from a series but did not specify which series.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user requested a combination of numbers from a series but did not specify which series.\"}",
+ "usage": {
+  "in": 802,
+  "out": 42
+ }
+}

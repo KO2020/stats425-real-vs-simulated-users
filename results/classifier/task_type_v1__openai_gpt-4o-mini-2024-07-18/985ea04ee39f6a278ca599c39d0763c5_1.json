@@ -1,0 +1,12 @@
+{
+ "moment_id": "985ea04ee39f6a278ca599c39d0763c5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is likely seeking information about bronchial asthma organized in a table format.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is likely seeking information about bronchial asthma organized in a table format.\"}",
+ "usage": {
+  "in": 393,
+  "out": 31
+ }
+}

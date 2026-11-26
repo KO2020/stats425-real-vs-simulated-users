@@ -1,0 +1,12 @@
+{
+ "moment_id": "b5d484f1f50b3960bc114fd2ca47e295_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about checking a package version in Oracle, which relates to coding or database management.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about checking a package version in Oracle, which relates to coding or database management.\"}",
+ "usage": {
+  "in": 399,
+  "out": 32
+ }
+}

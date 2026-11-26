@@ -1,0 +1,14 @@
+{
+ "moment_id": "06d8d2abb00d25530d557880409b1dd3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context or details to provide information about Dyakiv Sava Fedorovych.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context or details to provide information about Dyakiv Sava Fedorovych.\"}",
+ "usage": {
+  "in": 809,
+  "out": 46
+ }
+}

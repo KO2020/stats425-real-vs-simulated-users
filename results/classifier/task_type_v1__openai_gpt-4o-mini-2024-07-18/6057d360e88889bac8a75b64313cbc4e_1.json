@@ -1,0 +1,12 @@
+{
+ "moment_id": "6057d360e88889bac8a75b64313cbc4e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about song lyrics.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about song lyrics.\"}",
+ "usage": {
+  "in": 460,
+  "out": 25
+ }
+}

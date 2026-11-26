@@ -1,0 +1,14 @@
+{
+ "moment_id": "09508e8f435384733ee0134927be81b6_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user's input is incomplete and unclear.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user's input is incomplete and unclear.\"}",
+ "usage": {
+  "in": 787,
+  "out": 32
+ }
+}

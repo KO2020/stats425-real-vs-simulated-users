@@ -1,0 +1,12 @@
+{
+ "moment_id": "bde5088aec3997271f558d0236ff8dc8_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for code refactoring.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for code refactoring.\"}",
+ "usage": {
+  "in": 811,
+  "out": 21
+ }
+}

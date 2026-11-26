@@ -1,0 +1,12 @@
+{
+ "moment_id": "6e7f3f6764d88234f3341942a51b0ec5_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for explanations related to the game 'Among Us'.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for explanations related to the game 'Among Us'.\"}",
+ "usage": {
+  "in": 782,
+  "out": 30
+ }
+}

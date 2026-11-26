@@ -1,0 +1,12 @@
+{
+ "moment_id": "9634176749f42960accac8617deab04d_29",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for an opinion or evaluation on a specific topic, likely related to social desirability bias.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for an opinion or evaluation on a specific topic, likely related to social desirability bias.\"}",
+ "usage": {
+  "in": 918,
+  "out": 37
+ }
+}

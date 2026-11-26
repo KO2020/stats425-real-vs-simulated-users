@@ -1,0 +1,12 @@
+{
+ "moment_id": "445b7c625290e3333c3cf37e42dc42bf_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information to identify who Parth Temkar is.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs more information to identify who Parth Temkar is.\"}",
+ "usage": {
+  "in": 669,
+  "out": 26
+ }
+}

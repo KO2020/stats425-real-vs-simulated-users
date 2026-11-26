@@ -1,0 +1,12 @@
+{
+ "moment_id": "ba4e4f6a6e09f0e86669e6cd97312435_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help with summarizing or rewriting text.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help with summarizing or rewriting text.\"}",
+ "usage": {
+  "in": 1345,
+  "out": 25
+ }
+}

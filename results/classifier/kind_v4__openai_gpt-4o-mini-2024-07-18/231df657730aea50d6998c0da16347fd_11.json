@@ -1,0 +1,12 @@
+{
+ "moment_id": "231df657730aea50d6998c0da16347fd_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message is fragmented and unclear.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message is fragmented and unclear.\"}",
+ "usage": {
+  "in": 665,
+  "out": 21
+ }
+}

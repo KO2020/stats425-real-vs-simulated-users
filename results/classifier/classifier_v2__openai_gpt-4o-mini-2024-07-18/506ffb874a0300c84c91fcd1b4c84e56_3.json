@@ -1,0 +1,14 @@
+{
+ "moment_id": "506ffb874a0300c84c91fcd1b4c84e56_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is engaging in small talk rather than requesting assistance.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is engaging in small talk rather than requesting assistance.\"}",
+ "usage": {
+  "in": 815,
+  "out": 36
+ }
+}

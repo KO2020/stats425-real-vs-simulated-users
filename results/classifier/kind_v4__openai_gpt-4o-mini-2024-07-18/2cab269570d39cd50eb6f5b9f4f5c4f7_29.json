@@ -1,0 +1,12 @@
+{
+ "moment_id": "2cab269570d39cd50eb6f5b9f4f5c4f7_29",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs the specific prompt or question sent to Cleverbot to understand the context of the response.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs the specific prompt or question sent to Cleverbot to understand the context of the response.\"}",
+ "usage": {
+  "in": 696,
+  "out": 32
+ }
+}

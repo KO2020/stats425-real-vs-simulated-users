@@ -1,0 +1,12 @@
+{
+ "moment_id": "11c6d9c12a618474c11b77a036da192c_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about papers related to multi-hop machine reading comprehension.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about papers related to multi-hop machine reading comprehension.\"}",
+ "usage": {
+  "in": 1029,
+  "out": 31
+ }
+}

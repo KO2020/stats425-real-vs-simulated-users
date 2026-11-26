@@ -1,0 +1,12 @@
+{
+ "moment_id": "3587068518bf932b40173f28870a0faa_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is seeking assistance with improving the flow of an email.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is seeking assistance with improving the flow of an email.\"}",
+ "usage": {
+  "in": 370,
+  "out": 25
+ }
+}

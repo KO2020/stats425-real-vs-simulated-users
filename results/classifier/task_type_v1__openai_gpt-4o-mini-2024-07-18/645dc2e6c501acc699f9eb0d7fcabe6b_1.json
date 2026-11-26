@@ -1,0 +1,12 @@
+{
+ "moment_id": "645dc2e6c501acc699f9eb0d7fcabe6b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is seeking help with a Computer Vision homework, which typically involves coding or algorithms.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is seeking help with a Computer Vision homework, which typically involves coding or algorithms.\"}",
+ "usage": {
+  "in": 385,
+  "out": 30
+ }
+}

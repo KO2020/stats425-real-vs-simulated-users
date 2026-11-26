@@ -1,0 +1,12 @@
+{
+ "moment_id": "a6dab345eae0a958283b4fa9fc139110_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is seeking help to improve and edit song lyrics.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is seeking help to improve and edit song lyrics.\"}",
+ "usage": {
+  "in": 648,
+  "out": 24
+ }
+}

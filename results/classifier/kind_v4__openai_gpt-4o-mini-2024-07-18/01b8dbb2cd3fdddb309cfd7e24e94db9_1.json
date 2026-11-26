@@ -1,0 +1,12 @@
+{
+ "moment_id": "01b8dbb2cd3fdddb309cfd7e24e94db9_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's question lacks clarity about who Dyakiv Sava Fedorovych is or why they are asking.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's question lacks clarity about who Dyakiv Sava Fedorovych is or why they are asking.\"}",
+ "usage": {
+  "in": 596,
+  "out": 36
+ }
+}

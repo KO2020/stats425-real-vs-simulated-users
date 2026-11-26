@@ -1,0 +1,12 @@
+{
+ "moment_id": "f83e9ed1c455d1811142fe08a4f596e5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Iris ze' is unclear and not recognizable.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Iris ze' is unclear and not recognizable.\"}",
+ "usage": {
+  "in": 574,
+  "out": 26
+ }
+}

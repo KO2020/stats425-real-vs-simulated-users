@@ -1,0 +1,14 @@
+{
+ "moment_id": "56dce888eeb876df7c4964888f11d509_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked about events in 2022 but did not specify which events.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user asked about events in 2022 but did not specify which events.\"}",
+ "usage": {
+  "in": 783,
+  "out": 41
+ }
+}

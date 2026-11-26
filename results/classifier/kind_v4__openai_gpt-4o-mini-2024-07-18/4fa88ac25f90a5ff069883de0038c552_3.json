@@ -1,0 +1,12 @@
+{
+ "moment_id": "4fa88ac25f90a5ff069883de0038c552_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's question lacks clarity about who or what 'Neuro-sama' is.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's question lacks clarity about who or what 'Neuro-sama' is.\"}",
+ "usage": {
+  "in": 572,
+  "out": 29
+ }
+}

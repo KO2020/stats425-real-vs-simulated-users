@@ -1,0 +1,12 @@
+{
+ "moment_id": "a9c033e1bc669d038b9fe0edc079fa63_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about a specific cryptocurrency and its use cases.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about a specific cryptocurrency and its use cases.\"}",
+ "usage": {
+  "in": 645,
+  "out": 30
+ }
+}

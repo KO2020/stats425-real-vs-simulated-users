@@ -1,0 +1,12 @@
+{
+ "moment_id": "057671c41020a2a1ee96f488d44b1047_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is discussing their career and interests, which falls outside the other specific categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is discussing their career and interests, which falls outside the other specific categories.\"}",
+ "usage": {
+  "in": 719,
+  "out": 29
+ }
+}

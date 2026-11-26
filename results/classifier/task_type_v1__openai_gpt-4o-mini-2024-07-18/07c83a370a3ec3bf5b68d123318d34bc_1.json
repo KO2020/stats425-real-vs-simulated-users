@@ -1,0 +1,12 @@
+{
+ "moment_id": "07c83a370a3ec3bf5b68d123318d34bc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is encountering an error related to a coding library or framework.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is encountering an error related to a coding library or framework.\"}",
+ "usage": {
+  "in": 390,
+  "out": 26
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "b4a247447bc603102604df7e7b4fddee_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for a summary, which falls under writing tasks.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for a summary, which falls under writing tasks.\"}",
+ "usage": {
+  "in": 376,
+  "out": 26
+ }
+}

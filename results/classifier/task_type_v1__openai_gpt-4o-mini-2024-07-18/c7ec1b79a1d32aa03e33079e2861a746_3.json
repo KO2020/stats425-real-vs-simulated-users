@@ -1,0 +1,12 @@
+{
+ "moment_id": "c7ec1b79a1d32aa03e33079e2861a746_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking about a mathematical series involving numbers.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking about a mathematical series involving numbers.\"}",
+ "usage": {
+  "in": 392,
+  "out": 23
+ }
+}

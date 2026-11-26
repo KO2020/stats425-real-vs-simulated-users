@@ -1,0 +1,12 @@
+{
+ "moment_id": "ff32e443fe0de0a88ee41d1fb4b35c6d_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is providing historical information about Drake State's NCAA tournament participation.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is providing historical information about Drake State's NCAA tournament participation.\"}",
+ "usage": {
+  "in": 822,
+  "out": 29
+ }
+}

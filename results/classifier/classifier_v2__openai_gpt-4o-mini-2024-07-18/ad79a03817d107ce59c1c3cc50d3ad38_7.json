@@ -1,0 +1,14 @@
+{
+ "moment_id": "ad79a03817d107ce59c1c3cc50d3ad38_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more context to understand the user's request about RadiusManager.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant is asking for more context to understand the user's request about RadiusManager.\"\n}",
+ "usage": {
+  "in": 1097,
+  "out": 46
+ }
+}

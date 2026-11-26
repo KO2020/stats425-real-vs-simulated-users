@@ -1,0 +1,12 @@
+{
+ "moment_id": "56dce888eeb876df7c4964888f11d509_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about events that occurred in 2022.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about events that occurred in 2022.\"}",
+ "usage": {
+  "in": 373,
+  "out": 30
+ }
+}

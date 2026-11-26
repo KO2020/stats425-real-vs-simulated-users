@@ -1,0 +1,12 @@
+{
+ "moment_id": "74f6fcdfeabb9516a63723c14deaf9ed_25",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help with creating a textual meme, which involves writing.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help with creating a textual meme, which involves writing.\"}",
+ "usage": {
+  "in": 518,
+  "out": 28
+ }
+}

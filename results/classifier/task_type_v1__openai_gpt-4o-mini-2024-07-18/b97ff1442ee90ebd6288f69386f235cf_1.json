@@ -1,0 +1,12 @@
+{
+ "moment_id": "b97ff1442ee90ebd6288f69386f235cf_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for an example of a character but the term 'latn' is unclear.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for an example of a character but the term 'latn' is unclear.\"}",
+ "usage": {
+  "in": 381,
+  "out": 32
+ }
+}

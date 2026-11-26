@@ -1,0 +1,12 @@
+{
+ "moment_id": "cbdd186cd91e92ae22a507e4f87f73db_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking advice, which does not fit into the other specified categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking advice, which does not fit into the other specified categories.\"}",
+ "usage": {
+  "in": 387,
+  "out": 28
+ }
+}

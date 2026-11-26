@@ -1,0 +1,12 @@
+{
+ "moment_id": "a71ba4873b046160c4cacd6f211b9af2_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for code related to chatGPT4.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for code related to chatGPT4.\"}",
+ "usage": {
+  "in": 427,
+  "out": 24
+ }
+}

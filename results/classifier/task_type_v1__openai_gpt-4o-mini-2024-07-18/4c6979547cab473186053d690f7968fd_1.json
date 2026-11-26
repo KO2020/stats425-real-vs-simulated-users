@@ -1,0 +1,12 @@
+{
+ "moment_id": "4c6979547cab473186053d690f7968fd_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is likely asking about a specific coding topic related to Spring framework.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is likely asking about a specific coding topic related to Spring framework.\"}",
+ "usage": {
+  "in": 403,
+  "out": 27
+ }
+}

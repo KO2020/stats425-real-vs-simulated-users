@@ -1,0 +1,12 @@
+{
+ "moment_id": "45202cc4673acdf693e0dd0c1fce56ae_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "the original job offer document was not provided",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"the original job offer document was not provided\"}",
+ "usage": {
+  "in": 559,
+  "out": 20
+ }
+}

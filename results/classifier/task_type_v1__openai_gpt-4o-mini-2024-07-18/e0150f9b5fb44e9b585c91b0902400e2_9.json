@@ -1,0 +1,12 @@
+{
+ "moment_id": "e0150f9b5fb44e9b585c91b0902400e2_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for clarification on the assistant's previous message.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for clarification on the assistant's previous message.\"}",
+ "usage": {
+  "in": 1115,
+  "out": 25
+ }
+}

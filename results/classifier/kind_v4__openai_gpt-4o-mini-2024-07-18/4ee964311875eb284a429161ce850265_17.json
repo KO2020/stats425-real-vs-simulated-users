@@ -1,0 +1,12 @@
+{
+ "moment_id": "4ee964311875eb284a429161ce850265_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify which psychological condition or area of interest to focus on.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify which psychological condition or area of interest to focus on.\"}",
+ "usage": {
+  "in": 721,
+  "out": 28
+ }
+}

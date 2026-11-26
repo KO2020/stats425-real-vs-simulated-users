@@ -1,0 +1,12 @@
+{
+ "moment_id": "e400981d64cda9c99043b509c187d07b_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for a translation of dialogue into Japanese.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for a translation of dialogue into Japanese.\"}",
+ "usage": {
+  "in": 1138,
+  "out": 24
+ }
+}

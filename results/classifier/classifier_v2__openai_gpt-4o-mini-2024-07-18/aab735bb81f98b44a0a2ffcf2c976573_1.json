@@ -1,0 +1,14 @@
+{
+ "moment_id": "aab735bb81f98b44a0a2ffcf2c976573_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking about soil texture but hasn't provided the necessary options.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking about soil texture but hasn't provided the necessary options.\"}",
+ "usage": {
+  "in": 803,
+  "out": 39
+ }
+}

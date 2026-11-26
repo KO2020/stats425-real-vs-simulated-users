@@ -1,0 +1,14 @@
+{
+ "moment_id": "15cbca713db31dee1c565343db9a6c33_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant could not understand the reference to 'Malvern versus Capital'.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant could not understand the reference to 'Malvern versus Capital'.\"}",
+ "usage": {
+  "in": 893,
+  "out": 41
+ }
+}

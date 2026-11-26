@@ -1,0 +1,12 @@
+{
+ "moment_id": "1534ef4b548a2afb0f7e509f99997d1b_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting a structured overview based on specific headings from a document.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting a structured overview based on specific headings from a document.\"}",
+ "usage": {
+  "in": 1122,
+  "out": 27
+ }
+}

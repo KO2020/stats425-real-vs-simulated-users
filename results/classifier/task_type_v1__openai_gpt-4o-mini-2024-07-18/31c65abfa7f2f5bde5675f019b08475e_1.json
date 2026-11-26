@@ -1,0 +1,12 @@
+{
+ "moment_id": "31c65abfa7f2f5bde5675f019b08475e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be asking about the modernity or adequacy of their internet speed.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be asking about the modernity or adequacy of their internet speed.\"}",
+ "usage": {
+  "in": 378,
+  "out": 33
+ }
+}

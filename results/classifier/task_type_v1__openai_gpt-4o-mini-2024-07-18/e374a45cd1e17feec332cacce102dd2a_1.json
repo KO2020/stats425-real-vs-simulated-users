@@ -1,0 +1,12 @@
+{
+ "moment_id": "e374a45cd1e17feec332cacce102dd2a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is likely asking for information about a specific launch expiry time.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is likely asking for information about a specific launch expiry time.\"}",
+ "usage": {
+  "in": 391,
+  "out": 29
+ }
+}

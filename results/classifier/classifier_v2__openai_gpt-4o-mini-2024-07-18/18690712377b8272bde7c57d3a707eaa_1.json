@@ -1,0 +1,14 @@
+{
+ "moment_id": "18690712377b8272bde7c57d3a707eaa_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is engaging in roleplay as a Dungeon Master.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is engaging in roleplay as a Dungeon Master.\"}",
+ "usage": {
+  "in": 1092,
+  "out": 36
+ }
+}

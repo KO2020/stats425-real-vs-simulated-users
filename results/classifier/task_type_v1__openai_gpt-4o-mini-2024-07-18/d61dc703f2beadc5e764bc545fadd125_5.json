@@ -1,0 +1,12 @@
+{
+ "moment_id": "d61dc703f2beadc5e764bc545fadd125_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking to fix errors in code snippets related to saving files from the Firefox network tab.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking to fix errors in code snippets related to saving files from the Firefox network tab.\"}",
+ "usage": {
+  "in": 1276,
+  "out": 32
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "220e765d914e4270b1f65b7c6e066842_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is discussing a coding function related to soft delete and has a functionality doubt.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is discussing a coding function related to soft delete and has a functionality doubt.\"}",
+ "usage": {
+  "in": 425,
+  "out": 29
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "8004483b2cdef4c33807a1709398f8a2_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with creating a macro in VBA.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with creating a macro in VBA.\"}",
+ "usage": {
+  "in": 447,
+  "out": 25
+ }
+}

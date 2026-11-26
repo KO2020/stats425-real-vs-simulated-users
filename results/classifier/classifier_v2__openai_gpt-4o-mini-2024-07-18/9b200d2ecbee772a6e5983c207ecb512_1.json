@@ -1,0 +1,14 @@
+{
+ "moment_id": "9b200d2ecbee772a6e5983c207ecb512_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more information to elaborate on the seed rescue plan.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for more information to elaborate on the seed rescue plan.\"}",
+ "usage": {
+  "in": 791,
+  "out": 40
+ }
+}

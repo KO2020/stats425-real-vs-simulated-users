@@ -1,0 +1,12 @@
+{
+ "moment_id": "e9d581139af29d366d69e64bc7f431cd_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking information to help with their ecology exam.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking information to help with their ecology exam.\"}",
+ "usage": {
+  "in": 740,
+  "out": 27
+ }
+}

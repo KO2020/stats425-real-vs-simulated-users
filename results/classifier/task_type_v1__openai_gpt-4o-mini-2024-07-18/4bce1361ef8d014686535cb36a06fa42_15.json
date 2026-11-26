@@ -1,0 +1,12 @@
+{
+ "moment_id": "4bce1361ef8d014686535cb36a06fa42_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for a comprehensive list of abbreviations, which falls under looking up or explaining information.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for a comprehensive list of abbreviations, which falls under looking up or explaining information.\"}",
+ "usage": {
+  "in": 815,
+  "out": 36
+ }
+}

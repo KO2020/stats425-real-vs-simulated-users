@@ -1,0 +1,14 @@
+{
+ "moment_id": "b8444e5463837e4e766f5ca52e6f5cf0_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked for a combination of numbers but didn't specify the base.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user asked for a combination of numbers but didn't specify the base.\"}",
+ "usage": {
+  "in": 814,
+  "out": 39
+ }
+}

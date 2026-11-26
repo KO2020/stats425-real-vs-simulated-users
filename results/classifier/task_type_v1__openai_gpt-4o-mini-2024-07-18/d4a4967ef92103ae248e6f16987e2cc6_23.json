@@ -1,0 +1,12 @@
+{
+ "moment_id": "d4a4967ef92103ae248e6f16987e2cc6_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about using Arduino, which involves coding and hardware interaction.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about using Arduino, which involves coding and hardware interaction.\"}",
+ "usage": {
+  "in": 972,
+  "out": 27
+ }
+}

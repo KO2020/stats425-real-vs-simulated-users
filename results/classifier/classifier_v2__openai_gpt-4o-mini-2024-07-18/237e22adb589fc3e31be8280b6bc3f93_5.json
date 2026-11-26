@@ -1,0 +1,14 @@
+{
+ "moment_id": "237e22adb589fc3e31be8280b6bc3f93_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the series of numbers to provide the requested combination.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the series of numbers to provide the requested combination.\"}",
+ "usage": {
+  "in": 879,
+  "out": 38
+ }
+}

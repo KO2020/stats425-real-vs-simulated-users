@@ -1,0 +1,14 @@
+{
+ "moment_id": "445b7c625290e3333c3cf37e42dc42bf_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context or information about Parth Temkar to provide a specific answer.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context or information about Parth Temkar to provide a specific answer.\"}",
+ "usage": {
+  "in": 903,
+  "out": 43
+ }
+}

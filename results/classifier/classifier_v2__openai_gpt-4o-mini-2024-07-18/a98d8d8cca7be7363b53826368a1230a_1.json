@@ -1,0 +1,14 @@
+{
+ "moment_id": "a98d8d8cca7be7363b53826368a1230a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is asking for examples of follow-up questions based on previous answers.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The user is asking for examples of follow-up questions based on previous answers.\"\n}",
+ "usage": {
+  "in": 1149,
+  "out": 43
+ }
+}

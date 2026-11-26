@@ -1,0 +1,12 @@
+{
+ "moment_id": "55cedeedd5e8ad22e264daefe963198d_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned codes but did not specify which codes or what content to extract.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned codes but did not specify which codes or what content to extract.\"}",
+ "usage": {
+  "in": 600,
+  "out": 28
+ }
+}

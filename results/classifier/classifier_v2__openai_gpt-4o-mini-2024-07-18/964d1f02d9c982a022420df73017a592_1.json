@@ -1,0 +1,14 @@
+{
+ "moment_id": "964d1f02d9c982a022420df73017a592_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for a different prompt to fulfill the user's request.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for a different prompt to fulfill the user's request.\"}",
+ "usage": {
+  "in": 844,
+  "out": 39
+ }
+}

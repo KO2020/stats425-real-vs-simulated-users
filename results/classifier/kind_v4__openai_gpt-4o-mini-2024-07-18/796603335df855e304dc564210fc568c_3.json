@@ -1,0 +1,12 @@
+{
+ "moment_id": "796603335df855e304dc564210fc568c_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'LLM chatbots' is unclear and not widely recognized.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'LLM chatbots' is unclear and not widely recognized.\"}",
+ "usage": {
+  "in": 788,
+  "out": 28
+ }
+}

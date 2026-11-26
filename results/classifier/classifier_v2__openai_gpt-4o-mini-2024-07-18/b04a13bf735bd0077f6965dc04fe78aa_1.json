@@ -1,0 +1,14 @@
+{
+ "moment_id": "b04a13bf735bd0077f6965dc04fe78aa_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user has a question but hasn't fully articulated it.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user has a question but hasn't fully articulated it.\"}",
+ "usage": {
+  "in": 807,
+  "out": 36
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "68d6dd1e84e4dfc1f3759cad7b0f4e9a_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for specific titles in multiple languages, but the assistant needs more details to provide accurate translations.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The user is asking for specific titles in multiple languages, but the assistant needs more details to provide accurate translations.\"\n}",
+ "usage": {
+  "in": 1383,
+  "out": 52
+ }
+}

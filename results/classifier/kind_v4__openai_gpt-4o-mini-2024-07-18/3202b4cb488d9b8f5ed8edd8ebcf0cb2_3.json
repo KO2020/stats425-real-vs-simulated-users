@@ -1,0 +1,12 @@
+{
+ "moment_id": "3202b4cb488d9b8f5ed8edd8ebcf0cb2_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the type or genre of music they need.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the type or genre of music they need.\"}",
+ "usage": {
+  "in": 568,
+  "out": 26
+ }
+}

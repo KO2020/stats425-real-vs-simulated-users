@@ -1,0 +1,14 @@
+{
+ "moment_id": "5498cf38315c5da6cbe8c51af61a849c_19",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Outtee tool' is unclear and needs further explanation.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The term 'Outtee tool' is unclear and needs further explanation.\"\n}",
+ "usage": {
+  "in": 1255,
+  "out": 45
+ }
+}

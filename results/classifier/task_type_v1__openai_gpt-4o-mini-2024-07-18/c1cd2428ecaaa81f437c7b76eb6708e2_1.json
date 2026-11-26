@@ -1,0 +1,12 @@
+{
+ "moment_id": "c1cd2428ecaaa81f437c7b76eb6708e2_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is likely seeking help with analyzing or calculating sales data.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is likely seeking help with analyzing or calculating sales data.\"}",
+ "usage": {
+  "in": 394,
+  "out": 25
+ }
+}

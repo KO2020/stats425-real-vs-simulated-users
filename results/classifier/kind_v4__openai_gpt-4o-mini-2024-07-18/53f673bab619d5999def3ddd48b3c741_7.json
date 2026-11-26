@@ -1,0 +1,12 @@
+{
+ "moment_id": "53f673bab619d5999def3ddd48b3c741_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Bard AI' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Bard AI' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 700,
+  "out": 26
+ }
+}

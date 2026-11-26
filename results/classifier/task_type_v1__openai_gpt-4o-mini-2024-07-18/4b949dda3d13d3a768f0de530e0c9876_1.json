@@ -1,0 +1,12 @@
+{
+ "moment_id": "4b949dda3d13d3a768f0de530e0c9876_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about a database query related to VAT calculations.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about a database query related to VAT calculations.\"}",
+ "usage": {
+  "in": 403,
+  "out": 25
+ }
+}

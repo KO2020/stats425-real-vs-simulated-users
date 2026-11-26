@@ -1,0 +1,12 @@
+{
+ "moment_id": "67c2ac2b719839479ab579c777c89931_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for clarification about the meaning or usage of single quotes.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for clarification about the meaning or usage of single quotes.\"}",
+ "usage": {
+  "in": 554,
+  "out": 30
+ }
+}

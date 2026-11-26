@@ -1,0 +1,12 @@
+{
+ "moment_id": "8884cbb9e70707bdd976bcfae1b0dc1b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user's request is unclear and seems to involve recalling past information.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user's request is unclear and seems to involve recalling past information.\"}",
+ "usage": {
+  "in": 387,
+  "out": 25
+ }
+}

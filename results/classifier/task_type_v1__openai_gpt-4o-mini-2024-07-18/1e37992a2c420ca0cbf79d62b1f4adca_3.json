@@ -1,0 +1,12 @@
+{
+ "moment_id": "1e37992a2c420ca0cbf79d62b1f4adca_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking assistance with finding a credit card, which does not fit into the other specified categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking assistance with finding a credit card, which does not fit into the other specified categories.\"}",
+ "usage": {
+  "in": 390,
+  "out": 33
+ }
+}

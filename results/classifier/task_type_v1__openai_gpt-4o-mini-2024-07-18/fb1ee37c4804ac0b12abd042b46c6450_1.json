@@ -1,0 +1,12 @@
+{
+ "moment_id": "fb1ee37c4804ac0b12abd042b46c6450_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking clarification on a financial statement related to IPO issuance.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking clarification on a financial statement related to IPO issuance.\"}",
+ "usage": {
+  "in": 426,
+  "out": 29
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "101fa0e0898d9c3718f897007eb0838a_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user initially requested a piece of persuasive writing.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user initially requested a piece of persuasive writing.\"}",
+ "usage": {
+  "in": 644,
+  "out": 22
+ }
+}

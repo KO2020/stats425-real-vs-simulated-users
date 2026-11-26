@@ -1,0 +1,12 @@
+{
+ "moment_id": "cd3e5342e29da4e0812853c22e39631c_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user explicitly asked if the assistant can solve math equations.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user explicitly asked if the assistant can solve math equations.\"}",
+ "usage": {
+  "in": 934,
+  "out": 24
+ }
+}

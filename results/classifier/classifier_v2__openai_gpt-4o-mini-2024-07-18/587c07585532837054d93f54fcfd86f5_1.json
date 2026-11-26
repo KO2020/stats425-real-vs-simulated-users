@@ -1,0 +1,14 @@
+{
+ "moment_id": "587c07585532837054d93f54fcfd86f5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked for information but did not specify what 'acci' refers to.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user asked for information but did not specify what 'acci' refers to.\"}",
+ "usage": {
+  "in": 785,
+  "out": 41
+ }
+}

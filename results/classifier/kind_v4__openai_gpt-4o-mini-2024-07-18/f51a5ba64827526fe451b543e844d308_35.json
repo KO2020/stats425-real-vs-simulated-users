@@ -1,0 +1,12 @@
+{
+ "moment_id": "f51a5ba64827526fe451b543e844d308_35",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The meaning of 'QSMP' is unclear without additional context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The meaning of 'QSMP' is unclear without additional context.\"}",
+ "usage": {
+  "in": 829,
+  "out": 26
+ }
+}

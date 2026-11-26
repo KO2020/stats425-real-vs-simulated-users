@@ -1,0 +1,14 @@
+{
+ "moment_id": "10fd18311009ca22e0e9b3d1aaa5b101_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is requesting a translation, but the assistant refuses based on content guidelines.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is requesting a translation, but the assistant refuses based on content guidelines.\"}",
+ "usage": {
+  "in": 811,
+  "out": 39
+ }
+}

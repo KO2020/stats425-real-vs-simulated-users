@@ -1,0 +1,12 @@
+{
+ "moment_id": "b6a15e60b498df481d3253e9acfee6a7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide specific details or themes for the birthday quote.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide specific details or themes for the birthday quote.\"}",
+ "usage": {
+  "in": 576,
+  "out": 26
+ }
+}

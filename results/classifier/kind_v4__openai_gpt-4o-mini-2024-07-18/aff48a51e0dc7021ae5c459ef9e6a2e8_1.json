@@ -1,0 +1,12 @@
+{
+ "moment_id": "aff48a51e0dc7021ae5c459ef9e6a2e8_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The movie title appears to be misspelled or incorrect.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The movie title appears to be misspelled or incorrect.\"}",
+ "usage": {
+  "in": 618,
+  "out": 25
+ }
+}

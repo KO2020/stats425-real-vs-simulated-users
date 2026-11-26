@@ -1,0 +1,12 @@
+{
+ "moment_id": "698ea8607d63b86f032591d597f4a0ef_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking guidance and advice on personal development and overcoming feelings of being stuck.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking guidance and advice on personal development and overcoming feelings of being stuck.\"}",
+ "usage": {
+  "in": 1130,
+  "out": 29
+ }
+}

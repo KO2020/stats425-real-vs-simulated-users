@@ -1,0 +1,12 @@
+{
+ "moment_id": "a21915e56c28b89c6f4e1a8060f8037e_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is likely referring to a scripting language or code related to pins.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is likely referring to a scripting language or code related to pins.\"}",
+ "usage": {
+  "in": 408,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "c28b6fef706b593a0c04313d422ca70e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify what code they need related to Bootstrap 5.3.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify what code they need related to Bootstrap 5.3.\"}",
+ "usage": {
+  "in": 561,
+  "out": 29
+ }
+}

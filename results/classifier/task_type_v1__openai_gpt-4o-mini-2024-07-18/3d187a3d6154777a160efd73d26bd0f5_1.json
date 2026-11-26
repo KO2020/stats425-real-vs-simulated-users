@@ -1,0 +1,12 @@
+{
+ "moment_id": "3d187a3d6154777a160efd73d26bd0f5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is likely seeking information about the aryel platform and alternative apps.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is likely seeking information about the aryel platform and alternative apps.\"}",
+ "usage": {
+  "in": 381,
+  "out": 30
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "e39cda53c4637fc8d8f5aaf42ca495cc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for modifications to a database table schema, which involves coding.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for modifications to a database table schema, which involves coding.\"}",
+ "usage": {
+  "in": 681,
+  "out": 28
+ }
+}

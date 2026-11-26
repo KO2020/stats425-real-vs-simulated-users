@@ -1,0 +1,12 @@
+{
+ "moment_id": "faee74c6a3c4f3464d9d33b60ace1a8e_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user has a specific idea in mind that wasn't communicated.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user has a specific idea in mind that wasn't communicated.\"}",
+ "usage": {
+  "in": 975,
+  "out": 24
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "77b5f887141a52d1cbbe892a1560ebcc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user referenced external stories but did not provide the text to summarize.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user referenced external stories but did not provide the text to summarize.\"}",
+ "usage": {
+  "in": 620,
+  "out": 26
+ }
+}

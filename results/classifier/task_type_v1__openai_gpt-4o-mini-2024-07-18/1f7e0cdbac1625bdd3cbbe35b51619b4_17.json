@@ -1,0 +1,12 @@
+{
+ "moment_id": "1f7e0cdbac1625bdd3cbbe35b51619b4_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with optimizing and refactoring code related to device connections.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with optimizing and refactoring code related to device connections.\"}",
+ "usage": {
+  "in": 1372,
+  "out": 29
+ }
+}

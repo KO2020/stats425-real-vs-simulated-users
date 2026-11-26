@@ -1,0 +1,14 @@
+{
+ "moment_id": "a7b87f2511d13554156336390932578b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is requesting a specific scene creation task.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is requesting a specific scene creation task.\"}",
+ "usage": {
+  "in": 990,
+  "out": 33
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "3cde3f431a8ef8a299bfd00eb54e93b3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking instructions on interpreting a specific biblical text.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking instructions on interpreting a specific biblical text.\"}",
+ "usage": {
+  "in": 736,
+  "out": 27
+ }
+}

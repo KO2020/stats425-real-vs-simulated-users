@@ -1,0 +1,12 @@
+{
+ "moment_id": "ee3bec6bc13a65695c7da50401243db6_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user mentioned an assignment but did not specify the type of help needed.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user mentioned an assignment but did not specify the type of help needed.\"}",
+ "usage": {
+  "in": 385,
+  "out": 27
+ }
+}

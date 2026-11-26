@@ -1,0 +1,14 @@
+{
+ "moment_id": "9de09f40324be99558be631aa4e1dbb3_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user has a task related to programming but needs to specify the type of assistance required.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user has a task related to programming but needs to specify the type of assistance required.\"}",
+ "usage": {
+  "in": 821,
+  "out": 43
+ }
+}

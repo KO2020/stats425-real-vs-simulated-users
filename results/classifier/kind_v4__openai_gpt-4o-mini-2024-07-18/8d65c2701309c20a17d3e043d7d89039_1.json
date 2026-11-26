@@ -1,0 +1,12 @@
+{
+ "moment_id": "8d65c2701309c20a17d3e043d7d89039_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message lacks clarity and context about what they want regarding the home recording.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message lacks clarity and context about what they want regarding the home recording.\"}",
+ "usage": {
+  "in": 570,
+  "out": 29
+ }
+}

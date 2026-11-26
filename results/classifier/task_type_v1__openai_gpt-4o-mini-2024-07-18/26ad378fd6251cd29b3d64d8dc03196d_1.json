@@ -1,0 +1,12 @@
+{
+ "moment_id": "26ad378fd6251cd29b3d64d8dc03196d_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help in writing a script to convert a text file to XML.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help in writing a script to convert a text file to XML.\"}",
+ "usage": {
+  "in": 404,
+  "out": 30
+ }
+}

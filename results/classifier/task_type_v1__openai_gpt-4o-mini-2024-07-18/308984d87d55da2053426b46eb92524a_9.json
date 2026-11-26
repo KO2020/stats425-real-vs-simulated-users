@@ -1,0 +1,12 @@
+{
+ "moment_id": "308984d87d55da2053426b46eb92524a_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for alternatives to Midjourney, which suggests a request for recommendations.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for alternatives to Midjourney, which suggests a request for recommendations.\"}",
+ "usage": {
+  "in": 684,
+  "out": 30
+ }
+}

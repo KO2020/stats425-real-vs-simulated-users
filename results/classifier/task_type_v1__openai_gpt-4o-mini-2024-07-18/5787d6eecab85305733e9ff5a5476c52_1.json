@@ -1,0 +1,12 @@
+{
+ "moment_id": "5787d6eecab85305733e9ff5a5476c52_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is likely asking about a programming command related to setting viewport margins.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is likely asking about a programming command related to setting viewport margins.\"}",
+ "usage": {
+  "in": 396,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "587c07585532837054d93f54fcfd86f5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'acci' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'acci' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 551,
+  "out": 24
+ }
+}

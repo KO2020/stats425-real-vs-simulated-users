@@ -1,0 +1,12 @@
+{
+ "moment_id": "6407600e1b700f86a1614404b9e3b4fb_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking for a graphical representation of statistical data.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking for a graphical representation of statistical data.\"}",
+ "usage": {
+  "in": 428,
+  "out": 24
+ }
+}

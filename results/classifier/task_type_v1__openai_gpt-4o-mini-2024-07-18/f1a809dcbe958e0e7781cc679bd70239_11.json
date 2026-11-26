@@ -1,0 +1,12 @@
+{
+ "moment_id": "f1a809dcbe958e0e7781cc679bd70239_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking to extract the text of a song.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking to extract the text of a song.\"}",
+ "usage": {
+  "in": 885,
+  "out": 24
+ }
+}

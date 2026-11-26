@@ -193,7 +193,7 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
       </div>
       <div>
         <h3>Why this round</h3>
-        <p class="hint" style="margin:0">Some of these you've seen before. Earlier rounds asked whether the assistant could proceed; this one asks only whether the user answered the question. Judge each one fresh.</p>
+        <p class="hint" style="margin:0">Same question as the last audit. These 20 are new to you: writing, coding and math requests where the assistant asked for a missing detail. Judge each one on its own.</p>
       </div>
     </div>
   </details>
@@ -324,7 +324,7 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
     }
   }
 
-  const isAudit = (it) => it && it.batch === 5;
+  const isAudit = (it) => it && (it.batch === 5 || it.batch === 6);
 
   function isDone(l, it) {
     if (isAudit(it)) return !!(l && l.audit);
@@ -336,10 +336,10 @@ details.codebook summary { cursor: pointer; font-weight: 600; font-size: .92rem;
     return it.left || !!l.reply;
   }
 
-  // Katya: batch 5, the reply audit (items 163-192, one question).
-  // Amber: batch 4, the joint round 2 (items 131-162), already done.
-  // Earlier labels stay stored.
-  function round() { return S.labeler === "katya" ? 5 : 4; }
+  // Katya: batch 6, the reply re-audit on the narrowed population (items 193-212,
+  // one question). Amber: batch 4, the joint round 2 (items 131-162), already done.
+  // Earlier labels (incl. the batch 5 audit) stay stored.
+  function round() { return S.labeler === "katya" ? 6 : 4; }
   function setItems() {
     const cur = S.items[S.idx] && S.items[S.idx].item;
     const ROUND = round();

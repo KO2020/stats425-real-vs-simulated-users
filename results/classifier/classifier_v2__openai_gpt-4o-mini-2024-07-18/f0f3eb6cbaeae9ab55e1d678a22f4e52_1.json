@@ -1,0 +1,14 @@
+{
+ "moment_id": "f0f3eb6cbaeae9ab55e1d678a22f4e52_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'verzion numbers' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'verzion numbers' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 796,
+  "out": 39
+ }
+}

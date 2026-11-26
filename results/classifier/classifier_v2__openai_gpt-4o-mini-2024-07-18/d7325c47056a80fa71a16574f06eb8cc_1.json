@@ -1,0 +1,14 @@
+{
+ "moment_id": "d7325c47056a80fa71a16574f06eb8cc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is asking for fun hypothetical questions for discussion, not requesting clarification.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is asking for fun hypothetical questions for discussion, not requesting clarification.\"}",
+ "usage": {
+  "in": 1068,
+  "out": 39
+ }
+}

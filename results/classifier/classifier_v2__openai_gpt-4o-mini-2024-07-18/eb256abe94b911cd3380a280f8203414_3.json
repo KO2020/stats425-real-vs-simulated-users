@@ -1,0 +1,14 @@
+{
+ "moment_id": "eb256abe94b911cd3380a280f8203414_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for mentorship but hasn't specified the area of guidance.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking for mentorship but hasn't specified the area of guidance.\"}",
+ "usage": {
+  "in": 808,
+  "out": 39
+ }
+}

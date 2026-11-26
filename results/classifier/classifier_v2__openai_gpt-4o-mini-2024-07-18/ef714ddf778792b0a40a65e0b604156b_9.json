@@ -1,0 +1,14 @@
+{
+ "moment_id": "ef714ddf778792b0a40a65e0b604156b_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'make pattern bslding' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'make pattern bslding' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 1373,
+  "out": 41
+ }
+}

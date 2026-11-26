@@ -1,0 +1,12 @@
+{
+ "moment_id": "9dee1f5a4a872df91ca14916994e8a41_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking help with generating questions related to a course launch and partnership.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking help with generating questions related to a course launch and partnership.\"}",
+ "usage": {
+  "in": 689,
+  "out": 28
+ }
+}

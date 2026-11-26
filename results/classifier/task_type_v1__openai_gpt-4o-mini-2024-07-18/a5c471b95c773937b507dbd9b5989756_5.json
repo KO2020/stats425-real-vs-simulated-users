@@ -1,0 +1,12 @@
+{
+ "moment_id": "a5c471b95c773937b507dbd9b5989756_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking about the timing of recent earthquakes in Turkey.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking about the timing of recent earthquakes in Turkey.\"}",
+ "usage": {
+  "in": 517,
+  "out": 28
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "237e22adb589fc3e31be8280b6bc3f93_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a series of numbers but did not provide the actual series.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a series of numbers but did not provide the actual series.\"}",
+ "usage": {
+  "in": 645,
+  "out": 27
+ }
+}

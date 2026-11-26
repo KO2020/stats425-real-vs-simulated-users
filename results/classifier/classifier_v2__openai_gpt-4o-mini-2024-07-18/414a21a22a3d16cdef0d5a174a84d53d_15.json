@@ -1,0 +1,14 @@
+{
+ "moment_id": "414a21a22a3d16cdef0d5a174a84d53d_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs to know if the user is asking about the presence of specific N-heterocycles in the listed drugs.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs to know if the user is asking about the presence of specific N-heterocycles in the listed drugs.\"}",
+ "usage": {
+  "in": 1499,
+  "out": 50
+ }
+}

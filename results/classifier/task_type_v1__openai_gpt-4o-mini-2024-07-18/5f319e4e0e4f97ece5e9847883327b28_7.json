@@ -1,0 +1,12 @@
+{
+ "moment_id": "5f319e4e0e4f97ece5e9847883327b28_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for concept checking questions related to the phrase 'in the public eye', which involves understanding its meaning and implications.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for concept checking questions related to the phrase 'in the public eye', which involves understanding its meaning and implications.\"}",
+ "usage": {
+  "in": 819,
+  "out": 41
+ }
+}

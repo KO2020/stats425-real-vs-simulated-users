@@ -1,0 +1,14 @@
+{
+ "moment_id": "796603335df855e304dc564210fc568c_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more context about 'LLM chatbots' to provide a better response.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant is asking for more context about 'LLM chatbots' to provide a better response.\"\n}",
+ "usage": {
+  "in": 1022,
+  "out": 50
+ }
+}

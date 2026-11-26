@@ -1,0 +1,12 @@
+{
+ "moment_id": "a57f2fd0c9ace439efd2cdde3209acd3_25",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is seeking help with a Python script related to TensorFlow and Keras.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is seeking help with a Python script related to TensorFlow and Keras.\"}",
+ "usage": {
+  "in": 782,
+  "out": 29
+ }
+}

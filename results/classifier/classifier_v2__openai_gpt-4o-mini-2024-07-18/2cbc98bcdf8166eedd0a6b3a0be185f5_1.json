@@ -1,0 +1,14 @@
+{
+ "moment_id": "2cbc98bcdf8166eedd0a6b3a0be185f5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for help with a storybook but hasn't specified what kind of help they need.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking for help with a storybook but hasn't specified what kind of help they need.\"}",
+ "usage": {
+  "in": 778,
+  "out": 45
+ }
+}

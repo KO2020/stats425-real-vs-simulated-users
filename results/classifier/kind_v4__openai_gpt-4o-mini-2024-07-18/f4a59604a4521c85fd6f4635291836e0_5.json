@@ -1,0 +1,12 @@
+{
+ "moment_id": "f4a59604a4521c85fd6f4635291836e0_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'kinky left time' does not convey a clear meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'kinky left time' does not convey a clear meaning.\"}",
+ "usage": {
+  "in": 839,
+  "out": 28
+ }
+}

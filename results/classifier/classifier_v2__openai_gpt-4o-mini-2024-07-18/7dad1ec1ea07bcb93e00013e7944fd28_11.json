@@ -1,0 +1,14 @@
+{
+ "moment_id": "7dad1ec1ea07bcb93e00013e7944fd28_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the job description to tailor the cover letter.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs the job description to tailor the cover letter.\"\n}",
+ "usage": {
+  "in": 1557,
+  "out": 42
+ }
+}

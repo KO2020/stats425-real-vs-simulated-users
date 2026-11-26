@@ -1,0 +1,14 @@
+{
+ "moment_id": "259295c804c5b3bc8965e6a0be7a97ed_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context about the 'bubble' service to assist the user.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context about the 'bubble' service to assist the user.\"}",
+ "usage": {
+  "in": 793,
+  "out": 41
+ }
+}

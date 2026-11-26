@@ -1,0 +1,12 @@
+{
+ "moment_id": "d8303437e1001777b5c671443f54b755_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking for a calculation related to a unit of measurement.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking for a calculation related to a unit of measurement.\"}",
+ "usage": {
+  "in": 391,
+  "out": 26
+ }
+}

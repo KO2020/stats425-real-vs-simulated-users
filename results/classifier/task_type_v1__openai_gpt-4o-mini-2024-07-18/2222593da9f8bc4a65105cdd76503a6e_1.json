@@ -1,0 +1,12 @@
+{
+ "moment_id": "2222593da9f8bc4a65105cdd76503a6e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is attempting to structure a written work with specific elements like title and chapters.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is attempting to structure a written work with specific elements like title and chapters.\"}",
+ "usage": {
+  "in": 475,
+  "out": 29
+ }
+}

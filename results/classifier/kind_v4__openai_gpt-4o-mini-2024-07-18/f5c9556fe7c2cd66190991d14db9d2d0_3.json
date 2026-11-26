@@ -1,0 +1,12 @@
+{
+ "moment_id": "f5c9556fe7c2cd66190991d14db9d2d0_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'toppy bloopy' lacks a clear meaning or context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'toppy bloopy' lacks a clear meaning or context.\"}",
+ "usage": {
+  "in": 640,
+  "out": 28
+ }
+}

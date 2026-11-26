@@ -1,0 +1,14 @@
+{
+ "moment_id": "e61ece64100776f5974ab1dd7593e106_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's question is unclear and contains a possible typo.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's question is unclear and contains a possible typo.\"}",
+ "usage": {
+  "in": 945,
+  "out": 37
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "cc622daacfe1e5d19b8f934dc2f0216e_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for advice or information about 'rizz', which is unclear and likely relates to social skills or charm.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for advice or information about 'rizz', which is unclear and likely relates to social skills or charm.\"}",
+ "usage": {
+  "in": 581,
+  "out": 37
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "baa445c402b15126fa8422236666e220_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for the meaning of a specific term in Chinese.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for the meaning of a specific term in Chinese.\"}",
+ "usage": {
+  "in": 549,
+  "out": 29
+ }
+}

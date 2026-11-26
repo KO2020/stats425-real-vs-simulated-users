@@ -1,0 +1,14 @@
+{
+ "moment_id": "e8f2071ba4ef667570b437c197139461_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context about the word 'bangiwe' to provide a meaningful response.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs more context about the word 'bangiwe' to provide a meaningful response.\"\n}",
+ "usage": {
+  "in": 1120,
+  "out": 49
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "8d65c2701309c20a17d3e043d7d89039_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is likely seeking information about a specific home recording from 1975.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is likely seeking information about a specific home recording from 1975.\"}",
+ "usage": {
+  "in": 394,
+  "out": 31
+ }
+}

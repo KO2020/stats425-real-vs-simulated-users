@@ -1,0 +1,12 @@
+{
+ "moment_id": "cfdf1495f47912d54c634aaf4e565288_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user is seeking a specific unconventional approach but hasn't provided details about what that approach entails.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user is seeking a specific unconventional approach but hasn't provided details about what that approach entails.\"}",
+ "usage": {
+  "in": 1278,
+  "out": 30
+ }
+}

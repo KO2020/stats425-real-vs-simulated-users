@@ -1,0 +1,12 @@
+{
+ "moment_id": "89bdaf5eb6812cb88068ae19ab3f7e88_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user did not provide a specific product title to rewrite.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user did not provide a specific product title to rewrite.\"}",
+ "usage": {
+  "in": 1138,
+  "out": 25
+ }
+}

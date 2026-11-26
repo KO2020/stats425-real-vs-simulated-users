@@ -1,0 +1,14 @@
+{
+ "moment_id": "b285f37c77d3079899ba96146777b808_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the CircleCI orb and the target GitLab project for the migration.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the CircleCI orb and the target GitLab project for the migration.\"}",
+ "usage": {
+  "in": 1138,
+  "out": 42
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "d746d6212ffc5cfd1305e8df6e01955c_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'topp' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'topp' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 608,
+  "out": 25
+ }
+}

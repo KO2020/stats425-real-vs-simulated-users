@@ -1,0 +1,12 @@
+{
+ "moment_id": "e5e2acd117933386a79e543b91747568_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is seeking help to improve a recommendation letter by analyzing areas for improvement.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is seeking help to improve a recommendation letter by analyzing areas for improvement.\"}",
+ "usage": {
+  "in": 721,
+  "out": 28
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "0b3ca746ed1b906d35161bafefe82b46_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with writing a recursive function to evaluate a mathematical function based on a recurrence relation.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with writing a recursive function to evaluate a mathematical function based on a recurrence relation.\"}",
+ "usage": {
+  "in": 1437,
+  "out": 34
+ }
+}

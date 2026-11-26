@@ -1,0 +1,12 @@
+{
+ "moment_id": "87812d78ba3faab17ca561db2f2b2fe7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is encountering a compiler error in Android Studio, indicating a coding-related issue.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is encountering a compiler error in Android Studio, indicating a coding-related issue.\"}",
+ "usage": {
+  "in": 393,
+  "out": 29
+ }
+}

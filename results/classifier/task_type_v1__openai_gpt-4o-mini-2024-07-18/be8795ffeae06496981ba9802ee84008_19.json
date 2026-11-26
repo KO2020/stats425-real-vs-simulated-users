@@ -1,0 +1,12 @@
+{
+ "moment_id": "be8795ffeae06496981ba9802ee84008_19",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for the meaning of a specific Romanian abbreviation.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for the meaning of a specific Romanian abbreviation.\"}",
+ "usage": {
+  "in": 724,
+  "out": 28
+ }
+}

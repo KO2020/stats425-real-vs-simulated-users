@@ -1,0 +1,12 @@
+{
+ "moment_id": "e996b8d7c786f722a4d693792230ab29_21",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is seeking assistance in creating and detailing a D&D item.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is seeking assistance in creating and detailing a D&D item.\"}",
+ "usage": {
+  "in": 832,
+  "out": 26
+ }
+}

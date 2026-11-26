@@ -1,0 +1,14 @@
+{
+ "moment_id": "d57d073dfb3bb49031694d3656324f8a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the IB grading scale or conversion formula to assist with the GPA conversion.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the IB grading scale or conversion formula to assist with the GPA conversion.\"}",
+ "usage": {
+  "in": 806,
+  "out": 42
+ }
+}

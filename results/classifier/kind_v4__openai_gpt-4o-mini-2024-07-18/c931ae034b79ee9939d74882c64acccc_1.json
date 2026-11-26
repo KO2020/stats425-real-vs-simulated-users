@@ -1,0 +1,12 @@
+{
+ "moment_id": "c931ae034b79ee9939d74882c64acccc_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Pikachu' is not recognized or understood by the assistant.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Pikachu' is not recognized or understood by the assistant.\"}",
+ "usage": {
+  "in": 633,
+  "out": 29
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "fe1400e930da916f6163e134164c501a_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about specific code related to a button component, indicating a coding-related task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about specific code related to a button component, indicating a coding-related task.\"}",
+ "usage": {
+  "in": 1077,
+  "out": 31
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "0c7b19e59e151d20738cab73985a1302_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for clarification on a financial concept.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for clarification on a financial concept.\"}",
+ "usage": {
+  "in": 596,
+  "out": 26
+ }
+}

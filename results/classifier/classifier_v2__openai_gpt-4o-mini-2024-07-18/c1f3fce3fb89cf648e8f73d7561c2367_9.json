@@ -1,0 +1,14 @@
+{
+ "moment_id": "c1f3fce3fb89cf648e8f73d7561c2367_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for specific titles and hashtags in a question format but needs more details about the user's preferences.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for specific titles and hashtags in a question format but needs more details about the user's preferences.\"}",
+ "usage": {
+  "in": 1094,
+  "out": 47
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "054582d6cd94ece97fe1f497aea3e995_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for specific information about a statement made by ZhaoTing.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for specific information about a statement made by ZhaoTing.\"}",
+ "usage": {
+  "in": 508,
+  "out": 31
+ }
+}

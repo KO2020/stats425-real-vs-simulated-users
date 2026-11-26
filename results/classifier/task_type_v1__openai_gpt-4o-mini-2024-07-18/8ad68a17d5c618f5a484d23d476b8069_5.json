@@ -1,0 +1,12 @@
+{
+ "moment_id": "8ad68a17d5c618f5a484d23d476b8069_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user initially asked about copying an array of vectors in C++, indicating a coding-related task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user initially asked about copying an array of vectors in C++, indicating a coding-related task.\"}",
+ "usage": {
+  "in": 533,
+  "out": 31
+ }
+}

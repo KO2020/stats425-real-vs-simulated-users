@@ -1,0 +1,12 @@
+{
+ "moment_id": "76a1767d5c878d079ba9aaad311a2b6f_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about Australian corporate sustainability standards and their implementation.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about Australian corporate sustainability standards and their implementation.\"}",
+ "usage": {
+  "in": 693,
+  "out": 30
+ }
+}

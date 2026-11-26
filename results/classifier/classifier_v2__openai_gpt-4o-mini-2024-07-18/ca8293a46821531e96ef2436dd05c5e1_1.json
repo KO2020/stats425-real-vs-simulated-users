@@ -1,0 +1,14 @@
+{
+ "moment_id": "ca8293a46821531e96ef2436dd05c5e1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user requested a rewrite of questions.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user requested a rewrite of questions.\"}",
+ "usage": {
+  "in": 1167,
+  "out": 31
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "a4651f8a8041b0291a71e7770a833c8b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is likely asking for a conversion or explanation related to 'pdUS_TO_TICKS', but the assistant needs more context.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is likely asking for a conversion or explanation related to 'pdUS_TO_TICKS', but the assistant needs more context.\"}",
+ "usage": {
+  "in": 806,
+  "out": 51
+ }
+}

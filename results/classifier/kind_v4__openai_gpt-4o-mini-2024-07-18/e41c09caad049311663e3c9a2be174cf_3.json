@@ -1,0 +1,12 @@
+{
+ "moment_id": "e41c09caad049311663e3c9a2be174cf_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide the author's name or any additional context about the book.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide the author's name or any additional context about the book.\"}",
+ "usage": {
+  "in": 683,
+  "out": 28
+ }
+}

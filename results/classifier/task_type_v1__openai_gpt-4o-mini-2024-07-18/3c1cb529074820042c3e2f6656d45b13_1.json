@@ -1,0 +1,12 @@
+{
+ "moment_id": "3c1cb529074820042c3e2f6656d45b13_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking advice on a DIY construction project.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking advice on a DIY construction project.\"}",
+ "usage": {
+  "in": 663,
+  "out": 23
+ }
+}

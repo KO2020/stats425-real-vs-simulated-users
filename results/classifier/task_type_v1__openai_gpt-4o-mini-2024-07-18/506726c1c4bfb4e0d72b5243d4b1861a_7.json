@@ -1,0 +1,12 @@
+{
+ "moment_id": "506726c1c4bfb4e0d72b5243d4b1861a_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for key factors related to a specific company's business.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for key factors related to a specific company's business.\"}",
+ "usage": {
+  "in": 911,
+  "out": 29
+ }
+}

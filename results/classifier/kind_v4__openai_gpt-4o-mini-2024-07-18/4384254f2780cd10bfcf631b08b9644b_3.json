@@ -1,0 +1,12 @@
+{
+ "moment_id": "4384254f2780cd10bfcf631b08b9644b_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to specify additional features or elements of the game to help identify it.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to specify additional features or elements of the game to help identify it.\"}",
+ "usage": {
+  "in": 655,
+  "out": 29
+ }
+}

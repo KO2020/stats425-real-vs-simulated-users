@@ -1,0 +1,12 @@
+{
+ "moment_id": "7705731b06efff86e07e381345bb7175_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The terms 'oneway' and 'towway' are unclear and possibly misspelled.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The terms 'oneway' and 'towway' are unclear and possibly misspelled.\"}",
+ "usage": {
+  "in": 583,
+  "out": 32
+ }
+}

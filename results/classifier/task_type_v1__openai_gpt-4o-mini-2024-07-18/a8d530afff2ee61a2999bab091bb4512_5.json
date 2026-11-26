@@ -1,0 +1,12 @@
+{
+ "moment_id": "a8d530afff2ee61a2999bab091bb4512_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about the usage of the :deep syntax in Vue 3, which relates to coding.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about the usage of the :deep syntax in Vue 3, which relates to coding.\"}",
+ "usage": {
+  "in": 741,
+  "out": 34
+ }
+}

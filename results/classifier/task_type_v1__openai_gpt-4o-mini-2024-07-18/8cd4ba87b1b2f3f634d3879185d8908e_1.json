@@ -1,0 +1,12 @@
+{
+ "moment_id": "8cd4ba87b1b2f3f634d3879185d8908e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for transcription, which falls under producing or editing prose.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for transcription, which falls under producing or editing prose.\"}",
+ "usage": {
+  "in": 383,
+  "out": 27
+ }
+}

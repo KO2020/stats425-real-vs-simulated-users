@@ -1,0 +1,12 @@
+{
+ "moment_id": "f9642e12c5d8832496c6c6839749cfd9_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for clarification about increasing tokens, which suggests they are seeking information.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for clarification about increasing tokens, which suggests they are seeking information.\"}",
+ "usage": {
+  "in": 724,
+  "out": 32
+ }
+}

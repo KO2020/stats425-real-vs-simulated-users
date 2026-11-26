@@ -1,0 +1,12 @@
+{
+ "moment_id": "72b8afda83580a141449de8fc1abcc87_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is dealing with an error in their code related to a Discord emoji list.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is dealing with an error in their code related to a Discord emoji list.\"}",
+ "usage": {
+  "in": 477,
+  "out": 29
+ }
+}

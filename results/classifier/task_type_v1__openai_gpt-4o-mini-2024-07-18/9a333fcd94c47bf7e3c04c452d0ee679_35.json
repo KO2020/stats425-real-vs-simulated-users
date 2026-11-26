@@ -1,0 +1,12 @@
+{
+ "moment_id": "9a333fcd94c47bf7e3c04c452d0ee679_35",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is seeking assistance with writing about a food company's market entry.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is seeking assistance with writing about a food company's market entry.\"}",
+ "usage": {
+  "in": 667,
+  "out": 26
+ }
+}

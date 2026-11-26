@@ -1,0 +1,12 @@
+{
+ "moment_id": "5c82805ea1fedb9699f0b400c3cdcdc6_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for recommendations and opinions on games.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for recommendations and opinions on games.\"}",
+ "usage": {
+  "in": 608,
+  "out": 23
+ }
+}

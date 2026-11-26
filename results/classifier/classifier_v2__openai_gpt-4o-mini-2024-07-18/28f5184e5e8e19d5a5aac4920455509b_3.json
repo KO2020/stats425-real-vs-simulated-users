@@ -1,0 +1,14 @@
+{
+ "moment_id": "28f5184e5e8e19d5a5aac4920455509b_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'aasi' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'aasi' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 809,
+  "out": 38
+ }
+}

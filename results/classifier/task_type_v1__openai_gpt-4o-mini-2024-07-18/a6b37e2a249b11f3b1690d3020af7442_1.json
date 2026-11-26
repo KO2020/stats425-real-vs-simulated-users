@@ -1,0 +1,12 @@
+{
+ "moment_id": "a6b37e2a249b11f3b1690d3020af7442_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for specific information about a technical aspect of a motherboard.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for specific information about a technical aspect of a motherboard.\"}",
+ "usage": {
+  "in": 395,
+  "out": 30
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "af7d760e156c1a9bc4e4ec3ff3fcc100_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more context about the curriculum or course related to LO2.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant is asking for more context about the curriculum or course related to LO2.\"\n}",
+ "usage": {
+  "in": 1321,
+  "out": 47
+ }
+}

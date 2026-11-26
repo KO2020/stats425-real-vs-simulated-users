@@ -1,0 +1,12 @@
+{
+ "moment_id": "5f21524f99103e017f6f2432ff6fd832_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be asking for clarification on the difference between two concepts.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be asking for clarification on the difference between two concepts.\"}",
+ "usage": {
+  "in": 389,
+  "out": 30
+ }
+}

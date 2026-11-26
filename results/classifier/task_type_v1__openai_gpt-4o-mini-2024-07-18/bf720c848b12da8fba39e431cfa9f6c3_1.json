@@ -1,0 +1,12 @@
+{
+ "moment_id": "bf720c848b12da8fba39e431cfa9f6c3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user wants to improve the clarity of a text without changing its phrases.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user wants to improve the clarity of a text without changing its phrases.\"}",
+ "usage": {
+  "in": 404,
+  "out": 27
+ }
+}

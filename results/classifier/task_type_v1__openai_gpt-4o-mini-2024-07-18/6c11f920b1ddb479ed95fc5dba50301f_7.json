@@ -1,0 +1,12 @@
+{
+ "moment_id": "6c11f920b1ddb479ed95fc5dba50301f_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for synonyms and definitions related to English verbs and nouns.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for synonyms and definitions related to English verbs and nouns.\"}",
+ "usage": {
+  "in": 537,
+  "out": 30
+ }
+}

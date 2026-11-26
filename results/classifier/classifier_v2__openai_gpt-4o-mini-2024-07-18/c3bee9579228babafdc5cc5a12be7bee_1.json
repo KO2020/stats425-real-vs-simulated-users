@@ -1,0 +1,14 @@
+{
+ "moment_id": "c3bee9579228babafdc5cc5a12be7bee_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information about the citation format.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information about the citation format.\"}",
+ "usage": {
+  "in": 839,
+  "out": 35
+ }
+}

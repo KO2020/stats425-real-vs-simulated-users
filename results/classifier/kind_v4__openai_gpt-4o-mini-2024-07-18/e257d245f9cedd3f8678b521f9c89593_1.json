@@ -1,0 +1,12 @@
+{
+ "moment_id": "e257d245f9cedd3f8678b521f9c89593_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "the user did not provide their name for nickname creation",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"the user did not provide their name for nickname creation\"}",
+ "usage": {
+  "in": 540,
+  "out": 22
+ }
+}

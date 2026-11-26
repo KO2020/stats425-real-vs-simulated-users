@@ -1,0 +1,12 @@
+{
+ "moment_id": "414a21a22a3d16cdef0d5a174a84d53d_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for language polishing.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for language polishing.\"}",
+ "usage": {
+  "in": 1089,
+  "out": 20
+ }
+}

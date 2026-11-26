@@ -1,0 +1,14 @@
+{
+ "moment_id": "0b3d83cf4a401ae0b3dd2f972022c8c5_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant could not understand the term 'u bikanira'.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant could not understand the term 'u bikanira'.\"}",
+ "usage": {
+  "in": 800,
+  "out": 40
+ }
+}

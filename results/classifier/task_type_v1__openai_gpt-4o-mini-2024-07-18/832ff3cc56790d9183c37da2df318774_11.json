@@ -1,0 +1,12 @@
+{
+ "moment_id": "832ff3cc56790d9183c37da2df318774_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with C# code and generics.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with C# code and generics.\"}",
+ "usage": {
+  "in": 1240,
+  "out": 26
+ }
+}

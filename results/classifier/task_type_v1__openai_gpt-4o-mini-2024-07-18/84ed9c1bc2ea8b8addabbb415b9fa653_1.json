@@ -1,0 +1,12 @@
+{
+ "moment_id": "84ed9c1bc2ea8b8addabbb415b9fa653_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for a comparison or explanation of two terms.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for a comparison or explanation of two terms.\"}",
+ "usage": {
+  "in": 401,
+  "out": 28
+ }
+}

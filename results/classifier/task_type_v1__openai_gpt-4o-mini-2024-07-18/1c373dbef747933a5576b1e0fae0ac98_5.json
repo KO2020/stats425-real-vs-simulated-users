@@ -1,0 +1,12 @@
+{
+ "moment_id": "1c373dbef747933a5576b1e0fae0ac98_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is discussing a coding issue related to a backward elimination function.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is discussing a coding issue related to a backward elimination function.\"}",
+ "usage": {
+  "in": 581,
+  "out": 26
+ }
+}

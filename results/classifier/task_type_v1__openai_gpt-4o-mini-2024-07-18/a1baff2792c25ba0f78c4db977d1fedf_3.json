@@ -1,0 +1,12 @@
+{
+ "moment_id": "a1baff2792c25ba0f78c4db977d1fedf_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for a paraphrase of a text into point form notes.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for a paraphrase of a text into point form notes.\"}",
+ "usage": {
+  "in": 661,
+  "out": 28
+ }
+}

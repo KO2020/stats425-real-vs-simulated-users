@@ -1,0 +1,12 @@
+{
+ "moment_id": "c3d68a2f91c6a6b9642cc0afededd916_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for specific information about university degrees.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for specific information about university degrees.\"}",
+ "usage": {
+  "in": 408,
+  "out": 26
+ }
+}

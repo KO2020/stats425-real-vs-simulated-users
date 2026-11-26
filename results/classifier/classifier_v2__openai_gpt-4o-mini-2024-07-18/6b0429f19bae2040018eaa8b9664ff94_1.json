@@ -1,0 +1,14 @@
+{
+ "moment_id": "6b0429f19bae2040018eaa8b9664ff94_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for help evaluating a metaphor but hasn't provided the text.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking for help evaluating a metaphor but hasn't provided the text.\"}",
+ "usage": {
+  "in": 817,
+  "out": 40
+ }
+}

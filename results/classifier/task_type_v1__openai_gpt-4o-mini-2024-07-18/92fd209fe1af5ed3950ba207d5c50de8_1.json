@@ -1,0 +1,12 @@
+{
+ "moment_id": "92fd209fe1af5ed3950ba207d5c50de8_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for a summary of a video, which involves looking up and explaining information.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for a summary of a video, which involves looking up and explaining information.\"}",
+ "usage": {
+  "in": 414,
+  "out": 34
+ }
+}

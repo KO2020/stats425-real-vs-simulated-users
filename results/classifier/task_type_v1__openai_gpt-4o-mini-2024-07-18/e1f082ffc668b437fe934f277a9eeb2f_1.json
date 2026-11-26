@@ -1,0 +1,12 @@
+{
+ "moment_id": "e1f082ffc668b437fe934f277a9eeb2f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is encountering an error related to a command in a coding context.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is encountering an error related to a command in a coding context.\"}",
+ "usage": {
+  "in": 390,
+  "out": 27
+ }
+}

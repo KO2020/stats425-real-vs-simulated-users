@@ -1,0 +1,14 @@
+{
+ "moment_id": "5b13fabccf6ba5747980978f1f649b2c_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the user to provide the copywriting example for evaluation.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the user to provide the copywriting example for evaluation.\"}",
+ "usage": {
+  "in": 1316,
+  "out": 39
+ }
+}

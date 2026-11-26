@@ -1,0 +1,12 @@
+{
+ "moment_id": "305b199595bb5e64ddd7c482942455bd_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'River Rock Ampi' is unclear and may be misspelled or not widely recognized.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'River Rock Ampi' is unclear and may be misspelled or not widely recognized.\"}",
+ "usage": {
+  "in": 938,
+  "out": 34
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "82135cacab5986a1926746b885558c57_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user asked for images but did not specify what kind.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user asked for images but did not specify what kind.\"}",
+ "usage": {
+  "in": 939,
+  "out": 37
+ }
+}

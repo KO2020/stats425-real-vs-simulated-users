@@ -1,0 +1,12 @@
+{
+ "moment_id": "964d1f02d9c982a022420df73017a592_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's request contains inappropriate content that is not suitable for a story.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request contains inappropriate content that is not suitable for a story.\"}",
+ "usage": {
+  "in": 610,
+  "out": 27
+ }
+}

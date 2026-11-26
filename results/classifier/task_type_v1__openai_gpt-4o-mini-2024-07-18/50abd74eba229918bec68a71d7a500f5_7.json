@@ -1,0 +1,12 @@
+{
+ "moment_id": "50abd74eba229918bec68a71d7a500f5_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about specific lines of code related to graphics settings in a Roblox script.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about specific lines of code related to graphics settings in a Roblox script.\"}",
+ "usage": {
+  "in": 1044,
+  "out": 30
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "2731cfba25ef8c470a6e574093102c83_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's response 'a' is unclear and lacks context.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's response 'a' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 919,
+  "out": 38
+ }
+}

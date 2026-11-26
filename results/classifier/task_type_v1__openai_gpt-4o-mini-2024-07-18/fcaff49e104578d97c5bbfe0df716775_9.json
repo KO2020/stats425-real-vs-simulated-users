@@ -1,0 +1,12 @@
+{
+ "moment_id": "fcaff49e104578d97c5bbfe0df716775_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking information about hydraulic stamping.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking information about hydraulic stamping.\"}",
+ "usage": {
+  "in": 512,
+  "out": 24
+ }
+}

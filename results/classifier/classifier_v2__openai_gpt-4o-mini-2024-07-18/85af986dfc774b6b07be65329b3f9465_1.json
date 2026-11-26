@@ -1,0 +1,14 @@
+{
+ "moment_id": "85af986dfc774b6b07be65329b3f9465_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the specific model to provide the release date.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the specific model to provide the release date.\"}",
+ "usage": {
+  "in": 789,
+  "out": 37
+ }
+}

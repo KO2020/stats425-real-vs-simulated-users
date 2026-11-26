@@ -1,0 +1,14 @@
+{
+ "moment_id": "c049f2b5563fcdde0f1bf4a40a88c526_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the complete statement or context to provide a proper revision.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant needs the complete statement or context to provide a proper revision.\"\n}",
+ "usage": {
+  "in": 1264,
+  "out": 44
+ }
+}

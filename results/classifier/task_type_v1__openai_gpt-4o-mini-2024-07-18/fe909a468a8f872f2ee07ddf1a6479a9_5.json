@@ -1,0 +1,12 @@
+{
+ "moment_id": "fe909a468a8f872f2ee07ddf1a6479a9_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be asking for information related to 'Tayeb in Harraz', which likely requires clarification or factual details.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be asking for information related to 'Tayeb in Harraz', which likely requires clarification or factual details.\"}",
+ "usage": {
+  "in": 572,
+  "out": 41
+ }
+}

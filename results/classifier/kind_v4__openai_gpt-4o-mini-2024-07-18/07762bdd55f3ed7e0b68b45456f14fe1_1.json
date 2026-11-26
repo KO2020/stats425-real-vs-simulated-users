@@ -1,0 +1,12 @@
+{
+ "moment_id": "07762bdd55f3ed7e0b68b45456f14fe1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the name of the TV series.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the name of the TV series.\"}",
+ "usage": {
+  "in": 671,
+  "out": 24
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "c049f2b5563fcdde0f1bf4a40a88c526_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user provided a partial statement and the assistant needs the complete context to offer a proper revision.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user provided a partial statement and the assistant needs the complete context to offer a proper revision.\"}",
+ "usage": {
+  "in": 1030,
+  "out": 31
+ }
+}

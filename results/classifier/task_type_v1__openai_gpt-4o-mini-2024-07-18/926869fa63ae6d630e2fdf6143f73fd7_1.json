@@ -1,0 +1,12 @@
+{
+ "moment_id": "926869fa63ae6d630e2fdf6143f73fd7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting help to write an Instagram post for a blogger.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting help to write an Instagram post for a blogger.\"}",
+ "usage": {
+  "in": 629,
+  "out": 26
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "c68fd0165086a1fa53de1e8d46f0a0c3_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is brainstorming names for a fashion brand.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is brainstorming names for a fashion brand.\"}",
+ "usage": {
+  "in": 489,
+  "out": 22
+ }
+}

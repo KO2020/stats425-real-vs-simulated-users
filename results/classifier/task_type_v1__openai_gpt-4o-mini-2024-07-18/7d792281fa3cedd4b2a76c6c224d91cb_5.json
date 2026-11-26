@@ -1,0 +1,12 @@
+{
+ "moment_id": "7d792281fa3cedd4b2a76c6c224d91cb_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for the meanings of specific names.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for the meanings of specific names.\"}",
+ "usage": {
+  "in": 1070,
+  "out": 26
+ }
+}

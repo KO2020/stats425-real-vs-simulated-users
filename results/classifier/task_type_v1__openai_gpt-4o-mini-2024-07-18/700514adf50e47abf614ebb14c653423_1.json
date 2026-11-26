@@ -1,0 +1,12 @@
+{
+ "moment_id": "700514adf50e47abf614ebb14c653423_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be asking for information about the relationship between 'Freedom Planet' and 'Naruto'.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be asking for information about the relationship between 'Freedom Planet' and 'Naruto'.\"}",
+ "usage": {
+  "in": 410,
+  "out": 37
+ }
+}

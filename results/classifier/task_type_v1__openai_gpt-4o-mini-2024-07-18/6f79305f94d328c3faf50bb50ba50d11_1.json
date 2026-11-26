@@ -1,0 +1,12 @@
+{
+ "moment_id": "6f79305f94d328c3faf50bb50ba50d11_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for a specific piece of information regarding the word count of an article.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for a specific piece of information regarding the word count of an article.\"}",
+ "usage": {
+  "in": 376,
+  "out": 33
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "b8db6ab33c529adda58dee877011ecb6_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more context about 'Enigma Inkwell' to provide relevant information.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more context about 'Enigma Inkwell' to provide relevant information.\"}",
+ "usage": {
+  "in": 893,
+  "out": 43
+ }
+}

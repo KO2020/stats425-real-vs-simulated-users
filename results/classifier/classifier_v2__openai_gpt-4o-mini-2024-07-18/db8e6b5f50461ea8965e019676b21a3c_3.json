@@ -1,0 +1,14 @@
+{
+ "moment_id": "db8e6b5f50461ea8965e019676b21a3c_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Firstest Language' is unclear and needs clarification.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'Firstest Language' is unclear and needs clarification.\"}",
+ "usage": {
+  "in": 920,
+  "out": 39
+ }
+}

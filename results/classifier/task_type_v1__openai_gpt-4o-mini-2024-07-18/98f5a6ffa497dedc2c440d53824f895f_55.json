@@ -1,0 +1,12 @@
+{
+ "moment_id": "98f5a6ffa497dedc2c440d53824f895f_55",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting rephrasing of sentences.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting rephrasing of sentences.\"}",
+ "usage": {
+  "in": 544,
+  "out": 22
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "c264e6dc40a4310c4682cc0c3258d433_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting the writing of sexual stories based on provided tags and plots.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting the writing of sexual stories based on provided tags and plots.\"}",
+ "usage": {
+  "in": 834,
+  "out": 28
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "bd55c0898d85ad9e486d4e4790a795c0_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'regenerate' lacks clear meaning in this context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'regenerate' lacks clear meaning in this context.\"}",
+ "usage": {
+  "in": 1240,
+  "out": 26
+ }
+}

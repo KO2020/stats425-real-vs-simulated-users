@@ -1,0 +1,12 @@
+{
+ "moment_id": "22c6b237927e422c72245668b3addd33_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide the name of the film or any specific details about the animation.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide the name of the film or any specific details about the animation.\"}",
+ "usage": {
+  "in": 573,
+  "out": 30
+ }
+}

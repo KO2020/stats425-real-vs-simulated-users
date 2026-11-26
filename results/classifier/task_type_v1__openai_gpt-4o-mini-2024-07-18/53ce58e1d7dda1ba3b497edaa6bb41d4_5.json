@@ -1,0 +1,12 @@
+{
+ "moment_id": "53ce58e1d7dda1ba3b497edaa6bb41d4_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking to retype points in a specific checklist format.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking to retype points in a specific checklist format.\"}",
+ "usage": {
+  "in": 735,
+  "out": 26
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "c71d32b7592f8b2ad184f6ab569404a8_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is likely asking for a specific numerical fact related to Mao and Stalin.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is likely asking for a specific numerical fact related to Mao and Stalin.\"}",
+ "usage": {
+  "in": 678,
+  "out": 31
+ }
+}

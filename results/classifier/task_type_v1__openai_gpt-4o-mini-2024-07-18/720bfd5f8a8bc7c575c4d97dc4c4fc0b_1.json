@@ -1,0 +1,12 @@
+{
+ "moment_id": "720bfd5f8a8bc7c575c4d97dc4c4fc0b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for definitions of a specific word.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for definitions of a specific word.\"}",
+ "usage": {
+  "in": 415,
+  "out": 26
+ }
+}

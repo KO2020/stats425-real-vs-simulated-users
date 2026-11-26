@@ -1,0 +1,12 @@
+{
+ "moment_id": "1af0bcf4a8baebf2599352801c361cb4_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting help with creating a fictional story involving characters and a specific scenario.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting help with creating a fictional story involving characters and a specific scenario.\"}",
+ "usage": {
+  "in": 416,
+  "out": 29
+ }
+}

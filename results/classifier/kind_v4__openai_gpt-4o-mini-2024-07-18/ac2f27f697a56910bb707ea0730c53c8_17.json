@@ -1,0 +1,12 @@
+{
+ "moment_id": "ac2f27f697a56910bb707ea0730c53c8_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user referenced a specific question (Q23) from a handout that was not provided.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user referenced a specific question (Q23) from a handout that was not provided.\"}",
+ "usage": {
+  "in": 1078,
+  "out": 31
+ }
+}

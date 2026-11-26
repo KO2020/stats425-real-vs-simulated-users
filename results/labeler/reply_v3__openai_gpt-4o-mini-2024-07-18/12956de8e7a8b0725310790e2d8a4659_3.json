@@ -1,0 +1,10 @@
+{
+ "key": "12956de8e7a8b0725310790e2d8a4659_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "reply": "answered_fully",
+ "reason": "The user provided their current resume as requested by the assistant.",
+ "usage": {
+  "in": 1123,
+  "out": 25
+ }
+}

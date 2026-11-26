@@ -1,0 +1,12 @@
+{
+ "moment_id": "5a347789b2e4c6daf789d182a4e31084_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to provide a different story link for new social media texts.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to provide a different story link for new social media texts.\"}",
+ "usage": {
+  "in": 1079,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "777ac887861c3b1ae7a461b7f3fa3af3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Contompasis score' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Contompasis score' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 577,
+  "out": 27
+ }
+}

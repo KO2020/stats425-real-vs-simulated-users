@@ -1,0 +1,12 @@
+{
+ "moment_id": "f4f5e00cdcc89e6afd6e6230acb016ce_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'shall company' is unclear and may not exist.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'shall company' is unclear and may not exist.\"}",
+ "usage": {
+  "in": 701,
+  "out": 26
+ }
+}

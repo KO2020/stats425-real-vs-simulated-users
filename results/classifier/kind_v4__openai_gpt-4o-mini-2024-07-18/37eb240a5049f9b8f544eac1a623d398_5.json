@@ -1,0 +1,12 @@
+{
+ "moment_id": "37eb240a5049f9b8f544eac1a623d398_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message does not contain a clear question or statement.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message does not contain a clear question or statement.\"}",
+ "usage": {
+  "in": 620,
+  "out": 25
+ }
+}

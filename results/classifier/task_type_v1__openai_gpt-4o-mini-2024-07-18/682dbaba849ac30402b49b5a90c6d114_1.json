@@ -1,0 +1,12 @@
+{
+ "moment_id": "682dbaba849ac30402b49b5a90c6d114_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user seems to be referencing a game but the request is unclear.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user seems to be referencing a game but the request is unclear.\"}",
+ "usage": {
+  "in": 399,
+  "out": 26
+ }
+}

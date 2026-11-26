@@ -1,0 +1,12 @@
+{
+ "moment_id": "5861d0e1de749ac6d239dbe753de897d_21",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting assistance with creating a resume.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting assistance with creating a resume.\"}",
+ "usage": {
+  "in": 1129,
+  "out": 22
+ }
+}

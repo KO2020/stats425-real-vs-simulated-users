@@ -1,0 +1,12 @@
+{
+ "moment_id": "1cca6f822f8791c15339f0612f32f372_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user mentioned 'Anniversary' but did not specify a clear task or question.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user mentioned 'Anniversary' but did not specify a clear task or question.\"}",
+ "usage": {
+  "in": 719,
+  "out": 29
+ }
+}

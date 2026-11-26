@@ -1,0 +1,14 @@
+{
+ "moment_id": "e5571a934b54c6b7e13555b04a613c07_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'automatic1111' is unclear in this context.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The term 'automatic1111' is unclear in this context.\"}",
+ "usage": {
+  "in": 1230,
+  "out": 39
+ }
+}

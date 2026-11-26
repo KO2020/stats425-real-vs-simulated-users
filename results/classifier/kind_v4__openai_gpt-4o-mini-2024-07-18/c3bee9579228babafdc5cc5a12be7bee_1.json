@@ -1,0 +1,12 @@
+{
+ "moment_id": "c3bee9579228babafdc5cc5a12be7bee_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the citation format needed.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the citation format needed.\"}",
+ "usage": {
+  "in": 605,
+  "out": 22
+ }
+}

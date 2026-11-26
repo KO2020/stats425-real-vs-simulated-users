@@ -1,0 +1,12 @@
+{
+ "moment_id": "e22b70926257221e14b9e3e4bc4d9330_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting to create a slide summarizing key elements from a document.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting to create a slide summarizing key elements from a document.\"}",
+ "usage": {
+  "in": 1176,
+  "out": 28
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "61e61fb03ff23d64b42b45c6716034ca_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is modifying a batch script related to code.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is modifying a batch script related to code.\"}",
+ "usage": {
+  "in": 595,
+  "out": 23
+ }
+}

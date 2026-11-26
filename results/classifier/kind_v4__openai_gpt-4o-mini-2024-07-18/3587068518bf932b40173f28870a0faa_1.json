@@ -1,0 +1,12 @@
+{
+ "moment_id": "3587068518bf932b40173f28870a0faa_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "the user did not provide the email text to improve.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"the user did not provide the email text to improve.\"}",
+ "usage": {
+  "in": 546,
+  "out": 23
+ }
+}

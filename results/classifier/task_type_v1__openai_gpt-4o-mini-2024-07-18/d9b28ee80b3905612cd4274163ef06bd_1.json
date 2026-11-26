@@ -1,0 +1,12 @@
+{
+ "moment_id": "d9b28ee80b3905612cd4274163ef06bd_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for help with a PHP program involving database operations.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for help with a PHP program involving database operations.\"}",
+ "usage": {
+  "in": 483,
+  "out": 26
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "e6ce67d4c174213394e3398a50eb5695_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is focused on creating and refining prompts for storytelling and photography.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is focused on creating and refining prompts for storytelling and photography.\"}",
+ "usage": {
+  "in": 1278,
+  "out": 26
+ }
+}

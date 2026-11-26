@@ -1,0 +1,12 @@
+{
+ "moment_id": "b492fac6cd2527944142c0d59f66bb8a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'power struggle' is ambiguous and lacks specific context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'power struggle' is ambiguous and lacks specific context.\"}",
+ "usage": {
+  "in": 550,
+  "out": 26
+ }
+}

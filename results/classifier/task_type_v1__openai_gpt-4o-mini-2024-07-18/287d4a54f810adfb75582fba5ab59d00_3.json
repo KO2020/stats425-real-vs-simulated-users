@@ -1,0 +1,12 @@
+{
+ "moment_id": "287d4a54f810adfb75582fba5ab59d00_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for an analysis of text to identify a specific word.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for an analysis of text to identify a specific word.\"}",
+ "usage": {
+  "in": 411,
+  "out": 30
+ }
+}

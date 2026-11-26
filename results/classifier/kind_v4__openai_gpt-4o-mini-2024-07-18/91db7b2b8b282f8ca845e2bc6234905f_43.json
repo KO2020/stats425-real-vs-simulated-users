@@ -1,0 +1,12 @@
+{
+ "moment_id": "91db7b2b8b282f8ca845e2bc6234905f_43",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's request contains a typo or unclear reference.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's request contains a typo or unclear reference.\"}",
+ "usage": {
+  "in": 796,
+  "out": 23
+ }
+}

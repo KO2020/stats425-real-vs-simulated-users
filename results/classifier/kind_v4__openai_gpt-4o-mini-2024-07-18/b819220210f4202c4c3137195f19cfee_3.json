@@ -1,0 +1,12 @@
+{
+ "moment_id": "b819220210f4202c4c3137195f19cfee_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'rubble duck' is unclear and not recognized.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'rubble duck' is unclear and not recognized.\"}",
+ "usage": {
+  "in": 623,
+  "out": 26
+ }
+}

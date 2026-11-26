@@ -1,0 +1,14 @@
+{
+ "moment_id": "305b199595bb5e64ddd7c482942455bd_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The term 'River Rock Ampi' is unclear and may be a misspelling.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"couldnt_parse\",\n  \"reason\": \"The term 'River Rock Ampi' is unclear and may be a misspelling.\"\n}",
+ "usage": {
+  "in": 1172,
+  "out": 49
+ }
+}

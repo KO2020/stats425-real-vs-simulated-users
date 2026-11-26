@@ -1,0 +1,12 @@
+{
+ "moment_id": "c3bee9579228babafdc5cc5a12be7bee_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help with inserting citations into a text.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help with inserting citations into a text.\"}",
+ "usage": {
+  "in": 429,
+  "out": 25
+ }
+}

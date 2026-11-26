@@ -1,0 +1,14 @@
+{
+ "moment_id": "8fb52fcb10c17b4f9873268754cf7764_21",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The assistant is responding to a request but is unable to fulfill it.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The assistant is responding to a request but is unable to fulfill it.\"}",
+ "usage": {
+  "in": 1008,
+  "out": 37
+ }
+}

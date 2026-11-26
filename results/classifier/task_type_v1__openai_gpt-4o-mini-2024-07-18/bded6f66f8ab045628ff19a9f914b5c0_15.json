@@ -1,0 +1,12 @@
+{
+ "moment_id": "bded6f66f8ab045628ff19a9f914b5c0_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about an ebook related to 'midjourney'.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about an ebook related to 'midjourney'.\"}",
+ "usage": {
+  "in": 812,
+  "out": 32
+ }
+}

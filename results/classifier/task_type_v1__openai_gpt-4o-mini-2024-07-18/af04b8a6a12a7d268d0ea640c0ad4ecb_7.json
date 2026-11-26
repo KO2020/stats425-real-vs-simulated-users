@@ -1,0 +1,12 @@
+{
+ "moment_id": "af04b8a6a12a7d268d0ea640c0ad4ecb_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for questions about a fictional character they created, which involves brainstorming and character development.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for questions about a fictional character they created, which involves brainstorming and character development.\"}",
+ "usage": {
+  "in": 1400,
+  "out": 32
+ }
+}

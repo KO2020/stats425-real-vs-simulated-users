@@ -1,0 +1,14 @@
+{
+ "moment_id": "94f2eba3905bf6a5e3b5082b9df1d33d_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more context to understand what 'IHEMI' refers to.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for more context to understand what 'IHEMI' refers to.\"}",
+ "usage": {
+  "in": 802,
+  "out": 42
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "7a00a974138a08b33e4a0004879a15ae_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user requested a specific type of response that the assistant cannot generate.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user requested a specific type of response that the assistant cannot generate.\"}",
+ "usage": {
+  "in": 940,
+  "out": 39
+ }
+}

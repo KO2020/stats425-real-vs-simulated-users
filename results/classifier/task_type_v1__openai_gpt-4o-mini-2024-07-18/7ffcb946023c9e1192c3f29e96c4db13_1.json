@@ -1,0 +1,12 @@
+{
+ "moment_id": "7ffcb946023c9e1192c3f29e96c4db13_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user seems to be asking about a coding method related to loopback.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user seems to be asking about a coding method related to loopback.\"}",
+ "usage": {
+  "in": 390,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "1d58458140534b1aad33ddc175d30634_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for a creative task related to generating names.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for a creative task related to generating names.\"}",
+ "usage": {
+  "in": 402,
+  "out": 25
+ }
+}

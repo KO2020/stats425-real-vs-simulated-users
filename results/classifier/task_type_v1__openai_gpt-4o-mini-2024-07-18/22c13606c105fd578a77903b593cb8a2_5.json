@@ -1,0 +1,12 @@
+{
+ "moment_id": "22c13606c105fd578a77903b593cb8a2_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be asking for information about the Midas M32 mixer.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be asking for information about the Midas M32 mixer.\"}",
+ "usage": {
+  "in": 456,
+  "out": 31
+ }
+}

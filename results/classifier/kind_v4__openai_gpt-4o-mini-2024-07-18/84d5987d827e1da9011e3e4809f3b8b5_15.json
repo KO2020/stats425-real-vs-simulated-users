@@ -1,0 +1,12 @@
+{
+ "moment_id": "84d5987d827e1da9011e3e4809f3b8b5_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'Arranged Structure Conduit' lacks clear meaning and context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'Arranged Structure Conduit' lacks clear meaning and context.\"}",
+ "usage": {
+  "in": 743,
+  "out": 28
+ }
+}

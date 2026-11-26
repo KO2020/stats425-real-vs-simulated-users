@@ -1,0 +1,12 @@
+{
+ "moment_id": "94bf091bf8625eb03c493a278fc66c15_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about 'midjourney'.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about 'midjourney'.\"}",
+ "usage": {
+  "in": 402,
+  "out": 28
+ }
+}

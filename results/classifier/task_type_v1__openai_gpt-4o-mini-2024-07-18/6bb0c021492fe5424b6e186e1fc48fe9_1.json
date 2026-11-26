@@ -1,0 +1,12 @@
+{
+ "moment_id": "6bb0c021492fe5424b6e186e1fc48fe9_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is likely asking about running a code or software locally.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is likely asking about running a code or software locally.\"}",
+ "usage": {
+  "in": 378,
+  "out": 25
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "7020703f74bbab09226347c8ff25e39e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user seems to be discussing a situation involving money distribution, which is not clearly defined as a specific task.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user seems to be discussing a situation involving money distribution, which is not clearly defined as a specific task.\"}",
+ "usage": {
+  "in": 382,
+  "out": 34
+ }
+}

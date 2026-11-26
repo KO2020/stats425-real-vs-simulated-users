@@ -1,0 +1,12 @@
+{
+ "moment_id": "8a44730f5e7f85cd74e30af4848ac1df_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting assistance in composing text messages.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting assistance in composing text messages.\"}",
+ "usage": {
+  "in": 647,
+  "out": 22
+ }
+}

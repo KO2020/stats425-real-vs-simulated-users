@@ -1,0 +1,12 @@
+{
+ "moment_id": "a43171babd488493532d6a0636f2ba68_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The phrase 'the gut' lacks clarity and context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The phrase 'the gut' lacks clarity and context.\"}",
+ "usage": {
+  "in": 558,
+  "out": 24
+ }
+}

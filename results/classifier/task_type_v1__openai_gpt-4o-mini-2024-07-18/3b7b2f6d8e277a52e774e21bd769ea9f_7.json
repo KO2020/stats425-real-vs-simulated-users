@@ -1,0 +1,12 @@
+{
+ "moment_id": "3b7b2f6d8e277a52e774e21bd769ea9f_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for a template related to a database assignment, which likely involves coding or SQL exercises.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for a template related to a database assignment, which likely involves coding or SQL exercises.\"}",
+ "usage": {
+  "in": 1356,
+  "out": 33
+ }
+}

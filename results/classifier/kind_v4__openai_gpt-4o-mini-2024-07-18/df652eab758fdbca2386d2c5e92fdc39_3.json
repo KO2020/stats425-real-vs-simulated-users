@@ -1,0 +1,12 @@
+{
+ "moment_id": "df652eab758fdbca2386d2c5e92fdc39_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The title of the case study is unclear or possibly incorrect.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The title of the case study is unclear or possibly incorrect.\"}",
+ "usage": {
+  "in": 969,
+  "out": 25
+ }
+}

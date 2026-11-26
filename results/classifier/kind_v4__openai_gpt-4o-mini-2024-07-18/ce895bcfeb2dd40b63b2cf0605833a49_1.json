@@ -1,0 +1,12 @@
+{
+ "moment_id": "ce895bcfeb2dd40b63b2cf0605833a49_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user has a general idea but lacks specific details about the model's requirements and objectives.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user has a general idea but lacks specific details about the model's requirements and objectives.\"}",
+ "usage": {
+  "in": 990,
+  "out": 30
+ }
+}

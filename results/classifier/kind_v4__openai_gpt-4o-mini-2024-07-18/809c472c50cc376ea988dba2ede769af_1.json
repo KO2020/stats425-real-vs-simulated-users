@@ -1,0 +1,12 @@
+{
+ "moment_id": "809c472c50cc376ea988dba2ede769af_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message is unclear and contains grammatical errors.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message is unclear and contains grammatical errors.\"}",
+ "usage": {
+  "in": 589,
+  "out": 23
+ }
+}

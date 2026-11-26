@@ -1,0 +1,12 @@
+{
+ "moment_id": "929bac5f0f2df7c77ced34721cc464f4_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting help with rewriting a passage to avoid plagiarism.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting help with rewriting a passage to avoid plagiarism.\"}",
+ "usage": {
+  "in": 420,
+  "out": 25
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "fb8fb4da47e3792cba994d2b4074efa8_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about disorders and their onset ages.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about disorders and their onset ages.\"}",
+ "usage": {
+  "in": 395,
+  "out": 28
+ }
+}

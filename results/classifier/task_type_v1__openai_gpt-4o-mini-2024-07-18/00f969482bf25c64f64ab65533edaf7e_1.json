@@ -1,0 +1,12 @@
+{
+ "moment_id": "00f969482bf25c64f64ab65533edaf7e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be asking for information about the Mitsubishi MF326.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be asking for information about the Mitsubishi MF326.\"}",
+ "usage": {
+  "in": 386,
+  "out": 29
+ }
+}

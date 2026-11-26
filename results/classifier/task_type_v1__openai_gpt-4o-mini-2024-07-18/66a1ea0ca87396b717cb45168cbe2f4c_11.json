@@ -1,0 +1,12 @@
+{
+ "moment_id": "66a1ea0ca87396b717cb45168cbe2f4c_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for help in identifying a medical term.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for help in identifying a medical term.\"}",
+ "usage": {
+  "in": 679,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "2c9b22aa665e34cebb381fdedddd0da4_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking about the economic effects of tax cuts, which involves looking up or explaining information.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking about the economic effects of tax cuts, which involves looking up or explaining information.\"}",
+ "usage": {
+  "in": 383,
+  "out": 35
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "5b13fabccf6ba5747980978f1f649b2c_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is seeking feedback on copywriting for advertisements.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is seeking feedback on copywriting for advertisements.\"}",
+ "usage": {
+  "in": 906,
+  "out": 23
+ }
+}

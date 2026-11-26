@@ -1,0 +1,14 @@
+{
+ "moment_id": "eac3420268a9caa183dc8d4fb2610925_21",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The conversation is a game of rock-paper-scissors, not a task.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The conversation is a game of rock-paper-scissors, not a task.\"}",
+ "usage": {
+  "in": 894,
+  "out": 39
+ }
+}

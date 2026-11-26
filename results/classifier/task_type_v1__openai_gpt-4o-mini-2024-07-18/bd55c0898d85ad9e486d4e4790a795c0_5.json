@@ -1,0 +1,12 @@
+{
+ "moment_id": "bd55c0898d85ad9e486d4e4790a795c0_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting to create or modify a narrative involving characters from a fanfiction context.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting to create or modify a narrative involving characters from a fanfiction context.\"}",
+ "usage": {
+  "in": 1064,
+  "out": 30
+ }
+}

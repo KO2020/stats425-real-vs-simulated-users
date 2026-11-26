@@ -1,0 +1,12 @@
+{
+ "moment_id": "c28b6fef706b593a0c04313d422ca70e_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking for code related to Bootstrap 5.3.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking for code related to Bootstrap 5.3.\"}",
+ "usage": {
+  "in": 385,
+  "out": 26
+ }
+}

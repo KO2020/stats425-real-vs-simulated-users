@@ -1,0 +1,12 @@
+{
+ "moment_id": "5da8acee778715380612d0b2058247f8_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for information about a transformation involving a police officer and Ashoka.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for information about a transformation involving a police officer and Ashoka.\"}",
+ "usage": {
+  "in": 393,
+  "out": 32
+ }
+}

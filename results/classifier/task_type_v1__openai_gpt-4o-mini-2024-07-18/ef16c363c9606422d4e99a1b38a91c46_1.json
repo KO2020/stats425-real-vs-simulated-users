@@ -1,0 +1,12 @@
+{
+ "moment_id": "ef16c363c9606422d4e99a1b38a91c46_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for a rewrite of a specific episode, which falls under producing or editing prose.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for a rewrite of a specific episode, which falls under producing or editing prose.\"}",
+ "usage": {
+  "in": 417,
+  "out": 32
+ }
+}

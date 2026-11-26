@@ -1,0 +1,12 @@
+{
+ "moment_id": "d57d073dfb3bb49031694d3656324f8a_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking for a calculation related to GPA conversion.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking for a calculation related to GPA conversion.\"}",
+ "usage": {
+  "in": 396,
+  "out": 24
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "92a6148b554b10959d7cc84243a82b81_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking advice on how to communicate effectively with a customer.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking advice on how to communicate effectively with a customer.\"}",
+ "usage": {
+  "in": 551,
+  "out": 26
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "d40edc33de28c58a7e3c4f6a44f2f50c_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's question was cut off and unclear.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's question was cut off and unclear.\"}",
+ "usage": {
+  "in": 1394,
+  "out": 35
+ }
+}

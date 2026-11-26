@@ -1,0 +1,12 @@
+{
+ "moment_id": "c049f2b5563fcdde0f1bf4a40a88c526_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is seeking help with grammar and clarity in a written statement.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is seeking help with grammar and clarity in a written statement.\"}",
+ "usage": {
+  "in": 854,
+  "out": 26
+ }
+}

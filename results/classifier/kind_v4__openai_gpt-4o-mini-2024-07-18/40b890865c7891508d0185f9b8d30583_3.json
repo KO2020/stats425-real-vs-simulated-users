@@ -1,0 +1,12 @@
+{
+ "moment_id": "40b890865c7891508d0185f9b8d30583_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide the specific options or details needed for the assistant to help.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide the specific options or details needed for the assistant to help.\"}",
+ "usage": {
+  "in": 601,
+  "out": 29
+ }
+}

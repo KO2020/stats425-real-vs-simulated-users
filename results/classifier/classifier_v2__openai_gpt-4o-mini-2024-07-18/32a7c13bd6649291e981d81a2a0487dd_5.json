@@ -1,0 +1,14 @@
+{
+ "moment_id": "32a7c13bd6649291e981d81a2a0487dd_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The assistant cannot find a poem by that title from 2012.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The assistant cannot find a poem by that title from 2012.\"}",
+ "usage": {
+  "in": 1610,
+  "out": 40
+ }
+}

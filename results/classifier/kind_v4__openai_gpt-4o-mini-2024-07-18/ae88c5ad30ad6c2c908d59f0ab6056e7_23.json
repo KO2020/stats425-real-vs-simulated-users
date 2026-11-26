@@ -1,0 +1,12 @@
+{
+ "moment_id": "ae88c5ad30ad6c2c908d59f0ab6056e7_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide the options for the ion charge.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide the options for the ion charge.\"}",
+ "usage": {
+  "in": 750,
+  "out": 24
+ }
+}

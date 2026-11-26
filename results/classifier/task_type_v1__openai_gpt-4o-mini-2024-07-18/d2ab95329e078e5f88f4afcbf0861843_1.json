@@ -1,0 +1,12 @@
+{
+ "moment_id": "d2ab95329e078e5f88f4afcbf0861843_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about HTML and CSS, which relates to coding.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about HTML and CSS, which relates to coding.\"}",
+ "usage": {
+  "in": 376,
+  "out": 26
+ }
+}

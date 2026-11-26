@@ -1,0 +1,12 @@
+{
+ "moment_id": "90e346e5ea715e2625c58484d64b5b31_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking about a schema related to a table class, which suggests a coding context.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking about a schema related to a table class, which suggests a coding context.\"}",
+ "usage": {
+  "in": 479,
+  "out": 31
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "d3376720481faa496f707c73357da27d_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more information to assist with creating the scatterplot.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant is asking for more information to assist with creating the scatterplot.\"}",
+ "usage": {
+  "in": 820,
+  "out": 40
+ }
+}

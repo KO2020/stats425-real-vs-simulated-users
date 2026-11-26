@@ -1,0 +1,12 @@
+{
+ "moment_id": "8e99b314de9eaeb8ad330ee9a5e5331c_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for help planning a trip, which involves multiple considerations.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for help planning a trip, which involves multiple considerations.\"}",
+ "usage": {
+  "in": 434,
+  "out": 27
+ }
+}

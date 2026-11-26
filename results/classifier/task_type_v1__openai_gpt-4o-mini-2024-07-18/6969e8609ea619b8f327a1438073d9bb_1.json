@@ -1,0 +1,12 @@
+{
+ "moment_id": "6969e8609ea619b8f327a1438073d9bb_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is asking to check a command code, indicating a coding-related task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is asking to check a command code, indicating a coding-related task.\"}",
+ "usage": {
+  "in": 369,
+  "out": 28
+ }
+}

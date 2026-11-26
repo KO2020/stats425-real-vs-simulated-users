@@ -1,0 +1,12 @@
+{
+ "moment_id": "634ce4bbf85d923e5114721b137bf6a1_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is engaging in a mathematical operation involving multiplication and divisibility.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is engaging in a mathematical operation involving multiplication and divisibility.\"}",
+ "usage": {
+  "in": 437,
+  "out": 26
+ }
+}

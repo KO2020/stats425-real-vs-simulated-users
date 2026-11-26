@@ -1,0 +1,12 @@
+{
+ "moment_id": "7e5430a3c700685709df232d90e888f0_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for specific healing per second values for a particular encounter in a game.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for specific healing per second values for a particular encounter in a game.\"}",
+ "usage": {
+  "in": 1024,
+  "out": 33
+ }
+}

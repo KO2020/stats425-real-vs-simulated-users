@@ -1,0 +1,12 @@
+{
+ "moment_id": "b285f37c77d3079899ba96146777b808_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not provide the CircleCI orb or specify the GitLab project for migration.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not provide the CircleCI orb or specify the GitLab project for migration.\"}",
+ "usage": {
+  "in": 904,
+  "out": 30
+ }
+}

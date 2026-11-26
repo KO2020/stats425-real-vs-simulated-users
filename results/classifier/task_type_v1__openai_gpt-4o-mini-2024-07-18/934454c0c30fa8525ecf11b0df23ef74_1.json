@@ -1,0 +1,12 @@
+{
+ "moment_id": "934454c0c30fa8525ecf11b0df23ef74_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking for a reaction or interpretation of a specific story link, which doesn't fit into the other categories.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking for a reaction or interpretation of a specific story link, which doesn't fit into the other categories.\"}",
+ "usage": {
+  "in": 413,
+  "out": 35
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "a8b8c5a6af7b7957b54a97f3a4d7d236_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs clarification on what 'Ulink Shanghai' refers to.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs clarification on what 'Ulink Shanghai' refers to.\"}",
+ "usage": {
+  "in": 888,
+  "out": 26
+ }
+}

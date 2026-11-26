@@ -1,0 +1,12 @@
+{
+ "moment_id": "8e13be016573ea208793c2dd60307e55_9",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking information about a specific individual.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking information about a specific individual.\"}",
+ "usage": {
+  "in": 704,
+  "out": 25
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "c2453a314135ee924677e4f60b67d2a1_31",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking about legal rights and responsibilities regarding image consent and usage.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking about legal rights and responsibilities regarding image consent and usage.\"}",
+ "usage": {
+  "in": 936,
+  "out": 30
+ }
+}

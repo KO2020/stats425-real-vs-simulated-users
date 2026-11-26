@@ -1,0 +1,14 @@
+{
+ "moment_id": "f3b35e1cf704e983f8c8f2e4ca7d7595_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The user is asking for information about a specific season of a show, but the assistant needs more details.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The user is asking for information about a specific season of a show, but the assistant needs more details.\"}",
+ "usage": {
+  "in": 805,
+  "out": 46
+ }
+}

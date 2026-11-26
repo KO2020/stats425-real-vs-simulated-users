@@ -1,0 +1,12 @@
+{
+ "moment_id": "285073cc6f9681664d5a41329e6172c1_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is requesting a Scala file, which indicates a coding task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is requesting a Scala file, which indicates a coding task.\"}",
+ "usage": {
+  "in": 390,
+  "out": 26
+ }
+}

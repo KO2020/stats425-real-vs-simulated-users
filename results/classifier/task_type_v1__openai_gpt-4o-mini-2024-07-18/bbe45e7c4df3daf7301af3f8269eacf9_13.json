@@ -1,0 +1,12 @@
+{
+ "moment_id": "bbe45e7c4df3daf7301af3f8269eacf9_13",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help in creating a cold calling script.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help in creating a cold calling script.\"}",
+ "usage": {
+  "in": 1963,
+  "out": 25
+ }
+}

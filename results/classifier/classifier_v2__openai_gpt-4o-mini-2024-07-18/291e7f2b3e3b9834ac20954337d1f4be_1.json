@@ -1,0 +1,14 @@
+{
+ "moment_id": "291e7f2b3e3b9834ac20954337d1f4be_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is sharing an accomplishment rather than asking for help.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is sharing an accomplishment rather than asking for help.\"}",
+ "usage": {
+  "in": 831,
+  "out": 36
+ }
+}

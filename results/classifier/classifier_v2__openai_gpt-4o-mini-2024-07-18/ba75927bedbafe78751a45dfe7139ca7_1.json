@@ -1,0 +1,14 @@
+{
+ "moment_id": "ba75927bedbafe78751a45dfe7139ca7_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs the key points from the document to help create slides.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs the key points from the document to help create slides.\"}",
+ "usage": {
+  "in": 879,
+  "out": 39
+ }
+}

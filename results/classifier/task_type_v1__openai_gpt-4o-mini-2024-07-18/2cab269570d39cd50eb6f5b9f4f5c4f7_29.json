@@ -1,0 +1,12 @@
+{
+ "moment_id": "2cab269570d39cd50eb6f5b9f4f5c4f7_29",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is seeking clarification about a conversation with Cleverbot.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is seeking clarification about a conversation with Cleverbot.\"}",
+ "usage": {
+  "in": 520,
+  "out": 27
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "e1f082ffc668b437fe934f277a9eeb2f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The user's message does not specify what they want to achieve with the command.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The user's message does not specify what they want to achieve with the command.\"}",
+ "usage": {
+  "in": 566,
+  "out": 28
+ }
+}

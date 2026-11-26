@@ -1,0 +1,12 @@
+{
+ "moment_id": "231df657730aea50d6998c0da16347fd_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for help in rearranging sentences.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for help in rearranging sentences.\"}",
+ "usage": {
+  "in": 489,
+  "out": 23
+ }
+}

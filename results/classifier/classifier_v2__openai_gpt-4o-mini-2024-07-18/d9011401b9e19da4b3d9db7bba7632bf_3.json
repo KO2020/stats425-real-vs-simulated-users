@@ -1,0 +1,14 @@
+{
+ "moment_id": "d9011401b9e19da4b3d9db7bba7632bf_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is not making a coherent request.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is not making a coherent request.\"}",
+ "usage": {
+  "in": 837,
+  "out": 33
+ }
+}

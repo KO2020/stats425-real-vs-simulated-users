@@ -1,0 +1,14 @@
+{
+ "moment_id": "b9c2d96928c12cfc589f7f7da469ce35_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is asking for collaboration on defining a concept.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The user is asking for collaboration on defining a concept.\"\n}",
+ "usage": {
+  "in": 1645,
+  "out": 39
+ }
+}

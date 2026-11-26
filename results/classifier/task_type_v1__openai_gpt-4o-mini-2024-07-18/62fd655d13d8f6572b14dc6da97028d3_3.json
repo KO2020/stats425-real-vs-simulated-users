@@ -1,0 +1,12 @@
+{
+ "moment_id": "62fd655d13d8f6572b14dc6da97028d3_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting help to write an appreciation letter.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting help to write an appreciation letter.\"}",
+ "usage": {
+  "in": 407,
+  "out": 23
+ }
+}

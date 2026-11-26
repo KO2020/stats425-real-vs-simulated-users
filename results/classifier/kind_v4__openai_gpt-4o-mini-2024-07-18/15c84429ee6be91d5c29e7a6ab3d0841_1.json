@@ -1,0 +1,12 @@
+{
+ "moment_id": "15c84429ee6be91d5c29e7a6ab3d0841_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "the user did not provide the list to extend.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"the user did not provide the list to extend.\"}",
+ "usage": {
+  "in": 556,
+  "out": 22
+ }
+}

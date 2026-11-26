@@ -1,0 +1,12 @@
+{
+ "moment_id": "001f1fd2dff14b217f15edc7427acbde_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user needs to specify their preferences for movie recommendations.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user needs to specify their preferences for movie recommendations.\"}",
+ "usage": {
+  "in": 732,
+  "out": 23
+ }
+}

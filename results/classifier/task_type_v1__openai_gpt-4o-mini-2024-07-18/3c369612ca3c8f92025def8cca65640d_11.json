@@ -1,0 +1,12 @@
+{
+ "moment_id": "3c369612ca3c8f92025def8cca65640d_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for suggestions for a first message to send on Tinder.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for suggestions for a first message to send on Tinder.\"}",
+ "usage": {
+  "in": 595,
+  "out": 27
+ }
+}

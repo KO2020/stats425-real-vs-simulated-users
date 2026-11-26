@@ -1,0 +1,14 @@
+{
+ "moment_id": "777ac887861c3b1ae7a461b7f3fa3af3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant needs more information to understand what the user means by 'Contompasis score'.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"needs_details\", \"reason\": \"The assistant needs more information to understand what the user means by 'Contompasis score'.\"}",
+ "usage": {
+  "in": 811,
+  "out": 44
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "a0f2ce237714ac5f7c001dd75838255c_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is drafting a response to a reviewer's questions.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is drafting a response to a reviewer's questions.\"}",
+ "usage": {
+  "in": 403,
+  "out": 24
+ }
+}

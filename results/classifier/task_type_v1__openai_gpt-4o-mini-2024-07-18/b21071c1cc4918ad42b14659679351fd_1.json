@@ -1,0 +1,12 @@
+{
+ "moment_id": "b21071c1cc4918ad42b14659679351fd_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is working with MATLAB code and seems to be seeking assistance with running or debugging it.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is working with MATLAB code and seems to be seeking assistance with running or debugging it.\"}",
+ "usage": {
+  "in": 748,
+  "out": 31
+ }
+}

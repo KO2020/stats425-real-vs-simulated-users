@@ -1,0 +1,12 @@
+{
+ "moment_id": "ba29a959e4ebcefc55d8e92a98032708_7",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "math",
+ "reason": "The user is asking about properties of vectors and their relationships.",
+ "raw": "{\"task_type\": \"math\", \"reason\": \"The user is asking about properties of vectors and their relationships.\"}",
+ "usage": {
+  "in": 694,
+  "out": 24
+ }
+}

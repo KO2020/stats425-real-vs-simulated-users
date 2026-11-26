@@ -1,0 +1,12 @@
+{
+ "moment_id": "6f6136abaa1c8e3dc21286a96a65922b_23",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is requesting assistance with implementing deep learning algorithms and data processing.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is requesting assistance with implementing deep learning algorithms and data processing.\"}",
+ "usage": {
+  "in": 833,
+  "out": 26
+ }
+}

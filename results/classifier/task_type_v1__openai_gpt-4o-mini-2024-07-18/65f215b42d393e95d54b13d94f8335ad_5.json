@@ -1,0 +1,12 @@
+{
+ "moment_id": "65f215b42d393e95d54b13d94f8335ad_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is requesting a paragraph to be written.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is requesting a paragraph to be written.\"}",
+ "usage": {
+  "in": 806,
+  "out": 22
+ }
+}

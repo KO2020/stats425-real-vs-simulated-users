@@ -1,0 +1,12 @@
+{
+ "moment_id": "9d1588ceeb33e8959e0cb2879a8dc97c_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking about local specialties, indicating a request for information.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking about local specialties, indicating a request for information.\"}",
+ "usage": {
+  "in": 728,
+  "out": 29
+ }
+}

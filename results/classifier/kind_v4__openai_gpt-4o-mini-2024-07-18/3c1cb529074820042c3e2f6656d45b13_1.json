@@ -1,0 +1,12 @@
+{
+ "moment_id": "3c1cb529074820042c3e2f6656d45b13_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The assistant needs to know what materials or tools the user has for the repair.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The assistant needs to know what materials or tools the user has for the repair.\"}",
+ "usage": {
+  "in": 839,
+  "out": 28
+ }
+}

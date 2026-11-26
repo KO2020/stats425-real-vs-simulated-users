@@ -1,0 +1,14 @@
+{
+ "moment_id": "a776e87c2821d50cfef8cb1d1b1ae652_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "couldnt_parse",
+ "reason": "The user's request is unclear and contains ambiguous phrasing.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"yes\", \"kind\": \"couldnt_parse\", \"reason\": \"The user's request is unclear and contains ambiguous phrasing.\"}",
+ "usage": {
+  "in": 796,
+  "out": 37
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "9fdf937f7348a1d21c89947d9b0ebbe0_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is discussing Django views and HTML forms, indicating a coding-related task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is discussing Django views and HTML forms, indicating a coding-related task.\"}",
+ "usage": {
+  "in": 1874,
+  "out": 28
+ }
+}

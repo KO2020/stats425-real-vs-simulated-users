@@ -1,0 +1,14 @@
+{
+ "moment_id": "83b65db501d2aa54a510b69862d4b0e3_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user requested help with a task involving test scores and a frequency distribution table.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The user requested help with a task involving test scores and a frequency distribution table.\"\n}",
+ "usage": {
+  "in": 1142,
+  "out": 44
+ }
+}

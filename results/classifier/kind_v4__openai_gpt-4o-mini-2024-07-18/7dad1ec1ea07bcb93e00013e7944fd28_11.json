@@ -1,0 +1,12 @@
+{
+ "moment_id": "7dad1ec1ea07bcb93e00013e7944fd28_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user mentioned a job description but did not provide it.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user mentioned a job description but did not provide it.\"}",
+ "usage": {
+  "in": 1323,
+  "out": 24
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "6e2431841cdd94bead729a311f3cebde_11",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for specific information regarding Harman's one-factor test.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for specific information regarding Harman's one-factor test.\"}",
+ "usage": {
+  "in": 665,
+  "out": 30
+ }
+}

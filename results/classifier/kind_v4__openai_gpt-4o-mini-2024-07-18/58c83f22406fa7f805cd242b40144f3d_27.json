@@ -1,0 +1,12 @@
+{
+ "moment_id": "58c83f22406fa7f805cd242b40144f3d_27",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user is asking about extending LPCI but does not specify what LPCI refers to.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user is asking about extending LPCI but does not specify what LPCI refers to.\"}",
+ "usage": {
+  "in": 1271,
+  "out": 30
+ }
+}

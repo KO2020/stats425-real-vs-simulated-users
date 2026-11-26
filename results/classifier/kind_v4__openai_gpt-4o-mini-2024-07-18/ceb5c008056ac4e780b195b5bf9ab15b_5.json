@@ -1,0 +1,12 @@
+{
+ "moment_id": "ceb5c008056ac4e780b195b5bf9ab15b_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'raicepi' is unclear and does not convey a recognizable meaning.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'raicepi' is unclear and does not convey a recognizable meaning.\"}",
+ "usage": {
+  "in": 916,
+  "out": 30
+ }
+}

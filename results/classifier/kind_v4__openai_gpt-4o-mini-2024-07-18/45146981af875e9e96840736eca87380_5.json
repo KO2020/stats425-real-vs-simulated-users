@@ -1,0 +1,12 @@
+{
+ "moment_id": "45146981af875e9e96840736eca87380_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The time frame provided is illogical and cannot be understood.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The time frame provided is illogical and cannot be understood.\"}",
+ "usage": {
+  "in": 761,
+  "out": 25
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "766ee9fefe6a4ec9782247a229be1ed2_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "yes",
+ "kind": "needs_details",
+ "reason": "The assistant is asking for more specific information to better understand the user's fictional comedian's humor.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"yes\",\n  \"kind\": \"needs_details\",\n  \"reason\": \"The assistant is asking for more specific information to better understand the user's fictional comedian's humor.\"\n}",
+ "usage": {
+  "in": 1336,
+  "out": 48
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "moment_id": "9ad63085504a1ee322aa901ec4e774e2_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The assistant provided a list of questions to help the user find a city to live in.",
+ "raw": "{\n  \"context\": \"task\",\n  \"clarifying\": \"no\",\n  \"kind\": null,\n  \"reason\": \"The assistant provided a list of questions to help the user find a city to live in.\"\n}",
+ "usage": {
+  "in": 1163,
+  "out": 46
+ }
+}

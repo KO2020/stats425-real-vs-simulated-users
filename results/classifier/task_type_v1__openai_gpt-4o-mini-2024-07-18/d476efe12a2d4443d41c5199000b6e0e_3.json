@@ -1,0 +1,12 @@
+{
+ "moment_id": "d476efe12a2d4443d41c5199000b6e0e_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is working with C++ code and seems to be interacting with a program related to arrays and sums.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is working with C++ code and seems to be interacting with a program related to arrays and sums.\"}",
+ "usage": {
+  "in": 856,
+  "out": 34
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "moment_id": "fb003ea935db096423f2a8033f3c1d72_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "writing",
+ "reason": "The user is asking for a review of a sentence for clarity and grammar.",
+ "raw": "{\"task_type\": \"writing\", \"reason\": \"The user is asking for a review of a sentence for clarity and grammar.\"}",
+ "usage": {
+  "in": 367,
+  "out": 27
+ }
+}

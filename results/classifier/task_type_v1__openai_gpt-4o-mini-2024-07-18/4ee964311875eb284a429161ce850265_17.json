@@ -1,0 +1,12 @@
+{
+ "moment_id": "4ee964311875eb284a429161ce850265_17",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is seeking psychological questions for self-reflection rather than a specific task.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is seeking psychological questions for self-reflection rather than a specific task.\"}",
+ "usage": {
+  "in": 545,
+  "out": 28
+ }
+}

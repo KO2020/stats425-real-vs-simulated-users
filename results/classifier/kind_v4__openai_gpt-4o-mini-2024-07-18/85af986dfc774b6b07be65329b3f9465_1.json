@@ -1,0 +1,12 @@
+{
+ "moment_id": "85af986dfc774b6b07be65329b3f9465_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify the laptop model.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify the laptop model.\"}",
+ "usage": {
+  "in": 555,
+  "out": 21
+ }
+}

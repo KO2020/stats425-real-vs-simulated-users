@@ -1,0 +1,14 @@
+{
+ "moment_id": "e72aba07382aae34f9be7e40223a3cb2_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user requested help generating thumbnail texts.",
+ "raw": "{\"context\": \"task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user requested help generating thumbnail texts.\"}",
+ "usage": {
+  "in": 853,
+  "out": 31
+ }
+}

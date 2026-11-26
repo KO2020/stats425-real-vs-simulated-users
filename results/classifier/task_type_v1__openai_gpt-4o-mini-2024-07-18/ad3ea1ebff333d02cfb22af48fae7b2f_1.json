@@ -1,0 +1,12 @@
+{
+ "moment_id": "ad3ea1ebff333d02cfb22af48fae7b2f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is likely encountering a permission issue related to a coding or technical task.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is likely encountering a permission issue related to a coding or technical task.\"}",
+ "usage": {
+  "in": 393,
+  "out": 28
+ }
+}

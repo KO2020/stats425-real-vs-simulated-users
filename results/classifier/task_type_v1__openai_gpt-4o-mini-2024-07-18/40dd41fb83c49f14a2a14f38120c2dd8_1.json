@@ -1,0 +1,12 @@
+{
+ "moment_id": "40dd41fb83c49f14a2a14f38120c2dd8_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user is asking for the scientific name of a specific plant.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user is asking for the scientific name of a specific plant.\"}",
+ "usage": {
+  "in": 385,
+  "out": 28
+ }
+}

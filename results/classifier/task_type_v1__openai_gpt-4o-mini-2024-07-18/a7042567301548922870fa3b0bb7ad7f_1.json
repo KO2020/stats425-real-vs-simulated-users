@@ -1,0 +1,12 @@
+{
+ "moment_id": "a7042567301548922870fa3b0bb7ad7f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "coding",
+ "reason": "The user is seeking guidance on designing functions for a game, which involves coding and programming concepts.",
+ "raw": "{\"task_type\": \"coding\", \"reason\": \"The user is seeking guidance on designing functions for a game, which involves coding and programming concepts.\"}",
+ "usage": {
+  "in": 483,
+  "out": 31
+ }
+}

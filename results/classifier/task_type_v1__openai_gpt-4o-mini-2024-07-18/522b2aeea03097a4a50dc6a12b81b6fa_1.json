@@ -1,0 +1,12 @@
+{
+ "moment_id": "522b2aeea03097a4a50dc6a12b81b6fa_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user is asking to regenerate a previous response without specifying the content.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user is asking to regenerate a previous response without specifying the content.\"}",
+ "usage": {
+  "in": 392,
+  "out": 26
+ }
+}

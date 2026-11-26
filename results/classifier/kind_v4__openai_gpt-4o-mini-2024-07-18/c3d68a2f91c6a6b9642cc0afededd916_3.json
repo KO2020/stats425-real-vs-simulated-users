@@ -1,0 +1,12 @@
+{
+ "moment_id": "c3d68a2f91c6a6b9642cc0afededd916_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user did not specify which university degrees they want information about.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user did not specify which university degrees they want information about.\"}",
+ "usage": {
+  "in": 584,
+  "out": 25
+ }
+}

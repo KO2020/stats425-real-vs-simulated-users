@@ -1,0 +1,12 @@
+{
+ "moment_id": "414a21a22a3d16cdef0d5a174a84d53d_15",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "needs_details",
+ "reason": "The user asks about the presence of specific N-heterocycles in certain drugs but does not specify which N-heterocycles they are referring to.",
+ "raw": "{\"kind\": \"needs_details\", \"reason\": \"The user asks about the presence of specific N-heterocycles in certain drugs but does not specify which N-heterocycles they are referring to.\"}",
+ "usage": {
+  "in": 1265,
+  "out": 43
+ }
+}

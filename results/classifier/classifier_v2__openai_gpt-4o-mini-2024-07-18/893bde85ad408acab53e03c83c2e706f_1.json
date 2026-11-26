@@ -1,0 +1,14 @@
+{
+ "moment_id": "893bde85ad408acab53e03c83c2e706f_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "no_request",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user input is too vague to indicate a task.",
+ "raw": "{\"context\": \"no_request\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user input is too vague to indicate a task.\"}",
+ "usage": {
+  "in": 781,
+  "out": 35
+ }
+}

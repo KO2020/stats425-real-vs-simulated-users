@@ -1,0 +1,14 @@
+{
+ "moment_id": "a6659b323a51b791ebf88e9150133a32_5",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "classifier_v2",
+ "context": "not_task",
+ "clarifying": "no",
+ "kind": null,
+ "reason": "The user is discussing a topic but not making a specific request.",
+ "raw": "{\"context\": \"not_task\", \"clarifying\": \"no\", \"kind\": null, \"reason\": \"The user is discussing a topic but not making a specific request.\"}",
+ "usage": {
+  "in": 1130,
+  "out": 37
+ }
+}

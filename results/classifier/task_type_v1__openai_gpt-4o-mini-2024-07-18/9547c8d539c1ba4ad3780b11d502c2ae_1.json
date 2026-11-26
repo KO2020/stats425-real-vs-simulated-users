@@ -1,0 +1,12 @@
+{
+ "moment_id": "9547c8d539c1ba4ad3780b11d502c2ae_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "factual_qa",
+ "reason": "The user seems to be asking for information about Cistercian numerals.",
+ "raw": "{\"task_type\": \"factual_qa\", \"reason\": \"The user seems to be asking for information about Cistercian numerals.\"}",
+ "usage": {
+  "in": 407,
+  "out": 31
+ }
+}

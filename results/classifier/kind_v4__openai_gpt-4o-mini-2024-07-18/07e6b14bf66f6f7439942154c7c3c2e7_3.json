@@ -1,0 +1,12 @@
+{
+ "moment_id": "07e6b14bf66f6f7439942154c7c3c2e7_3",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "kind_v4",
+ "kind": "couldnt_parse",
+ "reason": "The term 'sillytvern' is unclear and lacks context.",
+ "raw": "{\"kind\": \"couldnt_parse\", \"reason\": \"The term 'sillytvern' is unclear and lacks context.\"}",
+ "usage": {
+  "in": 583,
+  "out": 27
+ }
+}

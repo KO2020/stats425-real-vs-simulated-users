@@ -1,0 +1,12 @@
+{
+ "moment_id": "02018a784766172fb8aa8a11f5dcca7b_1",
+ "model": "openai/gpt-4o-mini-2024-07-18",
+ "prompt": "task_type_v1",
+ "task_type": "other",
+ "reason": "The user's request is unclear and lacks context.",
+ "raw": "{\"task_type\": \"other\", \"reason\": \"The user's request is unclear and lacks context.\"}",
+ "usage": {
+  "in": 390,
+  "out": 21
+ }
+}
