@@ -187,10 +187,14 @@ def main() -> None:
 
     goals = {}
     if "full_goal" in args.conditions:
-        convs = full_conversations(moments)
+        missing = [m for m in moments if not (goal_cache /
+    f"{m['moment_id']}.json").exists()]
+        convs = full_conversations(missing) if missing else {}
         tmpl = GOAL_PROMPT.read_text()
         with ThreadPoolExecutor(max_workers=args.workers) as ex:
-            futs = {ex.submit(goal_for, m, convs[m["conversation_hash"]], tmpl, goal_cache): m for m in moments}
+            futs = {ex.submit(goal_for, m,
+    convs.get(m["conversation_hash"]), tmpl, goal_cache): m for m in
+    moments}
             for f in as_completed(futs):
                 g = f.result()
                 goals[g["moment_id"]] = g["goal"]
