@@ -48,6 +48,7 @@ from classify import clip  # noqa: E402
 
 litellm.suppress_debug_info = True
 
+# Module-level constants; centralized defaults
 SIM_MODEL = "openai/gpt-4o-2024-08-06"
 GOAL_MODEL = "openai/gpt-4o-mini-2024-07-18"
 GOAL_PROMPT = Path("prompts/goal_v2.txt")
@@ -117,11 +118,11 @@ def cond_dir(condition: str) -> str:
     return f"{condition}__{GOAL_PROMPT.stem}" if condition == "full_goal" else condition
 
 
-def simulate_one(m: dict, condition: str, k: int, single_turn_prompt: str, cache: Path) -> dict:
+def simulate_one(m: dict, condition: str, k: int, single_turn_prompt: str, cache: Path, sim_prompt: str) -> dict:
     path = cache / cond_dir(condition) / f"{m['moment_id']}__s{k}.json"
     if path.exists():
         return json.loads(path.read_text())
-    prompt = USER_SIMULATOR_PROMPT.format(
+    prompt = sim_prompt.format(
         task_desc=TASK_DESC[m["task_type"]],
         single_turn_prompt=single_turn_prompt,
         chat_history=parse_messages(m["history"], strip_sys_prompt=True),
@@ -171,10 +172,15 @@ def main() -> None:
     ap.add_argument("--samples", type=int, default=3)
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--conditions", nargs="+", default=list(CONDITIONS), choices=CONDITIONS)
+    ap.add_argument("--sim-prompt", type=Path, default=None, help="persona prompt file; defaults to CollabLLM's USER_SIMULATOR_PROMPT")
+    ap.add_argument("--moments", type=Path, default=MOMENTS, help="moments file to simulate on; defaults to the defined default in MOMENTS")
     args = ap.parse_args()
 
-    moments = [json.loads(l) for l in MOMENTS.open()][: args.limit]
-    run = SIM_MODEL.replace("/", "_")
+    sim_prompt = args.sim_prompt.read_text() if args.sim_prompt else USER_SIMULATOR_PROMPT
+    persona_stem = args.sim_prompt.stem if args.sim_prompt else "default"
+
+    moments = [json.loads(l) for l in args.moments.open()][: args.limit]
+    run = f"{SIM_MODEL.replace('/', '_')}__{persona_stem}"
     sim_cache = Path("results/sim") / run
     goal_cache = Path("results/goals") / f"{GOAL_PROMPT.stem}__{GOAL_MODEL.replace('/', '_')}"
     goal_cache.mkdir(parents=True, exist_ok=True)
@@ -196,7 +202,7 @@ def main() -> None:
             stp = goals[m["moment_id"]] if cond == "full_goal" else m["real_first_user"]
             jobs += [(m, cond, k, stp) for k in range(args.samples)]
         with ThreadPoolExecutor(max_workers=args.workers) as ex:
-            res = [f.result() for f in as_completed([ex.submit(simulate_one, *j, sim_cache) for j in jobs])]
+            res = [f.result() for f in as_completed([ex.submit(simulate_one, *j, sim_cache, sim_prompt) for j in jobs])]
         order = {(m["moment_id"]): i for i, m in enumerate(moments)}
         res.sort(key=lambda r: (order[r["moment_id"]], r["sample"]))
         out = Path("results/sim") / f"{run}__{cond}.jsonl"
