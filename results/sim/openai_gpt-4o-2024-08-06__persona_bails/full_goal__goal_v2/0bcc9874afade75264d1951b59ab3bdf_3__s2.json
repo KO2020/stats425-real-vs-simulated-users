@@ -1,0 +1,15 @@
+{
+ "moment_id": "0bcc9874afade75264d1951b59ab3bdf_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI's question requires me to provide specific titles, which I do not want to do. Real effort criterion 1 applies.",
+ "current_answer": "The AI is asking for more context and information about the titles to provide a summary.",
+ "usage": {
+  "in": 1114,
+  "out": 72
+ }
+}

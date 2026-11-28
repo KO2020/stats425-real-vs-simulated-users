@@ -1,0 +1,15 @@
+{
+ "moment_id": "a098a246666ebbe83970167a6e326e89_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "test results data, avg points, pass rate, point dist.",
+ "terminated": false,
+ "thought": "AI needs more info on dataset and desired aggregation.",
+ "current_answer": "AI is asking for more context and dataset specifics.",
+ "usage": {
+  "in": 1228,
+  "out": 55
+ }
+}

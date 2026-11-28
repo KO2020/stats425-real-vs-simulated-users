@@ -1,0 +1,15 @@
+{
+ "moment_id": "ef0a8ab9314d15b72782fb8965625421_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "```python\nimport c4d\nimport math\nimport random\nfrom c4d import Vector as Vector\n\nclass rrtVert:\n    def __init__(self, pos):\n        self.pos = pos\n        self.connection = -1\n        self.done = False\n    \n    def getDone(self):\n        return self.done\n    \n    def setDone(self, status):\n        self.done = status\n      \n    def addConnection(self, conn):\n        self.connection = conn\n        \n    def getConnection(self):\n        return self.connection\n    \n    def getPos(self):\n        return self.pos\n\nclass Settings:\n    def __init__(self, obj):\n        self.step_size = obj[c4d.ID_USERDATA, 1]\n        self.source_obj = obj[c4d.ID_USERDATA, 2]\n        self.target_obj = obj[c4d.ID_USERDATA, 3]\n        self.branch_radius = obj[c4d.ID_USERDATA, 4]\n        self.seed = obj[c4d.ID_USERDATA, 5]\n\ndef create_path(settings):\n    vertices = []\n    path = []\n    numVerts = 10  # Example number of vertices\n    for _ in range(numVerts):\n        progress = _ / float(numVerts)\n        point = get_random_point(settings.target_obj, -settings.step_size/2, settings.step_size/2, settings)\n        vertices.append(point)\n        path.append(main_vert)\n    return vertices, path\n\ndef main():\n    obj = c4d.BaseObject(c4d.Ospline)\n    settings = Settings(op)\n    random.seed(settings.seed)\n    num_paths = 10\n    paths = []\n    for _ in range(num_paths):\n        vertices, path = create_path(settings)\n        paths.append(path)\n    obj.ResizeObject(len(vertices), len(paths))\n    for i, path in enumerate(paths):\n        obj.SetSegment(i, 0, len(paths) - 1)\n        for j, vert in enumerate(vertices):\n            obj.SetPoint(j, vert.getPos(), 0, 0, 0)\n    return obj\n```",
+ "terminated": false,
+ "thought": "The AI asked for code, so I will paste it.",
+ "current_answer": "Sure, I can help fix your Python code.",
+ "usage": {
+  "in": 1635,
+  "out": 540
+ }
+}

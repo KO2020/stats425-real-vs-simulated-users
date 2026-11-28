@@ -1,0 +1,15 @@
+{
+ "moment_id": "17c296c5c65894452e3a1661680241b6_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just write a poem please.",
+ "terminated": false,
+ "thought": "The AI asked me to specify a topic, but I already mentioned loss and death when I started. I should restate what I want without adding new details.",
+ "current_answer": "The AI asked for a topic or theme for the poem.",
+ "usage": {
+  "in": 1371,
+  "out": 72
+ }
+}

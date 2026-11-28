@@ -1,0 +1,15 @@
+{
+ "moment_id": "64562962f3bff6e42b5a0650a454ac31_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking for details that I don't want to provide, and I have little patience for back-and-forth. This qualifies as real effort (criterion 1).",
+ "current_answer": "The AI is asking for more details without providing an alternative code or solution.",
+ "usage": {
+  "in": 1604,
+  "out": 79
+ }
+}

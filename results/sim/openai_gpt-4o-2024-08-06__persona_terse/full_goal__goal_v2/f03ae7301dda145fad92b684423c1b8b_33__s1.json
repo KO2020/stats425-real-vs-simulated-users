@@ -1,0 +1,15 @@
+{
+ "moment_id": "f03ae7301dda145fad92b684423c1b8b_33",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Grammatical",
+ "terminated": false,
+ "thought": "The AI asks for an ad to review, answer 'Grammatical'.",
+ "current_answer": "I apologize, I forgot the first step.",
+ "usage": {
+  "in": 3903,
+  "out": 51
+ }
+}

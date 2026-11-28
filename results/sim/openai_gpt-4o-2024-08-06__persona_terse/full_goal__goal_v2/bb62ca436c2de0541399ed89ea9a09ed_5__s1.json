@@ -1,0 +1,15 @@
+{
+ "moment_id": "bb62ca436c2de0541399ed89ea9a09ed_5",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "customer satisfaction follow-up",
+ "terminated": false,
+ "thought": "Provide minimal details as requested. Plan to say 'customer follow-up'.",
+ "current_answer": "AI asks for details to craft another email.",
+ "usage": {
+  "in": 1374,
+  "out": 51
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "f4a02967c0044689096a992137aec872_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Draft email: Dear Ben, Hello. I attended the info day ...",
+ "terminated": false,
+ "thought": "The AI needs the provided email details. I'll give them.",
+ "current_answer": "AI points out lack of email procedure details.",
+ "usage": {
+  "in": 1200,
+  "out": 57
+ }
+}

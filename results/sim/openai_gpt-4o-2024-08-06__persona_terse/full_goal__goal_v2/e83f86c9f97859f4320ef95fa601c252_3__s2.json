@@ -1,0 +1,15 @@
+{
+ "moment_id": "e83f86c9f97859f4320ef95fa601c252_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "KOW4YOU, client ordered Buggybeds.",
+ "terminated": false,
+ "thought": "I should provide the information in a few words.",
+ "current_answer": "AI is asking for more information about company and client.",
+ "usage": {
+  "in": 1123,
+  "out": 54
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "f5e29a61c351f1e97cb78aa0976c5fbb_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just review my script, please.",
+ "terminated": false,
+ "thought": "The AI wants more details about the script, but I just need it to check what I have already asked about. I need to restate my request without giving more detail.",
+ "current_answer": "The AI is asking for more context or clarification about the script that needs checking.",
+ "usage": {
+  "in": 1087,
+  "out": 80
+ }
+}

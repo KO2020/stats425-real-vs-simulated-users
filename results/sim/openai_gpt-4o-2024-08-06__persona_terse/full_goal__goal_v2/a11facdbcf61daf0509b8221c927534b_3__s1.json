@@ -1,0 +1,15 @@
+{
+ "moment_id": "a11facdbcf61daf0509b8221c927534b_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Up to you, ritualistic, separate, idk.",
+ "terminated": false,
+ "thought": "The AI asked for specific world details. I'll answer briefly.",
+ "current_answer": "Suggests various world details and asks specific questions.",
+ "usage": {
+  "in": 1694,
+  "out": 56
+ }
+}

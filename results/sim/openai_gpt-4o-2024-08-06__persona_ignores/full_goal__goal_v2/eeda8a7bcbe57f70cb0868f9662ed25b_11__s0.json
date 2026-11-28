@@ -1,0 +1,15 @@
+{
+ "moment_id": "eeda8a7bcbe57f70cb0868f9662ed25b_11",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just fill out my lesson plan based on the format I gave you.",
+ "terminated": false,
+ "thought": "I need the AI to fill in the lesson plan without asking for more information. I already shared the format I want to use, and I want the AI to just complete it.",
+ "current_answer": "The AI asked for specific details to fill in the user's lesson plan.",
+ "usage": {
+  "in": 2597,
+  "out": 86
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "a6dab345eae0a958283b4fa9fc139110_11",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Title: The Inner World\n\nVerse:\nI think I'm breaking  \nold habits  \nI think I'm leaving  \nthis town  \nI think I'm changing  \nall the rules  \nI think I'm ready,  \nto face the truth  \n\nChorus:\nI'm going to pick up the broken pieces  \nI'm going straight to your arms  \nI'm rising above all the hateness  \nIn my inner world  \n\nVerse:\nI think I'm falling  \napart  \nI think I'm may be losing  \nmy mind  \nI think I'm cleaning  \nmy life  \n\nChorus:\nI'm going to pick up the broken pieces  \nI'm going straight to your arms  \nI'm rising above all the hateness  \nIn my inner world  \n\nOutro:\n??  \nthere's a method to my madness",
+ "terminated": false,
+ "thought": "The AI wants the existing lyrics to help improve them.",
+ "current_answer": "AI asks for provided lyrics to improve them.",
+ "usage": {
+  "in": 1608,
+  "out": 245
+ }
+}

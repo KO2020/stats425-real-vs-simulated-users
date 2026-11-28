@@ -1,0 +1,15 @@
+{
+ "moment_id": "e39cda53c4637fc8d8f5aaf42ca495cc_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "char, change to varchar as listed in prompt.",
+ "terminated": false,
+ "thought": "AI asks for current data types and modification requirements.",
+ "current_answer": "AI does not understand 'chat type' context.",
+ "usage": {
+  "in": 2424,
+  "out": 52
+ }
+}

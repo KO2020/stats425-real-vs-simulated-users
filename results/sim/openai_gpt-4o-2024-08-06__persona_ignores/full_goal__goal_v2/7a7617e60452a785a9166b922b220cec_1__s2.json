@@ -1,0 +1,15 @@
+{
+ "moment_id": "7a7617e60452a785a9166b922b220cec_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Just give me the code for a simple web system, please.",
+ "terminated": false,
+ "thought": "The AI is asking for more information, but I've already asked for a simple web system code. I need to stick to that request without answering its questions.",
+ "current_answer": "The AI mentioned that it cannot provide complete code but can help design and develop the system, asking for more details on what I want.",
+ "usage": {
+  "in": 1125,
+  "out": 93
+ }
+}

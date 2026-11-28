@@ -1,0 +1,15 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I just need help refining my resume for an operations role in e-commerce, focusing on operations strategy, process optimization, and customer experiences.",
+ "terminated": false,
+ "thought": "The AI is asking for more details which I won't provide, as per the guidelines. I need to restate my request for resume refinement and emphasize what I want included in a condensed form.",
+ "current_answer": "The AI has asked what specific areas of the resume need improvement and requested more details.",
+ "usage": {
+  "in": 1324,
+  "out": 104
+ }
+}

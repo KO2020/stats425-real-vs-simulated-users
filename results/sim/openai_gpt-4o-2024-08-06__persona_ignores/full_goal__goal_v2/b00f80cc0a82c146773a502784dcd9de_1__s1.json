@@ -1,0 +1,15 @@
+{
+ "moment_id": "b00f80cc0a82c146773a502784dcd9de_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I need conditional formatting based on values in another column. Please give the steps.",
+ "terminated": false,
+ "thought": "The AI is asking a clarification question, but according to my guidelines, I should restate my original request instead. I asked for help with conditional formatting in Excel based on values in another column.",
+ "current_answer": "The AI asked for clarification on what needs to be done with conditional formatting based on another column's values.",
+ "usage": {
+  "in": 1106,
+  "out": 98
+ }
+}

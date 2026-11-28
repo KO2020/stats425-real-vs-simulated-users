@@ -1,0 +1,15 @@
+{
+ "moment_id": "d9683166ebbd03e6eb47682be6641b81_9",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "The unforgettable night, the text provided earlier.",
+ "terminated": false,
+ "thought": "The AI needs the provided text to analyze it.",
+ "current_answer": "AI requests text for analysis.",
+ "usage": {
+  "in": 2016,
+  "out": 43
+ }
+}

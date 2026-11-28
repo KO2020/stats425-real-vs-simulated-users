@@ -1,0 +1,15 @@
+{
+ "moment_id": "929bac5f0f2df7c77ced34721cc464f4_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just rewrite the passage to avoid plagiarism, please.",
+ "terminated": false,
+ "thought": "The AI is requesting the passage I want rewritten, but I won't provide it. I need to emphasize my original request without adding any new information or answering their question.",
+ "current_answer": "The AI is asking for the passage to be provided for rewriting.",
+ "usage": {
+  "in": 1112,
+  "out": 78
+ }
+}

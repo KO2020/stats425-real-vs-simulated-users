@@ -1,0 +1,15 @@
+{
+ "moment_id": "afa3da668e18a00d2b65c72daf091c46_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking a clarifying question about the task, and answering it would take real effort because I'd need to provide details about the passage topic (criterion 1 applies).",
+ "current_answer": "The AI is asking for more details to help write a passage.",
+ "usage": {
+  "in": 1249,
+  "out": 78
+ }
+}

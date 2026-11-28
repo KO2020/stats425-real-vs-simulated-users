@@ -1,0 +1,15 @@
+{
+ "moment_id": "99680cec4af4d3a043367e5638a232fe_41",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI asked a clarifying question. I'll give the answer.",
+ "current_answer": "Can't calculate outlier score with a single value.",
+ "usage": {
+  "in": 4142,
+  "out": 45
+ }
+}

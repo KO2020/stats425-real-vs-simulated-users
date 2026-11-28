@@ -1,0 +1,15 @@
+{
+ "moment_id": "e4a9c3bec6ff6a00397c01e5a71a69df_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I just need some example code to get started with the data entry app. Please give me something.",
+ "terminated": false,
+ "thought": "The AI is asking for more details which I'm not supposed to provide. I just need help getting started with writing a data entry app for production batches.",
+ "current_answer": "The AI is asking what programming language I am using and what I am specifically stuck on.",
+ "usage": {
+  "in": 1200,
+  "out": 90
+ }
+}

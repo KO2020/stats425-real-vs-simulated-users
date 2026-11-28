@@ -1,0 +1,15 @@
+{
+ "moment_id": "68eb1db9f1ffd15950e89a0b6505a0fe_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Just make a small, simple game in JavaScript, please.",
+ "terminated": false,
+ "thought": "The AI is seeking details, but I need to restate my request without giving those details. I originally asked for a small, simple game in JavaScript.",
+ "current_answer": "The AI is asking what kind of game and its mechanics I want in JavaScript.",
+ "usage": {
+  "in": 1119,
+  "out": 84
+ }
+}

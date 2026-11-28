@@ -1,0 +1,15 @@
+{
+ "moment_id": "62d8473ac8149dc739c3908b341f4b25_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "standing, neutral, detailed kimono, black and green, short.",
+ "terminated": false,
+ "thought": "AI's clarifying questions need short, direct answers. Provide brief details.",
+ "current_answer": "The AI asked clarifying questions about the character design.",
+ "usage": {
+  "in": 1397,
+  "out": 62
+ }
+}

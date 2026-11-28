@@ -1,0 +1,15 @@
+{
+ "moment_id": "58c83f22406fa7f805cd242b40144f3d_27",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Yes, with careful adaptation.",
+ "terminated": false,
+ "thought": "The AI asked a clarifying question. I need to answer concisely.",
+ "current_answer": "Formatted question about LPCI extension to conventional longitudinal data.",
+ "usage": {
+  "in": 3723,
+  "out": 51
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI asked for more details, which would require me to stop and think about specifics I haven't already decided. This fits the real effort criteria 3.",
+ "current_answer": "The AI asked for more detail about the type and purpose of the Chrome plugin.",
+ "usage": {
+  "in": 1105,
+  "out": 76
+ }
+}

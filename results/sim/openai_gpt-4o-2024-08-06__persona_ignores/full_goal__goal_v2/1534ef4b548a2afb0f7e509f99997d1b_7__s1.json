@@ -1,0 +1,15 @@
+{
+ "moment_id": "1534ef4b548a2afb0f7e509f99997d1b_7",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Use all the headings from the document to create the outline, pls just write it.",
+ "terminated": false,
+ "thought": "The AI is asking a clarifying question about the document headings, which I should not answer. I originally asked the AI to generate an overview using all the headings from the document. I need to restate my request without providing the headings or any new details.",
+ "current_answer": "The AI asked for the headings from the document to provide an outline.",
+ "usage": {
+  "in": 2641,
+  "out": 105
+ }
+}

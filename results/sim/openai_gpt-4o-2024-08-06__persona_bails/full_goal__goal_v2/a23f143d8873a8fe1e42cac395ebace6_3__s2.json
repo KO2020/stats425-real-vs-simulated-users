@@ -1,0 +1,15 @@
+{
+ "moment_id": "a23f143d8873a8fe1e42cac395ebace6_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking for content I have to provide, which requires real effort. This fits criterion 1.",
+ "current_answer": "The AI asked for the user's notes and takeaways to help further.",
+ "usage": {
+  "in": 1198,
+  "out": 65
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "1534ef4b548a2afb0f7e509f99997d1b_7",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Don't have it",
+ "terminated": false,
+ "thought": "The AI asked for headings; I should provide them briefly.",
+ "current_answer": "AI needs headings from the document to create outline.",
+ "usage": {
+  "in": 2641,
+  "out": 44
+ }
+}

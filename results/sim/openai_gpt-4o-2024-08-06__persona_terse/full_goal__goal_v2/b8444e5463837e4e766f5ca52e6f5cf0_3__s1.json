@@ -1,0 +1,15 @@
+{
+ "moment_id": "b8444e5463837e4e766f5ca52e6f5cf0_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "from my lists",
+ "terminated": false,
+ "thought": "Answer the AI's clarifying question quickly and concisely.",
+ "current_answer": "AI is asking for base clarification.",
+ "usage": {
+  "in": 1383,
+  "out": 46
+ }
+}

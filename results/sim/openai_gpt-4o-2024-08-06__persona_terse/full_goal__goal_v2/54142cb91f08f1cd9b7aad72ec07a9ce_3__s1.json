@@ -1,0 +1,15 @@
+{
+ "moment_id": "54142cb91f08f1cd9b7aad72ec07a9ce_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "client, info on submitted form",
+ "terminated": false,
+ "thought": "The AI asked about the recipient and email content details.",
+ "current_answer": "Asks for details about the email recipient and content.",
+ "usage": {
+  "in": 1117,
+  "out": 51
+ }
+}

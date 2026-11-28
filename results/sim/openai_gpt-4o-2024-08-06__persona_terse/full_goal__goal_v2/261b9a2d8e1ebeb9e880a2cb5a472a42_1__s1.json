@@ -1,0 +1,15 @@
+{
+ "moment_id": "261b9a2d8e1ebeb9e880a2cb5a472a42_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Drake's music, involvement, 2023 March Madness highlights.",
+ "terminated": false,
+ "thought": "AI's asking for more details. Briefly confirm request specifics.",
+ "current_answer": "AI asked for details or specific instructions.",
+ "usage": {
+  "in": 1113,
+  "out": 57
+ }
+}

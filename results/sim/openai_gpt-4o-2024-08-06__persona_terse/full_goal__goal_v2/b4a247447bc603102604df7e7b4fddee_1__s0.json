@@ -1,0 +1,15 @@
+{
+ "moment_id": "b4a247447bc603102604df7e7b4fddee_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI requested the text to be summarized. Provide it concisely.",
+ "current_answer": "AI asks for the text to summarize.",
+ "usage": {
+  "in": 1069,
+  "out": 45
+ }
+}

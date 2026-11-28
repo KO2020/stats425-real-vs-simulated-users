@@ -1,0 +1,15 @@
+{
+ "moment_id": "63a6aefb3cd6674e7311c1e57baf2e03_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Complete React component with styled-components, mobile responsive style.",
+ "terminated": false,
+ "thought": "The AI asked for more context. I can clarify or repeat.",
+ "current_answer": "Can you provide more context?",
+ "usage": {
+  "in": 1402,
+  "out": 52
+ }
+}

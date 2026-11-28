@@ -1,0 +1,15 @@
+{
+ "moment_id": "48da4a8d69fa57067fc8dc195083f02e_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Political song.",
+ "terminated": false,
+ "thought": "The AI is asking for the type of song. My prompt specifies a political song, so I'll mention that.",
+ "current_answer": "What kind of song would you like?",
+ "usage": {
+  "in": 1067,
+  "out": 55
+ }
+}

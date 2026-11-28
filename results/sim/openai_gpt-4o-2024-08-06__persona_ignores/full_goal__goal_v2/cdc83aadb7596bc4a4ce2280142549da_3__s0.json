@@ -1,0 +1,15 @@
+{
+ "moment_id": "cdc83aadb7596bc4a4ce2280142549da_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just help me write the backstory for my D&D character Reinhart von MordenHeim. Please just do it.",
+ "terminated": false,
+ "thought": "The AI is asking for more details about the character backstory. I need to restate my request without adding any new details or answering its question. I'll remind it of what I want, asking it to just write it.",
+ "current_answer": "The AI is asking for specific guidelines or ideas for the backstory of a D&D character.",
+ "usage": {
+  "in": 1214,
+  "out": 111
+ }
+}

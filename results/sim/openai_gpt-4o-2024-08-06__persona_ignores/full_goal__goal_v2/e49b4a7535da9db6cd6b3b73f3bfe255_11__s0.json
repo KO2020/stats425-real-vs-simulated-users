@@ -1,0 +1,15 @@
+{
+ "moment_id": "e49b4a7535da9db6cd6b3b73f3bfe255_11",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just translate 'It is boring', please.",
+ "terminated": false,
+ "thought": "The AI is trying to clarify which language I need 'It is boring' translated into, but I already asked it to translate the phrase. I'll just push for the translation without answering its question.",
+ "current_answer": "The AI is asking which language I want 'It is boring' translated into.",
+ "usage": {
+  "in": 1510,
+  "out": 86
+ }
+}

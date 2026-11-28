@@ -1,0 +1,15 @@
+{
+ "moment_id": "0f69c7f5c213edbcd0af76f340b05262_13",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Crime rates among the youth are on the dramatic rise.",
+ "terminated": false,
+ "thought": "I'll share a part of my essay again to assist.",
+ "current_answer": "AI asks for the essay again to provide feedback.",
+ "usage": {
+  "in": 3447,
+  "out": 50
+ }
+}

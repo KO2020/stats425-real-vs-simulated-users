@@ -1,0 +1,15 @@
+{
+ "moment_id": "cea09952cb442a6fe30a179735acfcf7_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "AI gave two examples, which are sufficient for the task.",
+ "current_answer": "AI provided two SaaS landing page examples.",
+ "usage": {
+  "in": 3124,
+  "out": 46
+ }
+}

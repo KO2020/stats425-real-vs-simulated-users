@@ -1,0 +1,15 @@
+{
+ "moment_id": "08f190b4a57ce345ba90518348910cc3_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Text starts: In recent years, advancements...",
+ "terminated": false,
+ "thought": "The AI needs the text to summarize. I'll paste it.",
+ "current_answer": "AI asks for text to summarize.",
+ "usage": {
+  "in": 1074,
+  "out": 50
+ }
+}

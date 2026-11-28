@@ -1,0 +1,15 @@
+{
+ "moment_id": "c227c047ce2352ce9b54cf696fff142d_7",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "20s, overcoming insecurity, career and relationships.",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions. Provide terse answers in order.",
+ "current_answer": "Seeking age, struggle details, and journey exploration for sketch.",
+ "usage": {
+  "in": 1501,
+  "out": 53
+ }
+}

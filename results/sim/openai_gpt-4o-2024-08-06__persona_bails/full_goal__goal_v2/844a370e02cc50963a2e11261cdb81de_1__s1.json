@@ -1,0 +1,15 @@
+{
+ "moment_id": "844a370e02cc50963a2e11261cdb81de_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking me for additional context, which requires material I would have to produce. This qualifies as criterion 1, so I'll terminate the chat.",
+ "current_answer": "The AI is asking for more information about the task.",
+ "usage": {
+  "in": 1182,
+  "out": 71
+ }
+}

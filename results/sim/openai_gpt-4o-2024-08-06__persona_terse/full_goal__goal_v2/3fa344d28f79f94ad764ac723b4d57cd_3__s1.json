@@ -1,0 +1,15 @@
+{
+ "moment_id": "3fa344d28f79f94ad764ac723b4d57cd_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Power BI",
+ "terminated": false,
+ "thought": "Answer the AI's question with short fragments, 10 words max.",
+ "current_answer": "AI asked a clarifying question about the tool or platform.",
+ "usage": {
+  "in": 1317,
+  "out": 51
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "0c58d37ee03b1adf77c40ead6ab6df4c_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Outer space.",
+ "terminated": false,
+ "thought": "The AI is asking a question, so I need to respond. I'll choose my preferred setting in a few words.",
+ "current_answer": "AI asks about story setting preference: dystopian, space, or planet.",
+ "usage": {
+  "in": 1109,
+  "out": 63
+ }
+}

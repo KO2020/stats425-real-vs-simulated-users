@@ -1,0 +1,15 @@
+{
+ "moment_id": "f4a02967c0044689096a992137aec872_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just help me with drafting the email and suggest a suitable title.",
+ "terminated": false,
+ "thought": "The AI is asking for more details, but I've already provided what I need help with. I want the AI to review and suggest improvements for my email draft without needing any more information.",
+ "current_answer": "The AI is asking for more information about the email or procedure, as it has none attached.",
+ "usage": {
+  "in": 1200,
+  "out": 91
+ }
+}

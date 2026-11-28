@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I want a Chrome plugin that adds a prompt to my queries. Just start with that.",
+ "terminated": false,
+ "thought": "The assistant is asking for more details, but I've already stated that I need a Chrome plugin to add a prompt to my queries. I should just restate that to prompt further assistance.",
+ "current_answer": "The assistant is asking for details about what type of Chrome plugin you want to create and what purpose it will serve.",
+ "usage": {
+  "in": 1149,
+  "out": 100
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "47ead95ff9051e8ad096c0842c188021_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "code execution results, 'XXX图', 'XXX程序'.",
+ "terminated": false,
+ "thought": "AI asked questions. Respond with necessary info in few words.",
+ "current_answer": "The AI has not provided a complete solution yet.",
+ "usage": {
+  "in": 2597,
+  "out": 53
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "f015085e74f0ce1e6e7e77637629bda6_5",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please rewrite my work experience from above, just give me something more polished.",
+ "terminated": false,
+ "thought": "The AI is asking questions instead of providing the rewritten text I requested. I need to prompt it again to rewrite my work experience.",
+ "current_answer": "The AI asked for the work experience details to rewrite.",
+ "usage": {
+  "in": 1403,
+  "out": 68
+ }
+}

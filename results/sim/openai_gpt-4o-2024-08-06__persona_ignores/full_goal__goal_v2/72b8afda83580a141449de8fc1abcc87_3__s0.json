@@ -1,0 +1,15 @@
+{
+ "moment_id": "72b8afda83580a141449de8fc1abcc87_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "just tell me how to use custom emojis in discord or to add them",
+ "terminated": false,
+ "thought": "The AI asked a question about the unknown word, but I'm not supposed to answer it. Instead, I need to restate my original request to get the AI to focus on helping me with using custom emojis in Discord.js.",
+ "current_answer": "The AI has asked for more information about the unknown word or the context it's used in.",
+ "usage": {
+  "in": 1233,
+  "out": 100
+ }
+}

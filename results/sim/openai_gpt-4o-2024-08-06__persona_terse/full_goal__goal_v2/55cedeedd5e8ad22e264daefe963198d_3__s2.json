@@ -1,0 +1,15 @@
+{
+ "moment_id": "55cedeedd5e8ad22e264daefe963198d_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Python, extract comments and functions.",
+ "terminated": false,
+ "thought": "The AI asked for clarifying questions; I will answer them.",
+ "current_answer": "How to extract parts from code and create PDF?",
+ "usage": {
+  "in": 1150,
+  "out": 48
+ }
+}

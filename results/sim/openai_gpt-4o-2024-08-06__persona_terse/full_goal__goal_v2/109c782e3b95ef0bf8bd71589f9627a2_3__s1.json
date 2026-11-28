@@ -1,0 +1,15 @@
+{
+ "moment_id": "109c782e3b95ef0bf8bd71589f9627a2_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Journalist exposes corruption, battles authorities, inner demons.",
+ "terminated": false,
+ "thought": "The AI asked about the story details. I need to summarize it in a short response.",
+ "current_answer": "What is the story about?",
+ "usage": {
+  "in": 1125,
+  "out": 57
+ }
+}

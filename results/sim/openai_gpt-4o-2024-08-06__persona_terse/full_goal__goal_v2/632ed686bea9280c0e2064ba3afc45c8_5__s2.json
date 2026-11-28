@@ -1,0 +1,15 @@
+{
+ "moment_id": "632ed686bea9280c0e2064ba3afc45c8_5",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Emphasize storytelling, perception, audience experience.",
+ "terminated": false,
+ "thought": "The AI's last message asks a clarifying question. I need to answer it simply and directly with fewer than 10 words.",
+ "current_answer": "AI asked for more specifics on the Facebook post.",
+ "usage": {
+  "in": 1317,
+  "out": 64
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just make the resume align with the job posting using the LinkedIn profile provided.",
+ "terminated": false,
+ "thought": "The AI is asking questions which contradicts my role. I need to restate my request without providing additional details as the AI hasn't provided a satisfactory solution yet.",
+ "current_answer": "The AI is asking for more details regarding the LinkedIn profile to create an accurate resume.",
+ "usage": {
+  "in": 3012,
+  "out": 84
+ }
+}

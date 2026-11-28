@@ -1,0 +1,15 @@
+{
+ "moment_id": "fb003ea935db096423f2a8033f3c1d72_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI needs the sentence which counts as material that needs to be provided. This meets criterion 1 for real effort.",
+ "current_answer": "The AI is asking me to provide the sentence for review.",
+ "usage": {
+  "in": 1077,
+  "out": 65
+ }
+}

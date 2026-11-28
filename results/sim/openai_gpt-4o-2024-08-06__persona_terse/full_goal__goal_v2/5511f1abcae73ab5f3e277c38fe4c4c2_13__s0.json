@@ -1,0 +1,15 @@
+{
+ "moment_id": "5511f1abcae73ab5f3e277c38fe4c4c2_13",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "SMA indicators, volume, cumulative delta, bid-ask spread.",
+ "terminated": false,
+ "thought": "The AI asked for criteria of a 'buy' signal. My answer was included in the prompt as SMA indicators, volume analysis, cumulative delta, and bid-ask spread. I will answer briefly.",
+ "current_answer": "Choose criteria for a 'buy' signal.",
+ "usage": {
+  "in": 2017,
+  "out": 85
+ }
+}

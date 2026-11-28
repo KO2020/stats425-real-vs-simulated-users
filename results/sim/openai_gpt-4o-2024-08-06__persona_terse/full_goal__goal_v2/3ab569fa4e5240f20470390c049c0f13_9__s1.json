@@ -1,0 +1,15 @@
+{
+ "moment_id": "3ab569fa4e5240f20470390c049c0f13_9",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "The story is set in an Arabic Islamic world.",
+ "terminated": false,
+ "thought": "The AI asked for manga plot details. Provide requested details.",
+ "current_answer": "Sorry, I am only able to provide summaries[...]",
+ "usage": {
+  "in": 3644,
+  "out": 55
+ }
+}

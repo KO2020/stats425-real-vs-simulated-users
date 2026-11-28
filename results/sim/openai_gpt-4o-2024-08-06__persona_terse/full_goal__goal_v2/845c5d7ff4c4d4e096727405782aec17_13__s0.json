@@ -1,0 +1,15 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "experience section",
+ "terminated": false,
+ "thought": "Must answer AI's question. Provide specific LinkedIn profile focus.",
+ "current_answer": "AI asked which LinkedIn profile details to focus on.",
+ "usage": {
+  "in": 3012,
+  "out": 49
+ }
+}

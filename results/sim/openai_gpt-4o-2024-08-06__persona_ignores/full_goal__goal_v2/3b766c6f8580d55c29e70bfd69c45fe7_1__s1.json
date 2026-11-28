@@ -1,0 +1,15 @@
+{
+ "moment_id": "3b766c6f8580d55c29e70bfd69c45fe7_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just rephrase the text I mentioned earlier, please.",
+ "terminated": false,
+ "thought": "The AI asked for the text to rephrase, but I shouldn't provide it. Instead, I should reiterate my request and push for a rephrased version without adding new details.",
+ "current_answer": "The AI is asking for the original text to rephrase.",
+ "usage": {
+  "in": 1123,
+  "out": 82
+ }
+}

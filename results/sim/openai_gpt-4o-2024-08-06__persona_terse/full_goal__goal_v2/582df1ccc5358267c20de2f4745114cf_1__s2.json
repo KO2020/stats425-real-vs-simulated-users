@@ -1,0 +1,15 @@
+{
+ "moment_id": "582df1ccc5358267c20de2f4745114cf_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "To whom it may concern, regarding my immunization form...",
+ "terminated": false,
+ "thought": "The AI asked for the text to edit. Provide it.",
+ "current_answer": "AI is asking for the original text to edit.",
+ "usage": {
+  "in": 1126,
+  "out": 56
+ }
+}

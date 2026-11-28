@@ -1,0 +1,15 @@
+{
+ "moment_id": "3fcdc958172af275e5d2ec0a1cd2706a_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI asked for the Chinese text. Provide it briefly.",
+ "current_answer": "Asks for the Chinese text to translate.",
+ "usage": {
+  "in": 1072,
+  "out": 47
+ }
+}

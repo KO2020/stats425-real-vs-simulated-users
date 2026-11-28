@@ -1,0 +1,15 @@
+{
+ "moment_id": "54142cb91f08f1cd9b7aad72ec07a9ce_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just rephrase the sentence for the email, please.",
+ "terminated": false,
+ "thought": "The AI is asking for more information which I'm not supposed to provide. I need to restate my original request to have the sentence rephrased for a professional email without adding new details.",
+ "current_answer": "The AI asked for more details about the email, including the recipient and content.",
+ "usage": {
+  "in": 1117,
+  "out": 87
+ }
+}

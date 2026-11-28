@@ -1,0 +1,15 @@
+{
+ "moment_id": "285073cc6f9681664d5a41329e6172c1_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "14 tones, just intervals, base frequency, cents tuning.",
+ "terminated": false,
+ "thought": "The AI asked for more specifications on the temperament. I should provide the missing details in as few words as possible to guide it further.",
+ "current_answer": "AI asked for more details about musical temperament.",
+ "usage": {
+  "in": 1115,
+  "out": 70
+ }
+}

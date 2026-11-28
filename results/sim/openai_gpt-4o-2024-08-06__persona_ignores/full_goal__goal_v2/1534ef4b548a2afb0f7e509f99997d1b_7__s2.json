@@ -1,0 +1,15 @@
+{
+ "moment_id": "1534ef4b548a2afb0f7e509f99997d1b_7",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please generate the overview using all the headings from the document. Just do it with the information available in the chat history.",
+ "terminated": false,
+ "thought": "The AI is asking for information that I should not provide. I need to remind the AI to generate an overview using all existing document headings and content.",
+ "current_answer": "The AI cannot access the document and has asked the user to provide headings from the document.",
+ "usage": {
+  "in": 2641,
+  "out": 90
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "13a5c546633302e8ae2b40ba8de1c6d9_17",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just proceed with asking me the next question, then give ratings and examples.",
+ "terminated": false,
+ "thought": "The AI is seeking more specifics about my past experiences, but I'm not supposed to provide that. I requested to be asked questions one by one and receive ratings and ideal answers afterward. I'll remind the AI of my request.",
+ "current_answer": "The AI is asking for more details about a specific instance where I worked with a commercial team to ensure on-time delivery.",
+ "usage": {
+  "in": 2234,
+  "out": 105
+ }
+}

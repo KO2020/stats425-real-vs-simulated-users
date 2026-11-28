@@ -1,0 +1,15 @@
+{
+ "moment_id": "9aef56aeedf720df5e4904799d6b2fe8_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "The Inner Me, don't have it",
+ "terminated": false,
+ "thought": "The AI asked for the song title and genre and requested the old lyrics. I have the title, didn't specify a genre, and need to provide the lyrics to proceed.",
+ "current_answer": "Title: The Inner Me, Genre: Not specified, Old lyrics?",
+ "usage": {
+  "in": 1191,
+  "out": 78
+ }
+}

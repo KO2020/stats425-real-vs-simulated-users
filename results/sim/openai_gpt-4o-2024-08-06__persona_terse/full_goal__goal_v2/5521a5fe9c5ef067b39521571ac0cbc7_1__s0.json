@@ -1,0 +1,15 @@
+{
+ "moment_id": "5521a5fe9c5ef067b39521571ac0cbc7_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Images from Firebase not displaying, API usage allowed.",
+ "terminated": false,
+ "thought": "The AI has asked for more information. I need to answer its questions with succinctness. It suggested I provide context about the issue, which is that images aren't displaying, so I will restate this issue clearly.",
+ "current_answer": "AI requests more context to troubleshoot image issue.",
+ "usage": {
+  "in": 1765,
+  "out": 84
+ }
+}

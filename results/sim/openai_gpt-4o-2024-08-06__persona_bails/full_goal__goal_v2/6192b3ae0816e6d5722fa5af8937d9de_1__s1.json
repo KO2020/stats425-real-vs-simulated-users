@@ -1,0 +1,15 @@
+{
+ "moment_id": "6192b3ae0816e6d5722fa5af8937d9de_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking for more details, and I would have to provide the error message and code snippet. This falls under real-effort criterion 1.",
+ "current_answer": "The AI asked questions to elicit more details about the issue you are experiencing with your Decky Loader plugin.",
+ "usage": {
+  "in": 1234,
+  "out": 82
+ }
+}

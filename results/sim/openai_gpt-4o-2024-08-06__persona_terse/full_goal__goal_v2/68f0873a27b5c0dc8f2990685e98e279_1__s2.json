@@ -1,0 +1,15 @@
+{
+ "moment_id": "68f0873a27b5c0dc8f2990685e98e279_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "\"This is an example text that I want to align.\"",
+ "terminated": false,
+ "thought": "The AI asked for example text. I'll provide it quickly.",
+ "current_answer": "AI asked for specific text to align.",
+ "usage": {
+  "in": 1090,
+  "out": 54
+ }
+}

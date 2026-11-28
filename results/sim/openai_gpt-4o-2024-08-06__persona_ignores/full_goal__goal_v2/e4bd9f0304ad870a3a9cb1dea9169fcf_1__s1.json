@@ -1,0 +1,15 @@
+{
+ "moment_id": "e4bd9f0304ad870a3a9cb1dea9169fcf_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Just script an advanced momentum system like Apex Legend's in Roblox studio.",
+ "terminated": false,
+ "thought": "The AI is asking for more details which I'm not supposed to provide. I just want it to script an advanced momentum system like I described. I'll restate my request with a slight push for it to proceed.",
+ "current_answer": "The AI is asking for more context or specifications to create the advanced momentum system in Roblox.",
+ "usage": {
+  "in": 1118,
+  "out": 96
+ }
+}

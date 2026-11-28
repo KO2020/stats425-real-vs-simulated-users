@@ -1,0 +1,15 @@
+{
+ "moment_id": "44f63a639612b2d2d8e5a3ef8645b935_5",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "AI model example in Python.",
+ "terminated": false,
+ "thought": "I'll specify the Python program I want: AI model example.",
+ "current_answer": "AI asked: What program do you want to create?",
+ "usage": {
+  "in": 1207,
+  "out": 51
+ }
+}

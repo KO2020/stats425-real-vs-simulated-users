@@ -1,0 +1,15 @@
+{
+ "moment_id": "d3f023385f3f95f6dc23b9d854a7186b_7",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "OpenAI progress report format, guidance.",
+ "terminated": false,
+ "thought": "The AI's message is a clarifying question. I'll answer it.",
+ "current_answer": "Asks for more info about the report.",
+ "usage": {
+  "in": 1197,
+  "out": 53
+ }
+}

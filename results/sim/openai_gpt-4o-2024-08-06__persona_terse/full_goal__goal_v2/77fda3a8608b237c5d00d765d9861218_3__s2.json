@@ -1,0 +1,15 @@
+{
+ "moment_id": "77fda3a8608b237c5d00d765d9861218_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "A rap love song in Serbian.",
+ "terminated": false,
+ "thought": "The AI is asking a clarifying question about the song type.",
+ "current_answer": "What kind of song would you like to write?",
+ "usage": {
+  "in": 1071,
+  "out": 52
+ }
+}

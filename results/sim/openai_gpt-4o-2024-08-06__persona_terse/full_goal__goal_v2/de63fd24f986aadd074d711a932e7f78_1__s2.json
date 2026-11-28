@@ -1,0 +1,15 @@
+{
+ "moment_id": "de63fd24f986aadd074d711a932e7f78_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "bustling café, tall dark-haired man, petite blonde woman",
+ "terminated": false,
+ "thought": "Answer the AI's questions by providing the setting and character details.",
+ "current_answer": "Narotica asks for the setting and character details.",
+ "usage": {
+  "in": 1526,
+  "out": 60
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "9a333fcd94c47bf7e3c04c452d0ee679_35",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "New market data, demographic trends.",
+ "terminated": false,
+ "thought": "The AI is asking for more information. I should provide it.",
+ "current_answer": "What kind of information would you like to share with me?",
+ "usage": {
+  "in": 4199,
+  "out": 54
+ }
+}

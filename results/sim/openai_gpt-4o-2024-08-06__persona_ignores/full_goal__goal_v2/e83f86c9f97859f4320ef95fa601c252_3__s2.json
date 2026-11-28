@@ -1,0 +1,15 @@
+{
+ "moment_id": "e83f86c9f97859f4320ef95fa601c252_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I just want a thankful message from my company to a client, pls just write it.",
+ "terminated": false,
+ "thought": "The AI wants more details about my company and the client, but I need a simple thankful message. I should reiterate my request without giving more info.",
+ "current_answer": "The AI is asking for more information about the company and the client to help craft a thankful message.",
+ "usage": {
+  "in": 1123,
+  "out": 91
+ }
+}

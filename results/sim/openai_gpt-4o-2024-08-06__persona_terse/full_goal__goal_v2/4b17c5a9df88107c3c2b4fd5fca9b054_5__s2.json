@@ -1,0 +1,15 @@
+{
+ "moment_id": "4b17c5a9df88107c3c2b4fd5fca9b054_5",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "AWS, Linux.",
+ "terminated": false,
+ "thought": "I need to answer the AI's clarifying questions succinctly.",
+ "current_answer": "AI asked for cloud provider and operating system.",
+ "usage": {
+  "in": 1336,
+  "out": 48
+ }
+}

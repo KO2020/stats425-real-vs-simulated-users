@@ -1,0 +1,15 @@
+{
+ "moment_id": "afa3da668e18a00d2b65c72daf091c46_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "中国四大名著中与“三”相关的情节探讨",
+ "terminated": false,
+ "thought": "The AI asked for more details. I will summarize my task.",
+ "current_answer": "What should the passage be about?",
+ "usage": {
+  "in": 1293,
+  "out": 58
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "55cedeedd5e8ad22e264daefe963198d_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "python, extract comments, compile into pdf",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions. I'll answer with few words.",
+ "current_answer": "The AI asks clarifying questions about the codes.",
+ "usage": {
+  "in": 1150,
+  "out": 54
+ }
+}

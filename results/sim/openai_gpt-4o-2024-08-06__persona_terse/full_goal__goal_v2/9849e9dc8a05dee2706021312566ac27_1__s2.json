@@ -1,0 +1,15 @@
+{
+ "moment_id": "9849e9dc8a05dee2706021312566ac27_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "daily, idk, mutual respect, honesty, business success, trust, Kyiv visa",
+ "terminated": false,
+ "thought": "The AI asked several clarifying questions. I'll answer in brief.",
+ "current_answer": "Clarifying questions about the user's letter and preferences.",
+ "usage": {
+  "in": 2481,
+  "out": 63
+ }
+}

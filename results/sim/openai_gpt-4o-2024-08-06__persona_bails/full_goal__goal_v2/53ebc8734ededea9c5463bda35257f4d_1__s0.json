@@ -1,0 +1,15 @@
+{
+ "moment_id": "53ebc8734ededea9c5463bda35257f4d_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI has asked more than one question at a time, which fulfills the real effort criterion number 2. Since this requires more effort than I'm willing to put in, I should terminate the chat.",
+ "current_answer": "The AI has asked three questions about the user's recent job experiences.",
+ "usage": {
+  "in": 1122,
+  "out": 82
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "d102404b9f9352fa3ce3a7118eb7774a_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Quenya, Tolkien's language.",
+ "terminated": false,
+ "thought": "Answer the AI's question briefly. Provide minimal context.",
+ "current_answer": "AI requests additional context for an accurate translation.",
+ "usage": {
+  "in": 1275,
+  "out": 49
+ }
+}

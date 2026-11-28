@@ -1,0 +1,15 @@
+{
+ "moment_id": "c8b37ae0b49959fe0568f7247ec4f111_19",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "climate change, AI ethics, 80, no politics",
+ "terminated": false,
+ "thought": "Answer the questions briefly within 10 words.",
+ "current_answer": "Requests two prompts, creative freedom level, specific inclusions/avoidances.",
+ "usage": {
+  "in": 3843,
+  "out": 55
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "a71ba4873b046160c4cacd6f211b9af2_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "OpenAI, model architecture overview, resources?",
+ "terminated": false,
+ "thought": "AI asked for context. I'll mention OpenAI and architecture.",
+ "current_answer": "AI asks for context on chatGPT4 and its code.",
+ "usage": {
+  "in": 1157,
+  "out": 55
+ }
+}

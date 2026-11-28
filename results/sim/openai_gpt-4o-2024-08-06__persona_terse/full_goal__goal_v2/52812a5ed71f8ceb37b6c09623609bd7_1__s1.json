@@ -1,0 +1,15 @@
+{
+ "moment_id": "52812a5ed71f8ceb37b6c09623609bd7_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "{ pkgs, flake-uri, ...}: let script-name = \"unwrap-sops-key\"; in ...",
+ "terminated": false,
+ "thought": "AI asked for more app details. I'll give the code.",
+ "current_answer": "AI asks for more details about the nix app.",
+ "usage": {
+  "in": 1265,
+  "out": 66
+ }
+}

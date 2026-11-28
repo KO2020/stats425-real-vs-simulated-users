@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Just create the Chrome plugin that modifies my query. Please continue.",
+ "terminated": false,
+ "thought": "The AI is asking me to provide more details, but I need it to create a Chrome plugin that adds a prompt to my queries. I should restate my request more succinctly and push them to proceed.",
+ "current_answer": "The AI is asking for details about the type of Chrome plugin and its purpose.",
+ "usage": {
+  "in": 1149,
+  "out": 93
+ }
+}

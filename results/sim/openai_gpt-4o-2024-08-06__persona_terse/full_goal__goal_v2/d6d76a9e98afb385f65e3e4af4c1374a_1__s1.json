@@ -1,0 +1,15 @@
+{
+ "moment_id": "d6d76a9e98afb385f65e3e4af4c1374a_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "```dart\nList<int> generateRandom(int seed, int length, int rangeStart, int rangeEnd) {\n  final List<int> result = [];\n  int current = seed;\n  for (int i = 0; i < length; i++) {\n    current = ((current * 0x41C64E6D) ^ current) >> 30;\n    int randomNumber = rangeStart + (current.abs() % (rangeEnd - rangeStart));\n    result.add(randomNumber);\n  }\n  return result;\n}\n```",
+ "terminated": false,
+ "thought": "Paste the original function as requested, no extras.",
+ "current_answer": "AI asked for function details.",
+ "usage": {
+  "in": 1273,
+  "out": 161
+ }
+}

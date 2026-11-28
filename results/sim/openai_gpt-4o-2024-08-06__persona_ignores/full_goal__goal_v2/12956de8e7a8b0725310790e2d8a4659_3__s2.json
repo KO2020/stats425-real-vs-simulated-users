@@ -1,0 +1,15 @@
+{
+ "moment_id": "12956de8e7a8b0725310790e2d8a4659_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just go ahead and improve it, thanks.",
+ "terminated": false,
+ "thought": "The AI asked me for my resume again, but I already mentioned that I need help improving it. I want to encourage the AI to proceed without requiring more input from me.",
+ "current_answer": "The AI has asked to review my current resume for making appropriate suggestions.",
+ "usage": {
+  "in": 1479,
+  "out": 80
+ }
+}

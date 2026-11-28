@@ -1,0 +1,15 @@
+{
+ "moment_id": "f5e29a61c351f1e97cb78aa0976c5fbb_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Here's the 40-line Python script that reads a CSV file.",
+ "terminated": false,
+ "thought": "The AI needs my Python script to review it.",
+ "current_answer": "The AI asked for more context about the script.",
+ "usage": {
+  "in": 1087,
+  "out": 55
+ }
+}

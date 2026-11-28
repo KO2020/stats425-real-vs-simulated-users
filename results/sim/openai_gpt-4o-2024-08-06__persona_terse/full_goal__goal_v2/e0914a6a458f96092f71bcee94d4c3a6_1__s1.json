@@ -1,0 +1,15 @@
+{
+ "moment_id": "e0914a6a458f96092f71bcee94d4c3a6_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "roadkill on commute, ask how everyone is doing",
+ "terminated": false,
+ "thought": "The AI needs a specific topic to provide a response.",
+ "current_answer": "The AI asked for the topic to write about.",
+ "usage": {
+  "in": 1071,
+  "out": 54
+ }
+}

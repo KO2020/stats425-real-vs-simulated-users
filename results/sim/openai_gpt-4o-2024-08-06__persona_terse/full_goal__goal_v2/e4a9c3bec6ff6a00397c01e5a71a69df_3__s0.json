@@ -1,0 +1,15 @@
+{
+ "moment_id": "e4a9c3bec6ff6a00397c01e5a71a69df_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "python",
+ "terminated": false,
+ "thought": "I need to provide the programming language I'm using.",
+ "current_answer": "Asking for more info on app and programming language.",
+ "usage": {
+  "in": 1200,
+  "out": 41
+ }
+}

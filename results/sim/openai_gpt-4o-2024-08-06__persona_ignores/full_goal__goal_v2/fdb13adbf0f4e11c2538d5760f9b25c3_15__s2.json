@@ -1,0 +1,15 @@
+{
+ "moment_id": "fdb13adbf0f4e11c2538d5760f9b25c3_15",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just write the email for my new client regarding puffer jackets, please.",
+ "terminated": false,
+ "thought": "The AI is asking for additional details to write the email, but I was clear that I need an email for my new client regarding puffer jackets. I should push the AI to write it without providing new information.",
+ "current_answer": "The AI is asking for more details about the purpose of the email and any specific content to include.",
+ "usage": {
+  "in": 1882,
+  "out": 96
+ }
+}

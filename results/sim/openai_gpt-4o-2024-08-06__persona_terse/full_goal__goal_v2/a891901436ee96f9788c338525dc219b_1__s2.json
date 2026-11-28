@@ -1,0 +1,15 @@
+{
+ "moment_id": "a891901436ee96f9788c338525dc219b_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "\"Dear Hossameldien, I hope you are doing well?...",
+ "terminated": false,
+ "thought": "The AI asked for context about the email I want to reply to. I should paste the email here so the AI can assist in drafting my response.",
+ "current_answer": "AI asked for more information about the email reply.",
+ "usage": {
+  "in": 1291,
+  "out": 77
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "dc33ba7b4702988237c2adf758f9d3fe_9",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "text output, none, idk, you pick",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions. I need to answer concisely.",
+ "current_answer": "Consider implementing a preview feature.",
+ "usage": {
+  "in": 2221,
+  "out": 54
+ }
+}

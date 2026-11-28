@@ -1,0 +1,15 @@
+{
+ "moment_id": "0bcc9874afade75264d1951b59ab3bdf_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "\"The Philippines a Century Hence,\" \"Letter to the Young...\"",
+ "terminated": false,
+ "thought": "AI asked for the titles; I should provide them quickly.",
+ "current_answer": "AI can't see the titles and asked for them.",
+ "usage": {
+  "in": 1158,
+  "out": 54
+ }
+}

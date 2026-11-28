@@ -1,0 +1,15 @@
+{
+ "moment_id": "2e79319d57097243bd27c2bd74144afd_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Yes, tell Palo we won't expand.",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions. I'll answer them now.",
+ "current_answer": "The AI offers to communicate about not expanding due to vacancy.",
+ "usage": {
+  "in": 1765,
+  "out": 50
+ }
+}

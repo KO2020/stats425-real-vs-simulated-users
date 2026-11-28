@@ -1,0 +1,15 @@
+{
+ "moment_id": "a7042567301548922870fa3b0bb7ad7f_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Platformer, exploration, traversal, story-driven.",
+ "terminated": false,
+ "thought": "The AI asked about genre and gameplay. I'll answer succinctly.",
+ "current_answer": "What genre and gameplay features are in your game idea?",
+ "usage": {
+  "in": 1301,
+  "out": 52
+ }
+}

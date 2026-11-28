@@ -1,0 +1,15 @@
+{
+ "moment_id": "9849e9dc8a05dee2706021312566ac27_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "idk, no, trust, honesty, idk, love and respect, can't, good, idk",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions; I will briefly answer them.",
+ "current_answer": "Provides questions for further conversation with Daniel.",
+ "usage": {
+  "in": 2481,
+  "out": 52
+ }
+}

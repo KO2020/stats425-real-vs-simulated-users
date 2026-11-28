@@ -1,0 +1,15 @@
+{
+ "moment_id": "e39cda53c4637fc8d8f5aaf42ca495cc_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "dep_id, pro_id, name, char(10); manager, project, char(10).",
+ "terminated": false,
+ "thought": "The AI needs existing table types. I will copy them.",
+ "current_answer": "AI asks for table attribute information.",
+ "usage": {
+  "in": 2424,
+  "out": 62
+ }
+}

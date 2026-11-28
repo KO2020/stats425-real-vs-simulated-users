@@ -1,0 +1,15 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking for more details and this requires effort since I would have to provide existing resume details or think about what areas to focus on, which triggers real effort criterion 3.",
+ "current_answer": "The AI asks for more details and specific areas to improve on the resume.",
+ "usage": {
+  "in": 1280,
+  "out": 81
+ }
+}

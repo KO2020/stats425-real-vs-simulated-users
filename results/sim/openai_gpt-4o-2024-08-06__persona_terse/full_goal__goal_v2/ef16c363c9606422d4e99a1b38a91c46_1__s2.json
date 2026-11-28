@@ -1,0 +1,15 @@
+{
+ "moment_id": "ef16c363c9606422d4e99a1b38a91c46_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Wonder Fun World, Carnivalia controls robots, overcome oppression.",
+ "terminated": false,
+ "thought": "Answer the AI's clarifying question succinctly.",
+ "current_answer": "AI lacks information, requests more specifics for rewriting episode.",
+ "usage": {
+  "in": 1199,
+  "out": 55
+ }
+}

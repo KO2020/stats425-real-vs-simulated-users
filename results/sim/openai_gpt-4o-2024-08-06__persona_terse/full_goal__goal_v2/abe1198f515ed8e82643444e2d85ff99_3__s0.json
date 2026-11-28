@@ -1,0 +1,15 @@
+{
+ "moment_id": "abe1198f515ed8e82643444e2d85ff99_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "concise",
+ "terminated": false,
+ "thought": "The AI asked two questions. I'll answer them briefly.",
+ "current_answer": "The AI asked for more context on modifying titles.",
+ "usage": {
+  "in": 2546,
+  "out": 46
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "bfc634b71d50ca0db363dbdd5bd31dc7_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Not sure, can you help with my JavaScript maybe?",
+ "terminated": false,
+ "thought": "The AI needs more code context to identify the issue.",
+ "current_answer": "Ask for complete code with stack trace for clarity.",
+ "usage": {
+  "in": 2605,
+  "out": 51
+ }
+}

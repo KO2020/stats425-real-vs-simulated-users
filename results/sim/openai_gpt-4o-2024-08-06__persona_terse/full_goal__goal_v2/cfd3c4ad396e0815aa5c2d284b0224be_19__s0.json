@@ -1,0 +1,15 @@
+{
+ "moment_id": "cfd3c4ad396e0815aa5c2d284b0224be_19",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "$500, 5%, 1 year, compound quarterly",
+ "terminated": false,
+ "thought": "Provide a brief business math problem for the AI.",
+ "current_answer": "AI asked for sample business math problem to demonstrate.",
+ "usage": {
+  "in": 3022,
+  "out": 50
+ }
+}

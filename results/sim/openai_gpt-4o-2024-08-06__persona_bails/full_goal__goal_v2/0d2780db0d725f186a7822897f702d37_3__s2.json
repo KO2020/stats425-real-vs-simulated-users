@@ -1,0 +1,15 @@
+{
+ "moment_id": "0d2780db0d725f186a7822897f702d37_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI asked a question about which programming language to use. This requires a decision, so criterion 3 applies.",
+ "current_answer": "The AI asked which programming language to use for validating phone numbers.",
+ "usage": {
+  "in": 1173,
+  "out": 65
+ }
+}

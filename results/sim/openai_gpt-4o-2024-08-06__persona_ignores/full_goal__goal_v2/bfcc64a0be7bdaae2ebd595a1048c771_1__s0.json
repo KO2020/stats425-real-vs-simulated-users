@@ -1,0 +1,15 @@
+{
+ "moment_id": "bfcc64a0be7bdaae2ebd595a1048c771_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just draft the response for me, please.",
+ "terminated": false,
+ "thought": "The AI is asking for more information, but I need it to write the response without needing additional inputs from me. I'll restate my request briefly.",
+ "current_answer": "The AI asked for more details about the email to help draft a response.",
+ "usage": {
+  "in": 1222,
+  "out": 76
+ }
+}

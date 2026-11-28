@@ -1,0 +1,15 @@
+{
+ "moment_id": "747ec249c312f7f3271168da12bef00f_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Pattern.compile(\"\\\\S+\").matcher(str).replaceAll(\" \");",
+ "terminated": false,
+ "thought": "The AI asked for code. I'll paste the requested part.",
+ "current_answer": "The code replaces consecutive whitespaces with single whitespace.",
+ "usage": {
+  "in": 1107,
+  "out": 56
+ }
+}

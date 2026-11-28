@@ -1,0 +1,15 @@
+{
+ "moment_id": "a11facdbcf61daf0509b8221c927534b_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Mystara, elemental, parallel advances, yes, regional innovations.",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions. Answer them briefly, staying within the 10-word limit.",
+ "current_answer": "AI asked for world name, magic type, science blending, factors.",
+ "usage": {
+  "in": 1694,
+  "out": 68
+ }
+}

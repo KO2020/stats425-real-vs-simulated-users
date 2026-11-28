@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "create the chrome plugin pls",
+ "terminated": false,
+ "thought": "The AI is seeking clarification, which I won't provide. I originally asked for help creating a Chrome plugin and should push back to emphasize getting started on it.",
+ "current_answer": "The AI is asking for more details about the type of Chrome plugin to create and its purpose.",
+ "usage": {
+  "in": 1149,
+  "out": 78
+ }
+}

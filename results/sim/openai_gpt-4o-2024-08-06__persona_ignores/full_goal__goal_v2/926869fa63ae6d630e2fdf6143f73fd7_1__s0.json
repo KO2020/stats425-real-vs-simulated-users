@@ -1,0 +1,15 @@
+{
+ "moment_id": "926869fa63ae6d630e2fdf6143f73fd7_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just write the post for the Instagram of a red-haired, curly-haired blogger in 100 words, like I described.",
+ "terminated": false,
+ "thought": "The AI is looking for more details to write the post, but I've already stated what I need in the chat. I should restate my request without providing any new information.",
+ "current_answer": "The AI asked for more information about the blogger's name, unique aspects of her lifestyle, the kind of content she offers, and what sets her apart.",
+ "usage": {
+  "in": 1456,
+  "out": 108
+ }
+}

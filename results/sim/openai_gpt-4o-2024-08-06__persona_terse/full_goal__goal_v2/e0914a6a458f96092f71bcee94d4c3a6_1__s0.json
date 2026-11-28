@@ -1,0 +1,15 @@
+{
+ "moment_id": "e0914a6a458f96092f71bcee94d4c3a6_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Write about roadkill, ask about well-being.",
+ "terminated": false,
+ "thought": "The AI asked for more details, so I will provide them briefly.",
+ "current_answer": "The AI needs more information to draft a response.",
+ "usage": {
+  "in": 1071,
+  "out": 52
+ }
+}

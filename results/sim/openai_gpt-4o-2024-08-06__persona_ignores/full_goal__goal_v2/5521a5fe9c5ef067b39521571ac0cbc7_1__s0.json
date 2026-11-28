@@ -1,0 +1,15 @@
+{
+ "moment_id": "5521a5fe9c5ef067b39521571ac0cbc7_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I need help troubleshooting why images aren't displaying from Firebase in my React Native app. Just help me fix it.",
+ "terminated": false,
+ "thought": "The AI is asking me questions instead of helping fix the issue. I need it to troubleshoot why my images aren't showing up without providing more details.",
+ "current_answer": "The AI asked for more context or information about the issue with displaying images.",
+ "usage": {
+  "in": 1765,
+  "out": 88
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "de63fd24f986aadd074d711a932e7f78_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I'm interested in a romantic encounter in a café. Just write it, please.",
+ "terminated": false,
+ "thought": "The AI is asking questions to clarify the setting and appearance of characters in the story, but I need to restate my original request instead of answering the questions. I should briefly ask the AI to just write the story as requested.",
+ "current_answer": "The AI asks for details about the public place and character attributes for a romantic story.",
+ "usage": {
+  "in": 1526,
+  "out": 97
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "c9b0db709faa4093e50e6349f20e55c1_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Community loves exclusivity, fallen linemen's charities, no specific partners.",
+ "terminated": false,
+ "thought": "The AI asked questions. I should provide short answers in 10 words.",
+ "current_answer": "Revised prompt and suggestions are provided, questions need answers.",
+ "usage": {
+  "in": 2447,
+  "out": 60
+ }
+}

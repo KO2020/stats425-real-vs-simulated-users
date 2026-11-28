@@ -1,0 +1,15 @@
+{
+ "moment_id": "67c9ee8a3c197f4e3cbbfb137bea2548_7",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "object lock configuration on the S3 bucket",
+ "terminated": false,
+ "thought": "The AI asked a clarifying question. I'll answer with context.",
+ "current_answer": "The AI asked for more information about 'the below.'",
+ "usage": {
+  "in": 1529,
+  "out": 56
+ }
+}

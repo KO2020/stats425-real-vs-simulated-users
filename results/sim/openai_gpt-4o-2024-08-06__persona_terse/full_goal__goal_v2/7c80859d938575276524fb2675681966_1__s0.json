@@ -1,0 +1,15 @@
+{
+ "moment_id": "7c80859d938575276524fb2675681966_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "locally",
+ "terminated": false,
+ "thought": "The AI asked a question. I should provide a brief answer.",
+ "current_answer": "The AI wants context for code execution.",
+ "usage": {
+  "in": 1166,
+  "out": 46
+ }
+}

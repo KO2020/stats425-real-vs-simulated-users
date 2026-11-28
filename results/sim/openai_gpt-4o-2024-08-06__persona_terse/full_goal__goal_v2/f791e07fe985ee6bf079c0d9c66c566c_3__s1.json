@@ -1,0 +1,15 @@
+{
+ "moment_id": "f791e07fe985ee6bf079c0d9c66c566c_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Here's the current code for `TryDepositItem`:\n```csharp\npublic bool TryDepositItem(int slot, int amount, int destSlot = -1, bool sendUpdate = true)\n{\n    //Permission Check\n    if (mGuild != null)\n    {\n        var rank = Options.Instance.Guild.Ranks[Math.Max(0, Math.Min(Options.Instance.Guild.Ranks.Length - 1, mPlayer.GuildRank))];\n        if (!rank.Permissions.BankDeposit && mPlayer.GuildRank != 0)\n        {\n            PacketSender.SendChatMsg(mPlayer, Strings.Guilds.NotAllowedDeposit.ToString(mGuild.Name), ChatMessageType.Bank, CustomColors.Alerts.Error);\n            return false;\n        }\n    }\n\n    var itemBase = mPlayer.Items[slot].Descriptor;\n    // ... [rest of the code]\n}\n```",
+ "terminated": false,
+ "thought": "Provide current `TryDepositItem` code for AI to review.",
+ "current_answer": "AI asks for code or logic issue details.",
+ "usage": {
+  "in": 2100,
+  "out": 238
+ }
+}

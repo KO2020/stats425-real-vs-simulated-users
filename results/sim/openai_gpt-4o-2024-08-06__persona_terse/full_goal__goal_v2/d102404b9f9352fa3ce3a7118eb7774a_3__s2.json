@@ -1,0 +1,15 @@
+{
+ "moment_id": "d102404b9f9352fa3ce3a7118eb7774a_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Middle-earth, Tolkien, Quenya language",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions. I'll provide brief answers.",
+ "current_answer": "The assistant asked for more context about the phrase.",
+ "usage": {
+  "in": 1275,
+  "out": 53
+ }
+}

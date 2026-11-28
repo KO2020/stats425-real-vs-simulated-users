@@ -1,0 +1,15 @@
+{
+ "moment_id": "8b46e83797c84f9cddd9d3aebd598378_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "provided all code, check existing errors, implement functions.",
+ "terminated": false,
+ "thought": "AI asks for more code. I provided it all already.",
+ "current_answer": "AI cannot implement functions or detect errors yet.",
+ "usage": {
+  "in": 3336,
+  "out": 50
+ }
+}

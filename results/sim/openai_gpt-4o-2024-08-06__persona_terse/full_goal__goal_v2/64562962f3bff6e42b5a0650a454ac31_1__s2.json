@@ -1,0 +1,15 @@
+{
+ "moment_id": "64562962f3bff6e42b5a0650a454ac31_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Complete AI assistant code without OpenAI API.",
+ "terminated": false,
+ "thought": "I need to give a brief context about my request.",
+ "current_answer": "AI asked for more details on code generation task.",
+ "usage": {
+  "in": 1648,
+  "out": 52
+ }
+}

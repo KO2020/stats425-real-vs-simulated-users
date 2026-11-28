@@ -1,0 +1,15 @@
+{
+ "moment_id": "f015085e74f0ce1e6e7e77637629bda6_5",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking for material which I have to provide, which meets the first criterion for real effort. I will terminate the chat.",
+ "current_answer": "The AI asked to provide the work experience details to rewrite.",
+ "usage": {
+  "in": 1359,
+  "out": 68
+ }
+}

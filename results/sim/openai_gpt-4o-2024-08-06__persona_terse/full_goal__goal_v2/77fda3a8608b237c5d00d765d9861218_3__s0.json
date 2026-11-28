@@ -1,0 +1,15 @@
+{
+ "moment_id": "77fda3a8608b237c5d00d765d9861218_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Rap love song.",
+ "terminated": false,
+ "thought": "Yes, clarify the song type based on my task.",
+ "current_answer": "What kind of song would you like to write?",
+ "usage": {
+  "in": 1071,
+  "out": 47
+ }
+}

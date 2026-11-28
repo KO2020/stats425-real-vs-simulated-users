@@ -1,0 +1,15 @@
+{
+ "moment_id": "244e3a0ab5bfa5b9478dbbdf2b6ba534_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking for more details, which falls under real effort criteria 1 and 3 because I'd need to think about specifics that I haven't decided on and produce more information than I have readily available.",
+ "current_answer": "The AI is asking for more details on what I have or need exactly.",
+ "usage": {
+  "in": 1070,
+  "out": 85
+ }
+}

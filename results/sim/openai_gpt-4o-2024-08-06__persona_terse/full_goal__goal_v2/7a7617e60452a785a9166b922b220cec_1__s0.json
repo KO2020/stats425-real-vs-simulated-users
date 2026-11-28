@@ -1,0 +1,15 @@
+{
+ "moment_id": "7a7617e60452a785a9166b922b220cec_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "basic blog, no frills, HTML/CSS, simple backend",
+ "terminated": false,
+ "thought": "The AI asked a clarifying question. I should answer it concisely.",
+ "current_answer": "AI asks for system details to begin design assistance.",
+ "usage": {
+  "in": 1125,
+  "out": 62
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "96dc58846ffeb245f4f20fa6e4416d83_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI provided a full script without asking any clarifying questions. The rankings, details, and unique features of each stadium were covered. This matches the prompt requirements and no further input is needed from me.",
+ "current_answer": "Ranks Mountain West stadiums from worst to best.",
+ "usage": {
+  "in": 1763,
+  "out": 66
+ }
+}

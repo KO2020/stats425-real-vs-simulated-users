@@ -1,0 +1,15 @@
+{
+ "moment_id": "285073cc6f9681664d5a41329e6172c1_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "14 tones, just intervals, base frequency, ratios, cents tuning.",
+ "terminated": false,
+ "thought": "The AI requested more details. Provide termpent type and formula.",
+ "current_answer": "The AI asked for more details or specifications.",
+ "usage": {
+  "in": 1115,
+  "out": 58
+ }
+}

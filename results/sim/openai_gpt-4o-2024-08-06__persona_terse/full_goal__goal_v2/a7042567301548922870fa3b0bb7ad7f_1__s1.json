@@ -1,0 +1,15 @@
+{
+ "moment_id": "a7042567301548922870fa3b0bb7ad7f_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Open-world platformer, exploration and story-driven.",
+ "terminated": false,
+ "thought": "The AI asked two questions. I should answer clearly in few words.",
+ "current_answer": "AI asked about game idea, genre, and gameplay.",
+ "usage": {
+  "in": 1301,
+  "out": 57
+ }
+}

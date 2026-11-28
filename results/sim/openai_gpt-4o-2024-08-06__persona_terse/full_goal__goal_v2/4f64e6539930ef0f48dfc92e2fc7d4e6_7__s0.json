@@ -1,0 +1,15 @@
+{
+ "moment_id": "4f64e6539930ef0f48dfc92e2fc7d4e6_7",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "partition code, backward, forward selection, stepwise selection.",
+ "terminated": false,
+ "thought": "Respond with concise context or code snippets if available.",
+ "current_answer": "AI requests more context or clarification for coding needs.",
+ "usage": {
+  "in": 3808,
+  "out": 54
+ }
+}

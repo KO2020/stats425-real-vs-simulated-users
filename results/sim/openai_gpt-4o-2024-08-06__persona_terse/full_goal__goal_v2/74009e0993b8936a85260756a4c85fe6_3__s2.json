@@ -1,0 +1,15 @@
+{
+ "moment_id": "74009e0993b8936a85260756a4c85fe6_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Nox Player, DQN, step-by-step guide.",
+ "terminated": false,
+ "thought": "Answer AI's clarifying questions briefly and precisely.",
+ "current_answer": "AI asks for emulator, RL algorithm, and setup preference.",
+ "usage": {
+  "in": 2324,
+  "out": 56
+ }
+}

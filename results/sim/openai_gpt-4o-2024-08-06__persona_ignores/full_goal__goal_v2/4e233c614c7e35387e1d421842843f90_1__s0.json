@@ -1,0 +1,15 @@
+{
+ "moment_id": "4e233c614c7e35387e1d421842843f90_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I need help crafting a response to the letter I received. Just give me something.",
+ "terminated": false,
+ "thought": "The AI wants more details, but I'm supposed to restate my original request without answering questions. I initially asked for help drafting a response to a letter, so I'll reiterate that.",
+ "current_answer": "The AI asked for more information about the letter that needs a response.",
+ "usage": {
+  "in": 1457,
+  "out": 90
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "0e62da5649a041942b5af71d505be3b2_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "analyze fragmented doc, docx files, BFA, BFD signatures",
+ "terminated": false,
+ "thought": "Answer the AI's clarifying question briefly and concisely.",
+ "current_answer": "AI asks for functionalities of the forensic program.",
+ "usage": {
+  "in": 1260,
+  "out": 56
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "b5d484f1f50b3960bc114fd2ca47e295_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "sbms_rp_const_templ_aqf_bis",
+ "terminated": false,
+ "thought": "Provide the package name as requested by the AI.",
+ "current_answer": "AI asked for more context on Oracle package check.",
+ "usage": {
+  "in": 1109,
+  "out": 55
+ }
+}

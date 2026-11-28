@@ -1,0 +1,15 @@
+{
+ "moment_id": "b4bc2ae5333ce95f8ac975160a184206_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Create a social media post to advertise this month's sneak peek for Linecrate's subscription box. Just do it.",
+ "terminated": false,
+ "thought": "The AI is still asking for more information, but I need to stick to my original request without providing additional details. I want a social media post for Linecrate's subscription box sneak peek, nothing more specific than that.",
+ "current_answer": "The AI has suggested a revised prompt and has asked for more information about the target audience, specific theme, and items to highlight.",
+ "usage": {
+  "in": 1543,
+  "out": 114
+ }
+}

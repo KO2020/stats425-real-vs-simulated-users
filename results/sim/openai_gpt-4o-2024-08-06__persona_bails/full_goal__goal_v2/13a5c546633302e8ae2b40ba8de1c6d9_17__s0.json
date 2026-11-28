@@ -1,0 +1,15 @@
+{
+ "moment_id": "13a5c546633302e8ae2b40ba8de1c6d9_17",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI's question requires criterion 1 and 4 as it asks for a detailed example and explanation which would take substantial effort.",
+ "current_answer": "The AI is asking for more details about a specific instance where you worked cross-functionally to ensure on-time product delivery.",
+ "usage": {
+  "in": 2190,
+  "out": 79
+ }
+}

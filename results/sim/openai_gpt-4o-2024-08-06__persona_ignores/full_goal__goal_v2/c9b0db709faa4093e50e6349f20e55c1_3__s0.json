@@ -1,0 +1,15 @@
+{
+ "moment_id": "c9b0db709faa4093e50e6349f20e55c1_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just write the social media post using the details I've given.",
+ "terminated": false,
+ "thought": "The AI is asking questions, but I do not provide additional details. I need to push the AI to write the social media post using the information I provided earlier.",
+ "current_answer": "The AI rewrote the prompt for creating an engaging social media post and asked for more details about the community and partners.",
+ "usage": {
+  "in": 2447,
+  "out": 87
+ }
+}

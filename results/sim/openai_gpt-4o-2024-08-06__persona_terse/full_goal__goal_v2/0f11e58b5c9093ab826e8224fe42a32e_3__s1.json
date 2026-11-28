@@ -1,0 +1,15 @@
+{
+ "moment_id": "0f11e58b5c9093ab826e8224fe42a32e_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Centered, rounded corners, 100% width, height: 50px.",
+ "terminated": false,
+ "thought": "AI asked what changes I want, I’ll answer simply.",
+ "current_answer": "AI asked what changes I want for the input box.",
+ "usage": {
+  "in": 3776,
+  "out": 61
+ }
+}

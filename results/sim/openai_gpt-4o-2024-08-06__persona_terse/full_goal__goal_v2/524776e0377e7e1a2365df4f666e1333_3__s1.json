@@ -1,0 +1,15 @@
+{
+ "moment_id": "524776e0377e7e1a2365df4f666e1333_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "thanks for leadership, ministers, heads of schools, agencies.",
+ "terminated": false,
+ "thought": "I should answer the AI's clarifying questions succinctly.",
+ "current_answer": "AI asks for purpose and specific dignitaries of letter.",
+ "usage": {
+  "in": 1168,
+  "out": 54
+ }
+}

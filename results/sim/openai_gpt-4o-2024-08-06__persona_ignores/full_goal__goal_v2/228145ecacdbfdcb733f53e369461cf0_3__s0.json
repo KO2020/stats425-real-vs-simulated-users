@@ -1,0 +1,15 @@
+{
+ "moment_id": "228145ecacdbfdcb733f53e369461cf0_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please just write the bio for my PhD interview.",
+ "terminated": false,
+ "thought": "The AI is asking me to provide details about my background and experience. However, I just want the AI to write the bio without needing additional information. I should restate my request without answering their question.",
+ "current_answer": "The AI is asking for personal information to help write a bio for a PhD interview.",
+ "usage": {
+  "in": 1424,
+  "out": 92
+ }
+}

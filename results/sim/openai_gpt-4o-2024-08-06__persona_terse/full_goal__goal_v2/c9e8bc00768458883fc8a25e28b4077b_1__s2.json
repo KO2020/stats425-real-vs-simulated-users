@@ -1,0 +1,15 @@
+{
+ "moment_id": "c9e8bc00768458883fc8a25e28b4077b_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "themes: strength, resilience, fortification, naval influence",
+ "terminated": false,
+ "thought": "The AI is asking for more information. Provide a guess.",
+ "current_answer": "AI asked for table of contents or outline of book.",
+ "usage": {
+  "in": 1112,
+  "out": 57
+ }
+}

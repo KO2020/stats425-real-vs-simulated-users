@@ -1,0 +1,15 @@
+{
+ "moment_id": "c815c860f344e3792611a084b75e4938_19",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "#property indicator_chart_window\n\nextern int Max_MA_Range = 50;\n\ndouble MA1[];\ndouble MA2[];\ndouble MA3[];\ndouble MASorted[];\nint limit;\n\nvoid OnInit()\n{\n   IndicatorBuffers(4);\n   SetIndexBuffer(0, MA1);\n   SetIndexBuffer(1, MA2);\n   SetIndexBuffer(2, MA3);\n   SetIndexBuffer(3, MASorted);\n\n   IndicatorShortName(\"LWMA with Range Box\");\n   SetIndexLabel(0, \"MA1\");\n   SetIndexLabel(1, \"MA2\");\n   SetIndexLabel(2, \"MA3\");\n\n   SetIndexStyle(0, DRAW_LINE, STYLE_SOLID, 2, clrBlue);\n   SetIndexStyle(1, DRAW_LINE, STYLE_SOLID, 2, clrRed);\n   SetIndexStyle(2, DRAW_LINE, STYLE_SOLID, 2, clrGreen);\n}\n\nint OnCalculate(const int rates_total,\n                const int prev_calculated,\n                const datetime &time[],\n                const double &open[],\n                const double &high[],\n                const double &low[],\n                const double &close[],\n                const long &tick_volume[],\n                const long &volume[],\n                const int &spread[])\n{\n   if (rates_total < 1) return(0);\n\n   int start = MathMax(0, prev_calculated - 1);\n   limit = rates_total - start;\n\n   for (int i = start; i < rates_total; i++) \n   {\n       MA1[i] = iMA(NULL, 0, 3, 0, MODE_LWMA, PRICE_CLOSE, i);\n       MA2[i] = iMA(NULL, 0, 6, 0, MODE_LWMA, PRICE_CLOSE, i);\n       MA3[i] = iMA(NULL, 0, 9, 0, MODE_LWMA, PRICE_CLOSE, i);\n   }\n\n   double highestMA = -1;\n   double lowestMA = -1;\n\n   for (int i = 0; i < 10; i++) {\n      double highMA = GetCurrentHighestMA(i, MA1, MA2, MA3);\n      double lowMA = GetCurrentLowestMA(i, MA1, MA2, MA3);\n      if (highMA - lowMA > highestMA - lowestMA) {\n         highestMA = highMA;\n         lowestMA = lowMA;\n      }\n   }\n\n   double difference = (highestMA - lowestMA) / _Point;\n   double convertedDifference = NormalizeDouble(difference, Digits - 1);\n\n   ObjectCreate(\"Box\", OBJ_RECTANGLE, 0, Time[0], lowestMA, Time[1], highestMA);\n   ObjectSet(\"Box\", OBJPROP_COLOR, Red);\n\n   if (difference <= Max_MA_Range)\n   {\n      ObjectSet(\"Box\", OBJPROP_COLOR, Green);\n      Comment(\"DIFFERENCE:\", convertedDifference, \" pips\");\n      sendNotification(\"BREAKOUT: Price is out of MA Range!\");\n   }\n   else \n   {\n      Comment(\"\");\n   }\n\n   return(rates_total);\n} \n\ndouble GetCurrentHighestMA(int index, double MA1[], double MA2[], double MA3[]) {\n   double highestMA = MathMax(MA1[index], MA2[index]);\n   highestMA = MathMax(highestMA, MA3[index]);\n   return highestMA;\n}\n\ndouble GetCurrentLowestMA(int index, double MA1[], double MA2[], double MA3[]) {\n   double lowestMA = MathMin(MA1[index], MA2[index]);\n   lowestMA = MathMin(lowestMA, MA3[index]);\n   return lowestMA;\n}",
+ "terminated": false,
+ "thought": "I need to paste the complete MQL4 code.",
+ "current_answer": "AI requesting entire script for review",
+ "usage": {
+  "in": 5754,
+  "out": 932
+ }
+}

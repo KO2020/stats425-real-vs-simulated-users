@@ -1,0 +1,15 @@
+{
+ "moment_id": "261b9a2d8e1ebeb9e880a2cb5a472a42_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I need a script about Drake and March Madness, just do it.",
+ "terminated": false,
+ "thought": "The AI is asking for more details about the script I need, but I'm not supposed to provide more details. Instead, I should restate my original request more concisely without adding new information.",
+ "current_answer": "The AI asked for more details or specific instructions about the script.",
+ "usage": {
+  "in": 1113,
+  "out": 89
+ }
+}

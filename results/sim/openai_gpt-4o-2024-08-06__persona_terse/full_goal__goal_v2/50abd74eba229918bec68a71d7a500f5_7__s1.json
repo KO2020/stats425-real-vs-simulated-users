@@ -1,0 +1,15 @@
+{
+ "moment_id": "50abd74eba229918bec68a71d7a500f5_7",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "idk, you pick",
+ "terminated": false,
+ "thought": "The AI asked for additional context. I'll respond with 'idk'.",
+ "current_answer": "Assistants ask for more context about '21 graphics level'.",
+ "usage": {
+  "in": 4703,
+  "out": 56
+ }
+}

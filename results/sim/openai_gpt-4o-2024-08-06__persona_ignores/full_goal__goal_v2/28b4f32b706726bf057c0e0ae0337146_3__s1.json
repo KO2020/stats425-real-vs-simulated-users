@@ -1,0 +1,15 @@
+{
+ "moment_id": "28b4f32b706726bf057c0e0ae0337146_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just suggest some effective bullet points for my resume, please.",
+ "terminated": false,
+ "thought": "The AI is asking for additional information which I should not provide. I need to restate my original request about reviewing the resume and suggesting effective bullet points, as I asked earlier.",
+ "current_answer": "The AI is asking for a copy of my current resume to provide specific feedback and suggestions.",
+ "usage": {
+  "in": 1726,
+  "out": 88
+ }
+}

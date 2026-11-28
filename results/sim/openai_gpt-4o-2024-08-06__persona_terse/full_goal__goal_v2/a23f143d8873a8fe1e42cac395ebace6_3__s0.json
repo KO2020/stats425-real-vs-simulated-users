@@ -1,0 +1,15 @@
+{
+ "moment_id": "a23f143d8873a8fe1e42cac395ebace6_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Don't have it.",
+ "terminated": false,
+ "thought": "The AI asked for notes, but I haven't provided any.",
+ "current_answer": "AI asks for notes or takeaways from the user.",
+ "usage": {
+  "in": 1242,
+  "out": 49
+ }
+}

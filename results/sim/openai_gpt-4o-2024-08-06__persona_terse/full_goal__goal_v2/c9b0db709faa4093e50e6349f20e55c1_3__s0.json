@@ -1,0 +1,15 @@
+{
+ "moment_id": "c9b0db709faa4093e50e6349f20e55c1_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Testimonials, idk, you pick.",
+ "terminated": false,
+ "thought": "The AI's last message asked clarifying questions. Answer concisely.",
+ "current_answer": "Suggest teaser images, details about linebabes community.",
+ "usage": {
+  "in": 2447,
+  "out": 52
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "45202cc4673acdf693e0dd0c1fce56ae_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI's request requires effort because I would need to find and provide a document, which falls under criterion 1.",
+ "current_answer": "The AI asked for the original document to assist with editing the job offer.",
+ "usage": {
+  "in": 1293,
+  "out": 68
+ }
+}

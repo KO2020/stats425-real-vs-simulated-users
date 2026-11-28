@@ -1,0 +1,15 @@
+{
+ "moment_id": "f2d1eea6811091327d531d8657f5e73f_5",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "number sequences",
+ "terminated": false,
+ "thought": "The AI asked for context on the data. Answer tersely.",
+ "current_answer": "Sorry, unclear. Please provide data type context.",
+ "usage": {
+  "in": 2915,
+  "out": 39
+ }
+}

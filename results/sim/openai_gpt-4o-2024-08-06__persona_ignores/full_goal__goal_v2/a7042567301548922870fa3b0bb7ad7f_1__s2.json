@@ -1,0 +1,15 @@
+{
+ "moment_id": "a7042567301548922870fa3b0bb7ad7f_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I just need guidance on functions for my game about a lost dog named Scroggy. Help me with that.",
+ "terminated": false,
+ "thought": "The AI asked for more details about my game idea, but I've already given all the relevant information needed. I want the AI to guide me through designing game functions based on the ideas and skills I've mentioned.",
+ "current_answer": "The AI asked for more details about the game's ideas and gameplay genre.",
+ "usage": {
+  "in": 1301,
+  "out": 100
+ }
+}

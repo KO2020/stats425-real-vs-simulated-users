@@ -1,0 +1,15 @@
+{
+ "moment_id": "237e22adb589fc3e31be8280b6bc3f93_5",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "02-05-09-10-11-14-19-22-25-27-29-34-40-44-48-54-56-64-75-78",
+ "terminated": false,
+ "thought": "The AI asked for the series of numbers. I'll provide it.",
+ "current_answer": "AI requested the series of numbers to extract from.",
+ "usage": {
+  "in": 1777,
+  "out": 85
+ }
+}

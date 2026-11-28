@@ -1,0 +1,15 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please create an ATS optimized resume aligned with the job posting and the LinkedIn profile as I asked.",
+ "terminated": false,
+ "thought": "The AI is asking for details that I won't provide since my persona is to restate the request without answering clarifying questions. I need to reiterate my original request for an ATS optimized resume aligned with the job posting and the LinkedIn profile.",
+ "current_answer": "The AI misunderstood the request and asked for more details about the LinkedIn profile.",
+ "usage": {
+  "in": 3012,
+  "out": 107
+ }
+}

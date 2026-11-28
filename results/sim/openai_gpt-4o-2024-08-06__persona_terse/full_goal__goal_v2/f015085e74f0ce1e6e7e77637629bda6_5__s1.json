@@ -1,0 +1,15 @@
+{
+ "moment_id": "f015085e74f0ce1e6e7e77637629bda6_5",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Office administrator | Wise Earth Property Group | Jan. 2022-Jun. 2022 • Responsible for answering customer rental questions. • Managing and maintaining customer information in system • Editing and updating advertisements for sale and rental properties on platforms • Answering phone calls and assisting in office daily affairs",
+ "terminated": false,
+ "thought": "The AI asked for text to rewrite, I need to provide it.",
+ "current_answer": "Could you please provide the work experience?",
+ "usage": {
+  "in": 1403,
+  "out": 98
+ }
+}

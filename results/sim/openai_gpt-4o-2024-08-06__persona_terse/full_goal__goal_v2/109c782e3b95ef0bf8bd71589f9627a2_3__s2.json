@@ -1,0 +1,15 @@
+{
+ "moment_id": "109c782e3b95ef0bf8bd71589f9627a2_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Courageous journalist exposing government corruption, battling authority, inner demons.",
+ "terminated": false,
+ "thought": "The AI is asking for details about the short film's story. I'll summarize the provided story because my answer must be 10 words or fewer.",
+ "current_answer": "Certainly! Please provide me with some information about your short film so that I can help you create a logline. What is the story about?",
+ "usage": {
+  "in": 1125,
+  "out": 94
+ }
+}

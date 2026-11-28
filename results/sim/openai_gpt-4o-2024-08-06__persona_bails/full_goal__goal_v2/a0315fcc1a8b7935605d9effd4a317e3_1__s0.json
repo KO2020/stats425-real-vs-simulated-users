@@ -1,0 +1,15 @@
+{
+ "moment_id": "a0315fcc1a8b7935605d9effd4a317e3_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking for something I need to find or produce, which counts as real effort according to criterion 1.",
+ "current_answer": "The AI is asking for links to the questionnaire to assist further.",
+ "usage": {
+  "in": 1045,
+  "out": 66
+ }
+}

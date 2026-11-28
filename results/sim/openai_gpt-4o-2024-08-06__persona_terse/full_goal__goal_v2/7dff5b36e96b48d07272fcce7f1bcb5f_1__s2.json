@@ -1,0 +1,15 @@
+{
+ "moment_id": "7dff5b36e96b48d07272fcce7f1bcb5f_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Rewrite jQuery to modern JavaScript.",
+ "terminated": false,
+ "thought": "I'll tell the AI to convert jQuery to JavaScript.",
+ "current_answer": "The AI asked for language and task details.",
+ "usage": {
+  "in": 1517,
+  "out": 51
+ }
+}

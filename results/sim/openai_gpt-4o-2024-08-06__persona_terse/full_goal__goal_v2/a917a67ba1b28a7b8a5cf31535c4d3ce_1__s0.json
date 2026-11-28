@@ -1,0 +1,15 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "e-commerce operations role, optimize processes, enhance customer experience.",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions about resume details. I'll provide them.",
+ "current_answer": "Request for resume improvement details.",
+ "usage": {
+  "in": 1324,
+  "out": 50
+ }
+}

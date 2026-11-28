@@ -1,0 +1,15 @@
+{
+ "moment_id": "e4bd9f0304ad870a3a9cb1dea9169fcf_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Retain momentum until it dies out.",
+ "terminated": false,
+ "thought": "The AI asked questions that I need to answer. Respond briefly.",
+ "current_answer": "AI asked for context and specification details.",
+ "usage": {
+  "in": 1118,
+  "out": 51
+ }
+}

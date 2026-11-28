@@ -1,0 +1,15 @@
+{
+ "moment_id": "0f69c7f5c213edbcd0af76f340b05262_13",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Crime rates among the youth are on the dramatic...",
+ "terminated": false,
+ "thought": "Provide the essay content for feedback, as AI requested.",
+ "current_answer": "AI asked for your essay to identify mistakes.",
+ "usage": {
+  "in": 3447,
+  "out": 48
+ }
+}

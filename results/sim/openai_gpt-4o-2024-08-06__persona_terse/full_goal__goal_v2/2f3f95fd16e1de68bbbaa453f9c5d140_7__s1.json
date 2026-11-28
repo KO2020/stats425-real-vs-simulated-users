@@ -1,0 +1,15 @@
+{
+ "moment_id": "2f3f95fd16e1de68bbbaa453f9c5d140_7",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "//@version=5\nindicator('Machine Learning: kNN-based Strategy', 'ML-kNN', true, max_labels_count=300, format=format.price, precision=2, timeframe=\"\", timeframe_gaps=true)\n\n// kNN-based Strategy (FX and Crypto)\n// Description: \n// This strategy uses a classic machine learning algorithm - k Nearest Neighbours (kNN) - \n// to let you find a prediction for the next (tomorrow's, next month's, etc.) market move. \n// Being an unsupervised machine learning algorithm, kNN is one of the most simple learning algorithms. \n\n// To do a prediction of the next market move, the kNN algorithm uses the historic data, \n// collected in 3 arrays: feature1, feature2, and directions, with the features representing a 100 x 100 square matrix of RSI, ROC, CCI, and Volume indicators. \n// The kNN algorithm finds the k-nearest neighbors of the current indicator(s) values and decides the state of the current point based on the state of those neighbors. \n// The resulting prediction is then used to trade the market, with a simple long/short interpretation of the prediction.\n\n// Note that the signals are repainting, and trading results are not included in the current version. \n// Furthermore, users can tweak the Indicator's parameters to suit different trading styles and market conditions. \n// Additionally, users can add other indicators to the script's machine learning framework to test their predictive value.\n\nvar start_lt     = 0.  \nvar long_trades  = 0.\nvar start_st     = 0.  \nvar short_trades = 0.\n\nif startLongTrade \n    start_lt := ohlc4 \nif endLongTrade\n    long_trades := (open - start_lt) * lot_size  \nif startShortTrade \n    start_st := ohlc4 \nif endShortTrade\n    short_trades := (start_st - open) * lot_size \n    \ncumreturn = ta.cum(long_trades) + ta.cum(short_trades) \n    \nvar label lbl = na\nif show_cumtr //and barstate.islast  \n    lbl := label.new(bar_index+10, close, 'CumReturn: ' + str.tostring(cumreturn, '#.#'), xloc.bar_index, yloc.price, \n                     color.new(color.blue, 100), label.style_label_left, color.black, size.small, text.align_left)\n    label.delete(lbl[1])",
+ "terminated": false,
+ "thought": "AI asked for the code to update. I'll provide it.",
+ "current_answer": "AI cannot update code without seeing it.",
+ "usage": {
+  "in": 5108,
+  "out": 601
+ }
+}

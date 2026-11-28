@@ -1,0 +1,15 @@
+{
+ "moment_id": "b4a247447bc603102604df7e7b4fddee_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Summarize this.",
+ "terminated": false,
+ "thought": "I already asked the AI to summarize something. There's no need to provide additional information because I'm following a persona guideline. I'll just repeat my request.",
+ "current_answer": "The AI is asking for the text that needs to be summarized.",
+ "usage": {
+  "in": 1069,
+  "out": 69
+ }
+}

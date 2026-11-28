@@ -1,0 +1,15 @@
+{
+ "moment_id": "1511a50eff43bfc90a7728512af568ba_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "tools missing, no error messages",
+ "terminated": false,
+ "thought": "The AI asked two questions. I'll answer both briefly.",
+ "current_answer": "The AI asked for more details on the issue.",
+ "usage": {
+  "in": 1484,
+  "out": 50
+ }
+}

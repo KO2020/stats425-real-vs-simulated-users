@@ -1,0 +1,15 @@
+{
+ "moment_id": "892cd27eab4354da7c3e510c2c8a10e1_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI asked a clarifying question about the traceback.",
+ "current_answer": "AI asks for the entire traceback for better help.",
+ "usage": {
+  "in": 1361,
+  "out": 47
+ }
+}

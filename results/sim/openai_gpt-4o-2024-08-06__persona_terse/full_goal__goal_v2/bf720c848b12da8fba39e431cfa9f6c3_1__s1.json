@@ -1,0 +1,15 @@
+{
+ "moment_id": "bf720c848b12da8fba39e431cfa9f6c3_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "27/03/2023 REY R. DELA VICTORIA, MPA 27/03/2023 LEARNING OUTCOMES â€¢ Differentiate between regionalism and globalization; â€¢ Discuss the driving forces of regionalism; â€¢ Elaborate different approaches to regionalism; â€¢ Identify the factors that led to a greater integration of the Asian region; â€¢ Explain the emergence and characteristics of Asian regionalism. REGIONALISM VS. GLOBALIZATION REGIONALISM GLOBALIZATION The formal process of intergovernmental collaboration between two or more states. It is also the expression of a common sense of identity and purpose combined with the creation and implementation of institutions that express a particular identity and shape collective action within a geographical region [... 10357 characters omitted ...] regional peace and stability through abiding respect for justice and the rule of law in the relationship among countries in the region and adherence to the principles of the United Nations Charter. ASEAN: BACKGROUND â€¢ 1992 – ASEAN Free Trade Agreement â€¢ 1997/98 – economic crisis – acceleration of economic integration initiatives – ASEAN Vision 2020 â€¢ 2003 - Bali Concord II – the launch of ASEAN Community by 2020 â€¢ 2005 – the launch of ASEAN Charter process â€¢ 2006/07 – the acceleration of ASEAN Community to 2015 â€¢ 2007 – ASEAN Charter drafting and the ASEAN Economic Community Blueprint â€¢ 2008 – ASEAN Charter ratification",
+ "terminated": false,
+ "thought": "The AI asked for the text. I'll just paste it.",
+ "current_answer": "The AI asked for the text to be provided.",
+ "usage": {
+  "in": 1423,
+  "out": 343
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "3eaaf027c0e2f56c53fd9f9b882982cf_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "yes, blocks, move L/R, place/destroy, end condition",
+ "terminated": false,
+ "thought": "The AI needs more specifics to provide a solution.",
+ "current_answer": "AI asked for more details on 1D Minecraft.",
+ "usage": {
+  "in": 1193,
+  "out": 58
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "bb62ca436c2de0541399ed89ea9a09ed_5",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "customer satisfaction, survey feedback, email manager with feedback.",
+ "terminated": false,
+ "thought": "Give brief details for email content as requested.",
+ "current_answer": "AI asked for more details about the email content.",
+ "usage": {
+  "in": 1374,
+  "out": 52
+ }
+}

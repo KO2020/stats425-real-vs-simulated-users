@@ -1,0 +1,15 @@
+{
+ "moment_id": "fdb13adbf0f4e11c2538d5760f9b25c3_15",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "new client, emphasize customization, premium materials, high quality.",
+ "terminated": false,
+ "thought": "AI asked for context and details, I'll respond with specifics.",
+ "current_answer": "Asks for email context and specific details or requests.",
+ "usage": {
+  "in": 1882,
+  "out": 44
+ }
+}

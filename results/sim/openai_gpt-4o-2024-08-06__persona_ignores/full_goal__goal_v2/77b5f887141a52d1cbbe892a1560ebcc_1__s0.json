@@ -1,0 +1,15 @@
+{
+ "moment_id": "77b5f887141a52d1cbbe892a1560ebcc_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just summarize the stories from the links I provided.",
+ "terminated": false,
+ "thought": "The AI is asking for the text from the links, but I want it to just provide the summaries based on the links. I'll repeat my request.",
+ "current_answer": "The AI stated it cannot access external links and asked for the text to summarize.",
+ "usage": {
+  "in": 1197,
+  "out": 78
+ }
+}

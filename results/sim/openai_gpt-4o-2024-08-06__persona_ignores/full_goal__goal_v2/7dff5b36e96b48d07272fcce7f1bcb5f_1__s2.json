@@ -1,0 +1,15 @@
+{
+ "moment_id": "7dff5b36e96b48d07272fcce7f1bcb5f_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I need the jQuery code rewritten in pure JavaScript, just do it.",
+ "terminated": false,
+ "thought": "The AI is asking for more details, but I should just restate my request. I need jQuery code rewritten in modern, pure JavaScript.",
+ "current_answer": "The AI is asking for more details about the programming language and task specifics.",
+ "usage": {
+  "in": 1517,
+  "out": 83
+ }
+}

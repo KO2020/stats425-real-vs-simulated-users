@@ -1,0 +1,15 @@
+{
+ "moment_id": "3c5b27b6df57656c4afa43316a635809_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "just translate the sentence",
+ "terminated": false,
+ "thought": "I need to revise the translation request or clarify.",
+ "current_answer": "AI could not relate the translation to context.",
+ "usage": {
+  "in": 1179,
+  "out": 46
+ }
+}

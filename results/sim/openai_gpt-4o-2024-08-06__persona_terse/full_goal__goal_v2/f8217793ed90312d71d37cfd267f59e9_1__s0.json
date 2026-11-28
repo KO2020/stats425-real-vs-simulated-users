@@ -1,0 +1,15 @@
+{
+ "moment_id": "f8217793ed90312d71d37cfd267f59e9_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "My beloved family, I am writing to express...",
+ "terminated": false,
+ "thought": "The AI asked for the letter to rephrase. I'll provide it.",
+ "current_answer": "The AI requested the letter to rephrase.",
+ "usage": {
+  "in": 1300,
+  "out": 51
+ }
+}

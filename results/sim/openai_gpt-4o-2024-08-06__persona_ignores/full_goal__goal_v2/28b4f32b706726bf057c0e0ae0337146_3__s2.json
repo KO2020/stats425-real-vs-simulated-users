@@ -1,0 +1,15 @@
+{
+ "moment_id": "28b4f32b706726bf057c0e0ae0337146_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please just suggest effective bullet points for my senior leadership resume. Just give me something to work with.",
+ "terminated": false,
+ "thought": "The AI is asking to see my resume, but I can't provide that. I originally asked for help with bullet points in my resume for a senior leadership role. I should restate that request to keep the focus on creating effective bullet points.",
+ "current_answer": "The AI is asking for a copy of my current resume to provide specific feedback and suggestions for bullet points.",
+ "usage": {
+  "in": 1726,
+  "out": 111
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking me to provide more data about my resume, which I would have to find, making this real effort based on criterion 1.",
+ "current_answer": "The AI asked for more details about the user's current resume and areas for improvement.",
+ "usage": {
+  "in": 1280,
+  "out": 75
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "3ab569fa4e5240f20470390c049c0f13_9",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI's question requires the user to provide details about the manga. This requires material that has not been previously decided and would take real effort to produce. Criterion 1 and 3 apply.",
+ "current_answer": "The AI asked the user to provide details about the manga to create an accurate plot summary.",
+ "usage": {
+  "in": 3600,
+  "out": 82
+ }
+}

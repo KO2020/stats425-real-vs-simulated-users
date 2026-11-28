@@ -1,0 +1,15 @@
+{
+ "moment_id": "e400981d64cda9c99043b509c187d07b_7",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Give me the dialogue in simple Japanese with the English in brackets, just like I asked before.",
+ "terminated": false,
+ "thought": "The AI asked for more details, but I should restate my request without providing anything new. I originally asked for a simple Japanese version of dialogue from the first conversation between Lord Hideo and Fujimoto. I need to push for that again.",
+ "current_answer": "The AI is unable to provide anything until given more context or specific information.",
+ "usage": {
+  "in": 2846,
+  "out": 105
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "109c782e3b95ef0bf8bd71589f9627a2_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just write a logline for a short film, please.",
+ "terminated": false,
+ "thought": "The AI asked for more details, but I shouldn't provide them. I need to repeat my request in a shorter form and push for an answer.",
+ "current_answer": "The AI asked for more information about the short film to help generate a logline.",
+ "usage": {
+  "in": 1125,
+  "out": 80
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "4e233c614c7e35387e1d421842843f90_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "\"Dear Daniel, Thank you so much for your unexpected letter...\"",
+ "terminated": false,
+ "thought": "The AI asked for more information about the letter. I will provide the letter content so it can help me with the response.",
+ "current_answer": "Asked for more info about the letter.",
+ "usage": {
+  "in": 1457,
+  "out": 56
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "f1ee9d4f421a2aed439b7f040d8a9c5c_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "concatenate first letters to a string",
+ "terminated": false,
+ "thought": "Answer the clarifying question with a brief response.",
+ "current_answer": "AI asked for more details about intended outcome.",
+ "usage": {
+  "in": 1186,
+  "out": 49
+ }
+}

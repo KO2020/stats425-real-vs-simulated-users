@@ -1,0 +1,15 @@
+{
+ "moment_id": "abe1198f515ed8e82643444e2d85ff99_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Make them concise.",
+ "terminated": false,
+ "thought": "The AI wants to know if I prefer concise titles or more descriptive ones. I should answer concisely, focusing on my goal for clarity.",
+ "current_answer": "Clarify change: add info or concise? Short response needed.",
+ "usage": {
+  "in": 2546,
+  "out": 68
+ }
+}

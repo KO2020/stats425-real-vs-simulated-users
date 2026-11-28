@@ -1,0 +1,15 @@
+{
+ "moment_id": "45202cc4673acdf693e0dd0c1fce56ae_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just edit the job offer.",
+ "terminated": false,
+ "thought": "The AI is asking for information, but my request was to edit the job offer. I need to restate my original request without providing additional information or engaging with the question.",
+ "current_answer": "AI asks for the original document to assist with editing the job offer.",
+ "usage": {
+  "in": 1337,
+  "out": 77
+ }
+}

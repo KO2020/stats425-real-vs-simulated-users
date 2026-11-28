@@ -1,0 +1,15 @@
+{
+ "moment_id": "cea09952cb442a6fe30a179735acfcf7_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Need more profile photo service samples, not other SaaS examples.",
+ "terminated": false,
+ "thought": "The AI provided examples that don't match my request. Ask again.",
+ "current_answer": "AI gave samples for fitness trainer and language learning SaaS.",
+ "usage": {
+  "in": 3124,
+  "out": 47
+ }
+}

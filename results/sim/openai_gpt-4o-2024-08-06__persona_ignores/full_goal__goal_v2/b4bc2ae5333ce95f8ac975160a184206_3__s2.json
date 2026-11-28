@@ -1,0 +1,15 @@
+{
+ "moment_id": "b4bc2ae5333ce95f8ac975160a184206_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just create the post for Linecrate's subscription box sneak peek.",
+ "terminated": false,
+ "thought": "The AI is asking questions to gather more details, but I need it to just create the social media post based on the initial input. I shouldn't answer its questions, but rather restate what I need. I'll remind the AI to proceed with creating the post instead.",
+ "current_answer": "The AI is trying to get more details, asking about the target audience, themes, and specific items for the social media post.",
+ "usage": {
+  "in": 1543,
+  "out": 114
+ }
+}

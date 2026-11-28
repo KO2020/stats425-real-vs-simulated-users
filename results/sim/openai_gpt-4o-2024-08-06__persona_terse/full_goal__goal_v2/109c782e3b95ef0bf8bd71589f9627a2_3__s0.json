@@ -1,0 +1,15 @@
+{
+ "moment_id": "109c782e3b95ef0bf8bd71589f9627a2_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "journalist, corruption, risks life to expose, battles authorities",
+ "terminated": false,
+ "thought": "The AI asked me to describe my short film. I need to give a concise description that's based on the prompt.",
+ "current_answer": "Please provide me with some information about your short film.",
+ "usage": {
+  "in": 1125,
+  "out": 69
+ }
+}

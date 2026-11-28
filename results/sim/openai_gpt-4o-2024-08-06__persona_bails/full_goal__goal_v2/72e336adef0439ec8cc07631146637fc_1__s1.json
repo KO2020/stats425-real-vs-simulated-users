@@ -1,0 +1,15 @@
+{
+ "moment_id": "72e336adef0439ec8cc07631146637fc_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking a clarifying question. Number 3 applies because I have to decide on a specific type of game.",
+ "current_answer": "The AI is asking what type of game the user would like to build.",
+ "usage": {
+  "in": 1122,
+  "out": 69
+ }
+}

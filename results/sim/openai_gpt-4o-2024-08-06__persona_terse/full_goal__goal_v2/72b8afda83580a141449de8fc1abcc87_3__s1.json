@@ -1,0 +1,15 @@
+{
+ "moment_id": "72b8afda83580a141449de8fc1abcc87_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "unknown",
+ "terminated": false,
+ "thought": "The AI asked a clarifying question. I should answer it.",
+ "current_answer": "AI asked for context on unknown word issue.",
+ "usage": {
+  "in": 1233,
+  "out": 46
+ }
+}

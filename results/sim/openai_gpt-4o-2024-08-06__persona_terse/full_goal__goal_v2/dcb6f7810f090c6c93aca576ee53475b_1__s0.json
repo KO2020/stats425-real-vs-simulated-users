@@ -1,0 +1,15 @@
+{
+ "moment_id": "dcb6f7810f090c6c93aca576ee53475b_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "height above waterline, Archimedes' principle, idk, you pick.",
+ "terminated": false,
+ "thought": "Answer the clarifying questions directly in a few words.",
+ "current_answer": "AI asked relationship, height, and clarification on evolution.",
+ "usage": {
+  "in": 1163,
+  "out": 61
+ }
+}

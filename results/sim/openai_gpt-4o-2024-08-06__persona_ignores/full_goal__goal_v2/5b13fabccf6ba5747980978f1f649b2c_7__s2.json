@@ -1,0 +1,15 @@
+{
+ "moment_id": "5b13fabccf6ba5747980978f1f649b2c_7",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Rate the copywriting example I asked about, pls.",
+ "terminated": false,
+ "thought": "The AI is looking for more copy to rate, but I've already asked for another evaluation, so I should push forward without providing new information.",
+ "current_answer": "The AI is asking for the copywriting example to rate, as it hasn't received one.",
+ "usage": {
+  "in": 1733,
+  "out": 79
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "25d38fbe4674c8fe5f5f7447065c52bc_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "don't have it, general guidance",
+ "terminated": false,
+ "thought": "Answer the AI's clarifying questions with brief responses.",
+ "current_answer": "AI asked for article title, aspects of focus.",
+ "usage": {
+  "in": 1221,
+  "out": 46
+ }
+}

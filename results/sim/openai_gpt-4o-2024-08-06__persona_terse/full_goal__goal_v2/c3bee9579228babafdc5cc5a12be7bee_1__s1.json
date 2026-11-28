@@ -1,0 +1,15 @@
+{
+ "moment_id": "c3bee9579228babafdc5cc5a12be7bee_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "APA",
+ "terminated": false,
+ "thought": "The AI asked for citation format details. Answer briefly.",
+ "current_answer": "AI is asking for citation details or format.",
+ "usage": {
+  "in": 1173,
+  "out": 44
+ }
+}

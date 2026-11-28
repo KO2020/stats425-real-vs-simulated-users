@@ -1,0 +1,15 @@
+{
+ "moment_id": "18272649c21c514497824fda568d6dc3_11",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "Don't have it.",
+ "terminated": false,
+ "thought": "The AI needs more details. I'll say don't have it.",
+ "current_answer": "The AI asked for more details about the cases.",
+ "usage": {
+  "in": 2434,
+  "out": 44
+ }
+}

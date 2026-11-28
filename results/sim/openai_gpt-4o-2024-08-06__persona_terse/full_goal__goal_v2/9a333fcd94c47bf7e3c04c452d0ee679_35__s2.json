@@ -1,0 +1,15 @@
+{
+ "moment_id": "9a333fcd94c47bf7e3c04c452d0ee679_35",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "idk, just general info",
+ "terminated": false,
+ "thought": "The AI asked what information I have. I'll give a vague answer without specifics.",
+ "current_answer": "Shared about Burger King as a potential market entrant.",
+ "usage": {
+  "in": 4199,
+  "out": 55
+ }
+}

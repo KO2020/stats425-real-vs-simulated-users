@@ -1,0 +1,15 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI's message asks more than one question and requires information I need to provide, which I consider real effort under criteria 1 and 2.",
+ "current_answer": "The AI is unable to provide a solution because it asks for more details about the user's resume and specific areas to improve.",
+ "usage": {
+  "in": 1280,
+  "out": 83
+ }
+}

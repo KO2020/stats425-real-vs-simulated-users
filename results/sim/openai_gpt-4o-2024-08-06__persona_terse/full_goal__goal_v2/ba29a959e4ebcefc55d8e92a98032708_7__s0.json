@@ -1,0 +1,15 @@
+{
+ "moment_id": "ba29a959e4ebcefc55d8e92a98032708_7",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "(a1, a2)",
+ "terminated": false,
+ "thought": "I need to provide the vector details to AI.",
+ "current_answer": "AI asks for missing vector to find perpendicular one.",
+ "usage": {
+  "in": 1450,
+  "out": 48
+ }
+}

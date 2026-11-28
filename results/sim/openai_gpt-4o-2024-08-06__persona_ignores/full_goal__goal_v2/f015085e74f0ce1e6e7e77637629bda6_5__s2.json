@@ -1,0 +1,15 @@
+{
+ "moment_id": "f015085e74f0ce1e6e7e77637629bda6_5",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just rewrite the work experience.",
+ "terminated": false,
+ "thought": "The AI is asking for details that I have already provided. I need it to rewrite the work experience for the Office Administrator position. I should restate this request and push for a response.",
+ "current_answer": "The AI asked the user to provide the work experience that needs to be rewritten.",
+ "usage": {
+  "in": 1403,
+  "out": 78
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "85d00425f12a77853ab11afbd242b32a_13",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "no specific issue, paper trading readiness, API docs covered.",
+ "terminated": false,
+ "thought": "AI asked clarification questions. Answer them concisely and numerically.",
+ "current_answer": "The AI is asking for specific issues or uncertainties.",
+ "usage": {
+  "in": 3696,
+  "out": 58
+ }
+}

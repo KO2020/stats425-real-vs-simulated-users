@@ -1,0 +1,15 @@
+{
+ "moment_id": "42b873540e3c44302ea93a72d624572c_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Here's the script: <paste script here>",
+ "terminated": false,
+ "thought": "The AI asked for the script, need to provide it.",
+ "current_answer": "Asked for the script to add space counting.",
+ "usage": {
+  "in": 1353,
+  "out": 48
+ }
+}

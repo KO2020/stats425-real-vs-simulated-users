@@ -1,0 +1,15 @@
+{
+ "moment_id": "9b200d2ecbee772a6e5983c207ecb512_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just elaborate on the seed rescue plan.",
+ "terminated": false,
+ "thought": "The AI asked for more details about what I need. I already explained that I want more information on the seed rescue plan. I need to restate my request succinctly.",
+ "current_answer": "The AI rephrased my request by asking for further details on the seed rescue plan.",
+ "usage": {
+  "in": 1089,
+  "out": 83
+ }
+}

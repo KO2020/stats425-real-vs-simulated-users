@@ -1,0 +1,15 @@
+{
+ "moment_id": "65424acd855f3116b6c327371171c8dd_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Red, polka dot, wool, warm toes.",
+ "terminated": false,
+ "thought": "The AI asked for color, pattern, material, features. Answering those.",
+ "current_answer": "AI asks for details about the socks.",
+ "usage": {
+  "in": 1092,
+  "out": 57
+ }
+}

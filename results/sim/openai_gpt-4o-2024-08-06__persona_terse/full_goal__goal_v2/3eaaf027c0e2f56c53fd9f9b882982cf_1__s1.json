@@ -1,0 +1,15 @@
+{
+ "moment_id": "3eaaf027c0e2f56c53fd9f9b882982cf_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "player moves, places, destroys blocks in 1D space",
+ "terminated": false,
+ "thought": "The AI asked for clarification; I'll answer with minimal words.",
+ "current_answer": "AI asks for more details on 1D Minecraft.",
+ "usage": {
+  "in": 1193,
+  "out": 54
+ }
+}

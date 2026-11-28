@@ -1,0 +1,15 @@
+{
+ "moment_id": "6e5dd7effb17945e34e356071048e8ad_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "NLP extraction, MongoDB storage, Gradio file upload.",
+ "terminated": false,
+ "thought": "AI asked a clarifying question. Provide brief modification details.",
+ "current_answer": "Clarifying question about code modification.",
+ "usage": {
+  "in": 3749,
+  "out": 50
+ }
+}

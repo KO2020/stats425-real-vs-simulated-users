@@ -1,0 +1,15 @@
+{
+ "moment_id": "e4bd9f0304ad870a3a9cb1dea9169fcf_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Default speed, jump height, deceleration rate only.",
+ "terminated": false,
+ "thought": "The AI asked for more details. Provide them concisely.",
+ "current_answer": "Request for more details on the momentum system.",
+ "usage": {
+  "in": 1118,
+  "out": 55
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "77b5f887141a52d1cbbe892a1560ebcc_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I need summaries of the stories from the links I provided, so just write it based on the main plot points and characters.",
+ "terminated": false,
+ "thought": "The AI can't access the links but it's not my job to provide the text, I just want a summary. I should remind it of my request without giving new information.",
+ "current_answer": "The AI explained it cannot access external links and asked the user to provide text for summarization.",
+ "usage": {
+  "in": 1197,
+  "out": 100
+ }
+}

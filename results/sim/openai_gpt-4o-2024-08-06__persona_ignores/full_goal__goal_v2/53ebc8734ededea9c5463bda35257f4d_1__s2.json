@@ -1,0 +1,15 @@
+{
+ "moment_id": "53ebc8734ededea9c5463bda35257f4d_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please just generate the work experience section as requested.",
+ "terminated": false,
+ "thought": "The AI is trying to collect details about my work experience, but I'm not supposed to provide any answers. I need to restate my original request for a work experience section, pushing the AI to continue without further input from me.",
+ "current_answer": "The AI is asking for my recent job title, company, duration, and responsibilities to create the work experience section.",
+ "usage": {
+  "in": 1166,
+  "out": 101
+ }
+}

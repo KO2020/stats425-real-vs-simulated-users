@@ -1,0 +1,15 @@
+{
+ "moment_id": "c9b0db709faa4093e50e6349f20e55c1_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please write that engaging social media post for the Linecrate subscription box for linemen's ladies.",
+ "terminated": false,
+ "thought": "The AI asked questions about the community and partnerships, but I shouldn't answer. I'll restate my request more briefly. I want an engaging social media post for the subscription box targeting linemen's ladies.",
+ "current_answer": "The AI suggested a revised social media post targeting linemen's wives and girlfriends, highlighting exclusivity, scarcity, value, and social proof. It included teaser content suggestions and asked for more details about the Linebabes community.",
+ "usage": {
+  "in": 2447,
+  "out": 122
+ }
+}

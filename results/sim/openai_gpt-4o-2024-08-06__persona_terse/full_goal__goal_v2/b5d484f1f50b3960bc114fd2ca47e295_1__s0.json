@@ -1,0 +1,15 @@
+{
+ "moment_id": "b5d484f1f50b3960bc114fd2ca47e295_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Oracle package version.",
+ "terminated": false,
+ "thought": "The AI is asking for more context, need to answer.",
+ "current_answer": "The AI asked for more context or information.",
+ "usage": {
+  "in": 1109,
+  "out": 47
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "dc33ba7b4702988237c2adf758f9d3fe_9",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "text, structured, concise up to you",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions, so I will answer them.",
+ "current_answer": "The AI needs more information to refine the system design.",
+ "usage": {
+  "in": 2221,
+  "out": 41
+ }
+}

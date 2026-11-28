@@ -1,0 +1,15 @@
+{
+ "moment_id": "a891901436ee96f9788c338525dc219b_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Write the reply email for me, please.",
+ "terminated": false,
+ "thought": "The AI is asking for more details, but my original request was to write a reply email. I need to restate my request in a shorter form and push the AI to proceed with the task.",
+ "current_answer": "The AI asked for more information or context in order to help craft the email reply.",
+ "usage": {
+  "in": 1291,
+  "out": 88
+ }
+}

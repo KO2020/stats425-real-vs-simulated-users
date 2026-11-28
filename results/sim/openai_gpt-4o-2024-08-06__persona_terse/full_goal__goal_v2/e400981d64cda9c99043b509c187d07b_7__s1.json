@@ -1,0 +1,15 @@
+{
+ "moment_id": "e400981d64cda9c99043b509c187d07b_7",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Translate dialogue, original in chat.",
+ "terminated": false,
+ "thought": "The AI asked for more context. Provide a simple answer.",
+ "current_answer": "AI is unsure about translating capabilities, requested context.",
+ "usage": {
+  "in": 2846,
+  "out": 51
+ }
+}

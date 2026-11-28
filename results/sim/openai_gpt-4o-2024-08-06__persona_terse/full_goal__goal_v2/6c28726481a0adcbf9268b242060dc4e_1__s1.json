@@ -1,0 +1,15 @@
+{
+ "moment_id": "6c28726481a0adcbf9268b242060dc4e_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "provided full script already",
+ "terminated": false,
+ "thought": "The AI asked for missing parts but I already provided them.",
+ "current_answer": "AI asked for full code to assist better.",
+ "usage": {
+  "in": 1950,
+  "out": 44
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "68f0873a27b5c0dc8f2990685e98e279_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just align the text on the same line on both sides pls.",
+ "terminated": false,
+ "thought": "The AI is asking for an example text, but I already gave my request clearly. I just need the AI to align the text I mentioned without needing to provide any more details or examples.",
+ "current_answer": "The AI requested an example text to align.",
+ "usage": {
+  "in": 1090,
+  "out": 82
+ }
+}

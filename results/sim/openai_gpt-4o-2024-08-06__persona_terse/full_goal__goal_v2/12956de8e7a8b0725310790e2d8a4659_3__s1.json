@@ -1,0 +1,15 @@
+{
+ "moment_id": "12956de8e7a8b0725310790e2d8a4659_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "SAGAR BHAVSAR\n1/14 Lancaster Street, Blacktown, NSW 2148 ♦ <PRESIDIO_ANONYMIZED_PHONE_NUMBER> ♦ <PRESIDIO_ANONYMIZED_EMAIL_ADDRESS>\n\nPROFESSIONAL SUMMARY\nMeticulous manufacturing engineer, excellent at juggling multiple tasks and working under pressure with an aim to achieve excellence in all facets of engineering and services sector with an aim towards innovation by utilizing state-of-the-art, software and/or hardware components within the technology-driven organization and a quality environment that encourages innovative thinking, recognition, health and well-being of the community; and career development path that makes a difference. Customer satisfaction and making a difference is a plus.\n\nSKILLS\nTechnical Skills: [details omitted]\n\nWORK HISTORY\n[details omitted]\n\nEDUCATION\n[details omitted]\n\nVOLUNTARY EXPERIENCE\nBlue Bird Foundation - Recruiter\nInterviewed, hired and trained team of four for fundraising events.\nAIESEC Baroda - Organiser\nSuccessful organisation and management of a Local Conference of 115 members.\n\nCERTIFICATIONS\n- SAP Materials Management (End User)\n- CREO for Design Engineers from PTC University\n- Forklift Licence TILILIC2001\n- PLC programming (LinkedIn Learning)\n\nLANGUAGES & SOFTWARE\nFluent speaker in English, German (Basic), Hindi and Gujarati\nSoftware: CREO, MS office suite, SharePoint, Visio, Tableau, iWork office suite\n\nHOBBIES\nTravelling (Long walks on the beach), Puzzles (Crosswords), Social (Volunteer Work and Meetups), Technology (Reading Blogs and Magazines), Learning (self-taught software)",
+ "terminated": false,
+ "thought": "I will now paste the resume as requested.",
+ "current_answer": "AI asked for your current resume to review it.",
+ "usage": {
+  "in": 1479,
+  "out": 426
+ }
+}

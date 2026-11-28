@@ -1,0 +1,15 @@
+{
+ "moment_id": "c13d34f880807481352ae8f4a7715f02_7",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "PhD at university ranked #190.",
+ "terminated": false,
+ "thought": "The AI asked for more information. I'll answer briefly.",
+ "current_answer": "AI asked for more context or information.",
+ "usage": {
+  "in": 1370,
+  "out": 49
+ }
+}

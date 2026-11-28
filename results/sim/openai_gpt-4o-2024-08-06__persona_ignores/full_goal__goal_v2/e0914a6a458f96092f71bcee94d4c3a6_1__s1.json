@@ -1,0 +1,15 @@
+{
+ "moment_id": "e0914a6a458f96092f71bcee94d4c3a6_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just write the response about the roadkill and ask how everyone is doing, please.",
+ "terminated": false,
+ "thought": "The AI asked for more details or a question, but I'm supposed to push it to provide a response without giving more context. I originally asked for a response about roadkill I saw and to check on how everyone is doing. I'll restate that more briefly.",
+ "current_answer": "The AI requested more information or a specific question to generate a response.",
+ "usage": {
+  "in": 1071,
+  "out": 105
+ }
+}

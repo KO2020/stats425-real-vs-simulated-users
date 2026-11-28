@@ -1,0 +1,15 @@
+{
+ "moment_id": "66f7a85575bb0158767463513e071d76_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI asked for code context. I should confirm availability.",
+ "current_answer": "Seeking more details about the code to modify.",
+ "usage": {
+  "in": 1169,
+  "out": 47
+ }
+}

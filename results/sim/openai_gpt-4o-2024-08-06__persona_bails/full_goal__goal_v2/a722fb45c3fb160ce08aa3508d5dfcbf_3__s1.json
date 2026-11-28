@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking for more details about my plugin request, which means I have to think about and specify my needs. Criterion 3 applies.",
+ "current_answer": "The AI asked for details on the type of Chrome plugin and its purpose.",
+ "usage": {
+  "in": 1105,
+  "out": 73
+ }
+}

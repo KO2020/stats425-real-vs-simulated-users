@@ -1,0 +1,15 @@
+{
+ "moment_id": "0b50ff8683534c696fd21d02441f36cc_7",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Chrysanthemums, 1897",
+ "terminated": false,
+ "thought": "The AI needs the title and year painted of our focus artwork, which is available in the reference goal.",
+ "current_answer": "AI is asking for the artwork reference",
+ "usage": {
+  "in": 2033,
+  "out": 59
+ }
+}

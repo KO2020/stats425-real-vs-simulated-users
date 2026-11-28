@@ -1,0 +1,15 @@
+{
+ "moment_id": "e5e2acd117933386a79e543b91747568_13",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "AI needs specific questions to proceed with analysis.",
+ "current_answer": "AI asked for questions to analyze improvements.",
+ "usage": {
+  "in": 2173,
+  "out": 39
+ }
+}

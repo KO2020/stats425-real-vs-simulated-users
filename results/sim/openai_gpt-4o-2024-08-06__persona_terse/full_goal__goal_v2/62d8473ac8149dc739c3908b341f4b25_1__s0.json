@@ -1,0 +1,15 @@
+{
+ "moment_id": "62d8473ac8149dc739c3908b341f4b25_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "upright, stern, layered patterns, black green, slick",
+ "terminated": false,
+ "thought": "I need to answer the AI's questions using short responses.",
+ "current_answer": "The AI asked clarifying questions about the character design.",
+ "usage": {
+  "in": 1397,
+  "out": 58
+ }
+}

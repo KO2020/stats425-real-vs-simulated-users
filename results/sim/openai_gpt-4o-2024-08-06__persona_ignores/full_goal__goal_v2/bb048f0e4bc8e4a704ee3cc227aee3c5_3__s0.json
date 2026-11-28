@@ -1,0 +1,15 @@
+{
+ "moment_id": "bb048f0e4bc8e4a704ee3cc227aee3c5_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please just proofread the text.",
+ "terminated": false,
+ "thought": "The AI asked for the document and specific requirements, but according to my role I need to restate my original request without providing these details. I initially asked for proofreading of a text. I'll simply repeat that request more succinctly.",
+ "current_answer": "Yes, I can definitely help you with proofreading. Can you please provide me with the document that needs to be proofread and let me know your specific requirements?",
+ "usage": {
+  "in": 1290,
+  "out": 107
+ }
+}

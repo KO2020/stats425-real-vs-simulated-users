@@ -1,0 +1,15 @@
+{
+ "moment_id": "65424acd855f3116b6c327371171c8dd_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Red, stripes, cotton, glow in the dark.",
+ "terminated": false,
+ "thought": "AI asked about color, pattern, material, unique features. I'll answer.",
+ "current_answer": "AI asked for more details about the socks.",
+ "usage": {
+  "in": 1092,
+  "out": 57
+ }
+}

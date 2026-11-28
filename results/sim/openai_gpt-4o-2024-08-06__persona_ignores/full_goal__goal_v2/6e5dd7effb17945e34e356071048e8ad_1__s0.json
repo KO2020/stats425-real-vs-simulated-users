@@ -1,0 +1,15 @@
+{
+ "moment_id": "6e5dd7effb17945e34e356071048e8ad_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I need the code to extract information from resumes using an NLP library, store it in a database, and handle file uploads and entity tracking, just do it.",
+ "terminated": false,
+ "thought": "The AI is asking me to provide more information, but I've already given a detailed request on how I want the code modified. I need to restate my previous request without expanding it further.",
+ "current_answer": "The AI asked for more information on how I want to modify the code.",
+ "usage": {
+  "in": 3749,
+  "out": 107
+ }
+}

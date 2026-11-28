@@ -1,0 +1,15 @@
+{
+ "moment_id": "7c80859d938575276524fb2675681966_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Locally on my computer.",
+ "terminated": false,
+ "thought": "The AI is asking a clarifying question about where I execute the code. I'll answer that question in 10 words or fewer.",
+ "current_answer": "AI asks where code execution occurs.",
+ "usage": {
+  "in": 1166,
+  "out": 61
+ }
+}
