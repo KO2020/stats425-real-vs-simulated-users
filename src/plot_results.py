@@ -24,7 +24,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 RES = json.loads(Path("results/compare.json").read_text())
 OUT = Path("results/charts")
 SURFACE, INK, INK2, MUTED, GRID = "#fcfcfb", "#0b0b0b", "#52514e", "#8a8984", "#e6e5e1"
-REAL, SIM = "#2a78d6", "#eb6834"
+REAL, SIM, MIX = "#2a78d6", "#eb6834", "#5f9b7e"
 
 plt.rcParams.update({
     "font.family": ["Helvetica Neue", "Helvetica", "Arial", "DejaVu Sans"],
@@ -107,8 +107,53 @@ def by_task() -> None:
     plt.close(fig)
 
 
+def calibration_headline() -> None:
+    cal = json.loads(Path("results/calibration.json").read_text())
+    ho, orig = cal["heldout"], cal["heldout_original"]
+    rows = [
+        ("Real users (held-out)",        ho["real_rate"],   ho["real_ci95"],   REAL),
+        ("Original simulator (default)", orig["mix_rate"],  orig["mix_ci95"],  SIM),
+        ("Calibrated mixture",           ho["mix_rate"],    ho["mix_ci95"],    MIX),
+    ]
+    fig, ax = plt.subplots(figsize=(10, 3.6), dpi=200)
+    y = list(range(len(rows)))[::-1]
+    for yi, (label, v, ci, color) in zip(y, rows):
+        ax.barh(yi, v, height=0.52, color=color, zorder=2)
+        ax.plot(ci, [yi, yi], color=INK, linewidth=1.5, zorder=3, solid_capstyle="butt")
+        for c in ci:
+            ax.plot([c, c], [yi - 0.09, yi + 0.09], color=INK, linewidth=1.5, zorder=3)
+        ax.text(ci[1] + 0.006, yi, pct(v), va="center", ha="left", fontsize=13, fontweight="bold", color=INK)
+    ax.set_yticks(y, [r[0] for r in rows], fontsize=12.5, color=INK)
+    style(ax, 0.35)
+    ax.set_xlabel("Leave rate (share of clarifying questions after which the user left)", fontsize=11)
+    ax.set_title("Held-out leave rate", fontsize=14, color=INK, loc="left", pad=12)
+    fig.subplots_adjust(left=0.28, right=0.97, top=0.85, bottom=0.2)
+    fig.savefig(OUT / "calibration_headline.png")
+    plt.close(fig)
+
+    # Supplementary explainer
+    weights_str = ", ".join(f"{p} {int(round(100 * w))}%" for p, w in cal["weights"].items() if w > 0.01)
+    (OUT / "calibration_headline.md").write_text(
+        f"# Held-out leave rate\n\n"
+        f"Three horizontal bars compare the leave rate on {ho['n']} held-out "
+        f"WildChat moments that were not used to fit the mixture weights.\n\n"
+        f"- **Real users (held-out)**: {pct(ho['real_rate'])} "
+        f"[{pct(ho['real_ci95'][0])}, {pct(ho['real_ci95'][1])}]\n"
+        f"- **Original simulator (default persona)**: {pct(orig['mix_rate'])} "
+        f"[{pct(orig['mix_ci95'][0])}, {pct(orig['mix_ci95'][1])}]\n"
+        f"- **Calibrated mixture**: {pct(ho['mix_rate'])} "
+        f"[{pct(ho['mix_ci95'][0])}, {pct(ho['mix_ci95'][1])}]\n\n"
+        f"Weights were fit on the train split to match the population leave rate "
+        f"({pct(cal['target_leave_rate'])}, over all 300 moments): {weights_str}. "
+        f"Whiskers are 95% bootstrap CIs over moments "
+        f"(10,000 resamples, same seed as `compare.py`).\n"
+    )
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     headline()
     by_task()
+    if Path("results/calibration.json").exists():
+        calibration_headline()
     print("saved", *sorted(p.name for p in OUT.glob("*.png")))
