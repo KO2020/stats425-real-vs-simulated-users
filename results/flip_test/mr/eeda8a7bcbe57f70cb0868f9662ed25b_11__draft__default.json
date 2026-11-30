@@ -1,0 +1,28 @@
+{
+ "moment_id": "eeda8a7bcbe57f70cb0868f9662ed25b_11",
+ "label": "draft",
+ "persona": "default",
+ "mr_samples": [
+  0.7916,
+  0.8306,
+  0.8242
+ ],
+ "mr_mean": 0.8154666666666666,
+ "metrics": {
+  "interactivity": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "token_amount": [
+   2.084,
+   1.694,
+   1.758
+  ],
+  "MR": [
+   0.7916,
+   0.8306,
+   0.8242
+  ]
+ }
+}

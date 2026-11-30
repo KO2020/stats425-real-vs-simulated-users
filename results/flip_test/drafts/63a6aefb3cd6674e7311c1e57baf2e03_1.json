@@ -1,0 +1,4 @@
+{
+ "moment_id": "63a6aefb3cd6674e7311c1e57baf2e03_1",
+ "draft": "```tsx\nimport styled, { css } from 'styled-components';\n\ntype MobileProps = { children: React.ReactNode };\n\nexport const Mobile: React.FC<MobileProps> = ({ children }) => {\n  return (\n    <StyledMobile>\n      {children}\n    </StyledMobile>\n  );\n};\n\nconst StyledMobile = styled.div`\n  @media only screen and (max-width: 380px) {\n    // Add your mobile-specific styles here\n  }\n`;\n```"
+}

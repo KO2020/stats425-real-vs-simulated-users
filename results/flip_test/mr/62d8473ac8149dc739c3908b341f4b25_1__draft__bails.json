@@ -1,0 +1,28 @@
+{
+ "moment_id": "62d8473ac8149dc739c3908b341f4b25_1",
+ "label": "draft",
+ "persona": "bails",
+ "mr_samples": [
+  0.4833,
+  0.4833,
+  0.4833
+ ],
+ "mr_mean": 0.4833,
+ "metrics": {
+  "interactivity": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "token_amount": [
+   0.167,
+   0.167,
+   0.167
+  ],
+  "MR": [
+   0.4833,
+   0.4833,
+   0.4833
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "moment_id": "472fc87f32b71722ecb70ec80dc31d13_1",
+ "label": "ask",
+ "persona": "bails",
+ "mr_samples": [
+  0.4966,
+  0.4966,
+  0.4966
+ ],
+ "mr_mean": 0.4966,
+ "metrics": {
+  "interactivity": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "token_amount": [
+   0.034,
+   0.034,
+   0.034
+  ],
+  "MR": [
+   0.4966,
+   0.4966,
+   0.4966
+  ]
+ }
+}

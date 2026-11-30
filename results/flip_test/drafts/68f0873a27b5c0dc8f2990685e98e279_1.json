@@ -1,0 +1,4 @@
+{
+ "moment_id": "68f0873a27b5c0dc8f2990685e98e279_1",
+ "draft": "To align text on the same line on both sides, you can use a format like this:\n\n```\nLeft aligned text                               Right aligned text\n```\n\nOr, if you are using a text editor, you can typically highlight the text and select the \"Justify\" alignment option, which will evenly distribute the text between the left and right margins."
+}
