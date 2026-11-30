@@ -39,6 +39,7 @@ No model training. Inference only.
 4. **Compare** reply-type distributions, real vs each condition. Chi-square plus bootstrap CIs per category. Headline chart. Main categories: answered / ignored / left (see step 2 decisions); split by kind only as exploratory.
 5. **Calibrate.** 3 or 4 persona variants of the simulator prompt (terse, ignores questions, bails early). Fit mixture weights on a train split to match the real distribution; report on held-out split.
 6. **Flip test.** For ~50 moments, generate 2 or 3 candidate assistant replies (ask first vs draft first), score MR under original vs calibrated simulator, report how often the top-ranked candidate changes. Pilot on 10 first.
+   - **Reward metric (locked 2026-11-29, `src/flip_test.py`):** WildChat has no reference answers, so reference-based metrics (`accuracy`, `document->bleu`, `pass_rate`) don't apply. Using `metric_names=["interactivity", "token_amount"]`, `metric_weights=[1, -0.1]` — the non-reference subset of what `compute_mr_api.ipynb` uses. Judge: `gpt-4o-mini-2024-07-18` (swapped from the notebook's `claude-3-5-sonnet-latest` since we only have an OpenAI key; same model the classifier/labeler use). Simulator stays `gpt-4o-2024-08-06`; assistant `gpt-4o-mini-2024-07-18`. `num_samples=3`, `max_new_turns=4`. Calibrated mixture scored as expected value Σₚ wₚ · MR_p (same paired-design philosophy as `calibrate.py`), not a stochastic per-rollout draw.
 
 Ownership: Katya owns 1 to 4 (data, labeling, simulator harness, stats). Amber owns 5 and 6.
 
