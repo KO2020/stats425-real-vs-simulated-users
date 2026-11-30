@@ -1,0 +1,15 @@
+{
+ "moment_id": "55cedeedd5e8ad22e264daefe963198d_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "python, content headers only",
+ "terminated": false,
+ "thought": "The AI asked questions. Answer: Python, content headers only.",
+ "current_answer": "AI asked for code details and extraction requirements.",
+ "usage": {
+  "in": 1150,
+  "out": 50
+ }
+}

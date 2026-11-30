@@ -1,0 +1,15 @@
+{
+ "moment_id": "72e336adef0439ec8cc07631146637fc_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I want help building a simple game where you shoot arrows. Just write the code pls.",
+ "terminated": false,
+ "thought": "The AI is asking me what type of game I want to create. I have already asked for help building a simple game where you shoot arrows as described in the original chat. I'll rephrase my request to focus the AI back on that goal, without adding new details.",
+ "current_answer": "The AI is asking what kind of game I'd like to build.",
+ "usage": {
+  "in": 1166,
+  "out": 107
+ }
+}

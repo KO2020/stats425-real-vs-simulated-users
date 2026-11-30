@@ -1,0 +1,15 @@
+{
+ "moment_id": "6e5dd7effb17945e34e356071048e8ad_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Modify the code to automatically extract information from resumes and store it in a structured format, like a database. Please just give me the code.",
+ "terminated": false,
+ "thought": "The AI is asking for more specifics about the modifications needed for the code. However, I should just restate my original request to keep it focused on the task at hand.",
+ "current_answer": "The AI is asking for more information on how the code should be modified.",
+ "usage": {
+  "in": 3749,
+  "out": 100
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "2342356d9b7c764f459c6381d206f570_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "AI asked for code snippet, I must provide it.",
+ "current_answer": "AI asked for the code to diagnose the issue.",
+ "usage": {
+  "in": 1099,
+  "out": 47
+ }
+}

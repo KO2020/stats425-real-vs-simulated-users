@@ -1,0 +1,15 @@
+{
+ "moment_id": "fe80a344150c768c41317a4518dced7b_9",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "\"The Rb/Sr ratio is considered a reliable proxy for...\"",
+ "terminated": false,
+ "thought": "The AI asked for the text. I'll provide it.",
+ "current_answer": "The AI requests the text to review.",
+ "usage": {
+  "in": 2661,
+  "out": 52
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "08f190b4a57ce345ba90518348910cc3_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking me to provide the text for summarization. This requires me to find or copy the material, which requires real effort. Criterion 1 applies.",
+ "current_answer": "The AI asked for the text to provide a summary.",
+ "usage": {
+  "in": 1030,
+  "out": 73
+ }
+}

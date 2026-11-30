@@ -1,0 +1,15 @@
+{
+ "moment_id": "7c80859d938575276524fb2675681966_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Please just write the essay on the technological era as I described earlier.",
+ "terminated": false,
+ "thought": "The AI is not following my original request about writing an essay on the technological era. I need to restate my request to guide the AI back on track.",
+ "current_answer": "The AI is asking for more context on where to execute the code.",
+ "usage": {
+  "in": 1166,
+  "out": 82
+ }
+}

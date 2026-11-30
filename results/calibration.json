@@ -1,0 +1,70 @@
+{
+  "target_leave_rate": 0.1967,
+  "weights": {
+    "default": 0.7164,
+    "terse": 0.0,
+    "ignores": 0.0944,
+    "bails": 0.1892
+  },
+  "persona_leave_rates_train": {
+    "default": 0.0134,
+    "terse": 0.0492,
+    "ignores": 0.0224,
+    "bails": 0.9776
+  },
+  "persona_leave_rates_heldout": {
+    "default": 0.0199,
+    "terse": 0.0442,
+    "ignores": 0.0375,
+    "bails": 0.9956
+  },
+  "optimizer_success": true,
+  "train": {
+    "n": 149,
+    "real_rate": 0.1544,
+    "real_ci95": [
+      0.1007,
+      0.2148
+    ],
+    "mix_rate": 0.1967,
+    "mix_ci95": [
+      0.1877,
+      0.2076
+    ],
+    "gap_pp": 4.23,
+    "mix_in_real_ci": true,
+    "paired_mse": 0.1307
+  },
+  "heldout": {
+    "n": 151,
+    "real_rate": 0.2384,
+    "real_ci95": [
+      0.1722,
+      0.3113
+    ],
+    "mix_rate": 0.2061,
+    "mix_ci95": [
+      0.1949,
+      0.2199
+    ],
+    "gap_pp": -3.23,
+    "mix_in_real_ci": true,
+    "paired_mse": 0.1883
+  },
+  "heldout_original": {
+    "n": 151,
+    "real_rate": 0.2384,
+    "real_ci95": [
+      0.1722,
+      0.3113
+    ],
+    "mix_rate": 0.0199,
+    "mix_ci95": [
+      0.0066,
+      0.0353
+    ],
+    "gap_pp": -21.85,
+    "mix_in_real_ci": false,
+    "paired_mse": 0.2391
+  }
+}

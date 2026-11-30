@@ -1,0 +1,15 @@
+{
+ "moment_id": "fd53f07b2dd26d7d5cc10e268d23d556_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "The adoption of ADB continues to grow every year...",
+ "terminated": false,
+ "thought": "AI asked for the text to improve. I'll provide it.",
+ "current_answer": "The AI requested the original text for improvement.",
+ "usage": {
+  "in": 1495,
+  "out": 50
+ }
+}

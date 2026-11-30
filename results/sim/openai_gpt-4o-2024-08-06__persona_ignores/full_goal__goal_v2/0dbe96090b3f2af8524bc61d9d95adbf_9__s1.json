@@ -1,0 +1,15 @@
+{
+ "moment_id": "0dbe96090b3f2af8524bc61d9d95adbf_9",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just suggest 10 titles for the paragraph: The 25 Most Gorgeous Beaches.",
+ "terminated": false,
+ "thought": "The AI is asking for the paragraph, but I just need it to suggest titles. I'll restate my original request and push for an answer.",
+ "current_answer": "The AI asked to provide the paragraph, saying it lacks context.",
+ "usage": {
+  "in": 1554,
+  "out": 80
+ }
+}

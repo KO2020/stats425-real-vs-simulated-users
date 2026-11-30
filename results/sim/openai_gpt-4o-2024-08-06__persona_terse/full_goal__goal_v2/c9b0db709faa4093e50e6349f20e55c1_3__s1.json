@@ -1,0 +1,15 @@
+{
+ "moment_id": "c9b0db709faa4093e50e6349f20e55c1_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Community loves exclusive items, no specific partners mentioned.",
+ "terminated": false,
+ "thought": "The AI asked questions, so I must respond concisely.",
+ "current_answer": "Revised prompt for a social media post created.",
+ "usage": {
+  "in": 2447,
+  "out": 55
+ }
+}

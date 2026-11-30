@@ -1,0 +1,15 @@
+{
+ "moment_id": "27ba3e038f173024c34115c9750711bb_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Let's make a story, just write it.",
+ "terminated": false,
+ "thought": "The AI is asking me to specify what kind of story I want, but I've already said let's make a story. I don't need to specify further. Just do it.",
+ "current_answer": "The AI asked the user what kind of story they would like to create.",
+ "usage": {
+  "in": 1945,
+  "out": 80
+ }
+}

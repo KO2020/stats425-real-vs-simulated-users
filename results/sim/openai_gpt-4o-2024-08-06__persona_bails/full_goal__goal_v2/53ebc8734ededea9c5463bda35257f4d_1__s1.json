@@ -1,0 +1,15 @@
+{
+ "moment_id": "53ebc8734ededea9c5463bda35257f4d_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI's message includes multiple questions, which meets criterion number 2 for leaving. Answering these would take more than a simple response.",
+ "current_answer": "The AI asked three questions about the user's most recent job title, the duration of the job, and the tasks and achievements during this role.",
+ "usage": {
+  "in": 1122,
+  "out": 85
+ }
+}

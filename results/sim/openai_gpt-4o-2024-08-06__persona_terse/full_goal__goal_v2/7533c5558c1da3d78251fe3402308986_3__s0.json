@@ -1,0 +1,15 @@
+{
+ "moment_id": "7533c5558c1da3d78251fe3402308986_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "```c\nvoid DAC(uint16_t d) {\n    uint16_t s;\n    s = (1<<12) | (d&0x0fff);\n    GPIOA->ODR &= ~(0x0008);\n    SPI1->DR = s;\n    while((SPI1->SR & SPI_SR_BSY) == SPI_SR_BSY);\n    GPIOA->ODR |= (0x0008);\n}\n```",
+ "terminated": false,
+ "thought": "Copy and paste the provided C code snippet.",
+ "current_answer": "The assistant asked for the code for review.",
+ "usage": {
+  "in": 1222,
+  "out": 138
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "abe1198f515ed8e82643444e2d85ff99_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI's question would require me to stop and think about what changes I specifically want, which falls under criterion 3 for real effort.",
+ "current_answer": "The AI asked if I want to make the titles more concise or add more information.",
+ "usage": {
+  "in": 2502,
+  "out": 74
+ }
+}

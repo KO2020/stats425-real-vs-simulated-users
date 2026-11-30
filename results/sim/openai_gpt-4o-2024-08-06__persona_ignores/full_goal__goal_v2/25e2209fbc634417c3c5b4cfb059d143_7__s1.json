@@ -1,0 +1,15 @@
+{
+ "moment_id": "25e2209fbc634417c3c5b4cfb059d143_7",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Rewrite the PHP code I mentioned to Golang, just do it please.",
+ "terminated": false,
+ "thought": "The AI didn't understand my original request, which was to convert PHP code to Go. I need to restate my request to get the AI to work on it.",
+ "current_answer": "The AI asked for more context or details to understand what needs to be rewritten in Go language.",
+ "usage": {
+  "in": 1697,
+  "out": 89
+ }
+}

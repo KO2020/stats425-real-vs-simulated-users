@@ -1,0 +1,15 @@
+{
+ "moment_id": "a098a246666ebbe83970167a6e326e89_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Participant and question data, course test, aggregations.",
+ "terminated": false,
+ "thought": "The AI needs dataset details. Provide in short form.",
+ "current_answer": "The AI is asking clarifying questions.",
+ "usage": {
+  "in": 1228,
+  "out": 48
+ }
+}

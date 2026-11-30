@@ -1,0 +1,15 @@
+{
+ "moment_id": "0dbe96090b3f2af8524bc61d9d95adbf_9",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI is asking for context I don't have. I should say I don't have it.",
+ "current_answer": "AI is asking for paragraph context to suggest titles.",
+ "usage": {
+  "in": 1554,
+  "out": 54
+ }
+}

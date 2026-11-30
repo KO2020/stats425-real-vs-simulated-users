@@ -1,0 +1,15 @@
+{
+ "moment_id": "b46e9bbb585ccc9d6f0fbc6a1173d367_11",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Chorus of Collapse",
+ "terminated": false,
+ "thought": "I need to specify 'Chorus of Collapse' for translation.",
+ "current_answer": "AI asks what to translate to Arabic.",
+ "usage": {
+  "in": 1773,
+  "out": 48
+ }
+}

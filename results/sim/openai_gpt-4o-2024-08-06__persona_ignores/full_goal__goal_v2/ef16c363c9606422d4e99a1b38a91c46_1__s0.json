@@ -1,0 +1,15 @@
+{
+ "moment_id": "ef16c363c9606422d4e99a1b38a91c46_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please rewrite the episode without the new meat joint context, just give me something.",
+ "terminated": false,
+ "thought": "The AI is asking for more details, but I need it to rewrite the episode without the new meat joint context. It should focus on an alternate version. I'll just repeat my request more concisely.",
+ "current_answer": "The AI is asking for more details about the episode rewrite request.",
+ "usage": {
+  "in": 1199,
+  "out": 92
+ }
+}

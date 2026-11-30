@@ -1,0 +1,15 @@
+{
+ "moment_id": "f2d1eea6811091327d531d8657f5e73f_5",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "Can't. Use data given before.",
+ "terminated": false,
+ "thought": "Provide minimal context about the data in question.",
+ "current_answer": "AI asked for more data info to calculate percentages.",
+ "usage": {
+  "in": 2915,
+  "out": 44
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "a7042567301548922870fa3b0bb7ad7f_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I need help designing the functions for my open-world platformer game. Just give me guidance on that.",
+ "terminated": false,
+ "thought": "The AI is asking for more details about the game. My original request was to guide me in designing the functions for my game based on my skills and experience.",
+ "current_answer": "The AI asked for details about the game idea, such as genre and gameplay expectations.",
+ "usage": {
+  "in": 1301,
+  "out": 92
+ }
+}

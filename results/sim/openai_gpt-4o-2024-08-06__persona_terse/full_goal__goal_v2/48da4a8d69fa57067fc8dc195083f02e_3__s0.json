@@ -1,0 +1,15 @@
+{
+ "moment_id": "48da4a8d69fa57067fc8dc195083f02e_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "political",
+ "terminated": false,
+ "thought": "The AI asked a clarifying question. I need to answer briefly.",
+ "current_answer": "What kind of song would you like?",
+ "usage": {
+  "in": 1067,
+  "out": 47
+ }
+}

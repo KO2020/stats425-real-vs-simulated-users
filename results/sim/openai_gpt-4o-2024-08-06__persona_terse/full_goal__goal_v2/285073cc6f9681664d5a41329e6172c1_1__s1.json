@@ -1,0 +1,15 @@
+{
+ "moment_id": "285073cc6f9681664d5a41329e6172c1_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "14 tones, just intervals, base frequency. Include ratios.",
+ "terminated": false,
+ "thought": "The AI needs detailed specifications. I should provide interval details.",
+ "current_answer": "AI asked for more details about the temperament.",
+ "usage": {
+  "in": 1115,
+  "out": 55
+ }
+}

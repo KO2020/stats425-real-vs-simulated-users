@@ -1,0 +1,15 @@
+{
+ "moment_id": "e22b70926257221e14b9e3e4bc4d9330_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI asked for details I don't have. Can't provide information.",
+ "current_answer": "No update, can't access the link for details.",
+ "usage": {
+  "in": 2120,
+  "out": 45
+ }
+}

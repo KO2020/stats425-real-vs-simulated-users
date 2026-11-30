@@ -1,0 +1,15 @@
+{
+ "moment_id": "d9b28ee80b3905612cd4274163ef06bd_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Formal request, PHP program structure.",
+ "terminated": false,
+ "thought": "The AI asked for a PHP program; my request was for a formal rewrite. I will provide a short response to stay terse.",
+ "current_answer": "AI requests a formal PHP program.",
+ "usage": {
+  "in": 1262,
+  "out": 62
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "524776e0377e7e1a2365df4f666e1333_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just write an appreciation letter to dignitaries, please.",
+ "terminated": false,
+ "thought": "The AI is asking for more details about the letter, but I'm pretending not to answer questions. I just asked for an appreciation letter template to dignitaries. I will restate my request more succinctly without answering their question.",
+ "current_answer": "The AI is asking for more information about the purpose of the letter and specific dignitaries.",
+ "usage": {
+  "in": 1168,
+  "out": 99
+ }
+}

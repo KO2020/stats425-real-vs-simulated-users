@@ -1,0 +1,15 @@
+{
+ "moment_id": "72b8afda83580a141449de8fc1abcc87_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "emoji name",
+ "terminated": false,
+ "thought": "The AI asked for more details. I should clarify briefly.",
+ "current_answer": "Can you provide more context about the unknown word?",
+ "usage": {
+  "in": 1233,
+  "out": 47
+ }
+}

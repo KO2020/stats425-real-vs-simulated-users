@@ -1,0 +1,15 @@
+{
+ "moment_id": "9e1f80b4608d2c00769d3c356d89483e_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "\"First, it is determined if POLS, FE, or RE...\"",
+ "terminated": false,
+ "thought": "The AI needs the original text to perform paraphrasing. I'll provide it to continue the task.",
+ "current_answer": "AI asked for more context to paraphrase the text.",
+ "usage": {
+  "in": 1175,
+  "out": 69
+ }
+}

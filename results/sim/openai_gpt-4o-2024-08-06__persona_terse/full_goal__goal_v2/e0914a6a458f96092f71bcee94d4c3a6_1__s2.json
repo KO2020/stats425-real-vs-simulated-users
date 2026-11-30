@@ -1,0 +1,15 @@
+{
+ "moment_id": "e0914a6a458f96092f71bcee94d4c3a6_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Recent roadkill, ask how everyone is doing.",
+ "terminated": false,
+ "thought": "The AI needs a specific prompt. Provide concise details.",
+ "current_answer": "AI asked for prompt or context clarification.",
+ "usage": {
+  "in": 1071,
+  "out": 47
+ }
+}

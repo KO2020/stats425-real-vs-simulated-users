@@ -1,0 +1,15 @@
+{
+ "moment_id": "28b4f32b706726bf057c0e0ae0337146_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI's question requires me to provide a copy of my resume, which I would have to find and share. This qualifies as 'real effort' under criterion 1.",
+ "current_answer": "AI asks for a copy of the resume to provide specific feedback and suggestions.",
+ "usage": {
+  "in": 1682,
+  "out": 75
+ }
+}

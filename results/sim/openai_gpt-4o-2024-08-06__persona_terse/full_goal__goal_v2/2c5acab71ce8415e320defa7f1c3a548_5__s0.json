@@ -1,0 +1,15 @@
+{
+ "moment_id": "2c5acab71ce8415e320defa7f1c3a548_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "Don't have it.",
+ "terminated": false,
+ "thought": "The AI is asking for the missing table data.",
+ "current_answer": "AI asks for table data to help with the graph.",
+ "usage": {
+  "in": 1359,
+  "out": 43
+ }
+}

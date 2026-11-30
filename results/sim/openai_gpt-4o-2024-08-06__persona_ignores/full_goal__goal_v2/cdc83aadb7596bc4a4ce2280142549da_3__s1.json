@@ -1,0 +1,15 @@
+{
+ "moment_id": "cdc83aadb7596bc4a4ce2280142549da_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Help me write the backstory for my D&D character Reinhart von MordenHeim, pls.",
+ "terminated": false,
+ "thought": "The AI is asking for more information, but I will not provide any additional details. I need to restate my original request for a D&D character backstory focusing on Reinhart von MordenHeim, his parents, and his rebellion journey.",
+ "current_answer": "The AI is asking what kind of character you're thinking of playing and for any specific guidelines or ideas for the backstory.",
+ "usage": {
+  "in": 1214,
+  "out": 117
+ }
+}

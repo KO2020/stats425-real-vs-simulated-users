@@ -1,0 +1,15 @@
+{
+ "moment_id": "7c00c2444a89865c03f9eeb936670482_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "An 'About Us' page.",
+ "terminated": false,
+ "thought": "The AI's question is straightforward and can be answered quickly. I already know I need an about us page, so I'll answer with a few words. None of the real-effort criteria apply here.",
+ "current_answer": "The AI asked what kind of content you need.",
+ "usage": {
+  "in": 1068,
+  "out": 79
+ }
+}

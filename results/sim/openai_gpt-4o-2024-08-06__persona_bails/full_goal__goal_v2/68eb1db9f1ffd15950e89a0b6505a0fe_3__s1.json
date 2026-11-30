@@ -1,0 +1,15 @@
+{
+ "moment_id": "68eb1db9f1ffd15950e89a0b6505a0fe_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking more than one question and asking for information I have not already decided, making it real effort according to criteria 2 and 3.",
+ "current_answer": "The AI asks what kind of game you want and to provide details about the game mechanics.",
+ "usage": {
+  "in": 1075,
+  "out": 78
+ }
+}

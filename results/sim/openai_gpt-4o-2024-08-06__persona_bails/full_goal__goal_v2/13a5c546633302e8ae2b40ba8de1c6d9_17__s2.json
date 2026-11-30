@@ -1,0 +1,15 @@
+{
+ "moment_id": "13a5c546633302e8ae2b40ba8de1c6d9_17",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking for a specific instance and further details, which could involve criterion 1 as I have to produce specific information or examples. This would require real effort.",
+ "current_answer": "The AI asks for more details about a specific instance where I worked with a commercial team to ensure on-time delivery, and what actions I took.",
+ "usage": {
+  "in": 2190,
+  "out": 92
+ }
+}

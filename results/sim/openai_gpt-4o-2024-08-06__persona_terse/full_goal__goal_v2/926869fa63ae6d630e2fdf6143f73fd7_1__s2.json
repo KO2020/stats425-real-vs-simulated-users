@@ -1,0 +1,15 @@
+{
+ "moment_id": "926869fa63ae6d630e2fdf6143f73fd7_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Lera, Mani, IT journey, no degree, helps others.",
+ "terminated": false,
+ "thought": "I need to provide more information on the blogger's name, unique aspects, content type, and what sets her apart.",
+ "current_answer": "The AI asked for more details about the blogger.",
+ "usage": {
+  "in": 1456,
+  "out": 66
+ }
+}

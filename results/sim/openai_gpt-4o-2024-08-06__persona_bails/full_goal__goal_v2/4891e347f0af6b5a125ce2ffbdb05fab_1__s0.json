@@ -1,0 +1,15 @@
+{
+ "moment_id": "4891e347f0af6b5a125ce2ffbdb05fab_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI has asked a clarifying question, which requires effort to provide code or further information about the script. This meets criteria 1 and 2.",
+ "current_answer": "The AI asks for more information on what functionality to add to the script.",
+ "usage": {
+  "in": 1111,
+  "out": 75
+ }
+}

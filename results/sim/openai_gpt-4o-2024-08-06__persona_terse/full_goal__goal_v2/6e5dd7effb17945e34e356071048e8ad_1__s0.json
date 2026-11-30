@@ -1,0 +1,15 @@
+{
+ "moment_id": "6e5dd7effb17945e34e356071048e8ad_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "NLP extraction, MongoDB storage, Gradio file input.",
+ "terminated": false,
+ "thought": "AI is clarifying how I want to modify the code. I should specify, using concise points from my reference goal.",
+ "current_answer": "Can you provide more details on modifications required?",
+ "usage": {
+  "in": 3749,
+  "out": 68
+ }
+}

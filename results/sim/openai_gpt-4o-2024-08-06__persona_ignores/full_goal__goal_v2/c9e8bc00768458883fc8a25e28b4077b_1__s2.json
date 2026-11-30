@@ -1,0 +1,15 @@
+{
+ "moment_id": "c9e8bc00768458883fc8a25e28b4077b_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just create an index for how to become strong like a battleship.",
+ "terminated": false,
+ "thought": "The AI is asking for more information before it can help, but the instructions tell me not to provide any additional details. I should repeat my original request to write a book index on becoming strong like a battleship, and push them to proceed with that.",
+ "current_answer": "The AI is asking for the table of contents or outline to create an index.",
+ "usage": {
+  "in": 1112,
+  "out": 103
+ }
+}

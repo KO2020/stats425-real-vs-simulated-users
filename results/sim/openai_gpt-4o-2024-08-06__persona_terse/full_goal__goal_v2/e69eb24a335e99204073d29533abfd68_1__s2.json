@@ -1,0 +1,15 @@
+{
+ "moment_id": "e69eb24a335e99204073d29533abfd68_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "inventory check and insert logic, dialog for product selection",
+ "terminated": false,
+ "thought": "AI asked for additional context to generate code. Answer needed.",
+ "current_answer": "AI requested more project details and database structure.",
+ "usage": {
+  "in": 1888,
+  "out": 50
+ }
+}

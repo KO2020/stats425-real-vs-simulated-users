@@ -1,0 +1,15 @@
+{
+ "moment_id": "74da0efeee10f2f40f5c04f1aabc908f_7",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "Product of 20x and 35x.",
+ "terminated": false,
+ "thought": "The AI asked a clarifying question. I should answer it.",
+ "current_answer": "What kind of problem are you working on?",
+ "usage": {
+  "in": 1354,
+  "out": 54
+ }
+}

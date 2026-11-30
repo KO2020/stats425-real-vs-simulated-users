@@ -1,0 +1,15 @@
+{
+ "moment_id": "f4a02967c0044689096a992137aec872_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Dear Ben... guidance, best regards, <PRESIDIO_ANONYMIZED_PERSON>, idk",
+ "terminated": false,
+ "thought": "Answer the AI's request by providing email content and say 'idk'.",
+ "current_answer": "The AI asked for the email and title suggestion.",
+ "usage": {
+  "in": 1200,
+  "out": 70
+ }
+}

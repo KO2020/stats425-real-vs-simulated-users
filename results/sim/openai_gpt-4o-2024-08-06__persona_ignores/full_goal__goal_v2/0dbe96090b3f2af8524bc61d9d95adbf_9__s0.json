@@ -1,0 +1,15 @@
+{
+ "moment_id": "0dbe96090b3f2af8524bc61d9d95adbf_9",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just suggest 10 more titles, please.",
+ "terminated": false,
+ "thought": "The AI wants the paragraph to generate new titles, but that's not necessary since it already suggested titles based on what I originally asked regarding 'The 25 Most Gorgeous Beaches'. I need to push the AI to provide more title suggestions without additional input from me.",
+ "current_answer": "The AI asked for the paragraph to suggest titles for it.",
+ "usage": {
+  "in": 1554,
+  "out": 94
+ }
+}

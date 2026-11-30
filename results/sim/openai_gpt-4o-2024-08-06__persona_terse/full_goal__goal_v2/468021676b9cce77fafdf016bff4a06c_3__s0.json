@@ -1,0 +1,15 @@
+{
+ "moment_id": "468021676b9cce77fafdf016bff4a06c_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "sales, trends",
+ "terminated": false,
+ "thought": "The AI asks two clarifying questions. I need to answer both concisely; my data type and analysis goal.",
+ "current_answer": "AI asks for data details and analysis type needed.",
+ "usage": {
+  "in": 1130,
+  "out": 60
+ }
+}

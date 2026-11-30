@@ -1,0 +1,15 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI asked for LinkedIn details. I'll respond shortly.",
+ "current_answer": "The AI asked for specific LinkedIn details to use.",
+ "usage": {
+  "in": 3012,
+  "out": 45
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking for specific details to tailor the resume, which requires me to provide information that I don't have readily available or might need to look up. This falls under criterion 1 as it requires me to provide material.",
+ "current_answer": "The AI is trying to generate an ATS optimized resume using the provided LinkedIn profile and job description. It asked for more details on which aspects of the LinkedIn profile to focus on.",
+ "usage": {
+  "in": 2968,
+  "out": 111
+ }
+}

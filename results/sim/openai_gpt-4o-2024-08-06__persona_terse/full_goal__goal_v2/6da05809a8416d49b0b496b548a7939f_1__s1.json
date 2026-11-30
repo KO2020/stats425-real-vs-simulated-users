@@ -1,0 +1,15 @@
+{
+ "moment_id": "6da05809a8416d49b0b496b548a7939f_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "i have been unable to access any of the links",
+ "terminated": false,
+ "thought": "AI asked for the text. I need to provide it.",
+ "current_answer": "AI requests text to edit.",
+ "usage": {
+  "in": 1098,
+  "out": 51
+ }
+}

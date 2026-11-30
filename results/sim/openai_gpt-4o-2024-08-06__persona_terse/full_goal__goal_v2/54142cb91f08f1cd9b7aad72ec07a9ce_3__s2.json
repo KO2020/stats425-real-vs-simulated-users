@@ -1,0 +1,15 @@
+{
+ "moment_id": "54142cb91f08f1cd9b7aad72ec07a9ce_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "HR department, status of document completion",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions. I need to answer shortly.",
+ "current_answer": "AI is asking for email details.",
+ "usage": {
+  "in": 1117,
+  "out": 50
+ }
+}

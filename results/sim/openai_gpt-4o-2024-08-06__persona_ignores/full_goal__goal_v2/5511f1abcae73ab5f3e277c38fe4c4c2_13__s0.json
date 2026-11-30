@@ -1,0 +1,15 @@
+{
+ "moment_id": "5511f1abcae73ab5f3e277c38fe4c4c2_13",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I need a trading indicator that generates a 'buy' signal based on the 200-day and 20-day moving averages, just pls write it.",
+ "terminated": false,
+ "thought": "The AI asked another question about the criteria, but I need to keep restating my request. I initially asked for a trading indicator with specific moving averages to generate a 'buy' signal.",
+ "current_answer": "The AI is asking what my criteria are for a 'buy' signal.",
+ "usage": {
+  "in": 2017,
+  "out": 105
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "aae548270c61ff5f8df26ef7ca07f2d8_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Bluetooth headphones",
+ "terminated": false,
+ "thought": "The AI asked for details. I should respond with a product name.",
+ "current_answer": "AI requests more details about the product.",
+ "usage": {
+  "in": 1069,
+  "out": 47
+ }
+}

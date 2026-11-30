@@ -1,0 +1,15 @@
+{
+ "moment_id": "7a7617e60452a785a9166b922b220cec_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "A basic to-do list app.",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions. I need to specify.",
+ "current_answer": "AI requests details of what I want in the system.",
+ "usage": {
+  "in": 1125,
+  "out": 52
+ }
+}

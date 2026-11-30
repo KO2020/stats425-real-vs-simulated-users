@@ -1,0 +1,15 @@
+{
+ "moment_id": "2c5acab71ce8415e320defa7f1c3a548_5",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "I need to provide the table data quickly, as requested.",
+ "current_answer": "AI asked for table data to help with calculations.",
+ "usage": {
+  "in": 1359,
+  "out": 48
+ }
+}

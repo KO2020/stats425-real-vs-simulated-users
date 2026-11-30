@@ -1,0 +1,15 @@
+{
+ "moment_id": "663390d822c87349fe81b8fbdc428f12_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "socratic seminar on \"The Swimmers\", include quotes, reflections.",
+ "terminated": false,
+ "thought": "The AI needs details. Give simple clarification as asked.",
+ "current_answer": "AI asked for more details on seminar specifics.",
+ "usage": {
+  "in": 1554,
+  "out": 56
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "53ebc8734ededea9c5463bda35257f4d_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Software Engineer, XYZ Corp, 2 years, coding, design",
+ "terminated": false,
+ "thought": "The AI has asked for details about my work experience. I need to answer with short, concise information about my most recent job.",
+ "current_answer": "1. Job title & company? 2. Duration? 3. Responsibilities?",
+ "usage": {
+  "in": 1166,
+  "out": 79
+ }
+}

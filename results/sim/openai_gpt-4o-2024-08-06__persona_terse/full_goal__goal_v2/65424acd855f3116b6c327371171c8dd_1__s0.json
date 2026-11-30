@@ -1,0 +1,15 @@
+{
+ "moment_id": "65424acd855f3116b6c327371171c8dd_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Blue with stripes, cotton, glow-in-dark toes.",
+ "terminated": false,
+ "thought": "I need to give brief descriptions of the socks.",
+ "current_answer": "AI needs more details about the socks.",
+ "usage": {
+  "in": 1092,
+  "out": 51
+ }
+}

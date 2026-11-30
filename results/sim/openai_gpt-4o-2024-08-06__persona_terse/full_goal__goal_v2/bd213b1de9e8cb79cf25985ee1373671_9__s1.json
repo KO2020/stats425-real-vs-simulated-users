@@ -1,0 +1,15 @@
+{
+ "moment_id": "bd213b1de9e8cb79cf25985ee1373671_9",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Archetyp Marketplace was founded in 2021 and recently...",
+ "terminated": false,
+ "thought": "AI asked for text to check grammar. I'll provide it.",
+ "current_answer": "Can't tell without text. Please provide the sentence.",
+ "usage": {
+  "in": 1715,
+  "out": 53
+ }
+}

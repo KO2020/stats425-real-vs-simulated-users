@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Google search, feed HTML into queries.",
+ "terminated": false,
+ "thought": "The AI asked a clarifying question about the plugin's purpose. Provide a short but clear answer describing the plugin's function.",
+ "current_answer": "What purpose will the plugin serve?",
+ "usage": {
+  "in": 1149,
+  "out": 62
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "9c3127454e0c3a21c3ce1929c8ba4996_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "regeneratorRuntime",
+ "terminated": false,
+ "thought": "The AI asked which generator I am referring to.",
+ "current_answer": "AI asks for more information about the generator.",
+ "usage": {
+  "in": 1113,
+  "out": 45
+ }
+}

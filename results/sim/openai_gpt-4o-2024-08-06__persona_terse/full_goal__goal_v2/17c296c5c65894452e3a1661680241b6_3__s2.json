@@ -1,0 +1,15 @@
+{
+ "moment_id": "17c296c5c65894452e3a1661680241b6_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "loss and death",
+ "terminated": false,
+ "thought": "The AI needs a theme. I'll specify 'loss and death'.",
+ "current_answer": "AI asked for a topic or theme for a poem.",
+ "usage": {
+  "in": 1371,
+  "out": 47
+ }
+}

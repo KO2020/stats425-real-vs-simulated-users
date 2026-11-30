@@ -1,0 +1,15 @@
+{
+ "moment_id": "d3376720481faa496f707c73357da27d_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "x, y values, yes",
+ "terminated": false,
+ "thought": "The AI asked two questions. I'll answer both simply.",
+ "current_answer": "Request more details about data and label requirements.",
+ "usage": {
+  "in": 1134,
+  "out": 49
+ }
+}

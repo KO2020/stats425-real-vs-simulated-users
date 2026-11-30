@@ -1,0 +1,15 @@
+{
+ "moment_id": "bfcc64a0be7bdaae2ebd595a1048c771_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "email, signatory, agree, feedback, calls, confidentiality.",
+ "terminated": false,
+ "thought": "The AI asked for more details about the email. My response should briefly summarize the key points relevant to crafting a response.",
+ "current_answer": "Could you please provide some more information about the email?",
+ "usage": {
+  "in": 1222,
+  "out": 66
+ }
+}

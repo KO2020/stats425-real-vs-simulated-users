@@ -1,0 +1,15 @@
+{
+ "moment_id": "7c00c2444a89865c03f9eeb936670482_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I need an about us page for my business. Just write something for it.",
+ "terminated": false,
+ "thought": "The AI asked what kind of content I need, but I have already mentioned that I want an 'about us' page for my business. I'll restate this request and ask the AI to start working on it.",
+ "current_answer": "The AI is asking what kind of content I need.",
+ "usage": {
+  "in": 1112,
+  "out": 92
+ }
+}

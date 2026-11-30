@@ -1,0 +1,15 @@
+{
+ "moment_id": "5511f1abcae73ab5f3e277c38fe4c4c2_13",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "bullish trend, high volume, positive delta, narrowing spread",
+ "terminated": false,
+ "thought": "The AI asked me about criteria for a 'buy' signal. I need to answer in very few words.",
+ "current_answer": "Identifying timeframe and asset for the indicator.",
+ "usage": {
+  "in": 2017,
+  "out": 62
+ }
+}

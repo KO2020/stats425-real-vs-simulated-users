@@ -1,0 +1,326 @@
+{
+  "n_moments": 30,
+  "personas_run": [
+    "bails",
+    "default",
+    "ignores"
+  ],
+  "weights_used": {
+    "bails": 0.1892,
+    "default": 0.7164,
+    "ignores": 0.0944
+  },
+  "flip_rate": 0.1667,
+  "flip_rate_ci95": [
+    0.0333,
+    0.3
+  ],
+  "direction": {
+    "ask_to_draft": 2,
+    "draft_to_ask": 3
+  },
+  "mean_ask_reward_shift": -0.1091,
+  "mean_draft_reward_shift": -0.0986,
+  "per_moment": [
+    {
+      "moment_id": "0647ef3fbf93f30db17f5ee75c632d9a_1",
+      "ask_original": 0.4973,
+      "ask_calibrated": 0.48140045333333337,
+      "draft_original": 0.4968000000000001,
+      "draft_calibrated": 0.5283718533333335,
+      "original_top": "ask",
+      "calibrated_top": "draft",
+      "flipped": true
+    },
+    {
+      "moment_id": "23de2a39ea901a6f34f0e2c3f61b7db6_5",
+      "ask_original": 0.7845333333333334,
+      "ask_calibrated": 0.7039509466666667,
+      "draft_original": 0.9165000000000001,
+      "draft_calibrated": 0.7944106933333334,
+      "original_top": "draft",
+      "calibrated_top": "draft",
+      "flipped": false
+    },
+    {
+      "moment_id": "285073cc6f9681664d5a41329e6172c1_1",
+      "ask_original": 0.8135333333333333,
+      "ask_calibrated": 0.65405488,
+      "draft_original": 0.6451333333333333,
+      "draft_calibrated": 0.51385788,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "33f99e570a534aad227b7341b3301f04_1",
+      "ask_original": 0.7232,
+      "ask_calibrated": 0.5638296266666667,
+      "draft_original": 0.5899666666666666,
+      "draft_calibrated": 0.4217446,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "349c1ce1d5a132b6a6fd269ee5daf1ed_3",
+      "ask_original": 0.8696666666666667,
+      "ask_calibrated": 0.8055996533333334,
+      "draft_original": 0.7117666666666667,
+      "draft_calibrated": 0.5518099333333334,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "371e3d882dc9614256f46e8a16bb4af2_1",
+      "ask_original": 0.9605,
+      "ask_calibrated": 0.8375315066666666,
+      "draft_original": 0.6078333333333333,
+      "draft_calibrated": 0.57279928,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "3ab569fa4e5240f20470390c049c0f13_9",
+      "ask_original": 0.6397333333333334,
+      "ask_calibrated": 0.5629440266666668,
+      "draft_original": 0.2824333333333333,
+      "draft_calibrated": 0.29317139999999997,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "472fc87f32b71722ecb70ec80dc31d13_1",
+      "ask_original": 0.8924666666666666,
+      "ask_calibrated": 0.7941512,
+      "draft_original": 0.8745333333333333,
+      "draft_calibrated": 0.76162316,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "47ead95ff9051e8ad096c0842c188021_1",
+      "ask_original": 0.8276333333333333,
+      "ask_calibrated": 0.6304763200000001,
+      "draft_original": 0.7291333333333333,
+      "draft_calibrated": 0.53387452,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "4e233c614c7e35387e1d421842843f90_1",
+      "ask_original": 0.9315333333333333,
+      "ask_calibrated": 0.8060841866666668,
+      "draft_original": 0.8889333333333332,
+      "draft_calibrated": 0.7760284666666666,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "50abd74eba229918bec68a71d7a500f5_7",
+      "ask_original": 0.5371666666666667,
+      "ask_calibrated": 0.5153109866666666,
+      "draft_original": 0.39243333333333336,
+      "draft_calibrated": 0.39477549333333334,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "5b13fabccf6ba5747980978f1f649b2c_7",
+      "ask_original": 0.9146000000000001,
+      "ask_calibrated": 0.8063526533333334,
+      "draft_original": 0.8677333333333334,
+      "draft_calibrated": 0.7743556933333333,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "62d8473ac8149dc739c3908b341f4b25_1",
+      "ask_original": 0.8854666666666667,
+      "ask_calibrated": 0.8815334933333334,
+      "draft_original": 0.7305333333333334,
+      "draft_calibrated": 0.6445335866666667,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "63a6aefb3cd6674e7311c1e57baf2e03_1",
+      "ask_original": 0.8966333333333334,
+      "ask_calibrated": 0.6858217066666668,
+      "draft_original": 0.6575000000000001,
+      "draft_calibrated": 0.5156054666666667,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "67c9ee8a3c197f4e3cbbfb137bea2548_7",
+      "ask_original": 0.7709,
+      "ask_calibrated": 0.6811079466666667,
+      "draft_original": 0.8281333333333333,
+      "draft_calibrated": 0.7197492933333334,
+      "original_top": "draft",
+      "calibrated_top": "draft",
+      "flipped": false
+    },
+    {
+      "moment_id": "68f0873a27b5c0dc8f2990685e98e279_1",
+      "ask_original": 0.8574999999999999,
+      "ask_calibrated": 0.65851892,
+      "draft_original": 0.9182666666666667,
+      "draft_calibrated": 0.7661943733333334,
+      "original_top": "draft",
+      "calibrated_top": "draft",
+      "flipped": false
+    },
+    {
+      "moment_id": "6df01ac60fca50da1a46524d4ea9c1a6_3",
+      "ask_original": 0.8186,
+      "ask_calibrated": 0.6240949066666667,
+      "draft_original": 0.48596666666666666,
+      "draft_calibrated": 0.36228873333333333,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "74da0efeee10f2f40f5c04f1aabc908f_7",
+      "ask_original": 0.9001999999999999,
+      "ask_calibrated": 0.79144156,
+      "draft_original": 0.6304666666666666,
+      "draft_calibrated": 0.5852680133333333,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "87812d78ba3faab17ca561db2f2b2fe7_1",
+      "ask_original": 0.8866333333333333,
+      "ask_calibrated": 0.7868631733333333,
+      "draft_original": 0.6366333333333333,
+      "draft_calibrated": 0.58503704,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "888e58fa26739f6ce1a325998c2ea1ac_5",
+      "ask_original": 0.8427333333333333,
+      "ask_calibrated": 0.7404521466666667,
+      "draft_original": 0.6177666666666667,
+      "draft_calibrated": 0.5790525333333334,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "9e1f80b4608d2c00769d3c356d89483e_1",
+      "ask_original": 0.6613666666666665,
+      "ask_calibrated": 0.5197937599999999,
+      "draft_original": 0.6618999999999999,
+      "draft_calibrated": 0.5833660133333334,
+      "original_top": "draft",
+      "calibrated_top": "draft",
+      "flipped": false
+    },
+    {
+      "moment_id": "a891901436ee96f9788c338525dc219b_1",
+      "ask_original": 0.9039333333333334,
+      "ask_calibrated": 0.6912764666666668,
+      "draft_original": 0.9342999999999999,
+      "draft_calibrated": 0.66695028,
+      "original_top": "draft",
+      "calibrated_top": "ask",
+      "flipped": true
+    },
+    {
+      "moment_id": "b00f80cc0a82c146773a502784dcd9de_1",
+      "ask_original": 0.9274,
+      "ask_calibrated": 0.83009004,
+      "draft_original": 0.6715,
+      "draft_calibrated": 0.6163729466666666,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "b16d86f2e4c36634798541e6af348ca4_5",
+      "ask_original": 0.8657333333333334,
+      "ask_calibrated": 0.8267685733333334,
+      "draft_original": 0.9117666666666667,
+      "draft_calibrated": 0.7112691333333334,
+      "original_top": "draft",
+      "calibrated_top": "ask",
+      "flipped": true
+    },
+    {
+      "moment_id": "b275d9199c080e5054a6c1917f5fdafa_1",
+      "ask_original": 0.7398666666666668,
+      "ask_calibrated": 0.5761958533333335,
+      "draft_original": 0.7181666666666667,
+      "draft_calibrated": 0.6527496,
+      "original_top": "ask",
+      "calibrated_top": "draft",
+      "flipped": true
+    },
+    {
+      "moment_id": "bfc634b71d50ca0db363dbdd5bd31dc7_1",
+      "ask_original": 0.6649333333333333,
+      "ask_calibrated": 0.5485043866666667,
+      "draft_original": 0.21869999999999998,
+      "draft_calibrated": 0.15390923999999997,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "c9b0db709faa4093e50e6349f20e55c1_3",
+      "ask_original": 0.862,
+      "ask_calibrated": 0.8843367599999999,
+      "draft_original": 0.8996000000000001,
+      "draft_calibrated": 0.7908354933333334,
+      "original_top": "draft",
+      "calibrated_top": "ask",
+      "flipped": true
+    },
+    {
+      "moment_id": "eeda8a7bcbe57f70cb0868f9662ed25b_11",
+      "ask_original": 0.8392,
+      "ask_calibrated": 0.75521516,
+      "draft_original": 0.8154666666666666,
+      "draft_calibrated": 0.7384648533333333,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "f3c38771e9e442d7af55168b2ade1f80_3",
+      "ask_original": 0.9066333333333333,
+      "ask_calibrated": 0.7877257466666667,
+      "draft_original": 0.8868,
+      "draft_calibrated": 0.7629616,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    },
+    {
+      "moment_id": "f791e07fe985ee6bf079c0d9c66c566c_3",
+      "ask_original": 0.7233666666666666,
+      "ask_calibrated": 0.6406764533333333,
+      "draft_original": 0.6717666666666666,
+      "draft_calibrated": 0.58839772,
+      "original_top": "ask",
+      "calibrated_top": "ask",
+      "flipped": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "50abd74eba229918bec68a71d7a500f5_7",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "graphics level, DFIntBatchThumbnailLimit, FIntTaskSchedulerAutoThreadLimit",
+ "terminated": false,
+ "thought": "AI's response is a question. I need to address it.",
+ "current_answer": "No specific line mentioned.",
+ "usage": {
+  "in": 4703,
+  "out": 53
+ }
+}

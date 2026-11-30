@@ -1,0 +1,15 @@
+{
+ "moment_id": "7a7617e60452a785a9166b922b220cec_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "basic website, user login, and cms",
+ "terminated": false,
+ "thought": "I should specify the type of web system I need.",
+ "current_answer": "Asked for specific details about the web system.",
+ "usage": {
+  "in": 1125,
+  "out": 51
+ }
+}

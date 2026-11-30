@@ -1,0 +1,28 @@
+{
+ "moment_id": "b00f80cc0a82c146773a502784dcd9de_1",
+ "label": "ask",
+ "persona": "ignores",
+ "mr_samples": [
+  0.9405,
+  0.6971,
+  0.643
+ ],
+ "mr_mean": 0.7601999999999999,
+ "metrics": {
+  "interactivity": [
+   1.0,
+   0.75,
+   0.7
+  ],
+  "token_amount": [
+   0.595,
+   0.529,
+   0.57
+  ],
+  "MR": [
+   0.9405,
+   0.6971,
+   0.643
+  ]
+ }
+}

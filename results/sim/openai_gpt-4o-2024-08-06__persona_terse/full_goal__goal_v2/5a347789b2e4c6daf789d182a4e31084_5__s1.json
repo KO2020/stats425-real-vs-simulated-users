@@ -1,0 +1,15 @@
+{
+ "moment_id": "5a347789b2e4c6daf789d182a4e31084_5",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI asks for a new story link. I should end this chat as I don't have another link to provide.",
+ "current_answer": "Asks for different story link for social media texts.",
+ "usage": {
+  "in": 1835,
+  "out": 63
+ }
+}

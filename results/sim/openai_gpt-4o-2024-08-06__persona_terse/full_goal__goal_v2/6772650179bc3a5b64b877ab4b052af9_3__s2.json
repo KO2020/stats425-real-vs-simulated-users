@@ -1,0 +1,15 @@
+{
+ "moment_id": "6772650179bc3a5b64b877ab4b052af9_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Buy/sell signal conditions, indicators like MACD, RSI, Bollinger.",
+ "terminated": false,
+ "thought": "Answer the question clearly and concisely. Respond with task details.",
+ "current_answer": "The AI requests clarification on Pine Script assistance needed.",
+ "usage": {
+  "in": 4372,
+  "out": 62
+ }
+}

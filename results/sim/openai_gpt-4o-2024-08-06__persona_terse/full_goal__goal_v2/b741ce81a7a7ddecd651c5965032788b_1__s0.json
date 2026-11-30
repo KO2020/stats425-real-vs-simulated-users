@@ -1,0 +1,15 @@
+{
+ "moment_id": "b741ce81a7a7ddecd651c5965032788b_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "{ pkgs, flake-uri, ... }: let script-name = \"unwrap-sops-key\"; in { type = \"app\"; program = builtins.toString (pkgs.writeShellScript script-name \"if [ $# -lt 1 ]; then echo \\\"Usage: nix run .#${script-name} <hostname>\\\"; exit 1; fi; ${pkgs.clevis}/bin/clevis decrypt tpm2 '{}' > ''${1}.age.key < hosts/''${1}/sopskey.enc''); }",
+ "terminated": false,
+ "thought": "AI asked for context. Provide code for detailed help.",
+ "current_answer": "AI requested more context about the Nix Flake app.",
+ "usage": {
+  "in": 1277,
+  "out": 156
+ }
+}

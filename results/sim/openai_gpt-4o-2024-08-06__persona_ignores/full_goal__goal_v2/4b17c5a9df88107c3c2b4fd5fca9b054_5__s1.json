@@ -1,0 +1,15 @@
+{
+ "moment_id": "4b17c5a9df88107c3c2b4fd5fca9b054_5",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I need a script to back up to the cloud with Restic. Just do it.",
+ "terminated": false,
+ "thought": "The AI is asking for more details, but my guideline is not to provide any. I should just restate my need for the script without adding any new information. I'll remind the AI what I originally asked for in simpler terms.",
+ "current_answer": "The AI asked which cloud provider to use and what operating system the computer is running.",
+ "usage": {
+  "in": 1336,
+  "out": 103
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "cdc83aadb7596bc4a4ce2280142549da_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Reinhart, family of geniuses, bard, rebel against father's rule.",
+ "terminated": false,
+ "thought": "The AI is asking for details about my character and guidelines. I should provide specifics from my initial request.",
+ "current_answer": "Of course! What kind of character are you thinking of playing? And do you have any specific guidelines or ideas for the backstory?",
+ "usage": {
+  "in": 1214,
+  "out": 86
+ }
+}

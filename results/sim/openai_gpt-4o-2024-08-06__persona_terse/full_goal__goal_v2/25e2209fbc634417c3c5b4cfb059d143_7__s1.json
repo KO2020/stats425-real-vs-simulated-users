@@ -1,0 +1,15 @@
+{
+ "moment_id": "25e2209fbc634417c3c5b4cfb059d143_7",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "<?php\n\n$host = \"127.0.0.1\";\n$port = \"12203\";\n$query = \"\\xFF\\xFF\\xFF\\xFF\\x02getstatus\";\n$fp = fsockopen(\"udp://$host\", $port, $errno, $errstr);\nif (!$fp) {\n    echo \"$errstr ($errno)<br>\\n\";\n} else {\n    fwrite($fp, $query);\n    socket_set_timeout($fp, 3); \n    $data_returned = fread($fp, 4096); \n    if ($data_returned < 0):\n        exit(\"offline!\");\n    endif;\n    if ($data_returned > 0): \n        $part = explode(\"\\n\", $data_returned); \n        array_pop($part); \n        $item = explode(\"\\\\\", $part[1]);\n\n        //\n        function parse($string, $type){\n            switch ($type) {\n                case \"1\":\n                    $string = preg_replace(\"/\\^x.../\", \"\", $string);\n                    $string = preg_replace(\"/\\^./\", \"\", $string);\n                    break;\n                case \"2\":\n                    $string = preg_replace(\"/\\^[\\x20-\\x7E]/\", \"\", $string);\n                    break;\n            }\n            return $string;\n        }\n\n        if (!empty($server[\"players\"][2])): \n            print_r($server[\"players\"]);\n        endif;\n\n        $server[\"info\"][\"online_players\"] = empty($part[\"2\"]) \n          ? 0 \n          : count($part) - 2;\n\n        if (!empty($server[\"players\"])): \n            $stats = \"\"; \n            foreach (array_values($server[\"players\"]) as $id => $value) { \n                echo \"ID: $id Name: $value[name] Ping: $value[ping]\";\n            }\n        endif;\n\n        // Set the header to indicate that the response is JSON\n        header('Content-Type: application/json');\n\n        echo json_encode($server);\n    endif;\n}\n\n?>",
+ "terminated": false,
+ "thought": "The AI is asking for context. Provide the PHP code.",
+ "current_answer": "Asks for more context to rewrite code in Go.",
+ "usage": {
+  "in": 1697,
+  "out": 563
+ }
+}

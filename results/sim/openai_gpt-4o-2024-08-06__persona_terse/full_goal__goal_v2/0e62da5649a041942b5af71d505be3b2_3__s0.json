@@ -1,0 +1,15 @@
+{
+ "moment_id": "0e62da5649a041942b5af71d505be3b2_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "fragmented doc, docx files, binary file signatures.",
+ "terminated": false,
+ "thought": "Answer the question by listing details from the request.",
+ "current_answer": "Clarifying what evidence to analyze.",
+ "usage": {
+  "in": 1260,
+  "out": 47
+ }
+}

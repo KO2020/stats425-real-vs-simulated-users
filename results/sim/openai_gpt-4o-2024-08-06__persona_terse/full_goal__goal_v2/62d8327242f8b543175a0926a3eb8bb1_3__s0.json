@@ -1,0 +1,15 @@
+{
+ "moment_id": "62d8327242f8b543175a0926a3eb8bb1_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Indicator with entry price, quantity, stop loss, and targets.",
+ "terminated": false,
+ "thought": "The AI is asking for specifics. I should mention the indicator details briefly.",
+ "current_answer": "What kind of strategy or indicator do you want to code?",
+ "usage": {
+  "in": 1198,
+  "out": 62
+ }
+}

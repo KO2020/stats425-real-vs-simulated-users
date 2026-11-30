@@ -1,0 +1,15 @@
+{
+ "moment_id": "fe992f135db8e99d6114cd7f15f9cda3_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "WITH events AS ( SELECT * FROM crm.summary_table_event WHERE mainproductid::uuid IN ( SELECT new_main_product_id::uuid FROM crm.new_main_product_extension_base WHERE new_nr IN ( SELECT vmds.main_product_number AS id FROM crm_dm.v_mainproduct_set vmds LEFT JOIN crm_dm.v_mainproduct_group_set vmgs ON vmds.mainproduct_group_id = vmgs.id WHERE vmgs.id = '527fc985-6827-ed11-bbbc-bcda0251696c'::uuid ) ) ), clients AS ( SELECT * FROM crm.contact_base LEFT JOIN crm.contact_extension_base ceb USING (\"ContactId\") ), conn AS ( SELECT account_id, user_contact_id, \"CreatedOn\", \"ConnectionId\" FROM crm_dm.v_account_user_contact uc LEFT JOIN ... ), SELECT e.*, cb.\"advt_categoryid\", cb.\"advt_customertype\", imo.\"Url\", imo.\"Utm\", imo.\"UtmSource\", imo.\"UtmMedium\", imo.\"UtmCampaign\", imo.\"UtmContent\", imo.\"UtmTerm\", imo.\"ScheduledCallDate\", imo.\"Comment\" FROM events e LEFT JOIN clients cb ON cb.\"ContactId\" = e.\"Customerid_ph\" LEFT JOIN clients ca ON cb.\"headcontactid\" = ca.\"ContactId\" LEFT JOIN crm_dm.v_eventimportonline imo ON e.\"KeyId2\" = imo.\"Id\" LEFT JOIN accs ON cb.\"ContactId\" = accs.user_contact_id;",
+ "terminated": false,
+ "thought": "The AI asked for my SQL query, which is provided above. I should paste the query for optimization.",
+ "current_answer": "In order to optimize your SQL query, I would need to see the query itself. Could you please provide the SQL query that you would like to optimize?",
+ "usage": {
+  "in": 1435,
+  "out": 378
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "67c9ee8a3c197f4e3cbbfb137bea2548_7",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "object lock config on S3 bucket multipart upload",
+ "terminated": false,
+ "thought": "Provide the needed information briefly to continue the chat.",
+ "current_answer": "The AI asks for more information on 'the below'.",
+ "usage": {
+  "in": 1529,
+  "out": 54
+ }
+}

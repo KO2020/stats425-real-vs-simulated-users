@@ -1,0 +1,4 @@
+{
+ "moment_id": "b00f80cc0a82c146773a502784dcd9de_1",
+ "draft": "You can use the `IF` function in Excel to create a conditional statement based on the values in another column. For example, if you want to check if the value in column A is \"Yes\" and return \"Approved\" or \"Denied\" in column B, you would use the following formula in cell B1:\n\n```excel\n=IF(A1=\"Yes\", \"Approved\", \"Denied\")\n```\n\nDrag the formula down to apply it to other rows. If you want to check for multiple values, you can use `IFS` or nested `IF` statements. For example:\n\n```excel\n=IFS(A1=\"Yes\", \"Approved\", A1=\"No\", \"Denied\", A1=\"Maybe\", \"Pending\")\n```\n\nThis checks for \"Yes\", \"No\", and \"Maybe\" in column A and returns corresponding responses in column B. Adjust the cell references and values as needed to fit your specific case."
+}

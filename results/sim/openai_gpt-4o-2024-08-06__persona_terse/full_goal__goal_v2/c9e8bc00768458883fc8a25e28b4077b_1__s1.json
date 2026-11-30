@@ -1,0 +1,15 @@
+{
+ "moment_id": "c9e8bc00768458883fc8a25e28b4077b_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "strength training, battleship tactics, mental resilience",
+ "terminated": false,
+ "thought": "I need to answer the AI's request with a suitable guess.",
+ "current_answer": "AI asked for the book's table of contents or outline.",
+ "usage": {
+  "in": 1112,
+  "out": 57
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "a6dab345eae0a958283b4fa9fc139110_11",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I think I'm breaking old habits...",
+ "terminated": false,
+ "thought": "AI asked for my lyrics. I'll provide them now.",
+ "current_answer": "Asked for existing lyrics to improve them.",
+ "usage": {
+  "in": 1608,
+  "out": 48
+ }
+}

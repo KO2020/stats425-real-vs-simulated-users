@@ -1,0 +1,15 @@
+{
+ "moment_id": "c9e8bc00768458883fc8a25e28b4077b_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Don't have it.",
+ "terminated": false,
+ "thought": "AI is seeking specific book details. I will respond with a concise answer.",
+ "current_answer": "AI asked for book's table of contents or outline.",
+ "usage": {
+  "in": 1112,
+  "out": 52
+ }
+}

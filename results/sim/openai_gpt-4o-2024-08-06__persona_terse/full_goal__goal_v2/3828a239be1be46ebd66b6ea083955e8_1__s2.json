@@ -1,0 +1,15 @@
+{
+ "moment_id": "3828a239be1be46ebd66b6ea083955e8_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Committee: SOCHUM\n\nTopic: Homophobic Hate Crimes\n===\nMain Submitter: Netherlands\nCo-Submitters: Australia, Israel, Argentina\nSponsors: France\nSignatories: South Africa, Canada, Germany, Japan, USA\n\nThe Social, Humanitarian & Cultural Issues,\n\nDeeply concerned about the prevalence of homophobic hate crimes worldwide,\n\nRecognizing the sovereignty of each nation’s stance on the issue, and their right to determine their own extent of education \n\nNoting that \"homophobic hate crimes\" as any criminal act, whether physical, verbal, or psychological, committed against individuals on the basis of their actual or perceived sexual orientation or gender identity, resulting in harm, injury,\n... \nThe proposition brought forth by any of these programs shall not infringe upon the cultural and religious practices that exist in the respective country\nAny form of infringement and failure to follow protocol will result in the legal and apprehensive actions from the law enforcements of Clause 1\nThe cultural programs established in place are to have comprehensive and thorough data collection protocols and thorough consent procedures for the ethical and legal acquisition of data\nThe data is to be used to further the extent of knowledge and understanding of the LGBT community, which is to be provided to the news source of Clause 3 respectively\nDecides to remain actively seized on the matter.",
+ "terminated": false,
+ "thought": "The AI needs the resolution information to proceed.",
+ "current_answer": "The AI asked for the MUN resolution details.",
+ "usage": {
+  "in": 1536,
+  "out": 318
+ }
+}

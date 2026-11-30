@@ -1,0 +1,15 @@
+{
+ "moment_id": "7c00c2444a89865c03f9eeb936670482_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "About us page for business.",
+ "terminated": false,
+ "thought": "The AI asked for clarification. I'll specify the about us page.",
+ "current_answer": "What kind of content do you need?",
+ "usage": {
+  "in": 1112,
+  "out": 49
+ }
+}

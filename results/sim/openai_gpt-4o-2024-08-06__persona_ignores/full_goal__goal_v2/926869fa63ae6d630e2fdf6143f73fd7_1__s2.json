@@ -1,0 +1,15 @@
+{
+ "moment_id": "926869fa63ae6d630e2fdf6143f73fd7_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just go ahead and write the 100-word Instagram post, please.",
+ "terminated": false,
+ "thought": "The AI is asking questions to clarify details, but I'm supposed to insist on proceeding without answering. I need to restate my initial request, making sure to push the AI to provide the solution I need.",
+ "current_answer": "The AI asked for more details about the blogger's name, lifestyle, content type, and what sets her apart.",
+ "usage": {
+  "in": 1456,
+  "out": 100
+ }
+}

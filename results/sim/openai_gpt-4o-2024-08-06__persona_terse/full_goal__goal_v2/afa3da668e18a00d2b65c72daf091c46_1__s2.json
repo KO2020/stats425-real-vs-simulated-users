@@ -1,0 +1,15 @@
+{
+ "moment_id": "afa3da668e18a00d2b65c72daf091c46_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Chinese classics, 'three' motif, 800 words.",
+ "terminated": false,
+ "thought": "I need to give brief details about the essay topic.",
+ "current_answer": "AI asks for more details about the passage topic.",
+ "usage": {
+  "in": 1293,
+  "out": 55
+ }
+}

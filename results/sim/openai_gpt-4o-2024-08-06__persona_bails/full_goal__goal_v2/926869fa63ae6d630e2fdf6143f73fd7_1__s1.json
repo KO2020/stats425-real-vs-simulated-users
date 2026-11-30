@@ -1,0 +1,15 @@
+{
+ "moment_id": "926869fa63ae6d630e2fdf6143f73fd7_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI asked multiple questions, which means more than one decision. This meets the real effort criteria (criterion 2).",
+ "current_answer": "The AI asked what the blogger's name is, unique aspects of her lifestyle, content types, and what sets her apart.",
+ "usage": {
+  "in": 1412,
+  "out": 79
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "845c5d7ff4c4d4e096727405782aec17_13",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking me to provide details, which would require finding or copying information. This meets criterion 1, so I'll leave the conversation.",
+ "current_answer": "The AI apologizes for the mistake and asks for more details from the LinkedIn profile to create an accurate resume.",
+ "usage": {
+  "in": 2968,
+  "out": 81
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "bb62ca436c2de0541399ed89ea9a09ed_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "customer feedback, survey, email manager, polite, professional",
+ "terminated": false,
+ "thought": "AI asked for details. I'll answer with reference goal info.",
+ "current_answer": "The AI asked for more details about the email content.",
+ "usage": {
+  "in": 1374,
+  "out": 43
+ }
+}

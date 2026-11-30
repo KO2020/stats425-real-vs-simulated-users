@@ -1,0 +1,15 @@
+{
+ "moment_id": "ddad314e4264718e1217b8d2150479ad_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Laravel",
+ "terminated": false,
+ "thought": "AI asks for framework preference, my answer: Laravel.",
+ "current_answer": "NestJS with TypeORM vs. Laravel query clarification.",
+ "usage": {
+  "in": 4819,
+  "out": 42
+ }
+}

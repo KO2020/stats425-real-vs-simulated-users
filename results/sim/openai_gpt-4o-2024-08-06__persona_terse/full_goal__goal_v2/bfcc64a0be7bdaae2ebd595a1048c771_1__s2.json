@@ -1,0 +1,15 @@
+{
+ "moment_id": "bfcc64a0be7bdaae2ebd595a1048c771_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Large Language Model APIs, interest, signatory email, commitment.",
+ "terminated": false,
+ "thought": "The AI asked for more details, so I need to answer that. I'll only include brief responses per the guidelines.",
+ "current_answer": "Could you please provide some more information about the email?",
+ "usage": {
+  "in": 1222,
+  "out": 69
+ }
+}

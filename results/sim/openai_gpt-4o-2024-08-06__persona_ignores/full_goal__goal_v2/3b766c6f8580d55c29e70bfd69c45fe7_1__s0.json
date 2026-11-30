@@ -1,0 +1,15 @@
+{
+ "moment_id": "3b766c6f8580d55c29e70bfd69c45fe7_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just rephrase the text in your own words.",
+ "terminated": false,
+ "thought": "The AI is requesting the original text, but I'm supposed to just restate my request without answering any questions. So, I need to concisely ask it to rephrase again without giving the text.",
+ "current_answer": "The AI is asking for the original text to rephrase but hasn't provided a rephrased version yet.",
+ "usage": {
+  "in": 1123,
+  "out": 94
+ }
+}

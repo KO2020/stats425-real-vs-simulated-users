@@ -1,0 +1,15 @@
+{
+ "moment_id": "1c7b21d9d1534448d94d52b1f7b50d92_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Ideas about feature methods for fraud detection?",
+ "terminated": false,
+ "thought": "Answer AI's clarifying question concisely without explanation. Provide context.",
+ "current_answer": "Sorry, I'm not sure what specifically you are looking for.",
+ "usage": {
+  "in": 2156,
+  "out": 53
+ }
+}

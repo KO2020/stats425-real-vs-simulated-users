@@ -1,0 +1,15 @@
+{
+ "moment_id": "3b766c6f8580d55c29e70bfd69c45fe7_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "First, recognize that every person has value...",
+ "terminated": false,
+ "thought": "I should provide the AI with the original text to rephrase.",
+ "current_answer": "AI requested the original text for rephrasing.",
+ "usage": {
+  "in": 1123,
+  "out": 54
+ }
+}

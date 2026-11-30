@@ -1,0 +1,15 @@
+{
+ "moment_id": "89a2f64bffdc3beff559c2a6f8860be1_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "Provide the rest of the code to let AI continue.",
+ "current_answer": "AI is asking for the rest of the code.",
+ "usage": {
+  "in": 3923,
+  "out": 43
+ }
+}

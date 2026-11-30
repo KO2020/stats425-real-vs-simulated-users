@@ -1,0 +1,15 @@
+{
+ "moment_id": "60fdacb7032d099db2b459a0a0c3f669_11",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "zeal",
+ "terminated": false,
+ "thought": "The AI asked for a different keyword. I'll suggest 'zeal'.",
+ "current_answer": "AI is unable to come up with a 'Z' word.",
+ "usage": {
+  "in": 2322,
+  "out": 53
+ }
+}

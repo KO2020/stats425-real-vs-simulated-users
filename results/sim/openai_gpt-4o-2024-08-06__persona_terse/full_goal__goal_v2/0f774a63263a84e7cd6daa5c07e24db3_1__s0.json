@@ -1,0 +1,15 @@
+{
+ "moment_id": "0f774a63263a84e7cd6daa5c07e24db3_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "The Definitive Book of Body Language.",
+ "terminated": false,
+ "thought": "I need to provide the book details concisely.",
+ "current_answer": "AI needs clarification on the book.",
+ "usage": {
+  "in": 1104,
+  "out": 48
+ }
+}

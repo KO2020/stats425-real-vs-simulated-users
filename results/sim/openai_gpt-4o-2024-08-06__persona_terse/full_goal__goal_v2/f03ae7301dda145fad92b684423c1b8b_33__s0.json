@@ -1,0 +1,15 @@
+{
+ "moment_id": "f03ae7301dda145fad92b684423c1b8b_33",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Grammatical",
+ "terminated": false,
+ "thought": "Choose 'Grammatical' as the category for the issue.",
+ "current_answer": "Asks if the ad issue category is grammatical or nonsensical.",
+ "usage": {
+  "in": 3903,
+  "out": 49
+ }
+}

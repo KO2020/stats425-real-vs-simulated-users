@@ -1,0 +1,15 @@
+{
+ "moment_id": "a8717cead46fe618bc43a5e354d755d3_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "unknown, sorry, maybe an encrypted URL?",
+ "terminated": false,
+ "thought": "AI needs more details. Must answer its questions concisely.",
+ "current_answer": "AI asked for more information about encoding method used.",
+ "usage": {
+  "in": 1336,
+  "out": 41
+ }
+}

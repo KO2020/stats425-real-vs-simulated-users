@@ -1,0 +1,15 @@
+{
+ "moment_id": "838dc2d9c4d2a61759f5eac4e7284dd0_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI asked more than one question, which requires more effort than I want to invest right now.",
+ "current_answer": "The AI asked for more information about the list and the target extension.",
+ "usage": {
+  "in": 1234,
+  "out": 63
+ }
+}

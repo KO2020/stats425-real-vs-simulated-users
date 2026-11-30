@@ -1,0 +1,15 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "John Doe, johndoe@mail.com, 555-1234, Toyoya, Auto Care Experts, California Auto Centers",
+ "terminated": false,
+ "thought": "AI needs my name and contact details. I'll provide those.",
+ "current_answer": "AI is asking for details to draft the resume.",
+ "usage": {
+  "in": 1134,
+  "out": 70
+ }
+}

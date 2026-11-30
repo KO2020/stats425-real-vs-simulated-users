@@ -1,0 +1,15 @@
+{
+ "moment_id": "1c7b21d9d1534448d94d52b1f7b50d92_5",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I meant about the code details.",
+ "terminated": false,
+ "thought": "The AI asked what I need an idea about. Clarify my request.",
+ "current_answer": "AI wrote Python class for fraud detection features.",
+ "usage": {
+  "in": 2156,
+  "out": 53
+ }
+}

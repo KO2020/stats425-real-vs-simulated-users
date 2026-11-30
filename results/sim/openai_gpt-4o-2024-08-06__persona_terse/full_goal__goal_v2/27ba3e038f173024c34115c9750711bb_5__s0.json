@@ -1,0 +1,15 @@
+{
+ "moment_id": "27ba3e038f173024c34115c9750711bb_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "vampire and werewolf, funny, detailed fights",
+ "terminated": false,
+ "thought": "The AI is asking for story preference details. I should specify.",
+ "current_answer": "What kind of story would you like to create?",
+ "usage": {
+  "in": 1945,
+  "out": 53
+ }
+}

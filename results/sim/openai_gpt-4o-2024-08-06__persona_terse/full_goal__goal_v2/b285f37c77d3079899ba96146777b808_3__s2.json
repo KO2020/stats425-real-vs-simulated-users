@@ -1,0 +1,15 @@
+{
+ "moment_id": "b285f37c77d3079899ba96146777b808_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "# This code is licensed from CircleCI to the user under the MIT license. # See here for details: https://circleci.com/developer/orbs/licensing commands: check_proto: description: | Check that the protobuf generated code is up-to-date. parameters: version: default: 3.5.1 description: protoc version type: string steps: - run: command: | curl -s -L https://github.com/protocolbuffers/protobuf/releases/download/v<< parameters.version >>/protoc-<< parameters.version >>-linux-x86_64.zip > /tmp/protoc.zip unzip -d /tmp /tmp/protoc.zip chmod +x /tmp/bin/protoc ... default: latest description: The version of github.com/monitoring-mixins/mixtool to install type: string resource_class: description: Resource class type: string version: description: Go version type: string steps: - setup_environment - run: go install github.com/monitoring-mixins/mixtool/cmd/mixtool@<< parameters.mixtool_version >> - run: go install github.com/google/go-jsonnet/cmd/jsonnetfmt@<< parameters.jsonnetfmt_version >> - run: make - run: git diff --exit-code working_directory: ~/project/<< parameters.mixin_path >> version: 2.1",
+ "terminated": false,
+ "thought": "I should provide the CircleCI orb to the AI.",
+ "current_answer": "AI asked for specific CircleCI orb details.",
+ "usage": {
+  "in": 1745,
+  "out": 315
+ }
+}

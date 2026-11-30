@@ -1,0 +1,15 @@
+{
+ "moment_id": "f4cb80f25d3d855862d50861e1b63b6e_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "\"A donor DNA that contains the insert... genomic DNA.\"",
+ "terminated": false,
+ "thought": "The AI asked for the sentences. I'll provide them.",
+ "current_answer": "Needs specific sentences for revision.",
+ "usage": {
+  "in": 1153,
+  "out": 51
+ }
+}

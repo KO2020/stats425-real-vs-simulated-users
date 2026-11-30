@@ -1,0 +1,15 @@
+{
+ "moment_id": "b5fd4866131b11447e78c194b91d30c1_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just a response from Naruto, please.",
+ "terminated": false,
+ "thought": "The AI is asking me to choose a specific Naruto character, but I already indicated in my initial request that I want Naruto's reaction. I shouldn't answer the question, so I'll just reiterate my request more briefly.",
+ "current_answer": "The AI asked which Naruto character I want a response from.",
+ "usage": {
+  "in": 1135,
+  "out": 85
+ }
+}

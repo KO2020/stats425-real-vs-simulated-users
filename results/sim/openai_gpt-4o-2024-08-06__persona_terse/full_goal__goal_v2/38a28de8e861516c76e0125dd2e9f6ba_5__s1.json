@@ -1,0 +1,15 @@
+{
+ "moment_id": "38a28de8e861516c76e0125dd2e9f6ba_5",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "restart confirmation, to IT department",
+ "terminated": false,
+ "thought": "I need to specify what the email should say.",
+ "current_answer": "AI asks for email content and recipient.",
+ "usage": {
+  "in": 1155,
+  "out": 47
+ }
+}

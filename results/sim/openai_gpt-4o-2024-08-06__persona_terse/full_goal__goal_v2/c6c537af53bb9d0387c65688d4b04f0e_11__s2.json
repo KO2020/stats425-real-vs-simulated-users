@@ -1,0 +1,15 @@
+{
+ "moment_id": "c6c537af53bb9d0387c65688d4b04f0e_11",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "local RagdollEnabled, other code parts omitted.",
+ "terminated": false,
+ "thought": "Answer the AI's question with the current code I used.",
+ "current_answer": "Provide error details to diagnose and fix variable errors.",
+ "usage": {
+  "in": 3005,
+  "out": 51
+ }
+}

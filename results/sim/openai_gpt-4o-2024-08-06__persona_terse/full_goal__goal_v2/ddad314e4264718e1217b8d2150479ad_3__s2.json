@@ -1,0 +1,15 @@
+{
+ "moment_id": "ddad314e4264718e1217b8d2150479ad_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Laravel",
+ "terminated": false,
+ "thought": "The AI asks Laravel or NestJS. I'll choose Laravel.",
+ "current_answer": "Laravel or NestJS? Please clarify.",
+ "usage": {
+  "in": 4819,
+  "out": 40
+ }
+}

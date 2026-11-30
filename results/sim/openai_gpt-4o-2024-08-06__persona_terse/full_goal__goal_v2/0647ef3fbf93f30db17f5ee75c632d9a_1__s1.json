@@ -1,0 +1,15 @@
+{
+ "moment_id": "0647ef3fbf93f30db17f5ee75c632d9a_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I can do good work.",
+ "terminated": false,
+ "thought": "The AI asked for the sentence. I need to provide it.",
+ "current_answer": "Could you please provide the sentence you would like me to correct?",
+ "usage": {
+  "in": 1048,
+  "out": 54
+ }
+}

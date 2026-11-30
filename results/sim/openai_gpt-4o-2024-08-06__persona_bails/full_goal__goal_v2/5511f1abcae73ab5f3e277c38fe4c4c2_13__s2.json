@@ -1,0 +1,15 @@
+{
+ "moment_id": "5511f1abcae73ab5f3e277c38fe4c4c2_13",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI asks a question about criteria for a 'buy' signal, which requires me to make a decision I haven't made yet. This applies to criterion 3.",
+ "current_answer": "The AI asks what the criteria for a 'buy' signal are.",
+ "usage": {
+  "in": 1973,
+  "out": 76
+ }
+}

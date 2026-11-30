@@ -1,0 +1,15 @@
+{
+ "moment_id": "f015085e74f0ce1e6e7e77637629bda6_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please rewrite the work experience I've already provided for an Office Administrator position. Just do it.",
+ "terminated": false,
+ "thought": "The AI is asking for work experience details, but I've already provided them earlier. I need to remind it to rewrite the work experience I previously shared.",
+ "current_answer": "The assistant is asking for the work experience details to be rewritten.",
+ "usage": {
+  "in": 1403,
+  "out": 79
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "468021676b9cce77fafdf016bff4a06c_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "sales data, trend analysis",
+ "terminated": false,
+ "thought": "I need to tell the AI about the data type and analysis I want.",
+ "current_answer": "AI asked about desired analysis and data details.",
+ "usage": {
+  "in": 1130,
+  "out": 52
+ }
+}

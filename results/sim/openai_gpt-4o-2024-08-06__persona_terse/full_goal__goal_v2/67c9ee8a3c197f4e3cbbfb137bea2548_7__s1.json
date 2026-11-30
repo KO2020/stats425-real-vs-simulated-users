@@ -1,0 +1,15 @@
+{
+ "moment_id": "67c9ee8a3c197f4e3cbbfb137bea2548_7",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "object lock configuration on S3, multipart upload.",
+ "terminated": false,
+ "thought": "AI asked for more detail. I should provide a short reference.",
+ "current_answer": "AI asked for details about 'the below'.",
+ "usage": {
+  "in": 1529,
+  "out": 55
+ }
+}

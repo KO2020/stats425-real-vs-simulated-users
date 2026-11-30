@@ -1,0 +1,15 @@
+{
+ "moment_id": "0c58d37ee03b1adf77c40ead6ab6df4c_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Outer space.",
+ "terminated": false,
+ "thought": "The AI's last message asks a single question which allows me to pick one option from ones I already decided on. Criterion 3 might apply slightly since I hadn't decided on this before, but I can answer with just a few words without much thought.",
+ "current_answer": "The AI is asking me to choose a setting for the sci-fi story from options like a dystopian future, outer space, or another planet.",
+ "usage": {
+  "in": 1065,
+  "out": 104
+ }
+}

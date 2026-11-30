@@ -1,0 +1,15 @@
+{
+ "moment_id": "77b5f887141a52d1cbbe892a1560ebcc_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Don't have it.",
+ "terminated": false,
+ "thought": "The AI asked a clarifying question. I need to answer it.",
+ "current_answer": "Can't access links, asks for text input instead.",
+ "usage": {
+  "in": 1197,
+  "out": 50
+ }
+}

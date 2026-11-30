@@ -1,0 +1,15 @@
+{
+ "moment_id": "2330cee2b5615a3f3f0283f895f814dd_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I need code for a VS Code extension to select and debug code using an API. Just write it please.",
+ "terminated": false,
+ "thought": "The AI is asking for more details, but I need it to just get started with generating the code for the VS Code extension. I previously asked for an extension that hits an API for debugging, so I should restate that.",
+ "current_answer": "The AI asked for more specific information or functionalities required for the VS Code extension.",
+ "usage": {
+  "in": 1168,
+  "out": 106
+ }
+}

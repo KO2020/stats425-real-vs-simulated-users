@@ -1,0 +1,15 @@
+{
+ "moment_id": "926869fa63ae6d630e2fdf6143f73fd7_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I need a 100-word Instagram post for the blogger, inviting users to subscribe to her lifestyle blog in Kazakhstan. Please write it.",
+ "terminated": false,
+ "thought": "The AI is asking for more details, but I won't provide additional information. Instead, I'll restate my original request. I want a 100-word Instagram post for a blogger as described, inviting users to subscribe to her lifestyle blog.",
+ "current_answer": "The AI is asking for the blogger's name, unique aspects of her lifestyle, her content type, and what sets her apart from others.",
+ "usage": {
+  "in": 1456,
+  "out": 124
+ }
+}

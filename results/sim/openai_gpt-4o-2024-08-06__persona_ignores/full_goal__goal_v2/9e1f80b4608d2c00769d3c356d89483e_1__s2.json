@@ -1,0 +1,15 @@
+{
+ "moment_id": "9e1f80b4608d2c00769d3c356d89483e_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just paraphrase it, please.",
+ "terminated": false,
+ "thought": "The AI is asking for the original sentence or context before it can carry out my request. I won't provide any more details or context, as that goes beyond what I've already said in the chat. Instead, I'll repeat my request more directly to encourage action.",
+ "current_answer": "The AI is requesting context or the original sentence to begin paraphrasing.",
+ "usage": {
+  "in": 1175,
+  "out": 91
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "dc33ba7b4702988237c2adf758f9d3fe_9",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "text summaries, no, concise",
+ "terminated": false,
+ "thought": "The AI asked questions. I should answer them concisely.",
+ "current_answer": "Preview feature suggestion and questions about generated data.",
+ "usage": {
+  "in": 2221,
+  "out": 51
+ }
+}

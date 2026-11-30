@@ -1,0 +1,4 @@
+{
+ "moment_id": "472fc87f32b71722ecb70ec80dc31d13_1",
+ "draft": "To help you with the missing functions in your code, I can provide some common function templates that you might need. Here are a few examples:\n\n1. A function to calculate the sum of two numbers:\n```python\ndef add(x, y):\n    return x + y\n```\n\n2. A function to find the maximum of a list:\n```python\ndef find_max(numbers):\n    return max(numbers)\n```\n\n3. A function to check if a number is prime:\n```python\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n```\n\n4. A function to sort a list:\n```python\ndef sort_list(lst):\n    return sorted(lst)\n```\n\n5. A function to reverse a string:\n```python\ndef reverse_string(s):\n    return s[::-1]\n```\n\nFeel free to customize these functions based on your specific requirements or provide more context, and I can assist further!"
+}

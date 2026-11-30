@@ -1,0 +1,15 @@
+{
+ "moment_id": "48da4a8d69fa57067fc8dc195083f02e_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just write a song, please.",
+ "terminated": false,
+ "thought": "The AI asked me for more specifics about the song type. However, I can't answer that as per the guidelines. I'll just repeat that I want a song.",
+ "current_answer": "The AI is asking me what kind of song I want.",
+ "usage": {
+  "in": 1067,
+  "out": 73
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "28b4f32b706726bf057c0e0ae0337146_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "- Spearheaded growth, fostered collaboration, pursued opportunities, negotiated partnerships.",
+ "terminated": false,
+ "thought": "The AI needs my resume to give personalized suggestions. I will provide it with key points from my request.",
+ "current_answer": "The AI requests the user's current resume for specific feedback.",
+ "usage": {
+  "in": 1726,
+  "out": 69
+ }
+}

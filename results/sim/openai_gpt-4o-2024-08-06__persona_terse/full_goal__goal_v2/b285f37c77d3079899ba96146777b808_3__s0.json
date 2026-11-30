@@ -1,0 +1,15 @@
+{
+ "moment_id": "b285f37c77d3079899ba96146777b808_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "# This code is licensed from CircleCI to the user under the MIT license.\n# See here for details: https://circleci.com/developer/orbs/licensing\ncommands:\n    check_proto:\n        description: |\n            Check that the protobuf generated code is up-to-date.\n        parameters:\n            version:\n                default: 3.5.1\n                description: protoc version\n                type: string\n        steps:\n            - run:\n                command: |\n                    curl -s -L https://github.com/protocolbuffers/protobuf/releases/download/v<< parameters.version >>/protoc-<< parameters.version >>-linux-x86_64.zip > /tmp/protoc.zip\n                    unzip -d /tmp /tmp/protoc.zip\n                    chmod +x /tmp/bin/protoc\n            ...\n            default: latest\n                description: The version of github.com/monitoring-mixins/mixtool to install\n                type: string\n            resource_class:\n                description: Resource class\n                type: string\n            version:\n                description: Go version\n                type: string\n        steps:\n            - setup_environment\n            - run: go install github.com/monitoring-mixins/mixtool/cmd/mixtool@<< parameters.mixtool_version >>\n            - run: go install github.com/google/go-jsonnet/cmd/jsonnetfmt@<< parameters.jsonnetfmt_version >>\n            - run: make\n            - run: git diff --exit-code\n        working_directory: ~/project/<< parameters.mixin_path >>\nversion: 2.1",
+ "terminated": false,
+ "thought": "The AI needs the CircleCI orb code to proceed.",
+ "current_answer": "Requests CircleCI code to migrate to GitLab CI.",
+ "usage": {
+  "in": 1745,
+  "out": 386
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "e83f86c9f97859f4320ef95fa601c252_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "KOW4YOU, Buggybeds product order.",
+ "terminated": false,
+ "thought": "The AI asked for more information. Answer with fewest words. Count words to stay under limit.",
+ "current_answer": "AI asks for info about company and client.",
+ "usage": {
+  "in": 1123,
+  "out": 62
+ }
+}

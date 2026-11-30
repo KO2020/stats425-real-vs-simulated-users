@@ -1,0 +1,15 @@
+{
+ "moment_id": "0d2780db0d725f186a7822897f702d37_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "python",
+ "terminated": false,
+ "thought": "AI asked for the programming language. Keep it short: Python.",
+ "current_answer": "Which programming language would you like me to use?",
+ "usage": {
+  "in": 1217,
+  "out": 47
+ }
+}

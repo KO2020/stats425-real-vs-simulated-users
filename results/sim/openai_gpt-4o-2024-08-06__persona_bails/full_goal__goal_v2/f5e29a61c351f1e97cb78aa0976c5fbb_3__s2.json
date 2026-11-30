@@ -1,0 +1,15 @@
+{
+ "moment_id": "f5e29a61c351f1e97cb78aa0976c5fbb_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking for details that I would have to provide, and it requires effort to locate and share the script. Criterion 1 applies.",
+ "current_answer": "The AI is asking for more context about the script.",
+ "usage": {
+  "in": 1043,
+  "out": 69
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "a917a67ba1b28a7b8a5cf31535c4d3ce_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please help refine my resume for an operations role. Just give me something.",
+ "terminated": false,
+ "thought": "The AI is asking me for more details, but I'm supposed to just restate my request. My original request was to refine my resume for an operations role, focusing on certain aspects. I need to restate this without providing any new info or details.",
+ "current_answer": "The AI is requesting more details about what specific areas of the resume need improvement before proceeding with the changes.",
+ "usage": {
+  "in": 1324,
+  "out": 109
+ }
+}

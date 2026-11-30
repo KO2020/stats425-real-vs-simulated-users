@@ -1,0 +1,15 @@
+{
+ "moment_id": "eeda8a7bcbe57f70cb0868f9662ed25b_11",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Date: today, Names: trainee is Alex, teacher is Jane.",
+ "terminated": false,
+ "thought": "AI asked for details to fill in the lesson plan.",
+ "current_answer": "AI guides on filling lesson plan sections.",
+ "usage": {
+  "in": 2597,
+  "out": 51
+ }
+}

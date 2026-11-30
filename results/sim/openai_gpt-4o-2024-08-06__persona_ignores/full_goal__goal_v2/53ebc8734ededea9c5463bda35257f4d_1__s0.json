@@ -1,0 +1,15 @@
+{
+ "moment_id": "53ebc8734ededea9c5463bda35257f4d_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just create the work experience section.",
+ "terminated": false,
+ "thought": "The AI is asking me questions about my work experience, but I've already stated that I need a work experience section created. I need to push back and reiterate my request without answering the questions.",
+ "current_answer": "The AI is asking for details about my most recent job title, the company, duration, responsibilities, and achievements.",
+ "usage": {
+  "in": 1166,
+  "out": 91
+ }
+}

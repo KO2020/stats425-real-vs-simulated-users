@@ -1,0 +1,15 @@
+{
+ "moment_id": "a23f143d8873a8fe1e42cac395ebace6_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI asked for my notes and takeaways. I don't have them.",
+ "current_answer": "Needs example of using `days` and `total_seconds()`.",
+ "usage": {
+  "in": 1242,
+  "out": 54
+ }
+}

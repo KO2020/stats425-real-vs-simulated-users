@@ -1,0 +1,15 @@
+{
+ "moment_id": "b5fd4866131b11447e78c194b91d30c1_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Naruto",
+ "terminated": false,
+ "thought": "The AI asks for a specific Naruto character in response. I should choose Naruto himself since I want his reaction.",
+ "current_answer": "The AI asks which Naruto character to respond as.",
+ "usage": {
+  "in": 1135,
+  "out": 57
+ }
+}

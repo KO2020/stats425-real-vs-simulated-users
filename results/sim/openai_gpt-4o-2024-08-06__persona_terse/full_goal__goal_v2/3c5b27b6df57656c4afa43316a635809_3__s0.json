@@ -1,0 +1,15 @@
+{
+ "moment_id": "3c5b27b6df57656c4afa43316a635809_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "idk, you pick",
+ "terminated": false,
+ "thought": "I need to answer the AI's clarifying question concisely.",
+ "current_answer": "AI asked for clarification on context of recursive filter.",
+ "usage": {
+  "in": 1179,
+  "out": 48
+ }
+}

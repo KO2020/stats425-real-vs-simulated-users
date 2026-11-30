@@ -1,0 +1,15 @@
+{
+ "moment_id": "0c58d37ee03b1adf77c40ead6ab6df4c_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just come up with something for the setting and we can move on to characters and plot.",
+ "terminated": false,
+ "thought": "The AI asked a question about choosing the setting, but I need to restate my original request without actually providing an answer. I initially asked to talk about the setting, characters, and plot for a science fiction story.",
+ "current_answer": "The AI is asking if I want a setting in a dystopian world, outer space, or another planet.",
+ "usage": {
+  "in": 1109,
+  "out": 106
+ }
+}

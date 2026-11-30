@@ -1,0 +1,15 @@
+{
+ "moment_id": "a722fb45c3fb160ce08aa3508d5dfcbf_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Search, Google API, top 20 results.",
+ "terminated": false,
+ "thought": "The AI is asking for plugin type and purpose. Answer terse.",
+ "current_answer": "Need details about plugin type and purpose.",
+ "usage": {
+  "in": 1149,
+  "out": 49
+ }
+}

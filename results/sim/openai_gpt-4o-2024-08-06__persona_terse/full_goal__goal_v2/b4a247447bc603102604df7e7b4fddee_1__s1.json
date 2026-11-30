@@ -1,0 +1,15 @@
+{
+ "moment_id": "b4a247447bc603102604df7e7b4fddee_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI's last message asks a question. I need to provide the requested text. I should keep my response short and concise.",
+ "current_answer": "The AI asked for the text or topic to summarize.",
+ "usage": {
+  "in": 1069,
+  "out": 63
+ }
+}

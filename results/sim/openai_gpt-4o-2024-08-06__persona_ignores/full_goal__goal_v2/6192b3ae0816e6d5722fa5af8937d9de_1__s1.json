@@ -1,0 +1,15 @@
+{
+ "moment_id": "6192b3ae0816e6d5722fa5af8937d9de_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I'm getting an error with my decky loader plugin. Can you help fix it?",
+ "terminated": false,
+ "thought": "The AI is asking for more detail about the error message and the code, but I have already described in my initial request that I'm getting an error with decky loader plugin. I should repeat the issue briefly without providing new details.",
+ "current_answer": "The AI has asked for the specific error message and to provide a code snippet for better understanding.",
+ "usage": {
+  "in": 1278,
+  "out": 104
+ }
+}

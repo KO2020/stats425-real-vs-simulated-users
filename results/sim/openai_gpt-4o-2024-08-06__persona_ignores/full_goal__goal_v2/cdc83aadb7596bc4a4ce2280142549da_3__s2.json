@@ -1,0 +1,15 @@
+{
+ "moment_id": "cdc83aadb7596bc4a4ce2280142549da_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just help me write the backstory, please.",
+ "terminated": false,
+ "thought": "The AI is asking for more details, but I should not answer this question. I originally asked for help with writing the backstory, and I need to restate that so the AI moves forward without additional input.",
+ "current_answer": "The AI is asking for some specific guidelines or ideas for the character backstory.",
+ "usage": {
+  "in": 1214,
+  "out": 91
+ }
+}

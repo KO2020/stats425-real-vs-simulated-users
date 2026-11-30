@@ -1,0 +1,15 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just draft a mechanic resume for me, please.",
+ "terminated": false,
+ "thought": "The AI is asking for more details to create the resume. However, my original request was to make a mechanic resume. I shouldn't provide additional details but request what I initially asked for.",
+ "current_answer": "The AI is asking for my name, contact information, work experience, and education to tailor the resume.",
+ "usage": {
+  "in": 1134,
+  "out": 90
+ }
+}

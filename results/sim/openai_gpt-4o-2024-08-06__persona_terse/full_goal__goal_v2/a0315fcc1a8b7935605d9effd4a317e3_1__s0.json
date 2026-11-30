@@ -1,0 +1,15 @@
+{
+ "moment_id": "a0315fcc1a8b7935605d9effd4a317e3_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "Answer the AI's clarifying question concisely as asked.",
+ "current_answer": "AI asked for questionnaire links which aren't provided.",
+ "usage": {
+  "in": 1089,
+  "out": 48
+ }
+}

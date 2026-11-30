@@ -1,0 +1,15 @@
+{
+ "moment_id": "0c58d37ee03b1adf77c40ead6ab6df4c_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Dystopian future.",
+ "terminated": false,
+ "thought": "The AI asked only one question that aligns with choices I've already considered, so none of the real-effort criteria apply. I can provide a short answer.",
+ "current_answer": "The AI asked about the setting for the story: dystopian world in the future, outer space, or another planet.",
+ "usage": {
+  "in": 1065,
+  "out": 82
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "6b0429f19bae2040018eaa8b9664ff94_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "\"She scanned the vast, echoing room, trying to take...\"",
+ "terminated": false,
+ "thought": "The AI asked for the text. Provide it directly.",
+ "current_answer": "AI asked for the text to evaluate the metaphor.",
+ "usage": {
+  "in": 1204,
+  "out": 54
+ }
+}

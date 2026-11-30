@@ -1,0 +1,15 @@
+{
+ "moment_id": "6c28726481a0adcbf9268b242060dc4e_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI asked for the full code. I'll provide it.",
+ "current_answer": "Request for full code to assist.",
+ "usage": {
+  "in": 1950,
+  "out": 45
+ }
+}

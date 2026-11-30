@@ -1,0 +1,15 @@
+{
+ "moment_id": "5a347789b2e4c6daf789d182a4e31084_5",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Link doesn't matter, edit document as per AP style.",
+ "terminated": false,
+ "thought": "The AI is asking for a different story link, but that's not my task. I need it to edit the document following AP style.",
+ "current_answer": "AI asked for a new story link for social media text.",
+ "usage": {
+  "in": 1835,
+  "out": 72
+ }
+}

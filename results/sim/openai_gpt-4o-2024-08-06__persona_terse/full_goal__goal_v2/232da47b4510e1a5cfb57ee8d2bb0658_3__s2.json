@@ -1,0 +1,15 @@
+{
+ "moment_id": "232da47b4510e1a5cfb57ee8d2bb0658_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Update GameService queries to match entities.",
+ "terminated": false,
+ "thought": "I can clarify with what I need specifically.",
+ "current_answer": "AI asked for more details.",
+ "usage": {
+  "in": 1990,
+  "out": 41
+ }
+}

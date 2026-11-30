@@ -1,0 +1,15 @@
+{
+ "moment_id": "2e6080211cf138100e2930f007744228_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just edit the email, please.",
+ "terminated": false,
+ "thought": "The AI asked for the email which needs editing. I should restate my original request without adding any new details. I initially asked for help in editing an email.",
+ "current_answer": "The AI is asking for the specific email that needs editing.",
+ "usage": {
+  "in": 1184,
+  "out": 74
+ }
+}

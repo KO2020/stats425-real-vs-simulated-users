@@ -1,0 +1,15 @@
+{
+ "moment_id": "cb1577cd5841fd2224bc6b03090c5460_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Simplified language summary, 200 words, informal.",
+ "terminated": false,
+ "thought": "AI wants more details on my request. I'll clarify briefly.",
+ "current_answer": "AI asked for details about rendering the document.",
+ "usage": {
+  "in": 1330,
+  "out": 54
+ }
+}

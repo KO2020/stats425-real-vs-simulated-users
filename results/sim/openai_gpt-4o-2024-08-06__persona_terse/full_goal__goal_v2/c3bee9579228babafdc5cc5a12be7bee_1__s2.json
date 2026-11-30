@@ -1,0 +1,15 @@
+{
+ "moment_id": "c3bee9579228babafdc5cc5a12be7bee_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "APA, retrieved online from Project Gutenberg.",
+ "terminated": false,
+ "thought": "The AI asked for a format or specific details. I should provide succinctly.",
+ "current_answer": "The AI asked for more details on citation format.",
+ "usage": {
+  "in": 1173,
+  "out": 56
+ }
+}

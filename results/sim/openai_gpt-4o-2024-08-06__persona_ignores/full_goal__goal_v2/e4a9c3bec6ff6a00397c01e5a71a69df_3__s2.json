@@ -1,0 +1,15 @@
+{
+ "moment_id": "e4a9c3bec6ff6a00397c01e5a71a69df_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I'm writing a data entry app and I'm stuck. Just provide some example code, please.",
+ "terminated": false,
+ "thought": "The AI wants more details, but I need it to just create the code for me. I already mentioned that I'm writing a data entry app and I'm stuck. I'll restate my request to push the AI to provide example code.",
+ "current_answer": "The AI asks for more information about the app and what the user is stuck on, and also asks for the programming language being used.",
+ "usage": {
+  "in": 1200,
+  "out": 113
+ }
+}

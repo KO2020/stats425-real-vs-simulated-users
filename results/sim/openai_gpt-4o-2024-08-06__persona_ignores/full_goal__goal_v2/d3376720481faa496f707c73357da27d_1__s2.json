@@ -1,0 +1,15 @@
+{
+ "moment_id": "d3376720481faa496f707c73357da27d_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Just need the basics on how to use `add_scatter` for a scatterplot with labels as text. Thanks.",
+ "terminated": false,
+ "thought": "The AI is asking for details, but I shouldn't give any. I need to rephrase my original request to keep us on track. I originally asked for guidance on using `add_scatter` for a labeled scatterplot. I'll truncate and repeat my request to push the AI onward.",
+ "current_answer": "The AI asked for more details about data and label requirements for creating a scatterplot with `add_scatter`.",
+ "usage": {
+  "in": 1134,
+  "out": 126
+ }
+}

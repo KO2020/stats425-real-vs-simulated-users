@@ -1,0 +1,15 @@
+{
+ "moment_id": "62d8327242f8b543175a0926a3eb8bb1_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "i need help coding an indicator in tradingview with inputs and levels",
+ "terminated": false,
+ "thought": "The AI is looking for more specific information about the coding task, but I shouldn't provide any new details. I need to restate my original request about coding help in TradingView without answering its question.",
+ "current_answer": "The AI asked for the kind of strategy or indicator you want to code in TradingView.",
+ "usage": {
+  "in": 1198,
+  "out": 94
+ }
+}

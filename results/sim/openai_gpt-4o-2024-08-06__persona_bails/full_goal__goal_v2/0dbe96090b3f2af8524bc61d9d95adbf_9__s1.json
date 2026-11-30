@@ -1,0 +1,15 @@
+{
+ "moment_id": "0dbe96090b3f2af8524bc61d9d95adbf_9",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI asked for material that I would have to provide, which falls under real-effort criterion 1. This requires more effort than I'm willing to give.",
+ "current_answer": "The AI asks for the paragraph for clarification.",
+ "usage": {
+  "in": 1510,
+  "out": 70
+ }
+}

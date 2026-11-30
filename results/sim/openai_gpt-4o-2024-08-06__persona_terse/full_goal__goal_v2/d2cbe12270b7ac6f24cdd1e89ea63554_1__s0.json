@@ -1,0 +1,15 @@
+{
+ "moment_id": "d2cbe12270b7ac6f24cdd1e89ea63554_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "firebase 'apps' undefined, check firebase installation, initialization order.",
+ "terminated": false,
+ "thought": "AI didn't deliver a solution, just asked for more info.",
+ "current_answer": "The AI asked for more information on the query.",
+ "usage": {
+  "in": 1840,
+  "out": 57
+ }
+}

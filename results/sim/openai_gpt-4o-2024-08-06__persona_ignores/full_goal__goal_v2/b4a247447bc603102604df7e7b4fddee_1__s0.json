@@ -1,0 +1,15 @@
+{
+ "moment_id": "b4a247447bc603102604df7e7b4fddee_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Summarize this.",
+ "terminated": false,
+ "thought": "The AI is asking for more information, but per the guidelines, I shouldn't provide it. I originally asked for a summary without specifics, so I need to reiterate that request without elaborating.",
+ "current_answer": "The AI asked the user to provide the text or topic that needs to be summarized.",
+ "usage": {
+  "in": 1069,
+  "out": 83
+ }
+}

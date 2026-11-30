@@ -1,0 +1,15 @@
+{
+ "moment_id": "9aef56aeedf720df5e4904799d6b2fe8_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "The Inner Me, pop, don't have it.",
+ "terminated": false,
+ "thought": "AI asked multiple questions. Answer in order concisely.",
+ "current_answer": "AI asked for title, genre, and old lyrics.",
+ "usage": {
+  "in": 1191,
+  "out": 55
+ }
+}

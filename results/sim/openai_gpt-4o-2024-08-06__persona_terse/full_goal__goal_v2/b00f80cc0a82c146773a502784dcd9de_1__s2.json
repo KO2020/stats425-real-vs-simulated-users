@@ -1,0 +1,15 @@
+{
+ "moment_id": "b00f80cc0a82c146773a502784dcd9de_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "format cells based on specified column values",
+ "terminated": false,
+ "thought": "The AI asked for clarification. I'll keep my response short.",
+ "current_answer": "AI asked for more details on conditional formatting request.",
+ "usage": {
+  "in": 1106,
+  "out": 52
+ }
+}

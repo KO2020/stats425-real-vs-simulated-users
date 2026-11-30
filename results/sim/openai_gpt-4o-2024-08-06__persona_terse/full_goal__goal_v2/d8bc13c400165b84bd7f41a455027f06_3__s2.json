@@ -1,0 +1,15 @@
+{
+ "moment_id": "d8bc13c400165b84bd7f41a455027f06_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "js sample component using dotenv",
+ "terminated": false,
+ "thought": "The AI asked for context, answer what it's requesting.",
+ "current_answer": "The AI hasn't provided a complete solution yet.",
+ "usage": {
+  "in": 2845,
+  "out": 48
+ }
+}

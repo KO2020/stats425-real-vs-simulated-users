@@ -1,0 +1,15 @@
+{
+ "moment_id": "e69eb24a335e99204073d29533abfd68_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Insert products if available, adjust quantity, return details.",
+ "terminated": false,
+ "thought": "Answer AI's clarifying question with more project details briefly.",
+ "current_answer": "The AI requested more details about project requirements.",
+ "usage": {
+  "in": 1888,
+  "out": 54
+ }
+}

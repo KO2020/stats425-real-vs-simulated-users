@@ -1,0 +1,15 @@
+{
+ "moment_id": "58c83f22406fa7f805cd242b40144f3d_27",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Yes",
+ "terminated": false,
+ "thought": "The AI's response is asking a clarifying question but it only requires a yes/no answer. None of the real effort criteria apply here.",
+ "current_answer": "The AI has rephrased the user's question regarding the extension of LPCI to conventional longitudinal data.",
+ "usage": {
+  "in": 3679,
+  "out": 72
+ }
+}

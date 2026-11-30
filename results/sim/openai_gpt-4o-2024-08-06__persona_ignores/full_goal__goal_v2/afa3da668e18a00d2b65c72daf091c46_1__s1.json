@@ -1,0 +1,15 @@
+{
+ "moment_id": "afa3da668e18a00d2b65c72daf091c46_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I need a passage about themes with 'three' from Chinese classics. Just get started.",
+ "terminated": false,
+ "thought": "The AI is asking for more details, but I need it to just start writing based on my initial request. I should restate my request briefly without adding new information.",
+ "current_answer": "The AI asked for more details about what the passage should be about.",
+ "usage": {
+  "in": 1293,
+  "out": 88
+ }
+}

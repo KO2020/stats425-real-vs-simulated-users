@@ -1,0 +1,15 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI asked more than one question, which requires more effort than I'm willing to give right now. This applies to criterion 2.",
+ "current_answer": "The AI is asking for your name, contact information, work experience, and education to tailor your resume.",
+ "usage": {
+  "in": 1090,
+  "out": 77
+ }
+}

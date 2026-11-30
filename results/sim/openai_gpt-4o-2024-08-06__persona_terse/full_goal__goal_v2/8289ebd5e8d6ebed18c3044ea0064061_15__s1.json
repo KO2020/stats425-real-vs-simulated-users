@@ -1,0 +1,15 @@
+{
+ "moment_id": "8289ebd5e8d6ebed18c3044ea0064061_15",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "A passionate job seeker, ready for learning and...",
+ "terminated": false,
+ "thought": "The AI asked for the passage to be provided again.",
+ "current_answer": "AI requested the passage to fix.",
+ "usage": {
+  "in": 3204,
+  "out": 50
+ }
+}

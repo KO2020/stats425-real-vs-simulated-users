@@ -1,0 +1,15 @@
+{
+ "moment_id": "6407600e1b700f86a1614404b9e3b4fb_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "scatter plot, labels: x=time, y=information, color=blue",
+ "terminated": false,
+ "thought": "AI needs graph specifics. I'll keep it brief.",
+ "current_answer": "AI asked for graph details to create content.",
+ "usage": {
+  "in": 1176,
+  "out": 53
+ }
+}

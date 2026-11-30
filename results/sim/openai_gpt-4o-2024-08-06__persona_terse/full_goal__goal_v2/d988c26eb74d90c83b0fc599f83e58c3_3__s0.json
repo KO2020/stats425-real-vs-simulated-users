@@ -1,0 +1,15 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "John Doe, johndoe@email.com, 555-0123, Toyota 7 yrs.",
+ "terminated": false,
+ "thought": "AI's question is a request for information I need to answer. Keep response concise and to the point.",
+ "current_answer": "AI asked for name, contact, work experience, education.",
+ "usage": {
+  "in": 1134,
+  "out": 75
+ }
+}

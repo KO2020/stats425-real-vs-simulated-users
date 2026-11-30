@@ -1,0 +1,15 @@
+{
+ "moment_id": "8004483b2cdef4c33807a1709398f8a2_7",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Paste movie data, condense titles into columns B, C, D.",
+ "terminated": false,
+ "thought": "Answer the AI's question about the task details concisely.",
+ "current_answer": "AI asks for task details for VBA macro assistance.",
+ "usage": {
+  "in": 1298,
+  "out": 56
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "582df1ccc5358267c20de2f4745114cf_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please just edit this text.",
+ "terminated": false,
+ "thought": "The AI asked me to provide the original text, but I had already asked for the text to be edited. I should restate my request instead of answering the question.",
+ "current_answer": "The AI asked for the original text to edit.",
+ "usage": {
+  "in": 1126,
+  "out": 72
+ }
+}

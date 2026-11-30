@@ -1,0 +1,15 @@
+{
+ "moment_id": "dc33ba7b4702988237c2adf758f9d3fe_9",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Just focus on a system that reads input and formats stories with user-specified styles and tags in brackets.",
+ "terminated": false,
+ "thought": "The AI is asking for more details, but I'm supposed to restate my original request. I need the system to be based on user-specified writing styles and tags for stories, formatted with brackets. Nothing more.",
+ "current_answer": "The AI suggested implementing clear instructions for how the system will read input and offered ideas for a preview feature, and asked for more details about the system requirements.",
+ "usage": {
+  "in": 2221,
+  "out": 117
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "eeda8a7bcbe57f70cb0868f9662ed25b_11",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Date: Oct 10, Name of trainee: Alex, teacher: Dr. Lee, Institution: Riverside High",
+ "terminated": false,
+ "thought": "The AI asked for specific details. I should provide them succinctly.",
+ "current_answer": "Asks for specific details to fill the lesson plan.",
+ "usage": {
+  "in": 2597,
+  "out": 66
+ }
+}

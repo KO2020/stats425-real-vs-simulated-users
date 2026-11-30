@@ -1,0 +1,15 @@
+{
+ "moment_id": "349c1ce1d5a132b6a6fd269ee5daf1ed_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Get live Apple stock price, open, volume with Pine Script.",
+ "terminated": false,
+ "thought": "AI needs my task details, I should provide them briefly.",
+ "current_answer": "AI asked for details, waiting for user response.",
+ "usage": {
+  "in": 1183,
+  "out": 57
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "d57d073dfb3bb49031694d3656324f8a_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "Just convert 49 out of 56 in IB to unweighted GPA.",
+ "terminated": false,
+ "thought": "The AI asked me for more details, but I can't give any since my persona is to ignore clarifying questions. I need to restate my original request in a more concise way to prompt the AI to calculate or convert my IB score again.",
+ "current_answer": "The AI is asking for more details about the IB grading scale or conversion formula.",
+ "usage": {
+  "in": 1142,
+  "out": 102
+ }
+}

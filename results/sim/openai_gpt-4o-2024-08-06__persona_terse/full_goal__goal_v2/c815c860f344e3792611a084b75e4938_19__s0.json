@@ -1,0 +1,15 @@
+{
+ "moment_id": "c815c860f344e3792611a084b75e4938_19",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "Need to respond succinctly since AI requesting more info.",
+ "current_answer": "AI asks for full MQL4 code to verify.",
+ "usage": {
+  "in": 5754,
+  "out": 44
+ }
+}

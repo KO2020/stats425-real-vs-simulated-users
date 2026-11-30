@@ -1,0 +1,15 @@
+{
+ "moment_id": "261b9a2d8e1ebeb9e880a2cb5a472a42_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "His songs played during games, attended several events.",
+ "terminated": false,
+ "thought": "The AI needs details. I should provide specifics within 10 words.",
+ "current_answer": "Requests more details on Drake's March Madness connections.",
+ "usage": {
+  "in": 1113,
+  "out": 56
+ }
+}

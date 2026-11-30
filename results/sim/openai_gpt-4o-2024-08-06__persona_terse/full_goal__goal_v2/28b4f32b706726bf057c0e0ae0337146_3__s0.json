@@ -1,0 +1,15 @@
+{
+ "moment_id": "28b4f32b706726bf057c0e0ae0337146_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI is asking for my resume. I need to answer.",
+ "current_answer": "Provide a copy of your resume.",
+ "usage": {
+  "in": 1726,
+  "out": 46
+ }
+}

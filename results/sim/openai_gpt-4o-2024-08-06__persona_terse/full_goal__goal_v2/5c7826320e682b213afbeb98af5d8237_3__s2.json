@@ -1,0 +1,15 @@
+{
+ "moment_id": "5c7826320e682b213afbeb98af5d8237_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Here's the first paragraph: [Article Text Here]",
+ "terminated": false,
+ "thought": "AI asked for the article. I'll paste needed part.",
+ "current_answer": "AI asked for the article text to edit it.",
+ "usage": {
+  "in": 1107,
+  "out": 53
+ }
+}

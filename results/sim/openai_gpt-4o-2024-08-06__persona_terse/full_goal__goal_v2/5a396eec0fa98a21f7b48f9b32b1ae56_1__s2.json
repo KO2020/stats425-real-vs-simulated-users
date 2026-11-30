@@ -1,0 +1,15 @@
+{
+ "moment_id": "5a396eec0fa98a21f7b48f9b32b1ae56_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "import random; random_list = [random.random() for _ in range(100)]",
+ "terminated": false,
+ "thought": "AI asked for data. I'll provide a random list example.",
+ "current_answer": "AI asked to provide data and specifications.",
+ "usage": {
+  "in": 1118,
+  "out": 60
+ }
+}

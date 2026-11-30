@@ -1,0 +1,15 @@
+{
+ "moment_id": "85d00425f12a77853ab11afbd242b32a_13",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Code checks stop-loss, sells, prints message, continues running.",
+ "terminated": false,
+ "thought": "Answer the question about the code functionality.",
+ "current_answer": "Test in paper trading, check API and logic.",
+ "usage": {
+  "in": 3696,
+  "out": 49
+ }
+}

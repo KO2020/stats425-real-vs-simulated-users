@@ -1,0 +1,15 @@
+{
+ "moment_id": "cb1577cd5841fd2224bc6b03090c5460_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "language refine, 300 words, formal",
+ "terminated": false,
+ "thought": "The AI asked what I want to do with the article. I'll clarify by saying 'language refine 300 words'.",
+ "current_answer": "Can you please provide more details on what you want me to do?",
+ "usage": {
+  "in": 1330,
+  "out": 69
+ }
+}

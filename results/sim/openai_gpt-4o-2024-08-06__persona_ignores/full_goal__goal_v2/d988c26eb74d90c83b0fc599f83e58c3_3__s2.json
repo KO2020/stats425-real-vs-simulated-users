@@ -1,0 +1,15 @@
+{
+ "moment_id": "d988c26eb74d90c83b0fc599f83e58c3_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I just need a resume as a mechanic with my work experience included. Pls just write it.",
+ "terminated": false,
+ "thought": "The AI asked for information which I won't provide. I need to restate my request without giving any additional details. I should push the AI to proceed with the task based on what I've said already.",
+ "current_answer": "The AI asked for my name, contact information, work experience, and education to tailor the resume.",
+ "usage": {
+  "in": 1134,
+  "out": 102
+ }
+}

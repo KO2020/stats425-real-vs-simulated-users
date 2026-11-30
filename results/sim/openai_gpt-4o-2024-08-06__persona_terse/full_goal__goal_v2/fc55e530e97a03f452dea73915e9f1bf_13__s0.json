@@ -1,0 +1,15 @@
+{
+ "moment_id": "fc55e530e97a03f452dea73915e9f1bf_13",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions about the camera system.",
+ "current_answer": "AI is asking for more camera system context.",
+ "usage": {
+  "in": 3708,
+  "out": 46
+ }
+}

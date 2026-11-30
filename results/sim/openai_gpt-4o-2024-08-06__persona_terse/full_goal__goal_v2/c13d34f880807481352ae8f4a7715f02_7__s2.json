@@ -1,0 +1,15 @@
+{
+ "moment_id": "c13d34f880807481352ae8f4a7715f02_7",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "masters to phd, rank 350 to 190",
+ "terminated": false,
+ "thought": "The AI asked for context. I need to provide it.",
+ "current_answer": "Could you please provide more context or information?",
+ "usage": {
+  "in": 1370,
+  "out": 54
+ }
+}

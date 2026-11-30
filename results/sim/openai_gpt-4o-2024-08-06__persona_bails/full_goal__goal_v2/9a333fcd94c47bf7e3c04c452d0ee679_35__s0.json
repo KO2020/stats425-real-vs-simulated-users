@@ -1,0 +1,15 @@
+{
+ "moment_id": "9a333fcd94c47bf7e3c04c452d0ee679_35",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "No problem, let's start with the task.",
+ "terminated": false,
+ "thought": "The AI is asking what information I would like to share, which is one question I can answer with yes/no, or by picking an option, and doesn't require more than one short sentence.",
+ "current_answer": "The AI is waiting for additional information from the user before starting with the task.",
+ "usage": {
+  "in": 4155,
+  "out": 85
+ }
+}

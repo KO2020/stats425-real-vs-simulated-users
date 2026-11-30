@@ -1,0 +1,15 @@
+{
+ "moment_id": "f4a02967c0044689096a992137aec872_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI asked for more information which would require me to copy the email draft or explain in detail, which counts as criterion 1 for real effort.",
+ "current_answer": "The AI asks for more information about the email or procedure to help with.",
+ "usage": {
+  "in": 1156,
+  "out": 74
+ }
+}

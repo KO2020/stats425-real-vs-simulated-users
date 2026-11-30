@@ -1,0 +1,15 @@
+{
+ "moment_id": "9c3127454e0c3a21c3ce1929c8ba4996_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "regeneratorRuntime JavaScript library.",
+ "terminated": false,
+ "thought": "I need to be more specific about the library.",
+ "current_answer": "Asks for more information about the generator.",
+ "usage": {
+  "in": 1113,
+  "out": 44
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "d9b28ee80b3905612cd4274163ef06bd_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI's reformulation matches my request. The task is complete.",
+ "current_answer": "The AI reframed the PHP program request more formally.",
+ "usage": {
+  "in": 1262,
+  "out": 54
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "f4cb80f25d3d855862d50861e1b63b6e_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "\"A donor DNA... genomic DNA.\"",
+ "terminated": false,
+ "thought": "I need to provide the specific sentences for revision.",
+ "current_answer": "AI asked for sentences to revise for clarity.",
+ "usage": {
+  "in": 1153,
+  "out": 49
+ }
+}

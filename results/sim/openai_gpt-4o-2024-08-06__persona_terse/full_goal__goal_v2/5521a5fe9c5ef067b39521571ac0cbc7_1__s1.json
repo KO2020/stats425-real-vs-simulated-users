@@ -1,0 +1,15 @@
+{
+ "moment_id": "5521a5fe9c5ef067b39521571ac0cbc7_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Images won't display in React Native app.",
+ "terminated": false,
+ "thought": "I need to provide context for the issue briefly.",
+ "current_answer": "Provide more context or information about the issue.",
+ "usage": {
+  "in": 1765,
+  "out": 49
+ }
+}

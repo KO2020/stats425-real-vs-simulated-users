@@ -1,0 +1,15 @@
+{
+ "moment_id": "472fc87f32b71722ecb70ec80dc31d13_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Code provided above.",
+ "terminated": false,
+ "thought": "AI asked for the code, but I already provided it.",
+ "current_answer": "Provide the code you're referring to.",
+ "usage": {
+  "in": 1554,
+  "out": 32
+ }
+}

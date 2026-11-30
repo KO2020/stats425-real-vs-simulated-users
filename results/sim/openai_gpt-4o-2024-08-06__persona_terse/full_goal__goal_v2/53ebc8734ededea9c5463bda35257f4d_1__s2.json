@@ -1,0 +1,15 @@
+{
+ "moment_id": "53ebc8734ededea9c5463bda35257f4d_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Marketing Manager, TechCorp, 2 years, 2020-2022, leading campaigns",
+ "terminated": false,
+ "thought": "The AI needs specific details about my most recent job. I should answer the questions briefly.",
+ "current_answer": "What is your most recent job title, company?",
+ "usage": {
+  "in": 1166,
+  "out": 70
+ }
+}

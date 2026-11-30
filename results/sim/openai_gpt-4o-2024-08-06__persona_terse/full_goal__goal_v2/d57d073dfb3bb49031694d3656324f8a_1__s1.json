@@ -1,0 +1,15 @@
+{
+ "moment_id": "d57d073dfb3bb49031694d3656324f8a_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "7 is 4.0, 6 is 3.9, 5 is 3.8.",
+ "terminated": false,
+ "thought": "I'll provide the conversion details from the prompt.",
+ "current_answer": "AI asks for IB grading scale or conversion details.",
+ "usage": {
+  "in": 1142,
+  "out": 64
+ }
+}

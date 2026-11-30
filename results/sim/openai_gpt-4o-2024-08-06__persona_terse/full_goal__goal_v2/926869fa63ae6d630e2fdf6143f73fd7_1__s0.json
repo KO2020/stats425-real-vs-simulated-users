@@ -1,0 +1,15 @@
+{
+ "moment_id": "926869fa63ae6d630e2fdf6143f73fd7_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Lera, Mani, no formal education, perseverance, income achievement.",
+ "terminated": false,
+ "thought": "I need to answer the AI's questions concisely.",
+ "current_answer": "What is the blogger's name, unique aspects, content type, uniqueness.",
+ "usage": {
+  "in": 1456,
+  "out": 50
+ }
+}

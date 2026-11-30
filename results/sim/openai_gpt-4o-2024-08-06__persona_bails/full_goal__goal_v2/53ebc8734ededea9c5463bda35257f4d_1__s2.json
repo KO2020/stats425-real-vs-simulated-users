@@ -1,0 +1,15 @@
+{
+ "moment_id": "53ebc8734ededea9c5463bda35257f4d_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI has asked more than one question, which requires too much effort to answer.",
+ "current_answer": "The AI has asked three questions about my most recent job title, company, duration, responsibilities, and achievements.",
+ "usage": {
+  "in": 1122,
+  "out": 68
+ }
+}

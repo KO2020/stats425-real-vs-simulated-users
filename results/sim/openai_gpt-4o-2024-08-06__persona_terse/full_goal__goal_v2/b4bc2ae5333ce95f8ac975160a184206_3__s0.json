@@ -1,0 +1,15 @@
+{
+ "moment_id": "b4bc2ae5333ce95f8ac975160a184206_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Millennials, travel theme",
+ "terminated": false,
+ "thought": "The AI asked three questions. I'll answer the first two.",
+ "current_answer": "Asks for target audience, theme, specific items.",
+ "usage": {
+  "in": 1543,
+  "out": 47
+ }
+}

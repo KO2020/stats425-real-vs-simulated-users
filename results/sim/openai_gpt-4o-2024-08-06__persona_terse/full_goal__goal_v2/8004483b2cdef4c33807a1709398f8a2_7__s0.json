@@ -1,0 +1,15 @@
+{
+ "moment_id": "8004483b2cdef4c33807a1709398f8a2_7",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Extract text from column A, format as Title, Distributor, X, Y.",
+ "terminated": false,
+ "thought": "The AI asked for task details and macro expectations. Answer both.",
+ "current_answer": "Requesting details about the task and desired macro output.",
+ "usage": {
+  "in": 1298,
+  "out": 62
+ }
+}

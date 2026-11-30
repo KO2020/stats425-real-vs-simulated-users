@@ -1,0 +1,15 @@
+{
+ "moment_id": "d6d76a9e98afb385f65e3e4af4c1374a_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "generateRandom function details in request.",
+ "terminated": false,
+ "thought": "The AI wants more details. I'll just repeat what function.",
+ "current_answer": "The AI asked for more details on the function.",
+ "usage": {
+  "in": 1273,
+  "out": 47
+ }
+}

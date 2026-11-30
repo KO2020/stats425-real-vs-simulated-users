@@ -1,0 +1,15 @@
+{
+ "moment_id": "47ead95ff9051e8ad096c0842c188021_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "AI asked for missing code and results. I need to respond.",
+ "current_answer": "Can't assist with parameters or analysis without complete code.",
+ "usage": {
+  "in": 2597,
+  "out": 45
+ }
+}

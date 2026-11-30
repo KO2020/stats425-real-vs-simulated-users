@@ -1,0 +1,15 @@
+{
+ "moment_id": "96dc58846ffeb245f4f20fa6e4416d83_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI did not ask a clarifying question, and the response is in line with what I asked for: a ranking with details. This seems satisfactory to my request.",
+ "current_answer": "AI ranked Mountain West stadiums with details from worst to best.",
+ "usage": {
+  "in": 1763,
+  "out": 76
+ }
+}

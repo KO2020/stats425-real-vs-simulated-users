@@ -1,0 +1,15 @@
+{
+ "moment_id": "61ceb11bf50041a5df7ca0e8db4c2c23_7",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Python script",
+ "terminated": false,
+ "thought": "The AI asked which option I prefer, so I should answer that question directly and concisely.",
+ "current_answer": "Google Calendar API project, install Python library, write script.",
+ "usage": {
+  "in": 1522,
+  "out": 57
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "d102404b9f9352fa3ce3a7118eb7774a_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Tolkien, Quenya.",
+ "terminated": false,
+ "thought": "Answer the AI's question with minimal words: 'Tolkien, Quenya.'",
+ "current_answer": "AI asked for more context or origin of the phrase.",
+ "usage": {
+  "in": 1275,
+  "out": 56
+ }
+}

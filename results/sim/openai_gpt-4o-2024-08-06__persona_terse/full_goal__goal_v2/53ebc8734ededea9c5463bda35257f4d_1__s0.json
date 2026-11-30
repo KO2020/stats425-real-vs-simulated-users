@@ -1,0 +1,15 @@
+{
+ "moment_id": "53ebc8734ededea9c5463bda35257f4d_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Software Engineer, TechCorp, 2019-2023, developed apps, increased efficiency.",
+ "terminated": false,
+ "thought": "The AI is asking three clarifying questions. I'll answer them as briefly as possible. Keep within 10 words.",
+ "current_answer": "Asked about job title, company, duration, responsibilities, achievements.",
+ "usage": {
+  "in": 1166,
+  "out": 77
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "c227c047ce2352ce9b54cf696fff142d_7",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "20s, anxiety, finding independence",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions. I'll answer them briefly.",
+ "current_answer": "It asks questions to refine character details.",
+ "usage": {
+  "in": 1501,
+  "out": 46
+ }
+}

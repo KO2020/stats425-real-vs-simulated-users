@@ -1,0 +1,15 @@
+{
+ "moment_id": "ad07cc68d300c485dd2c63f2b6f642ae_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I'm having trouble with my Docker setup and need help solving it.",
+ "terminated": false,
+ "thought": "The AI is asking me for more details, but my instructions are to not provide any new information. I just need to restate my issue in a slightly different way.",
+ "current_answer": "The AI is asking for more details about the problem with the Docker setup.",
+ "usage": {
+  "in": 1147,
+  "out": 84
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "61e61fb03ff23d64b42b45c6716034ca_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[AI generates code with standard quotes]",
+ "terminated": false,
+ "thought": "AI is asking for a code snippet or clarification.",
+ "current_answer": "AI asks for code or clarification on double quotes.",
+ "usage": {
+  "in": 1321,
+  "out": 45
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "d3376720481faa496f707c73357da27d_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI asked two questions, which is more than one question. Criterion 2 applies, so I should terminate the chat.",
+ "current_answer": "The AI is asking for more details about the data and label requirements for the scatterplot.",
+ "usage": {
+  "in": 1090,
+  "out": 72
+ }
+}

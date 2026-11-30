@@ -1,0 +1,15 @@
+{
+ "moment_id": "6192b3ae0816e6d5722fa5af8937d9de_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "I need help fixing an error with my Decky Loader plugin, just give me something.",
+ "terminated": false,
+ "thought": "I asked for help with an error in my Decky Loader plugin. The AI asked for more details. I should push back and restate my request without answering the question.",
+ "current_answer": "The AI asked for more information about the specific error message and if I can share some code to understand the issue better.",
+ "usage": {
+  "in": 1278,
+  "out": 99
+ }
+}

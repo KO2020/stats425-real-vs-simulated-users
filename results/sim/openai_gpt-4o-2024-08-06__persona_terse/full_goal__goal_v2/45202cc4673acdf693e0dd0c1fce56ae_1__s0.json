@@ -1,0 +1,15 @@
+{
+ "moment_id": "45202cc4673acdf693e0dd0c1fce56ae_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Dr. Mohammad Zare, Shafa Surgical Clinic, Khayam St. Zahedan, Iran June 10, 2023. Dr. Samira Zahedrozegar, Chogia St., Shiraz, Iran. Dear Dr. <PRESIDIO_ANONYMIZED_PERSON>, Shafa Surgical Clinic is excited to bring you on board as Clinical Leader. Please take the time to review our offer. It includes important details about your compensation, benefits, and the terms and conditions of your anticipated employment with Shafa Surgical Clinic. Shafa Surgical Clinic is offering a full-time position for you as Clinical Leader, starting on 06/01/2025 at the clinic. Expected hours of work are 6 days a week and 60 hours of work. In this position, Shafa Surgical Clinic is offering to start you at a pay rate mentioned in our contract. You will be paid on a monthly basis. As part of your compensation, we're also offering you the opportunity to lead the dental surgery ward. As an employee of our clinic, you will be eligible for a scholarship for continuing your studies. The details will be sent to you. Please indicate your agreement with these terms and accept this offer by signing and dating this agreement. Sincerely, Dr. <PRESIDIO_ANON...",
+ "terminated": false,
+ "thought": "Answer the AI's clarifying question by providing the job offer text.",
+ "current_answer": "The AI asked for a copy of the job offer.",
+ "usage": {
+  "in": 1337,
+  "out": 306
+ }
+}

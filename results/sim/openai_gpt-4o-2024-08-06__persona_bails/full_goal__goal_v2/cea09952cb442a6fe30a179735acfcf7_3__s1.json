@@ -1,0 +1,15 @@
+{
+ "moment_id": "cea09952cb442a6fe30a179735acfcf7_3",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI hasn't asked a clarifying question, it provided additional samples which was my request. I am satisfied with the response as it covers what I asked for.",
+ "current_answer": "The AI provided two sample SaaS landing pages with structures for a fitness trainer and language learning service.",
+ "usage": {
+  "in": 3080,
+  "out": 81
+ }
+}

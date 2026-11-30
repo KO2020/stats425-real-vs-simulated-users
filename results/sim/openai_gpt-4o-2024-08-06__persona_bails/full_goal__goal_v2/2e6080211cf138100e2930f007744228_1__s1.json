@@ -1,0 +1,15 @@
+{
+ "moment_id": "2e6080211cf138100e2930f007744228_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI has asked a clarifying question which requires me to provide material. According to guideline 1, this counts as real effort.",
+ "current_answer": "The AI is asking for the email that needs editing.",
+ "usage": {
+  "in": 1140,
+  "out": 67
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "62d8327242f8b543175a0926a3eb8bb1_3",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "just help me code the TradingView indicator I mentioned",
+ "terminated": false,
+ "thought": "The assistant is asking for more specifics, but I won't provide any new details. I just want them to code the TradingView indicator as I initially mentioned.",
+ "current_answer": "The AI has asked what kind of strategy or indicator you want to code.",
+ "usage": {
+  "in": 1198,
+  "out": 79
+ }
+}

@@ -1,0 +1,4 @@
+{
+ "moment_id": "67c9ee8a3c197f4e3cbbfb137bea2548_7",
+ "draft": "The object lock configuration on an S3 bucket may not be honored for objects uploaded using multipart upload if the object lock is not properly enabled or configured during the upload process. To ensure that the object lock is applied to all parts of a multipart upload, you need to specify the object lock parameters in the initial request. Make sure that the 'Object Lock' feature is enabled on the bucket and that you are using the correct retention mode and period when initiating the multipart upload. Additionally, ensure that the upload part requests are made with the appropriate object lock parameters to enforce the retention policy. If these conditions are met and the issue persists, it may be beneficial to review the AWS documentation or contact AWS support for further assistance."
+}

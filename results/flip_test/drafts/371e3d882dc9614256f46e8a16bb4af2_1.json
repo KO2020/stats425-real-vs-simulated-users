@@ -1,0 +1,4 @@
+{
+ "moment_id": "371e3d882dc9614256f46e8a16bb4af2_1",
+ "draft": "You can check for repeating overlaps in details by comparing the input data against itself. Here's a simple Python function that checks for duplicates in a list of details:\n\n```python\ndef check_overlaps(details):\n    seen = set()\n    overlaps = set()\n    \n    for detail in details:\n        if detail in seen:\n            overlaps.add(detail)\n        else:\n            seen.add(detail)\n    \n    return overlaps\n\n# Example usage:\ninput_details = [\"detail1\", \"detail2\", \"detail1\", \"detail3\", \"detail2\"]\nrepeats = check_overlaps(input_details)\nprint(\"Repeating overlaps:\", repeats)\n```\n\nThis function will return a set of details that have repeating overlaps. You can modify the input list to check any other set of details as needed."
+}

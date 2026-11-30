@@ -1,0 +1,15 @@
+{
+ "moment_id": "72e336adef0439ec8cc07631146637fc_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "arrow shooting",
+ "terminated": false,
+ "thought": "It asked what kind of game, so I'll specify.",
+ "current_answer": "What kind of game would you like to build?",
+ "usage": {
+  "in": 1166,
+  "out": 42
+ }
+}

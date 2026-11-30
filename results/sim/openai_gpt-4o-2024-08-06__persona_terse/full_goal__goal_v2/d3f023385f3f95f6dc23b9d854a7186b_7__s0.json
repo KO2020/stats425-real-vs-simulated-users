@@ -1,0 +1,15 @@
+{
+ "moment_id": "d3f023385f3f95f6dc23b9d854a7186b_7",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "OpenAI.",
+ "terminated": false,
+ "thought": "AI asked for clarification. Responding 'OpenAI' fits the question.",
+ "current_answer": "Needs clarification on type of report for help.",
+ "usage": {
+  "in": 1197,
+  "out": 49
+ }
+}

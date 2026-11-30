@@ -1,0 +1,15 @@
+{
+ "moment_id": "c8b37ae0b49959fe0568f7247ec4f111_19",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "up to you, 50, formal",
+ "terminated": false,
+ "thought": "The AI asked clarifying questions. I'll respond to them.",
+ "current_answer": "Prompt creation with visual and interactive elements included",
+ "usage": {
+  "in": 3843,
+  "out": 48
+ }
+}

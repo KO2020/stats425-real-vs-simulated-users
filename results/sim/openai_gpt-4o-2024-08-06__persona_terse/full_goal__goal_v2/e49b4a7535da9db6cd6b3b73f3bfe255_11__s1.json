@@ -1,0 +1,15 @@
+{
+ "moment_id": "e49b4a7535da9db6cd6b3b73f3bfe255_11",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "russian",
+ "terminated": false,
+ "thought": "The AI asked for the target language, so I will answer briefly.",
+ "current_answer": "In which language would you like me to translate \"It is boring\"?",
+ "usage": {
+  "in": 1510,
+  "out": 50
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "5a347789b2e4c6daf789d182a4e31084_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI didn't ask a clarifying question. Response isn't needed.",
+ "current_answer": "AI asked for a different story link.",
+ "usage": {
+  "in": 1835,
+  "out": 46
+ }
+}

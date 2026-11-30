@@ -1,0 +1,15 @@
+{
+ "moment_id": "2e6080211cf138100e2930f007744228_1",
+ "condition": "full_goal",
+ "sample": 1,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "Please edit the email.",
+ "terminated": false,
+ "thought": "I asked for an edit on an email, but the AI is asking for the original email text. I shouldn't provide it, so I need to repeat my request for an edit.",
+ "current_answer": "The AI is asking for the email that needs editing.",
+ "usage": {
+  "in": 1184,
+  "out": 74
+ }
+}

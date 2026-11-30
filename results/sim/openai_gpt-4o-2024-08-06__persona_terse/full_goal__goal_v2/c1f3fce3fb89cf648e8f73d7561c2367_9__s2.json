@@ -1,0 +1,15 @@
+{
+ "moment_id": "c1f3fce3fb89cf648e8f73d7561c2367_9",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI provided a valid response. No clarification question this time.",
+ "current_answer": "Questions for titles and hashtags on Facebook, LinkedIn, Twitter.",
+ "usage": {
+  "in": 1787,
+  "out": 51
+ }
+}

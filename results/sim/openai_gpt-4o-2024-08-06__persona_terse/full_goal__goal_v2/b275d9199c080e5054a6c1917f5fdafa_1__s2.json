@@ -1,0 +1,15 @@
+{
+ "moment_id": "b275d9199c080e5054a6c1917f5fdafa_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "writing",
+ "response": "I need an explanation of why optimizing the cost.",
+ "terminated": false,
+ "thought": "I need to provide the specific text for expansion.",
+ "current_answer": "AI asked for text to expand.",
+ "usage": {
+  "in": 1103,
+  "out": 49
+ }
+}

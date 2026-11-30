@@ -1,0 +1,15 @@
+{
+ "moment_id": "86281dddaece8537ffe768cf46aff6a3_3",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Trying to fix EFI boot issues. Path is relevant.",
+ "terminated": false,
+ "thought": "The AI asked for context. I should answer concisely.",
+ "current_answer": "AI asks for more context or information.",
+ "usage": {
+  "in": 1317,
+  "out": 50
+ }
+}

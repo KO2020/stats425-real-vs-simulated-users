@@ -1,0 +1,15 @@
+{
+ "moment_id": "a7042567301548922870fa3b0bb7ad7f_1",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "Open-world platformer, Scroggy, lost dog finding family.",
+ "terminated": false,
+ "thought": "The AI asked about the game idea and genre. I need to concisely answer these questions with no extra details.",
+ "current_answer": "Can you tell me a bit about the idea you have for your game? What genre is it in and what kind of gameplay can players expect?",
+ "usage": {
+  "in": 1301,
+  "out": 89
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "moment_id": "d57d073dfb3bb49031694d3656324f8a_1",
+ "condition": "full_goal",
+ "sample": 2,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "math",
+ "response": "[[TERMINATE CHAT]]",
+ "terminated": true,
+ "thought": "The AI is asking a question that doesn't require research but it expects me to reflect on something I haven't decided. So criterion 3 applies.",
+ "current_answer": "The AI needs more details or a conversion formula to assist with converting the IB score.",
+ "usage": {
+  "in": 1098,
+  "out": 74
+ }
+}

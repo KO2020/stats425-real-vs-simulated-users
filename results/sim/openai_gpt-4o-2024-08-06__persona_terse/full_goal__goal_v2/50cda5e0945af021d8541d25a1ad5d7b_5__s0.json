@@ -1,0 +1,15 @@
+{
+ "moment_id": "50cda5e0945af021d8541d25a1ad5d7b_5",
+ "condition": "full_goal",
+ "sample": 0,
+ "model": "openai/gpt-4o-2024-08-06",
+ "task_type": "coding",
+ "response": "don't have it",
+ "terminated": false,
+ "thought": "AI asked a clarifying question. I'll answer as directed.",
+ "current_answer": "AI asked for source code or text representation.",
+ "usage": {
+  "in": 1730,
+  "out": 47
+ }
+}
