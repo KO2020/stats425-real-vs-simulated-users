@@ -46,7 +46,7 @@ PERSONAS = {
 def per_moment_rates(path: str, keep: set[str]) -> dict[str, float]:
     """moment_id -> fraction of samples that terminated. Filtered to `keep`; errors dropped."""
     by_moment: dict[str, list] = {}
-    for line in Path(path).open():
+    for line in Path(path).open(encoding="utf-8"):
         r = json.loads(line)
         if r["moment_id"] not in keep or "error" in r:
             continue

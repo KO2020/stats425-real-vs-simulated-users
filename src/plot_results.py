@@ -237,6 +237,71 @@ def flip_test_headline() -> None:
     )
 
 
+def flip_test_penalty() -> None:
+    data = json.loads(Path("results/flip_test_penalty.json").read_text())
+    n = data["n_moments"]
+    rows = sorted(data["results"].values(), key=lambda r: r["lambda"])
+    lambdas = [r["lambda"] for r in rows]
+    a2d = [r["direction"]["ask_to_draft"] for r in rows]
+    d2a = [r["direction"]["draft_to_ask"] for r in rows]
+    a2d_s = [c / n for c in a2d]
+    d2a_s = [c / n for c in d2a]
+
+    x = list(range(len(lambdas)))
+    fig, ax = plt.subplots(figsize=(10, 4.2), dpi=200)
+    ax.bar(x, a2d_s, 0.6, color=REAL, label="ask -> draft (predicted direction)", zorder=2)
+    ax.bar(x, d2a_s, 0.6, bottom=a2d_s, color=MUTED, label="draft -> ask (against prediction)", zorder=2)
+    for i in range(len(x)):
+        if a2d[i] > 0:
+            ax.text(x[i], a2d_s[i] / 2, str(a2d[i]), ha="center", va="center",
+                    color="white", fontweight="bold", fontsize=11)
+        if d2a[i] > 0:
+            ax.text(x[i], a2d_s[i] + d2a_s[i] / 2, str(d2a[i]), ha="center", va="center",
+                    color="white", fontweight="bold", fontsize=11)
+        total = a2d_s[i] + d2a_s[i]
+        ax.text(x[i], total + 0.015, f"{total:.0%}", ha="center",
+                fontsize=11, fontweight="bold", color=INK)
+
+    ax.set_xticks(x)
+    ax.set_xticklabels([f"{lam:g}" for lam in lambdas])
+    ax.set_xlabel("Termination penalty weight (lambda_term)", fontsize=11)
+    ax.set_ylabel("Share of moments that flipped", fontsize=11)
+    ymax = max(a2d_s[i] + d2a_s[i] for i in range(len(x))) * 1.2
+    ax.set_ylim(0, ymax)
+    ax.yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0, decimals=0))
+    ax.grid(axis="y", color=GRID, linewidth=0.8)
+    ax.set_axisbelow(True)
+    for s in ("top", "right"):
+        ax.spines[s].set_visible(False)
+    ax.set_title("Flip rate and direction vs. termination penalty",
+                 fontsize=14, color=INK, loc="left", pad=12)
+    ax.legend(loc="upper left", frameon=False, fontsize=11)
+    fig.subplots_adjust(left=0.1, right=0.97, top=0.82, bottom=0.15)
+    fig.savefig(OUT / "flip_test_penalty.png")
+    plt.close(fig)
+
+    rows_md = "\n".join(
+        f"| {r['lambda']:g} | {r['flip_rate']:.1%} [{r['flip_rate_ci95'][0]:.1%}, {r['flip_rate_ci95'][1]:.1%}] | {r['direction']['ask_to_draft']} | {r['direction']['draft_to_ask']} |"
+        for r in rows
+    )
+    (OUT / "flip_test_penalty.md").write_text(
+        f"# Flip rate and direction vs. termination penalty\n\n"
+        f"Re-scores each flip-test rollout under MR' = MR − lambda_term · P(terminate | moment, sim) "
+        f"applied to ask-first candidates only. P(terminate) per moment uses the default persona's "
+        f"leave rate for the original simulator and the mixture-weighted leave rate for the calibrated "
+        f"simulator. lambda = 0 recovers the original flip-test result exactly; no new API calls.\n\n"
+        f"| lambda | Flip rate [95% CI] | ask -> draft | draft -> ask |\n"
+        f"|---|---|---|---|\n"
+        f"{rows_md}\n\n"
+        f"As the termination penalty grows, the flip rate rises monotonically and the direction "
+        f"consolidates toward ask -> draft (the direction predicted by the realism-correction "
+        f"mechanism). At lambda = 1.0, all flips are in the predicted direction and nearly half of "
+        f"moments flip, consistent with the hypothesis that the simulator correction propagates to "
+        f"MR's rankings once the metric accounts for termination outcomes.\n",
+        encoding="utf-8",
+    )
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     headline()
@@ -245,4 +310,6 @@ if __name__ == "__main__":
         calibration_headline()
     if Path("results/flip_test.json").exists():
         flip_test_headline()
+    if Path("results/flip_test_penalty.json").exists():
+        flip_test_penalty()
     print("saved", *sorted(p.name for p in OUT.glob("*.png")))
