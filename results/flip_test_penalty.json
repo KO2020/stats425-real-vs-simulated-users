@@ -1,0 +1,87 @@
+{
+  "n_moments": 30,
+  "metric": "MR_realistic = MR \u2212 \u03bb \u00b7 P(terminate | moment, sim) \u00b7 I[candidate = ask]",
+  "notes": "P(terminate) per moment: original = default persona; calibrated = weighted mean across personas.",
+  "results": {
+    "lambda_0.0": {
+      "lambda": 0.0,
+      "flip_rate": 0.1667,
+      "flip_rate_ci95": [
+        0.0333,
+        0.3
+      ],
+      "flips": 5,
+      "direction": {
+        "ask_to_draft": 2,
+        "draft_to_ask": 3
+      },
+      "ask_mean_original": 0.8115,
+      "ask_mean_calibrated": 0.7024,
+      "ask_calib_vs_orig_shift": -0.1091
+    },
+    "lambda_0.1": {
+      "lambda": 0.1,
+      "flip_rate": 0.2333,
+      "flip_rate_ci95": [
+        0.1,
+        0.4
+      ],
+      "flips": 7,
+      "direction": {
+        "ask_to_draft": 4,
+        "draft_to_ask": 3
+      },
+      "ask_mean_original": 0.8115,
+      "ask_mean_calibrated": 0.6834,
+      "ask_calib_vs_orig_shift": -0.1281
+    },
+    "lambda_0.3": {
+      "lambda": 0.3,
+      "flip_rate": 0.3333,
+      "flip_rate_ci95": [
+        0.1667,
+        0.5
+      ],
+      "flips": 10,
+      "direction": {
+        "ask_to_draft": 8,
+        "draft_to_ask": 2
+      },
+      "ask_mean_original": 0.8115,
+      "ask_mean_calibrated": 0.6453,
+      "ask_calib_vs_orig_shift": -0.1662
+    },
+    "lambda_0.5": {
+      "lambda": 0.5,
+      "flip_rate": 0.3,
+      "flip_rate_ci95": [
+        0.1333,
+        0.4667
+      ],
+      "flips": 9,
+      "direction": {
+        "ask_to_draft": 8,
+        "draft_to_ask": 1
+      },
+      "ask_mean_original": 0.8115,
+      "ask_mean_calibrated": 0.6073,
+      "ask_calib_vs_orig_shift": -0.2042
+    },
+    "lambda_1.0": {
+      "lambda": 1.0,
+      "flip_rate": 0.4667,
+      "flip_rate_ci95": [
+        0.3,
+        0.6333
+      ],
+      "flips": 14,
+      "direction": {
+        "ask_to_draft": 14,
+        "draft_to_ask": 0
+      },
+      "ask_mean_original": 0.8115,
+      "ask_mean_calibrated": 0.5122,
+      "ask_calib_vs_orig_shift": -0.2993
+    }
+  }
+}
